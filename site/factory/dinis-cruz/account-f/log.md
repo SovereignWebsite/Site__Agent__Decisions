@@ -101,3 +101,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-11-28T16:31Z  youtube-feeds-p21 added (later, rank 2): abp's P21 grant_text verbatim at 77260e437b28fd4e4a10a71d27b055fe73b63560; by-reference line set; waits on security's read and rights' ruling. Not in force.
 - 2026-11-28T16:36Z  abp confirmed youtube-feeds-p21 grant_text at 77260e4 holds the plain characters (checked: no entities in the file). The line may also be recorded in decisions' session; still waits on security and rights.
 - 2026-11-28T20:20Z  nav-n10 added (week, rank 17): People and Companies menu items, from cl-6.synthetic N10 (66fc3d6); options a/b/c, a recommended by the conductor.
+- 2026-11-28T20:31Z  history-p22 added (later): abp's P22 grant_text verbatim at f279f83efdd374a77f24af0e5c948f6fbc5368ec; by-reference line set; waits on security's read. Not in force. Places in the 36 place homes (A5) is a separate decision, not covered.
