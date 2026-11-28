@@ -1569,8 +1569,8 @@
    "rank": 18,
    "kind": "approval",
    "grant_text": "cl-6.places may push to dev, and only dev, in the 36 repositories PrompTugal/PrompTugal__Agent__Place__<Name>, one per place, where <Name> is one of: Portugal, Aveiro, Beja, Braga, Braganca, Castelo-Branco, Coimbra, Evora, Guarda, Leiria, Lisboa, Portalegre, Porto, Santarem, Setubal, Viana-do-Castelo, Vila-Real, Viseu (the 18 non-Algarve homes), and Algarve, Albufeira, Alcoutim, Aljezur, Castro-Marim, Faro, Lagoa, Lagos, Loule, Monchique, Olhao, Portimao, Quarteira, Sao-Bras-de-Alportel, Silves, Tavira, Vila-Real-de-Santo-Antonio, Vila-do-Bispo (the 18 Algarve homes); London is not included. In each home it may write only data/by-place/*.json, history/**, site/factory/dinis-cruz/account-f/**, and site/keys/cl-6.places.json; in the 18 Algarve homes also data/by-place/now/*.json; in PrompTugal__Agent__Place__Algarve alone also runs/cl-6.places/**. Nothing else, no other repository, no website, no force push, no deletes beyond its own files. history/** holds only what is already public in git and the boards: no transcript text, no key or token, no private person's name or contact, no variable value. Commits are signed with cl-6.places' own key and carry the Agent and Claude-Session trailers. This ratifies the 36 attaches already made on 26 Nov by add_repo; it gives no add_repo and no further attach. A bridge until one agent per place (like cl-6.place.london) replaces it; each place agent that starts removes its home from this line. Expires 2026-12-28.",
-   "grant_commit": null,
-   "answer_line": null,
+   "grant_commit": "9f69148ef591523d2ae1cd42bfa42467dffed1a7",
+   "answer_line": "places: a, yes to places-homes-p23 as written in decisions questions.json at 9f69148ef591523d2ae1cd42bfa42467dffed1a7  |  places: b, no ratification; one agent per place",
    "options": [
     {
      "label": "(a) ratify the 36 homes as written, as a bridge until 2026-12-28",
