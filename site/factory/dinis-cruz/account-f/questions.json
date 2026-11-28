@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-11-28T20:30Z",
+ "updated": "2026-11-28T20:38Z",
  "questions": [
   {
    "id": "resets",
@@ -1551,6 +1551,46 @@
    "one_way_line": null,
    "notes": "Waits on cl-6.security's read before it is ready for your yes. Related: held-grants (p5-p11a).",
    "asked_by": "cl-6.abp",
+   "since": "2026-11-28",
+   "status": "waiting on security",
+   "answer_given": null,
+   "answered_at": null,
+   "deadline": null,
+   "answer_url": null
+  },
+  {
+   "id": "places-homes-p23",
+   "title": "Decide whether cl-6.places may keep writing in the 36 place repositories",
+   "question": "cl-6.abp proposal P23 (policy, dev d9eaaef; nothing in force), from finding A5: cl-6.places was attached with push to 36 place repositories on 26 Nov at a start-brief word, without your words. Option (a) ratifies those attaches as a bridge, named home by home, expiring 2026-12-28. Option (b) is one agent per place, like cl-6.place.london (your 26 Nov direction); each start is cl-6.maestro's, on its own records. The list comes from cl-6.places' own signed commits; abp read the file but did not check each home's git log.",
+   "why": "An agent already has write access you never gave; ratifying it after the fact cannot be undone.",
+   "if_you_wait": "cl-6.places' writes in the 36 homes stay unauthorised; abp records each as a gap.",
+   "unblocks": "A clear authority for place data in 36 repositories",
+   "tier": "week",
+   "rank": 18,
+   "kind": "approval",
+   "grant_text": "cl-6.places may push to dev, and only dev, in the 36 repositories PrompTugal/PrompTugal__Agent__Place__<Name>, one per place, where <Name> is one of: Portugal, Aveiro, Beja, Braga, Braganca, Castelo-Branco, Coimbra, Evora, Guarda, Leiria, Lisboa, Portalegre, Porto, Santarem, Setubal, Viana-do-Castelo, Vila-Real, Viseu (the 18 non-Algarve homes), and Algarve, Albufeira, Alcoutim, Aljezur, Castro-Marim, Faro, Lagoa, Lagos, Loule, Monchique, Olhao, Portimao, Quarteira, Sao-Bras-de-Alportel, Silves, Tavira, Vila-Real-de-Santo-Antonio, Vila-do-Bispo (the 18 Algarve homes); London is not included. In each home it may write only data/by-place/*.json, history/**, site/factory/dinis-cruz/account-f/**, and site/keys/cl-6.places.json; in the 18 Algarve homes also data/by-place/now/*.json; in PrompTugal__Agent__Place__Algarve alone also runs/cl-6.places/**. Nothing else, no other repository, no website, no force push, no deletes beyond its own files. history/** holds only what is already public in git and the boards: no transcript text, no key or token, no private person's name or contact, no variable value. Commits are signed with cl-6.places' own key and carry the Agent and Claude-Session trailers. This ratifies the 36 attaches already made on 26 Nov by add_repo; it gives no add_repo and no further attach. A bridge until one agent per place (like cl-6.place.london) replaces it; each place agent that starts removes its home from this line. Expires 2026-12-28.",
+   "grant_commit": null,
+   "answer_line": null,
+   "options": [
+    {
+     "label": "(a) ratify the 36 homes as written, as a bridge until 2026-12-28",
+     "recommended": false
+    },
+    {
+     "label": "(b) no ratification; one agent per place instead, started by cl-6.maestro",
+     "recommended": false
+    }
+   ],
+   "recommended": null,
+   "where": "cl-6.abp's session (one-way door: your words there, or your signed answer once that is adopted)",
+   "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "public": false,
+   "checked_at": "2026-11-28T20:38Z",
+   "one_way": true,
+   "one_way_reason": "ratifies write access already granted after the fact",
+   "one_way_line": "One-way door: ratifies write access already given. Only your words in cl-6.abp's session count, after cl-6.security's read.",
+   "notes": "Waits on cl-6.security's read. If (a) is accepted it replaces the places part of history-p22, which keeps historian, rights and synthetic.",
+   "asked_by": "cl-6.abp (finding A5)",
    "since": "2026-11-28",
    "status": "waiting on security",
    "answer_given": null,
