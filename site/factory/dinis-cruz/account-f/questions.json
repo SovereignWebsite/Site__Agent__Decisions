@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-11-28T20:20Z",
+ "updated": "2026-11-28T20:30Z",
  "questions": [
   {
    "id": "resets",
@@ -1526,6 +1526,37 @@
    "one_way": true,
    "one_way_reason": "ends the maestro session",
    "one_way_line": null
+  },
+  {
+   "id": "history-p22",
+   "title": "Allow four agents to write history files in their own repositories",
+   "question": "cl-6.abp proposal P22 (policy, dev 5dc3277; nothing in force). It takes the paths and conditions of the held P5/P11 a record (security agreed, b99f0aa). Not granted: the historian writing into clones outside its path. Not covered: cl-6.places writing in the 36 place homes (finding A5), a separate decision.",
+   "why": "Each new write path for an agent is a widening; it needs your words on the exact text.",
+   "if_you_wait": "Historian, rights, synthetic and places keep their history only in run reports.",
+   "unblocks": "A written history in each of the four agents' own repositories",
+   "tier": "later",
+   "rank": 21,
+   "kind": "approval",
+   "grant_text": "Four roles may write history/** in their own home repository, and nothing else is added for them by this line: cl-6.historian in PrompTugal/PrompTugal__Agent__Historian; cl-6.rights in PrompTugal/PrompTugal__Agent__Rights; cl-6.synthetic in PrompTugal/PrompTugal__Agent__Synthetic; cl-6.places in PrompTugal/PrompTugal__Agent__Place__Algarve, where it may also write data/by-place/now/*.json. Never in the website; never in another agent's repository; no deeper rule for clones: a role does not write into clones of other repositories. history/** holds only what is already public in git and the boards: no transcript text, no key or token, no private person's name or contact, no variable value. Each role says in its run report what it wrote there. Expires 2026-12-28.",
+   "grant_commit": null,
+   "answer_line": null,
+   "options": null,
+   "recommended": null,
+   "where": "cl-6.abp's session; or cl-6.decisions' session, where it is recorded with session and event_uuid",
+   "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "public": false,
+   "checked_at": "2026-11-28T20:30Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "notes": "Waits on cl-6.security's read before it is ready for your yes. Related: held-grants (p5-p11a).",
+   "asked_by": "cl-6.abp",
+   "since": "2026-11-28",
+   "status": "waiting on security",
+   "answer_given": null,
+   "answered_at": null,
+   "deadline": null,
+   "answer_url": null
   }
  ],
  "card_schema": {
