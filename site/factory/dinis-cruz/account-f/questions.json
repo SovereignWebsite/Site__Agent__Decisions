@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-11-28T02:30Z",
+ "updated": "2026-11-28T16:15Z",
  "questions": [
   {
    "id": "resets",
@@ -381,42 +381,47 @@
   },
   {
    "id": "algarve-camera-links",
-   "question": "Algarve camera links. cl-6.rights cleared APL Tejo Live and AEMTG for bare credited links. It holds MEO BeachCam (its terms cannot be read by a machine) and SkylineWebcams (its terms bar journalistic use without written authorisation, so a yes accepts that legal risk). You may say yes to MEO only. Until you answer, Algarve towns show no camera links.",
+   "question": "Algarve camera links. cl-6.rights cleared APL Tejo Live and AEMTG for bare credited links. MEO BeachCam is parked on your words (\"can you park all these videos from Meo since A) we cannot have the feed here and B) their side is riddle with adds\", conductor's session session_016CrbJMiN8eUtML9vvvGCVt, event e73e34fc-8488-49e0-a3ef-fdd63278ec18, 2026-11-28T16:09:13Z, web_claude_ai). SkylineWebcams is still open: its terms bar journalistic use without written authorisation, so a yes accepts that legal risk.",
    "asked_by": "cl-6.rights (via cl-6.conductor)",
    "since": "2026-11-27",
    "context_url": "register/camera-links.md",
-   "line_to_paste": "\"A bare credited link to MEO BeachCam and SkylineWebcams pages is fine on promptugal.news.\" or, MEO only: \"A bare credited link to MEO BeachCam pages is fine on promptugal.news.\"",
+   "line_to_paste": "\"A bare credited link to SkylineWebcams pages is fine on promptugal.news.\" or \"Park SkylineWebcams too.\"",
    "urgency": "normal: Algarve towns show no camera links meanwhile",
    "status": "open",
    "answer_url": null,
-   "title": "Choose which webcam sites Algarve pages may link to",
-   "why": "One site's terms forbid journalistic use without permission.",
-   "answer_line": "A bare credited link to MEO BeachCam and SkylineWebcams pages is fine on promptugal.news.  |  MEO only: A bare credited link to MEO BeachCam pages is fine on promptugal.news.",
+   "title": "Decide whether Algarve pages may link to SkylineWebcams",
+   "why": "SkylineWebcams' terms forbid journalistic use without permission. MEO is parked on your words.",
+   "answer_line": "A bare credited link to SkylineWebcams pages is fine on promptugal.news.  |  Park SkylineWebcams too.",
    "where": "cl-6.decisions' session (it records your words; the conductor passes on anything you tell it)",
    "kind": "decision",
-   "if_you_wait": "Algarve towns show no cameras.",
+   "if_you_wait": "Algarve towns show no Skyline camera links; MEO stays parked either way.",
    "tier": "week",
    "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
    "public": false,
    "deadline": null,
    "options": [
     {
-     "label": "A bare credited link to MEO BeachCam and SkylineWebcams pages is fine on promptugal.news.",
+     "label": "A bare credited link to SkylineWebcams pages is fine on promptugal.news.",
      "recommended": false
     },
     {
-     "label": "MEO only: A bare credited link to MEO BeachCam pages is fine on promptugal.news.",
+     "label": "Park SkylineWebcams too.",
      "recommended": false
     }
    ],
-   "checked_at": "2026-11-27T20:11Z",
-   "unblocks": "Camera links on Algarve town pages",
+   "checked_at": "2026-11-28T16:15Z",
+   "unblocks": "SkylineWebcams links on Algarve town pages",
    "recommended": null,
    "rank": 9,
    "answer_given": null,
    "one_way": true,
    "one_way_reason": "accepts a legal risk",
-   "one_way_line": null
+   "one_way_line": null,
+   "meo_answer": {
+    "answer": "parked",
+    "words": "ok can you park all these videos from Meo since A) we cannot have the feed here and B) their side is riddle with adds",
+    "source": "conductor's session session_016CrbJMiN8eUtML9vvvGCVt, event e73e34fc-8488-49e0-a3ef-fdd63278ec18, 2026-11-28T16:09:13Z, web_claude_ai"
+   }
   },
   {
    "id": "newsletter-about-write",
