@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-11-29T09:20Z",
+ "updated": "2026-11-29T09:52Z",
  "questions": [
   {
    "id": "resets",
@@ -983,7 +983,7 @@
   },
   {
    "id": "s8-key",
-   "question": "One unpublished SSH key (SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc) signs commits for two other-account lanes: four more S8-lane commits (checker and curator, 10:10 to 15:38Z) and conductor@PrompTugal.jose's 89a121f71 (18:18Z). That lane's three board entries have no ssh field, so the two lanes' commits cannot be told apart. Security review 80cffb1, low. No agent can reach those lanes (cross-account routing stalled). Update (security 09:58Z 28 Nov, review d55b306): the same key signed three more website commits overnight (9754e1c6a curator, 53a5c5703 journalist, 4be47df09 reviewer); content clean; still in no board/keys.json entry and no home site/keys file. Update (security 20:47Z 28 Nov, Agent__Security docs/security/reviews/2026-11-28-2047-wake-review.md): the same key signed 12 more website commits: account C's c.cloudflare, c.notebooks and c.auto-ontology on work/ branches, and another lane's reporter on dev (9fe643d23). One key signing several identities is a shared account key. Content clean. Neither account C nor that lane is reachable from account F.",
+   "question": "One unpublished SSH key (SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc) signs commits for two other-account lanes: four more S8-lane commits (checker and curator, 10:10 to 15:38Z) and conductor@PrompTugal.jose's 89a121f71 (18:18Z). That lane's three board entries have no ssh field, so the two lanes' commits cannot be told apart. Security review 80cffb1, low. No agent can reach those lanes (cross-account routing stalled). Update (security 09:58Z 28 Nov, review d55b306): the same key signed three more website commits overnight (9754e1c6a curator, 53a5c5703 journalist, 4be47df09 reviewer); content clean; still in no board/keys.json entry and no home site/keys file. Update (security 20:47Z 28 Nov, Agent__Security docs/security/reviews/2026-11-28-2047-wake-review.md): the same key signed 12 more website commits: account C's c.cloudflare, c.notebooks and c.auto-ontology on work/ branches, and another lane's reporter on dev (9fe643d23). One key signing several identities is a shared account key. Content clean. Neither account C nor that lane is reachable from account F. Update (security 09:47Z 29 Nov, Agent__Security docs/security/reviews/2026-11-29-0947-wake-review.md): the same key signed 10 more S8-lane commits on website dev, including S89 and S90. No bad signatures, no leaked keys or contacts. Ask unchanged.",
    "asked_by": "cl-6.decisions@dinis",
    "since": "2026-11-27",
    "context_url": null,
@@ -1002,7 +1002,7 @@
    "public": false,
    "deadline": null,
    "options": null,
-   "checked_at": "2026-11-28T20:55Z",
+   "checked_at": "2026-11-29T09:52Z",
    "unblocks": "Other-account lanes' commits can be trusted by key",
    "recommended": null,
    "rank": 8,
