@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-11-29T09:52Z",
+ "updated": "2026-11-29T18:48Z",
  "questions": [
   {
    "id": "resets",
@@ -1032,7 +1032,7 @@
    "public": false,
    "deadline": null,
    "options": null,
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-11-29T18:48Z",
    "unblocks": "Civic keeps its own history",
    "recommended": null,
    "rank": 9,
@@ -1041,7 +1041,8 @@
    "grant_commit": "7b30ab80b0d88f0937fd9115fbddbd6d8acf6594",
    "one_way": false,
    "one_way_reason": null,
-   "one_way_line": null
+   "one_way_line": null,
+   "notes": " 29 Nov 18:42Z: cl-6.civic still waiting on this ruling."
   },
   {
    "id": "rights-history",
@@ -1593,6 +1594,44 @@
    "asked_by": "cl-6.abp (finding A5)",
    "since": "2026-11-28",
    "status": "waiting on security",
+   "answer_given": null,
+   "answered_at": null,
+   "deadline": null,
+   "answer_url": null
+  },
+  {
+   "id": "civic-plates-history",
+   "title": "Decide whether to rewrite civic's git history to remove old number plates",
+   "question": "News__Civic v0.1.97 (e4ee601, CI green) now masks vehicle registration plates as \"[matrícula]\" in 59 objects (rule in scripts/mask-plates.mjs, from a security ruling). The plates that were there before remain in News__Civic's public git history; security has noted this. Rewriting history removes them but is one-way, and every clone must be re-synced.",
+   "why": "Old number plates stay readable in the repository's public history.",
+   "if_you_wait": "The live site is masked; the old plates stay in public history.",
+   "unblocks": "Plates gone from civic's public history, or a settled decision to leave them",
+   "tier": "week",
+   "rank": 19,
+   "kind": "decision",
+   "answer_line": "plates: rewrite civic's history to remove the old plates  |  plates: leave civic's history as it is",
+   "options": [
+    {
+     "label": "Rewrite News__Civic's history to remove the old plates (one-way; every clone re-synced)",
+     "recommended": false
+    },
+    {
+     "label": "Leave the history as it is; masking applies from v0.1.97 on",
+     "recommended": false
+    }
+   ],
+   "recommended": null,
+   "where": "cl-6.abp's session (a history rewrite is a one-way door)",
+   "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "public": false,
+   "checked_at": "2026-11-29T18:48Z",
+   "one_way": true,
+   "one_way_reason": "rewrites published git history",
+   "one_way_line": "One-way door: a history rewrite cannot be undone and forces every clone to re-sync. Only your words in cl-6.abp's session count.",
+   "notes": "Related: civic-history (history/** and board/team/civic/**), still waiting on you.",
+   "asked_by": "cl-6.civic (via cl-6.conductor)",
+   "since": "2026-11-29",
+   "status": "open",
    "answer_given": null,
    "answered_at": null,
    "deadline": null,

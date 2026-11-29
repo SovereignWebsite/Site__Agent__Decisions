@@ -107,3 +107,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-11-28T20:55Z  s8-key updated from security's 20:47Z wake review: shared key signed 12 more website commits (account C's c.cloudflare, c.notebooks, c.auto-ontology on work/; reporter lane on dev 9fe643d23). Shared account key; content clean; out of account F's reach, so Dinis's to raise.
 - 2026-11-29T09:20Z  s8-story-findings updated from cl-6.synthetic wake 7 (d8373a7, v0.1.2481): N2 stands; N5 stands, softer. Still Dinis's to pass to the S8 lane.
 - 2026-11-29T09:52Z  s8-key updated from security's 09:47Z wake review: 10 more S8-lane commits on website dev (incl. S89, S90) under the shared key; clean; ask unchanged.
+- 2026-11-29T18:48Z  civic-plates-history added (week, rank 19, one-way): rewrite News__Civic history to drop old plates, or leave it. Live masking in v0.1.97 (e4ee601). civic-history re-checked: still open.
