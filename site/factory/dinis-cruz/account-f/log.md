@@ -108,3 +108,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-11-29T09:20Z  s8-story-findings updated from cl-6.synthetic wake 7 (d8373a7, v0.1.2481): N2 stands; N5 stands, softer. Still Dinis's to pass to the S8 lane.
 - 2026-11-29T09:52Z  s8-key updated from security's 09:47Z wake review: 10 more S8-lane commits on website dev (incl. S89, S90) under the shared key; clean; ask unchanged.
 - 2026-11-29T18:48Z  civic-plates-history added (week, rank 19, one-way): rewrite News__Civic history to drop old plates, or leave it. Live masking in v0.1.97 (e4ee601). civic-history re-checked: still open.
+- 2026-11-29T20:18Z  s8-story-findings: N13 added from synthetic wake 8 (a3cae16): internal file path shown on S90's sources section. N11 and N12 are with cl-6.dev, not on Dinis's list.
