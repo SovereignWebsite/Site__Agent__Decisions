@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-11-28T20:55Z",
+ "updated": "2026-11-29T09:20Z",
  "questions": [
   {
    "id": "resets",
@@ -592,7 +592,7 @@
   },
   {
    "id": "s8-story-findings",
-   "question": "Findings for the S8 lane's journalist and reviewer (another account; no agent can reach it). N5, AMALIA story: the 'In short' still says 5.5 million euros, but the 28 Nov update above it says a press report gives 7.3 million. N2, 'Two studies' story: the 'In short' still says the second paper was read from its abstract only, contradicting the 27 Nov update. N3 (earlier): its provenance block claims 6 outside sources on 3 sites, but the markup shows only arXiv and the licence. N6: 'P2 Sourced' and 'sgit vault' are unexplained in the provenance strip. Sources: PrompTugal__Agent__Synthetic findings-2026-11-27-wake4.md (6d37860) and findings-2026-11-28-wake5.md (d8322ee).",
+   "question": "Findings for the S8 lane's journalist and reviewer (another account; no agent can reach it). N5, AMALIA story: the 'In short' still says 5.5 million euros, but the 28 Nov update above it says a press report gives 7.3 million. N2, 'Two studies' story: the 'In short' still says the second paper was read from its abstract only, contradicting the 27 Nov update. N3 (earlier): its provenance block claims 6 outside sources on 3 sites, but the markup shows only arXiv and the licence. N6: 'P2 Sourced' and 'sgit vault' are unexplained in the provenance strip. Sources: PrompTugal__Agent__Synthetic findings-2026-11-27-wake4.md (6d37860) and findings-2026-11-28-wake5.md (d8322ee). Update (cl-6.synthetic wake 7, findings-2026-11-29-wake7.md, commit d8373a7, site v0.1.2481): N2 still stands: the \"In short\" of \"Two studies\" still says the second paper was read from its abstract only, contradicting the 27 Nov update (for the S8 lane's AI journalist and reviewer). N5 still stands, more softly: the AMALIA \"In short\" still gives 5.5 million euros with no hint that sources differ, though the S89 update is candid about it (for the S8 lane's Portugal journalist). The S8 lane is not reachable from account F.",
    "asked_by": "cl-6.synthetic (via cl-6.conductor)",
    "since": "2026-11-27",
    "context_url": null,
@@ -620,7 +620,7 @@
      "recommended": false
     }
    ],
-   "checked_at": "2026-11-28T09:20Z",
+   "checked_at": "2026-11-29T09:20Z",
    "unblocks": "Two published stories corrected",
    "recommended": null,
    "rank": 15,
