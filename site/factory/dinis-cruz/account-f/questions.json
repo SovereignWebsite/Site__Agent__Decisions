@@ -1599,8 +1599,8 @@
    "rank": 22,
    "kind": "approval",
    "grant_text": "cl-6.ontologist may make GET requests, and only GET, to www.feedzai.com for exactly these three paths: / , /leadership/ and /pressrelease/feedzai-to-safeguard-ecb-the-digital-euro/ (the www.feedzai.com paths cited in data/companies/feedzai/sources.json of PrompTugal/PrompTugal__News__Website at commit 6f9dba0dacc40f8b908be618ee82aee4d59add8d): no other path, no other host (not feedzai.com without www, unless that is a redirect from the same page to the same path, which it may follow once), no search, no login, no form, no redirect to any other host. It is a one-off re-read to refresh the source dates under D16 item 5, not a standing source. It records each request and the date read in its run report, copies no text beyond the facts the company page needs (each with its source link and read date), and names no private person beyond a public role. It starts only after cl-6.rights' ruling on www.feedzai.com's terms is in. Expires 2026-12-14.",
-   "grant_commit": null,
-   "answer_line": null,
+   "grant_commit": "eb06cd75152caa120d7cec9ab3425e946345d028",
+   "answer_line": "yes to feedzai-read-p25 as written in decisions questions.json at eb06cd75152caa120d7cec9ab3425e946345d028",
    "sources_pin": {
     "repository": "PrompTugal/PrompTugal__News__Website",
     "path": "data/companies/feedzai/sources.json",
