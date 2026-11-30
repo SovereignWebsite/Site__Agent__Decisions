@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-11-30T10:14Z",
+ "updated": "2026-11-30T10:20Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -1575,18 +1575,24 @@
    "where": "cl-6.abp's session; or cl-6.decisions' session, where it is recorded with session and event_uuid",
    "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
    "public": false,
-   "checked_at": "2026-11-28T20:30Z",
+   "checked_at": "2026-11-30T10:20Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
-   "notes": "Waits on cl-6.security's read before it is ready for your yes. Related: held-grants (p5-p11a).",
+   "notes": "Waits on cl-6.security's read before it is ready for your yes. Related: held-grants (p5-p11a). Second, separate question (rights D21) added 30 Nov; the grant_text is unchanged, so the by-reference line still holds.",
    "asked_by": "cl-6.abp",
    "since": "2026-11-28",
    "status": "waiting on security",
    "answer_given": null,
    "answered_at": null,
    "deadline": null,
-   "answer_url": null
+   "answer_url": null,
+   "second_question": {
+    "from": "cl-6.rights D21 (Addendum 3, register/websummit-citations-ruling.md), via cl-6.conductor 30 Nov",
+    "question": "The agent homes are public repositories and hold history/** copies of the old team's files, some with Web Summit-only content (for example the correspondent's history/desks/correspondent/beats/brazil/found/brazil-1.json). Rights reads the licence reason behind your 11 Nov rule (\"according to the licences, we cannot show the data\") as applying equally to public repositories: strip those items, keep source URLs and read dates as pointers, no forced history rewrite. Your rule names \"the public site\", so extending it to repositories is your decision, and the redaction also needs the history/** grant above.",
+    "answer_line": "history: redact Web Summit-only items in public history copies  |  history: leave them",
+    "meanwhile": "Nothing new from Web Summit-only files goes into any history/ folder until you decide."
+   }
   },
   {
    "id": "feedzai-read-p25",
