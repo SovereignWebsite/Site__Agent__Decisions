@@ -110,3 +110,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-11-29T18:48Z  civic-plates-history added (week, rank 19, one-way): rewrite News__Civic history to drop old plates, or leave it. Live masking in v0.1.97 (e4ee601). civic-history re-checked: still open.
 - 2026-11-29T20:18Z  s8-story-findings: N13 added from synthetic wake 8 (a3cae16): internal file path shown on S90's sources section. N11 and N12 are with cl-6.dev, not on Dinis's list.
 - 2026-11-29T20:52Z  s8-key updated from security's 20:47Z review (five account-C commits on work/c.sgit; one key, four identities; clean) and raised later -> week, rank 20.
+- 2026-11-30T07:46Z  p11c-extend added (now, rank 1, deadline today 23:59:59Z): extend record 2026-11-26__abp-p11-c unchanged to 2026-12-28, grant_text at 140fa30cfac858bb659a8babe1eb7a716a6a98ae, or let it lapse. Not in force until his words.

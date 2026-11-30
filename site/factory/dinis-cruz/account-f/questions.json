@@ -13,8 +13,8 @@
    "rank": 1,
    "kind": "approval",
    "grant_text": "yes to extending record 2026-11-26__abp-p11-c, unchanged, until 2026-12-28T23:59:59Z: cl-6.dev may write the website's place data (data/by-place/*.json and data/by-place/now/*.json in PrompTugal__News__Website) only by running the signed place sync (newsroom/tools/sync-places.mjs), with every condition in that record; withdrawn earlier when the sync moves to CI.",
-   "grant_commit": null,
-   "answer_line": null,
+   "grant_commit": "140fa30cfac858bb659a8babe1eb7a716a6a98ae",
+   "answer_line": "yes to p11c-extend as written in decisions questions.json at 140fa30cfac858bb659a8babe1eb7a716a6a98ae  |  p11c: let it lapse",
    "options": [
     {
      "label": "Extend unchanged to 28 Dec",
