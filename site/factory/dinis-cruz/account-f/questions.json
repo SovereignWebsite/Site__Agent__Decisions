@@ -1598,9 +1598,9 @@
    "tier": "later",
    "rank": 22,
    "kind": "approval",
-   "grant_text": "cl-6.ontologist may make GET requests, and only GET, to www.feedzai.com for exactly these three paths: / , /leadership/ and /pressrelease/feedzai-to-safeguard-ecb-the-digital-euro/ (the www.feedzai.com paths cited in data/companies/feedzai/sources.json of PrompTugal/PrompTugal__News__Website at commit 6f9dba0dacc40f8b908be618ee82aee4d59add8d): no other path, no other host (not feedzai.com without www, unless that is a redirect from the same page to the same path, which it may follow once), no search, no login, no form, no redirect to any other host. It is a one-off re-read to refresh the source dates under D16 item 5, not a standing source. It records each request and the date read in its run report, copies no text beyond the facts the company page needs (each with its source link and read date), and names no private person beyond a public role. It starts only after cl-6.rights' ruling on www.feedzai.com's terms is in. Expires 2026-12-14.",
-   "grant_commit": "eb06cd75152caa120d7cec9ab3425e946345d028",
-   "answer_line": "yes to feedzai-read-p25 as written in decisions questions.json at eb06cd75152caa120d7cec9ab3425e946345d028",
+   "grant_text": "cl-6.ontologist may make GET requests, and only GET, to www.feedzai.com for exactly these three paths: / , /leadership/ and /pressrelease/feedzai-to-safeguard-ecb-the-digital-euro/ (the www.feedzai.com paths cited in data/companies/feedzai/sources.json of PrompTugal/PrompTugal__News__Website at commit 6f9dba0dacc40f8b908be618ee82aee4d59add8d): no other path, no other host (not feedzai.com without www, unless that is a redirect from the same page to the same path, which it may follow once), no search, no login, no form, no redirect to any other host. It is a one-off re-read to refresh the source dates under D16 item 5, not a standing source. It records each request and the date read in its run report, copies no text beyond the facts the company page needs (each with its source link and read date), and names no private person beyond a public role. It starts only after cl-6.rights' ruling on www.feedzai.com's terms is in. It makes at most one request every 5 seconds and requests none of the paths that https://www.feedzai.com/robots.txt disallows. Expires 2026-12-14.",
+   "grant_commit": null,
+   "answer_line": null,
    "sources_pin": {
     "repository": "PrompTugal/PrompTugal__News__Website",
     "path": "data/companies/feedzai/sources.json",
@@ -1617,18 +1617,24 @@
    "where": "cl-6.abp's session; or cl-6.decisions' session, recorded with session and event_uuid (not a one-way door)",
    "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
    "public": false,
-   "checked_at": "2026-11-30T09:42Z",
+   "checked_at": "2026-11-30T09:52Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
    "deadline": null,
-   "notes": "Waits on: cl-6.rights' ruling, which must cover www.feedzai.com (rights to say which host its robots read of /leadership/ was on); cl-6.security's read. desks/ left out at the conductor's request.",
+   "notes": "Rights ruled READ OK on www.feedzai.com (D18); its two extra conditions added to the text. Waits on cl-6.security's read. desks/ left out at the conductor's request.",
    "asked_by": "cl-6.abp",
    "since": "2026-11-30",
-   "status": "waiting on rights and security",
+   "status": "waiting on security",
    "answer_given": null,
    "answered_at": null,
-   "answer_url": null
+   "answer_url": null,
+   "rights_ruling": {
+    "id": "D18",
+    "verdict": "READ OK (facts only, no text copied), www.feedzai.com, three paths, with link and read date; one request per 5 seconds; disallowed paths stay off; no licence to copy text; revisit if website terms appear",
+    "register": "PrompTugal__Agent__Rights register/feedzai-read-p25.md",
+    "relayed_by": "cl-6.abp, 2026-11-30T09:31Z (rights' own account; not opened by abp or decisions)"
+   }
   },
   {
    "asked_by": "cl-6.abp (via cl-6.conductor)",
