@@ -1,7 +1,49 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-11-29T20:52Z",
+ "updated": "2026-11-30T07:45Z",
  "questions": [
+  {
+   "id": "p11c-extend",
+   "title": "Extend the place sync grant before it runs out tonight",
+   "question": "The P11 c grant (record 2026-11-26__abp-p11-c, in force on your words: dev's session, event 8ca6fb3c, 28 Nov 11:23Z) expires today, 30 Nov, at 23:59:59Z. It lets cl-6.dev write the website's place data only by running the signed place sync. Places refreshed all 36 homes this morning (8 dated 30 Nov); dev runs sync-places.mjs after each refresh. Every run so far has been reproduced and passed by security, and no place was stopped. The line below extends it unchanged to 28 Dec; if you want a different date, say it in your own words and I will record them.",
+   "why": "Without it, place refreshes stop reaching the website at midnight.",
+   "if_you_wait": "From 1 Dec the website's place pages stop updating.",
+   "unblocks": "Place pages on the website keep updating",
+   "tier": "now",
+   "rank": 1,
+   "kind": "approval",
+   "grant_text": "yes to extending record 2026-11-26__abp-p11-c, unchanged, until 2026-12-28T23:59:59Z: cl-6.dev may write the website's place data (data/by-place/*.json and data/by-place/now/*.json in PrompTugal__News__Website) only by running the signed place sync (newsroom/tools/sync-places.mjs), with every condition in that record; withdrawn earlier when the sync moves to CI.",
+   "grant_commit": null,
+   "answer_line": null,
+   "options": [
+    {
+     "label": "Extend unchanged to 28 Dec",
+     "recommended": true
+    },
+    {
+     "label": "p11c: let it lapse",
+     "recommended": false
+    }
+   ],
+   "recommended": {
+    "answer": "extend",
+    "by": "cl-6.conductor; every run reproduced and passed by cl-6.security"
+   },
+   "where": "cl-6.decisions' session, or cl-6.dev's or cl-6.abp's; recorded with session and event_uuid (a widening, not a one-way door)",
+   "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+   "public": false,
+   "checked_at": "2026-11-30T07:45Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": "2026-11-30T23:59:59Z",
+   "asked_by": "cl-6.conductor",
+   "since": "2026-11-30",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
   {
    "id": "resets",
    "title": "Allow six tired agent sessions to be refreshed",
