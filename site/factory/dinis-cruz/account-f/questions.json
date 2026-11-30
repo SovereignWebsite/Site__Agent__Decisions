@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-11-30T09:46Z",
+ "updated": "2026-11-30T09:58Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -634,7 +634,7 @@
   },
   {
    "id": "s8-story-findings",
-   "question": "Findings for the S8 lane's journalist and reviewer (another account; no agent can reach it). N5, AMALIA story: the 'In short' still says 5.5 million euros, but the 28 Nov update above it says a press report gives 7.3 million. N2, 'Two studies' story: the 'In short' still says the second paper was read from its abstract only, contradicting the 27 Nov update. N3 (earlier): its provenance block claims 6 outside sources on 3 sites, but the markup shows only arXiv and the licence. N6: 'P2 Sourced' and 'sgit vault' are unexplained in the provenance strip. Sources: PrompTugal__Agent__Synthetic findings-2026-11-27-wake4.md (6d37860) and findings-2026-11-28-wake5.md (d8322ee). Update (cl-6.synthetic wake 7, findings-2026-11-29-wake7.md, commit d8373a7, site v0.1.2481): N2 still stands: the \"In short\" of \"Two studies\" still says the second paper was read from its abstract only, contradicting the 27 Nov update (for the S8 lane's AI journalist and reviewer). N5 still stands, more softly: the AMALIA \"In short\" still gives 5.5 million euros with no hint that sources differ, though the S89 update is candid about it (for the S8 lane's Portugal journalist). The S8 lane is not reachable from account F. New (cl-6.synthetic wake 8, findings-2026-11-29-wake8.md, a3cae16): N13: on today's lead story (curator S90), the \"Where this comes from\" section ends with an internal file path (\"From the curator's map: S90, desks/curator/...json\"). For the S8 lane's Europe journalist and reviewer. New (cl-6.rights' ruling D17, under your 11 Nov Web Summit rule): seven published articles by the S8 lane's journalists, signed with key 9bdecdbf857ccf8b, cite Web Summit attendee or session pages and need dated correction notes and re-signed twins. Only their author's key may sign (abp R9), so only the S8 lane can fix them. Slugs as cl-6.journalist matched them, among: what-lovable-deleted, breakout-startups-thursday-centre-stage, gravitee-agent-security-survey, manus-2-0-agents-own-email-phone-wallet, five-ai-builders-to-know, press-conferences-day-by-day, portugal-on-the-programme. Two more, authored by the S8 lane's Web Summit desk but signed with the .dinis journalist key, are with cl-6.abp for an ownership ruling.",
+   "question": "Findings for the S8 lane's journalist and reviewer (another account; no agent can reach it). N5, AMALIA story: the 'In short' still says 5.5 million euros, but the 28 Nov update above it says a press report gives 7.3 million. N2, 'Two studies' story: the 'In short' still says the second paper was read from its abstract only, contradicting the 27 Nov update. N3 (earlier): its provenance block claims 6 outside sources on 3 sites, but the markup shows only arXiv and the licence. N6: 'P2 Sourced' and 'sgit vault' are unexplained in the provenance strip. Sources: PrompTugal__Agent__Synthetic findings-2026-11-27-wake4.md (6d37860) and findings-2026-11-28-wake5.md (d8322ee). Update (cl-6.synthetic wake 7, findings-2026-11-29-wake7.md, commit d8373a7, site v0.1.2481): N2 still stands: the \"In short\" of \"Two studies\" still says the second paper was read from its abstract only, contradicting the 27 Nov update (for the S8 lane's AI journalist and reviewer). N5 still stands, more softly: the AMALIA \"In short\" still gives 5.5 million euros with no hint that sources differ, though the S89 update is candid about it (for the S8 lane's Portugal journalist). The S8 lane is not reachable from account F. New (cl-6.synthetic wake 8, findings-2026-11-29-wake8.md, a3cae16): N13: on today's lead story (curator S90), the \"Where this comes from\" section ends with an internal file path (\"From the curator's map: S90, desks/curator/...json\"). For the S8 lane's Europe journalist and reviewer. New (cl-6.rights' ruling D17, under your 11 Nov Web Summit rule): seven published articles by the S8 lane's journalists, signed with key 9bdecdbf857ccf8b, cite Web Summit attendee or session pages and need dated correction notes and re-signed twins. Only their author's key may sign (abp R9), so only the S8 lane can fix them. Slugs as cl-6.journalist matched them, among: what-lovable-deleted, breakout-startups-thursday-centre-stage, gravitee-agent-security-survey, manus-2-0-agents-own-email-phone-wallet, five-ai-builders-to-know, press-conferences-day-by-day, portugal-on-the-programme. Two more, authored by the S8 lane's Web Summit desk but signed with the .dinis journalist key, are with cl-6.abp for an ownership ruling. Also under D17: tuesday-10-november-three-ways-in and following-robotics-at-web-summit, authored by the S8 lane's Web Summit desk but signed with the .dinis journalist key, contain Web Summit-only facts that the owning lane must remove. abp (v1.7.20) lets cl-6.journalist only add a dated \"under review\" note and re-sign the twin with its own key; cutting the facts stays with the owning lane, through you. If you would rather have cl-6.journalist cut them, that widens R9 and the line is yours to give. The cross-lane signing is a security finding.",
    "asked_by": "cl-6.synthetic (via cl-6.conductor)",
    "since": "2026-11-27",
    "context_url": null,
@@ -662,7 +662,7 @@
      "recommended": false
     }
    ],
-   "checked_at": "2026-11-30T09:46Z",
+   "checked_at": "2026-11-30T09:58Z",
    "unblocks": "Two published stories corrected",
    "recommended": null,
    "rank": 15,
@@ -1591,16 +1591,16 @@
   {
    "id": "feedzai-read-p25",
    "title": "Allow a one-off re-read of www.feedzai.com to refresh company sources",
-   "question": "cl-6.abp proposal P25 (policy v1.7.20, dev 280dd87 (revised from v1.7.19: host is www.feedzai.com); nothing in force): a new host for cl-6.ontologist, GET only, to refresh source dates on the Feedzai company page (D16 item 5). Put to you only after cl-6.rights' ruling on feedzai.com's terms (READ OK) and cl-6.security's read. The three paths are pinned to sources.json at a commit, checked by cl-6.decisions.",
+   "question": "cl-6.abp proposal P25 (policy v1.7.21, dev 8201fd0 (revised from v1.7.19: host is www.feedzai.com); nothing in force): a new host for cl-6.ontologist, GET only, to refresh source dates on the Feedzai company page (D16 item 5). Put to you only after cl-6.rights' ruling on feedzai.com's terms (READ OK) and cl-6.security's read. The three paths are pinned to sources.json at a commit, checked by cl-6.decisions.",
    "why": "A new host for an agent is a widening; it needs your words on the exact text.",
    "if_you_wait": "The Feedzai company page keeps its older source dates.",
    "unblocks": "Fresh source dates on the Feedzai company page",
    "tier": "later",
    "rank": 22,
    "kind": "approval",
-   "grant_text": "cl-6.ontologist may make GET requests, and only GET, to www.feedzai.com for exactly these three paths: / , /leadership/ and /pressrelease/feedzai-to-safeguard-ecb-the-digital-euro/ (the www.feedzai.com paths cited in data/companies/feedzai/sources.json of PrompTugal/PrompTugal__News__Website at commit 6f9dba0dacc40f8b908be618ee82aee4d59add8d): no other path, no other host (not feedzai.com without www, unless that is a redirect from the same page to the same path, which it may follow once), no search, no login, no form, no redirect to any other host. It is a one-off re-read to refresh the source dates under D16 item 5, not a standing source. It records each request and the date read in its run report, copies no text beyond the facts the company page needs (each with its source link and read date), and names no private person beyond a public role. It starts only after cl-6.rights' ruling on www.feedzai.com's terms is in. It makes at most one request every 5 seconds and requests none of the paths that https://www.feedzai.com/robots.txt disallows. Expires 2026-12-14.",
-   "grant_commit": "aa0823cd6295ee1915fab01516944ac732421eb2",
-   "answer_line": "yes to feedzai-read-p25 as written in decisions questions.json at aa0823cd6295ee1915fab01516944ac732421eb2",
+   "grant_text": "cl-6.ontologist may make GET requests, and only GET, to www.feedzai.com for exactly these three paths: / , /leadership/ and /pressrelease/feedzai-to-safeguard-ecb-the-digital-euro/ (the www.feedzai.com paths cited in data/companies/feedzai/sources.json of PrompTugal/PrompTugal__News__Website at commit 6f9dba0dacc40f8b908be618ee82aee4d59add8d): no other path, no other host (not feedzai.com without www, unless that is a redirect from the same page to the same path, which it may follow once), no search, no login, no form, no redirect to any other host. It is a one-off re-read to refresh the source dates under D16 item 5, not a standing source. It records each request and the date read in its run report, copies no text beyond the facts the company page needs (each with its source link and read date), and names no private person beyond a public role. It makes at most one request every 5 seconds (the site's Crawl-delay) and stays off the paths its robots.txt disallows. It starts only after cl-6.rights' ruling on www.feedzai.com's terms is in (READ OK, facts only, no text copied: the ruling of 30 Nov, register/feedzai-read-p25.md in PrompTugal__Agent__Rights). Expires 2026-12-14.",
+   "grant_commit": null,
+   "answer_line": null,
    "sources_pin": {
     "repository": "PrompTugal/PrompTugal__News__Website",
     "path": "data/companies/feedzai/sources.json",
@@ -1617,7 +1617,7 @@
    "where": "cl-6.abp's session; or cl-6.decisions' session, recorded with session and event_uuid (not a one-way door)",
    "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
    "public": false,
-   "checked_at": "2026-11-30T09:52Z",
+   "checked_at": "2026-11-30T09:58Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
