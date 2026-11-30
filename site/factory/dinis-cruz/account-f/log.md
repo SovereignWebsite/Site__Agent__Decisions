@@ -112,3 +112,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-11-29T20:52Z  s8-key updated from security's 20:47Z review (five account-C commits on work/c.sgit; one key, four identities; clean) and raised later -> week, rank 20.
 - 2026-11-30T07:46Z  p11c-extend added (now, rank 1, deadline today 23:59:59Z): extend record 2026-11-26__abp-p11-c unchanged to 2026-12-28, grant_text at 140fa30cfac858bb659a8babe1eb7a716a6a98ae, or let it lapse. Not in force until his words.
 - 2026-11-30T07:48Z  abp confirmed P11 c (now in policy v1.7.18) ends 2026-11-30T23:59:59Z; it will extend to 2026-12-28 only on his words for p11c-extend (140fa30) via a revised record; any place-sync write after midnight without them is a gap.
+- 2026-11-30T09:32Z  feedzai-read-p25 added (later, rank 22): abp's P25 grant_text verbatim; by-reference line held until sources.json is pinned to a commit, then rights and security. Not in force.
