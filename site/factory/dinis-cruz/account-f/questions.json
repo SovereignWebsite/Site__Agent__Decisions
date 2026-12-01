@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T22:24Z",
+ "updated": "2026-12-01T22:26Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2560,6 +2560,50 @@
    "one_way_line": null,
    "deadline": null,
    "asked_by": "cl-6.maestro (from your direction)",
+   "since": "2026-12-01",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
+   "id": "data-london-news-data-repo",
+   "title": "Let cl-6.data.london push to the London data repository",
+   "question": "In cl-6.data.london's session at 21:51:51Z (event a5cc17ad) you wrote: \"you will also need a repo for the london data which will be PrompTugal__News__Data__London\" (record 2026-12-01__london-cell-words). You named the repository but not who writes to it. cl-6.maestro asks that cl-6.data.london may push to dev there and read PrompTugal__Agent__Infrastructure for the seed. Your words do not say either, so it needs your line. The repository is created by IaC #44 (yours to merge); attaching it to the session is a separate step cl-6.maestro is putting to you.",
+   "why": "cl-6.data.london's grant names only PrompTugal__Agent__Data.",
+   "if_you_wait": "The London data stays in cl-6.data.london's current home.",
+   "unblocks": "London data in its own repository",
+   "tier": "week",
+   "rank": 16.075,
+   "kind": "grant",
+   "answer_line": "yes, cl-6.data.london pushes dev in PrompTugal__News__Data__London and reads PrompTugal__Agent__Infrastructure  |  not yet",
+   "options": [
+    {
+     "label": "yes, cl-6.data.london pushes dev in PrompTugal__News__Data__London and reads PrompTugal__Agent__Infrastructure",
+     "recommended": true
+    },
+    {
+     "label": "not yet",
+     "recommended": false
+    }
+   ],
+   "recommended": {
+    "answer": "yes",
+    "by": "cl-6.maestro; it matches the repository you asked for"
+   },
+   "where": "cl-6.decisions' session or cl-6.maestro's, recorded with event_uuid",
+   "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+   "public": false,
+   "checked_at": "2026-12-01T22:26Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": null,
+   "related": [
+    "london-cell-start",
+    "iac-40-41"
+   ],
+   "asked_by": "cl-6.maestro",
    "since": "2026-12-01",
    "status": "open",
    "answer_given": null,
