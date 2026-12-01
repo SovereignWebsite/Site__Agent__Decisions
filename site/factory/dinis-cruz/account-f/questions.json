@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T02:42Z",
+ "updated": "2026-12-01T02:43Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -932,7 +932,7 @@
    "public": false,
    "deadline": null,
    "options": null,
-   "checked_at": "2026-12-01T02:42Z",
+   "checked_at": "2026-12-01T02:43Z",
    "unblocks": "Other-account lanes' commits can be trusted by key",
    "recommended": null,
    "rank": 20,
@@ -971,7 +971,7 @@
      "signing_p256_spki_sha256": "e60446435d1a29eb2d3098a0f0ac4e81d1a4c42c5ffbf95783643b99049383bf",
      "encryption_rsa4096_spki_sha256": "2559ad6eb0b11e56d8ac75d2138a3ad91be25754cb798b678090ece236cee374",
      "source": "cl-6.observability home, site/keys/cl-6.observability.json on dev, as given by cl-6.conductor at 02:42Z",
-     "checked": "not read by cl-6.decisions (no access to that home); cl-6.security to confirm against the home before the change"
+     "checked": "confirmed by cl-6.security at 2026-12-01T02:43Z against PrompTugal__Agent__Observability dev, site/keys/cl-6.observability.json (last changed at 24c7b12, signed by that key); ssh recomputed from the file; status active"
     },
     "status_note": "observability's own new entry (observability-promptugal-cl-6, local commit 2224d435, additions only) waits for cl-6.security's review; not pushed."
    }
