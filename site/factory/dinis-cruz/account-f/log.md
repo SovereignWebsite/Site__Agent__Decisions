@@ -143,3 +143,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T02:42Z  s8-key observability_key_part: line now names cl-6.observability's key in full (SHA256:/Q5bkG/plX0G6ztWTG+hzPl9Fg2bM3XQOge/vzPTyVo, from the conductor; security to confirm against its home).
 - 2026-12-01T02:43Z  cl-6.security confirmed cl-6.observability's fingerprints on s8-key against its home (24c7b12).
 - 2026-12-01T02:43Z  cl-6.security cleared observability's own board/keys.json entry (ad9990f0) to push; all three fingerprints recomputed.
+- 2026-12-01T02:49Z  recorded 2026-12-01__homepage-cell-direction (direction, no grant): Dinis in cl-6.conductor's session, event 049b28a5 (02:48:29Z; the relayed id 12fe9221 was a tool result). Card homepage-cell-start added (week 16, waits on maestro's proposal, R4).

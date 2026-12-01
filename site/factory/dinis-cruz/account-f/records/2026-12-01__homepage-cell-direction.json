@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "id": "2026-12-01__homepage-cell-direction",
+ "kind": "direction",
+ "item": "Agile cells, a homepage cell, a homepage review, our published video on the homepage, a video-making agent",
+ "decision": "direction recorded; no grant",
+ "summary": "Dinis asked cl-6.conductor to start moving the cl-6 structure into agile cells, beginning with a homepage cell (correspondent, designer, strategist, reviewer, agents, synthetic user); to do a big review of the homepage and then change it; to put the video already published by the Portugal news on Instagram on the homepage, played in our own built-in player, with a section for past published videos; and to start an agent here that makes videos like it. This record holds his words as direction. It grants nothing: work inside existing grants may go ahead; any new session, cell or agent is proposed by cl-6.maestro and needs his words in cl-6.maestro's session (R4); any new access goes through cl-6.abp and cl-6.security; publishing the video needs cl-6.rights' check.",
+ "direction": {
+  "1_cells": "move the cl-6 structure into agile cells, starting with a homepage cell; cells and sessions are cl-6.maestro's to propose",
+  "2_homepage_review": "a big homepage review (what is there, what works, comparison with others), then a set of changes; within existing grants",
+  "3_video_on_homepage": "the already-published Portugal news video on the homepage, played in our own built-in player (not embedded from YouTube or Instagram); a section for past published videos",
+  "4_video_agent": "a new agent here that makes videos like that one; a new session, so R4 in cl-6.maestro's session"
+ },
+ "not_covered": [
+  "starting any session, cell or agent",
+  "any new repository, host, connector or schedule",
+  "publishing any video before cl-6.rights' check"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "https://promptugal.news/ Ask, and actually, can you create a cell for this? Because then if you look at the agile cells, which you should be able to get from the other teams, ping to the maestro. In fact, you need to start moving this entire structure here into agile cells. Can we have a design cell or a part of it that is, even the homepage. I think the homepage needs its own cell, because the homepage not the correspondent, it's the correspondent, the designer, the strategic, the viewer, the agents, the synthetic user. So we need to create that cell here. And can you start by doing a big review on the homepage? See what's there, see what works, compare with others, and then out there, and then implement a whole bunch of changes, especially because I still don't think that homepage pays, justice to the nature of the news we have. And we really need to start consuming and mapping out like the latest news, and also check the video that we've published already on the Portugal news on Instagram that now should go on the homepage, but also start an agent here that is actually going to create videos like that from here, because we should be moving that whole stuff here. So check the work that's been done, get the maestro to brief you, and now start moving the videos here. And by the way, there's already a player, so you should be playing the video from YouTube. You should be actually playing the video from the built-in player that we create, because that, again, allows you to make sure that it's always up to date. So we shouldn't be playing from a video. We can have a video section maybe, but for videos that we published, past videos, actually that's not a bad idea. But we want to start having that newsroom to be here and to always be up to date.",
+    "session": "https://claude.ai/code/session_016CrbJMiN8eUtML9vvvGCVt",
+    "event_uuid": "049b28a5-52f1-427b-a829-b06217e4591d",
+    "at": "2026-12-01T02:48:29Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.conductor's session transcript with list_events at 2026-12-01T02:49Z. The relayed event id 12fe9221-c165-4657-9ef6-430f2be91b4b is a tool result, not his message; the correct event is 049b28a5.",
+    "reading": "direction in cl-6.conductor's session; not a session start (R4 needs cl-6.maestro's session) and not a grant"
+   }
+  ],
+  "relayed_by": "cl-6.conductor@dinis, 2026-12-01T02:49:19Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:2c3824641f5b8470",
+ "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+ "at": "2026-12-01T02:49Z",
+ "expires": null,
+ "status": "direction"
+}
