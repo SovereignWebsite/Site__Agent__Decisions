@@ -152,3 +152,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T03:04Z  ws-copies-delete: total 71 stored copies (40 ws-*, 31 websummit-*); raised to now 7.5, deadline 8 Dec 01:00Z (D25).
 - 2026-12-01T03:06Z  added summit-page-oneoff (now 7.6, grant text from abp, linked to s9-tagline-write) and outlet-headlines (week 16.3, four lines, default link only).
 - 2026-12-01T03:08Z  cl-6.abp verified summit-page-oneoff grant_text at 3206ea6 (sha256 c9a53a49...); addition matched in words.
+- 2026-12-01T03:59Z  s8-story-findings: information on two S8-lane 'Withdrawn' stubs (R1, R2) not in withdrawn.json; dev hides them from home (e21da181).
