@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T02:53Z",
+ "updated": "2026-12-01T02:56Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -721,7 +721,7 @@
   {
    "id": "ws-copies-delete",
    "title": "Decide whether to delete held-back Web Summit copies in the website repo",
-   "question": "data/stories/S9-websummit and four more data/stories/*-websummit folders in the website repository hold dev.data's held-back copies of Web Summit-only claims, plus three captured websummit.com session pages in sources/. They are not served (deploy-exclude lists them), but rights' D17 says no copy survives. cl-6.ontologist proposes deleting all five folders in one small patch, read by cl-6.security first; git history keeps them. Deleting data is yours under the website's CLAUDE.md.",
+   "question": "data/stories/S9-websummit and four more data/stories/*-websummit folders in the website repository hold dev.data's held-back copies of Web Summit-only claims, plus three captured websummit.com session pages in sources/. They are not served (deploy-exclude lists them), but rights' D17 says no copy survives. cl-6.ontologist proposes deleting all five folders in one small patch, read by cl-6.security first; git history keeps them. Deleting data is yours under the website's CLAUDE.md. Scope widened (2026-12-01T02:56Z, via cl-6.conductor): cl-6.ontologist found 40 more stored copies of Web Summit pages, data/stories/**/sources/ws-*.json. \"ws-copies: delete\" now covers these 40 as well; \"ws-copies: keep\" keeps them all. Nothing is deleted until you say.",
    "why": "Copies the licence rule says should not survive still sit in the repository.",
    "if_you_wait": "The copies stay in the repository, unserved.",
    "unblocks": "The website repository holds no Web Summit-only copies",
@@ -746,7 +746,7 @@
    "where": "cl-6.decisions' session or cl-6.conductor's, recorded with session and event_uuid",
    "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
    "public": false,
-   "checked_at": "2026-12-01T01:06Z",
+   "checked_at": "2026-12-01T02:56Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
