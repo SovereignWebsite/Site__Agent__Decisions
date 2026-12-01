@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T21:03Z",
+ "updated": "2026-12-01T21:05Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2303,7 +2303,7 @@
   {
    "id": "iac-40-41",
    "title": "Merge the two new cell homes (IaC #40 and #41)",
-   "question": "cl-6.infra's PRs for the cell homes you started (record 2026-12-01__cells-homepage-video-start, event cdb0e3b6): PrompTugal__IaC #40 makes AgileCell__Sites__PrompTugal-Homepage (head fa35654; it also changes a name rule in build/abp.mjs), #41 makes AgileCell__Video__PrompTugal-News (head 75c6fd7, stacked on #40, base now dev). Merge order: #34, then #40, then #41. Both wait on cl-6.security's pass.",
+   "question": "cl-6.infra's PRs for the cell homes you started (record 2026-12-01__cells-homepage-video-start, event cdb0e3b6): PrompTugal__IaC #40 makes AgileCell__Sites__PrompTugal-Homepage (head fa35654; it also changes a name rule in build/abp.mjs), #41 makes AgileCell__Video__PrompTugal-News (head 75c6fd7, stacked on #40, base now dev). Merge order: #34, then #40, then #41. Both wait on cl-6.security's pass. Update (2026-12-01T21:05Z, via cl-6.conductor): cl-6.security passes #40 at 1c8b115 and #41 at 5d21a29, including the video-tags ruleset. Ready for you: merge #34, then #40, then #41. The cell-template seed is not yet passed; it does not block the merges.",
    "pr_urls": [
     "https://github.com/PrompTugal/PrompTugal__IaC/pull/40",
     "https://github.com/PrompTugal/PrompTugal__IaC/pull/41"
@@ -2323,7 +2323,7 @@
    "where": "GitHub, by you",
    "where_url": "https://github.com/PrompTugal/PrompTugal__IaC/pull/40",
    "public": false,
-   "checked_at": "2026-12-01T21:03Z",
+   "checked_at": "2026-12-01T21:05Z",
    "one_way": true,
    "one_way_reason": "merges that create repositories",
    "one_way_line": null,
@@ -2334,7 +2334,7 @@
    ],
    "asked_by": "cl-6.infra (via cl-6.conductor)",
    "since": "2026-12-01",
-   "status": "waiting-security",
+   "status": "open",
    "answer_given": null,
    "answered_at": null,
    "answer_url": null
