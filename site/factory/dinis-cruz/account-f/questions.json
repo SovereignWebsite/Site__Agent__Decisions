@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T03:59Z",
+ "updated": "2026-12-01T04:37Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2203,6 +2203,47 @@
    "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
    "public": false,
    "checked_at": "2026-12-01T03:06Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": null,
+   "asked_by": "cl-6.rights (via cl-6.conductor)",
+   "since": "2026-12-01",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
+   "id": "home-weather",
+   "title": "Choose what the homepage weather chip may show",
+   "question": "The homepage's new Signals strip has a weather chip that shows no values, only \"read 30 Nov 07:10 UTC\": your 26 Nov R1 lets IPMA values appear only on a free page (cl-6.rights 64f4b5e, register/home-weather-chip.md). (a) Use the MET Norway Weather API (api.met.no): open data under CC BY 4.0, commercial use allowed, needing a credit, a licence link and a User-Agent naming the site; covers Lisbon, Porto, Faro and London. cl-6.rights read the terms today; cl-6.dev checks the data policy and robots before the first call. No agent accepts terms, and api.met.no is a new host (through cl-6.abp and cl-6.security), so it needs your go. (b) Declare the homepage a free page: IPMA values plus all of /weather/'s free-page conditions (no meter, no prompt, no ad); a money decision. (c) Leave the chip value-free (the default). Open-Meteo's free tier is not cleared (non-commercial only).",
+   "why": "The chip has no values until you choose a source or make the homepage free.",
+   "if_you_wait": "The chip stays value-free.",
+   "unblocks": "Live weather values on the homepage",
+   "tier": "week",
+   "rank": 16.4,
+   "kind": "decision",
+   "answer_line": "home-weather: MET Norway  |  home-weather: declare the home free  |  home-weather: leave it value-free",
+   "options": [
+    {
+     "label": "home-weather: MET Norway (CC BY 4.0 data; you accept its terms; new host api.met.no)",
+     "recommended": false
+    },
+    {
+     "label": "home-weather: declare the home free (IPMA values; no meter, prompt or ad on the homepage)",
+     "recommended": false
+    },
+    {
+     "label": "home-weather: leave it value-free (the default)",
+     "recommended": false
+    }
+   ],
+   "recommended": null,
+   "where": "cl-6.decisions' session or cl-6.conductor's, recorded with event_uuid",
+   "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+   "public": false,
+   "checked_at": "2026-12-01T04:37Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
