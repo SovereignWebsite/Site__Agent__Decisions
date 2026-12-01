@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T02:39Z",
+ "updated": "2026-12-01T02:41Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -932,7 +932,7 @@
    "public": false,
    "deadline": null,
    "options": null,
-   "checked_at": "2026-12-01T02:39Z",
+   "checked_at": "2026-12-01T02:41Z",
    "unblocks": "Other-account lanes' commits can be trusted by key",
    "recommended": null,
    "rank": 20,
@@ -952,6 +952,20 @@
     "event_uuid": "c3f85b9f-0adf-479a-827f-03ff4e8c703f",
     "record": "records/2026-12-01__observability-role-holder.json",
     "still_yours": "stop session_018yvwtNX1LDpfgHYSUMvVnv on your other account"
+   },
+   "observability_key_part": {
+    "question": "cl-6.observability can now add its own published key to board/keys.json on its own (cl-6.abp: a new entry under a write it already holds). Taking the shared key SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc out of the observability@PrompTugal.dinis entry is a change to a key the website trusts. Because the same key also signs for other lanes, cl-6.abp will not apply it without your words. Out of this one entry only, the other lanes are not touched; the session_018yvwt commits then stop verifying for this role.",
+    "answer_line": "s8-obs-key: retire the shared key 32dP45eS from the observability@PrompTugal.dinis entry only  |  s8-obs-key: leave it for now",
+    "recommended": {
+     "answer": "s8-obs-key: retire the shared key 32dP45eS from the observability@PrompTugal.dinis entry only",
+     "by": "cl-6.decisions: it narrows trust to the holder you named; other lanes keep the key until the account-owner part is settled"
+    },
+    "where": "cl-6.abp's session (key change), recorded with event_uuid",
+    "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+    "one_way": false,
+    "then": "cl-6.dev makes the change through its key-change path, cl-6.security checks, cl-6.abp logs it",
+    "since": "2026-12-01",
+    "asked_by": "cl-6.abp, 2026-12-01T02:41Z"
    }
   },
   {
