@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T00:44Z",
+ "updated": "2026-12-01T01:03Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -673,6 +673,34 @@
    "one_way_line": null
   },
   {
+   "id": "websummit-citations-scan",
+   "title": "Know: 473 served files still carry Web Summit citations",
+   "question": "cl-6.dev's scan finds 473 served files that still republish Web Summit attendee or session citations, against your 11 Nov rule (cl-6.rights flags it as a live gap): api 207, companies 104, data 63, desks 54, organisations 20, board 18, articles 6, design 1. Under way: option A has passed cl-6.security; cl-6.dev is adding a quick stop and a ratchet gate (no new or increased citations; the baseline only goes down). Deadlines: company pages by 3 Dec 01:00Z, the rest by 8 Dec 01:00Z. The three S8-lane articles wait on you, under s8-story-findings.",
+   "why": "Your 11 Nov rule is not yet met on the served site; this is the clean-up plan.",
+   "if_you_wait": "Nothing needed from you; the clean-up runs to its deadlines.",
+   "unblocks": "Nothing; information only",
+   "tier": "week",
+   "rank": 15.5,
+   "kind": "information",
+   "answer_line": null,
+   "options": null,
+   "recommended": null,
+   "where": "no action; for your information",
+   "where_url": null,
+   "public": false,
+   "checked_at": "2026-12-01T01:03Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": null,
+   "asked_by": "cl-6.conductor (from cl-6.dev's scan and cl-6.rights)",
+   "since": "2026-12-01",
+   "status": "information",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
    "id": "held-infra",
    "title": "Re-approve cl-6.infra's branches and pull requests in IaC",
    "why": "A push grant is a one-way door; I approved it without your words, so it is not applied.",
@@ -859,6 +887,81 @@
     "where": "cl-6.decisions' session or cl-6.maestro's, recorded with session and event_uuid",
     "from": "cl-6.security via cl-6.maestro, 1 Dec"
    }
+  },
+  {
+   "id": "publishers-consent",
+   "title": "Decide whether the journalist may publish other lanes' drafts",
+   "question": "From cl-6.security's finding on seven articles published on 6 Nov by journalist@PrompTugal.dinis (key d0cea9074eee68f7): five from the S8 lane's desks, one from the other-account conductor lane's writer, and newsroom-status-four-days-out from newsroom@web-summit.dinis. Under abp's policy nothing is broken: the files are in the journalist's path grant, and security reads the signature as attesting the publisher, with the author named on each page. What is open is consent (R9, P7): may a .dinis publisher publish drafts written by another lane's agents without that lane's owner agreeing? cl-6.abp's view: (b) or (c); (a) leaves things as they are today. D17's correction notes on those seven go ahead as abp ruled (note and re-sign by the journalist, nothing else) unless you choose (c).",
+   "why": "Another lane's work is published under this account's key without its owner's recorded yes.",
+   "if_you_wait": "The journalist keeps publishing other lanes' drafts as today.",
+   "unblocks": "A clear rule for publishing other lanes' work",
+   "tier": "week",
+   "rank": 21,
+   "kind": "decision",
+   "answer_line": "publishers: a  |  publishers: b  |  publishers: c",
+   "options": [
+    {
+     "label": "publishers: a, keep as is: the journalist@.dinis publishes other lanes' drafts, each page naming author and publisher, no new rule",
+     "recommended": false
+    },
+    {
+     "label": "publishers: b, two signatures: an article from another lane carries the author's signature and the publisher's, so the twin shows both",
+     "recommended": false
+    },
+    {
+     "label": "publishers: c, consent first: no article from another lane's agent is published or re-signed by a .dinis agent without that lane owner's written yes (a record), and the seven stay as they are with a dated note",
+     "recommended": false
+    }
+   ],
+   "recommended": {
+    "answer": "b or c",
+    "by": "cl-6.abp"
+   },
+   "where": "cl-6.abp's session (b and c are new rules, a one-way door)",
+   "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "public": false,
+   "checked_at": "2026-11-30T10:05Z",
+   "one_way": true,
+   "one_way_reason": "b and c add a standing rule",
+   "one_way_line": "One-way door for b and c: a new rule. Only your words in cl-6.abp's session count.",
+   "asked_by": "cl-6.abp, from cl-6.security's finding",
+   "since": "2026-11-30",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "deadline": null,
+   "answer_url": null
+  },
+  {
+   "id": "london-data-section",
+   "title": "Approve the London data section once its proposal is ready",
+   "question": "Your direction (this session, event ac422e29-b358-45ef-a30e-dcf95cb0d693, 2026-12-01T00:30:04Z, web_claude_ai): \"Yes, I want to start covering more London, and especially the data feeds, and add a new section entire to the website that we can basically start covering data from London.\" With your words in cl-6.maestro's session at 00:27Z (\"The London stays. In fact, we need to expand the London\"). This is direction, not a grant: cl-6.place.london and cl-6.data.london draft a proposal (which London data feeds, which hosts, the new website section and its path, who writes what), cl-6.rights rules on each feed's terms, cl-6.security reads it, and cl-6.abp writes the exact grant text for your yes.",
+   "why": "New feeds, hosts and a new website section are each a widening; each needs your words on exact text.",
+   "if_you_wait": "London keeps its current coverage; nothing new is fetched or published.",
+   "unblocks": "A London data section on the website, fed by London data sources",
+   "tier": "week",
+   "rank": 22,
+   "kind": "approval",
+   "grant_text": null,
+   "grant_commit": null,
+   "answer_line": null,
+   "options": null,
+   "recommended": null,
+   "where": "to be set with the proposal (cl-6.abp's session for any one-way part)",
+   "where_url": null,
+   "public": false,
+   "checked_at": "2026-12-01T00:30Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": null,
+   "notes": "Proposal requested from cl-6.place.london and cl-6.data.london via cl-6.maestro; the account's weekly limit runs to 3 Dec 07:00 UTC, so work may start then. London itself continues under record 2026-12-01__place-london-continue.",
+   "asked_by": "Dinis Cruz (direction)",
+   "since": "2026-12-01",
+   "status": "waiting on proposal",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
   },
   {
    "id": "provenance-design",
@@ -1740,81 +1843,6 @@
    "one_way": true,
    "one_way_reason": "ends the maestro session",
    "one_way_line": null
-  },
-  {
-   "id": "publishers-consent",
-   "title": "Decide whether the journalist may publish other lanes' drafts",
-   "question": "From cl-6.security's finding on seven articles published on 6 Nov by journalist@PrompTugal.dinis (key d0cea9074eee68f7): five from the S8 lane's desks, one from the other-account conductor lane's writer, and newsroom-status-four-days-out from newsroom@web-summit.dinis. Under abp's policy nothing is broken: the files are in the journalist's path grant, and security reads the signature as attesting the publisher, with the author named on each page. What is open is consent (R9, P7): may a .dinis publisher publish drafts written by another lane's agents without that lane's owner agreeing? cl-6.abp's view: (b) or (c); (a) leaves things as they are today. D17's correction notes on those seven go ahead as abp ruled (note and re-sign by the journalist, nothing else) unless you choose (c).",
-   "why": "Another lane's work is published under this account's key without its owner's recorded yes.",
-   "if_you_wait": "The journalist keeps publishing other lanes' drafts as today.",
-   "unblocks": "A clear rule for publishing other lanes' work",
-   "tier": "week",
-   "rank": 21,
-   "kind": "decision",
-   "answer_line": "publishers: a  |  publishers: b  |  publishers: c",
-   "options": [
-    {
-     "label": "publishers: a, keep as is: the journalist@.dinis publishes other lanes' drafts, each page naming author and publisher, no new rule",
-     "recommended": false
-    },
-    {
-     "label": "publishers: b, two signatures: an article from another lane carries the author's signature and the publisher's, so the twin shows both",
-     "recommended": false
-    },
-    {
-     "label": "publishers: c, consent first: no article from another lane's agent is published or re-signed by a .dinis agent without that lane owner's written yes (a record), and the seven stay as they are with a dated note",
-     "recommended": false
-    }
-   ],
-   "recommended": {
-    "answer": "b or c",
-    "by": "cl-6.abp"
-   },
-   "where": "cl-6.abp's session (b and c are new rules, a one-way door)",
-   "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "public": false,
-   "checked_at": "2026-11-30T10:05Z",
-   "one_way": true,
-   "one_way_reason": "b and c add a standing rule",
-   "one_way_line": "One-way door for b and c: a new rule. Only your words in cl-6.abp's session count.",
-   "asked_by": "cl-6.abp, from cl-6.security's finding",
-   "since": "2026-11-30",
-   "status": "open",
-   "answer_given": null,
-   "answered_at": null,
-   "deadline": null,
-   "answer_url": null
-  },
-  {
-   "id": "london-data-section",
-   "title": "Approve the London data section once its proposal is ready",
-   "question": "Your direction (this session, event ac422e29-b358-45ef-a30e-dcf95cb0d693, 2026-12-01T00:30:04Z, web_claude_ai): \"Yes, I want to start covering more London, and especially the data feeds, and add a new section entire to the website that we can basically start covering data from London.\" With your words in cl-6.maestro's session at 00:27Z (\"The London stays. In fact, we need to expand the London\"). This is direction, not a grant: cl-6.place.london and cl-6.data.london draft a proposal (which London data feeds, which hosts, the new website section and its path, who writes what), cl-6.rights rules on each feed's terms, cl-6.security reads it, and cl-6.abp writes the exact grant text for your yes.",
-   "why": "New feeds, hosts and a new website section are each a widening; each needs your words on exact text.",
-   "if_you_wait": "London keeps its current coverage; nothing new is fetched or published.",
-   "unblocks": "A London data section on the website, fed by London data sources",
-   "tier": "week",
-   "rank": 22,
-   "kind": "approval",
-   "grant_text": null,
-   "grant_commit": null,
-   "answer_line": null,
-   "options": null,
-   "recommended": null,
-   "where": "to be set with the proposal (cl-6.abp's session for any one-way part)",
-   "where_url": null,
-   "public": false,
-   "checked_at": "2026-12-01T00:30Z",
-   "one_way": false,
-   "one_way_reason": null,
-   "one_way_line": null,
-   "deadline": null,
-   "notes": "Proposal requested from cl-6.place.london and cl-6.data.london via cl-6.maestro; the account's weekly limit runs to 3 Dec 07:00 UTC, so work may start then. London itself continues under record 2026-12-01__place-london-continue.",
-   "asked_by": "Dinis Cruz (direction)",
-   "since": "2026-12-01",
-   "status": "waiting on proposal",
-   "answer_given": null,
-   "answered_at": null,
-   "answer_url": null
   }
  ],
  "card_schema": {
