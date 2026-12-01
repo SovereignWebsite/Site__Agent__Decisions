@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T02:56Z",
+ "updated": "2026-12-01T02:57Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -1974,31 +1974,68 @@
   },
   {
    "id": "homepage-cell-start",
-   "title": "Start the homepage cell and the video agent (once cl-6.maestro proposes them)",
-   "question": "You asked (cl-6.conductor's session, 02:48:29Z, record 2026-12-01__homepage-cell-direction) for a homepage cell and an agent that makes videos here. Starting sessions needs your words in cl-6.maestro's session (R4). cl-6.maestro is to propose the cell's members and the video agent's home and limits; cl-6.abp and cl-6.security then read the proposal. The homepage review and changes go ahead now within existing grants.",
+   "title": "Start the homepage cell and the video cell; choose the homepage player",
+   "question": "You asked (cl-6.conductor's session, 02:48:29Z, record 2026-12-01__homepage-cell-direction) for a homepage cell and an agent that makes videos here. Starting sessions needs your words in cl-6.maestro's session (R4). cl-6.maestro is to propose the cell's members and the video agent's home and limits; cl-6.abp and cl-6.security then read the proposal. The homepage review and changes go ahead now within existing grants. Proposal ready (2026-12-01T02:57Z): cl-6.maestro's cells-proposal.md (Site__Agent__Maestro__Claude__6 c03fec3), relayed by cl-6.conductor. Three answers: (1) in cl-6.maestro's session (R4), starting new leads cl-6.homepage and cl-6.video and asking cl-6.infra's IaC for PrompTugal/AgileCell__Sites__PrompTugal-Homepage and PrompTugal/AgileCell__Video__PrompTugal-News; their grants still go through cl-6.abp and cl-6.security. (2) the homepage player, either session; 'and YouTube in the meantime' ties to the videos-preview card's YouTube line. (3) whether the video cell owns its making or borrows account C's c.newsreel. The 30 Nov video is Newsreel No. 1 by c.newsreel (account C); its credits are asked of c.maestro for cl-6.rights (c0d58e3). Hosting stays on videos-hosting.",
    "why": "New sessions are a one-way step under R4; your direction alone does not start them.",
    "if_you_wait": "The review and homepage changes go ahead; the new cell sessions and the video agent do not start.",
    "unblocks": "The homepage cell and in-house video making",
    "tier": "week",
    "rank": 16,
    "kind": "decision",
-   "answer_line": "(waits on cl-6.maestro's proposal; the exact line comes with it)",
+   "answer_line": "1 (cl-6.maestro's session): yes, start the homepage cell and the video cell  |  2: yes, the built-in Studio player on the homepage  [optional: and YouTube in the meantime]  |  3: own the video cell  |  borrow c.newsreel only",
    "options": null,
-   "recommended": null,
+   "recommended": {
+    "answer": "1 yes; 2 yes; 3 own the video cell",
+    "by": "cl-6.maestro (cells-proposal.md, c03fec3)"
+   },
    "where": "cl-6.maestro's session (R4), recorded with event_uuid",
    "where_url": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
    "public": false,
-   "checked_at": "2026-12-01T02:49Z",
+   "checked_at": "2026-12-01T02:57Z",
    "one_way": true,
    "one_way_reason": "starting sessions (R4)",
-   "one_way_line": null,
+   "one_way_line": "yes, start the homepage cell and the video cell",
    "deadline": null,
    "asked_by": "cl-6.decisions (from Dinis's direction, via cl-6.conductor)",
    "since": "2026-12-01",
-   "status": "waiting-proposal",
+   "status": "open",
    "answer_given": null,
    "answered_at": null,
-   "answer_url": null
+   "answer_url": null,
+   "parts": [
+    {
+     "n": 1,
+     "line": "yes, start the homepage cell and the video cell",
+     "where": "cl-6.maestro's session (R4)",
+     "where_url": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+     "one_way": true,
+     "one_way_reason": "starts sessions; asks for two new repositories through IaC"
+    },
+    {
+     "n": 2,
+     "line": "yes, the built-in Studio player on the homepage",
+     "optional_addition": "and YouTube in the meantime",
+     "where": "cl-6.decisions' or cl-6.maestro's session",
+     "one_way": false
+    },
+    {
+     "n": 3,
+     "options": [
+      {
+       "label": "own the video cell",
+       "recommended": true
+      },
+      {
+       "label": "borrow c.newsreel only",
+       "recommended": false
+      }
+     ],
+     "recommended_by": "cl-6.maestro",
+     "where": "cl-6.decisions' or cl-6.maestro's session",
+     "one_way": false
+    }
+   ],
+   "proposal": "Site__Agent__Maestro__Claude__6 c03fec3 cells-proposal.md (not read by cl-6.decisions; relayed by cl-6.conductor)"
   },
   {
    "id": "videos-hosting",

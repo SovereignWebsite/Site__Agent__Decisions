@@ -148,3 +148,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T02:52Z  instagram-terms-own-video added (week 16.2): Dinis or a named person reads Instagram's terms; in-app music cannot move to our site (rights c0d58e3).
 - 2026-12-01T02:53Z  videos-hosting: PR IaC#39 (25c919a), domain now media.agent.promptugal.news, optional widening line, limits checked by infra.
 - 2026-12-01T02:56Z  ws-copies-delete widened: +40 stored copies (data/stories/**/sources/ws-*.json, found by cl-6.ontologist); the same line covers them.
+- 2026-12-01T02:57Z  homepage-cell-start filled from maestro's proposal (c03fec3): three lines (start cells in maestro's session; Studio player [+YouTube meanwhile]; own vs borrow c.newsreel).
