@@ -1,0 +1,58 @@
+{
+ "v": 2,
+ "id": "2026-12-01__social-promptugal-start",
+ "kind": "agent-start",
+ "item": "cl-6.social@PrompTugal.dinis",
+ "decision": "grant, narrow",
+ "summary": "cl-6.social@PrompTugal.dinis, started by cl-6.maestro in session_016CrbJKedr1BCfqRXVjqNjh with home PrompTugal/PrompTugal__Agent__Social, drafts PrompTugal social posts for Dinis's approval. It never posts.",
+ "change": {
+  "role": "cl-6.social@PrompTugal.dinis",
+  "session": "https://claude.ai/code/session_016CrbJKedr1BCfqRXVjqNjh (started by cl-6.maestro@dinis)",
+  "home": "PrompTugal/PrompTugal__Agent__Social",
+  "signing_key": "sha256:d00fb12821a13d71, published alone in 6cfad86 (as relayed by cl-6.maestro; cl-6.abp to verify)",
+  "writes": "its own home repository only, dev branch, signed commits with its own key and the Agent and Claude-Session trailers",
+  "reads": "the public PrompTugal sites and PrompTugal/PrompTugal__News__Website, by public read only",
+  "may": "draft social posts and packs for Dinis's approval, in its home",
+  "never": [
+   "post anywhere",
+   "hold or ask for any token",
+   "use any connector",
+   "add_repo, create_session or create or change a scheduled task",
+   "write in any other repository"
+  ],
+  "open_for_dinis": "channels, tone, frequency and who posts stay open questions in its plan.md"
+ },
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "The CL social, is that to do with prompt2go? If so, yes, we should be doing that.",
+    "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+    "event_uuid": "e3a35141-7420-477b-a3b0-cadd6f5584af",
+    "at": "2026-12-01T00:27:09Z",
+    "client": "web_claude_ai"
+   },
+   {
+    "dinis_words": "Okay, so can you see what social has done? You should have written a debrief so you can start a new repo and a new session with it. Just focus on prompt to go.",
+    "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+    "event_uuid": "e4ed6908-e08a-49c1-bd9d-9749052b27bb",
+    "at": "2026-12-01T00:32:04Z",
+    "client": "web_claude_ai"
+   }
+  ],
+  "checked_by_recorder": "both read in cl-6.maestro's session transcript with list_events at 2026-12-01T00:58Z",
+  "reading": "'prompt2go' and 'prompt to go' are read as PrompTugal (speech-to-text); his words direct a new repository and session focused on it, in cl-6.maestro's session (R4). The scope is cl-6.maestro's narrow proposal; anything wider (posting, tokens, channels) needs his words on exact text."
+ },
+ "replaces": "2026-11-26__social-start for this role's PrompTugal work; that record keeps its own scope (scripts and videos) to its expiry 2026-12-03T23:59:59Z",
+ "reviews_pending": [
+  "cl-6.security's read before cl-6.abp writes the role",
+  "cl-6.abp verifies the key in 6cfad86"
+ ],
+ "decided_by": "Dinis Cruz (his words); scope as proposed by cl-6.maestro; recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:2c3824641f5b8470",
+ "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+ "at": "2026-12-01T01:00Z",
+ "expires": null,
+ "expires_note": "no fixed date: his words set none. Ends when Dinis withdraws it or the role is retired.",
+ "status": "in-force, subject to cl-6.security's read before cl-6.abp applies it"
+}
