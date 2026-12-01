@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T20:59Z",
+ "updated": "2026-12-01T21:01Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2254,6 +2254,46 @@
    "one_way_line": null,
    "deadline": null,
    "asked_by": "cl-6.rights (via cl-6.conductor)",
+   "since": "2026-12-01",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
+   "id": "higgsfield-key-limit",
+   "title": "Set Higgsfield's spending limit and where its key lives",
+   "question": "cl-6.higgsfield (record 2026-12-01__cells-homepage-video-start) spends nothing until you set a limit, and takes its key only through the credential form, which you fill in yourself. cl-6.security's condition (21:01Z): a key saved through that form sits on the session's environment and is sent with every session on it, so the Higgsfield key should go on an environment used only by cl-6.higgsfield or the video cell, not the shared one. Any Higgsfield API host also goes to cl-6.abp and cl-6.security first.",
+   "why": "Without a limit and a key the Higgsfield desk cannot make clips; a key on the shared environment would reach every agent there.",
+   "if_you_wait": "cl-6.higgsfield plans and drafts but makes nothing.",
+   "unblocks": "In-house clips from the Higgsfield desk",
+   "tier": "week",
+   "rank": 16.05,
+   "kind": "decision",
+   "answer_line": "higgsfield: limit <amount> a month, key on its own environment  |  higgsfield: not yet",
+   "options": [
+    {
+     "label": "higgsfield: limit <amount> a month, key on its own environment (then you enter the key in the form on that environment)",
+     "recommended": true
+    },
+    {
+     "label": "higgsfield: not yet",
+     "recommended": false
+    }
+   ],
+   "recommended": {
+    "answer": "a limit you choose, with the key on a separate environment",
+    "by": "cl-6.security's condition"
+   },
+   "where": "cl-6.decisions' session or cl-6.maestro's, recorded with event_uuid; the key itself only in the credential form",
+   "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+   "public": false,
+   "checked_at": "2026-12-01T21:01Z",
+   "one_way": true,
+   "one_way_reason": "spending money; a key that agents will hold",
+   "one_way_line": null,
+   "deadline": null,
+   "asked_by": "cl-6.security (conditions on the cells record), cl-6.decisions",
    "since": "2026-12-01",
    "status": "open",
    "answer_given": null,
