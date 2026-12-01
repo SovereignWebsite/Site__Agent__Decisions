@@ -162,3 +162,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T21:03Z  added iac-40-41 (merge order #34, #40, #41; waits on security) and video-cell-items (V9, V10, version approval, YouTube no-cookie; waits on cl-6.video's proposal).
 - 2026-12-01T21:05Z  iac-40-41 ready: security passed #40 (1c8b115) and #41 (5d21a29).
 - 2026-12-01T21:13Z  homepage-cell-start part 2 answered: Dinis in maestro's session (event 66a97c71, 21:13:26Z) "yes, the built-in Studio player on the homepage" (no YouTube addition). Part 3 open.
+- 2026-12-01T21:17Z  video-cell-items filled from cl-6.video's proposal: V9 weekly rhythm, V10 Higgsfield slots and limit (200 suggested), exact-version rule, YouTube interim (recommend no).

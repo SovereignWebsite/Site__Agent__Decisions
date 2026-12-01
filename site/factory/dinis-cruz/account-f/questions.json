@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T21:13Z",
+ "updated": "2026-12-01T21:17Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2348,20 +2348,23 @@
   {
    "id": "video-cell-items",
    "title": "Video cell: weekly rhythm, Higgsfield slots, version approval, YouTube no-cookie",
-   "question": "cl-6.conductor lists four video-cell items for you (21:02Z): the weekly rhythm (V9); Higgsfield slots and spend limit (V10, with card higgsfield-key-limit); approval of each exact version before it is published; and YouTube no-cookie embeds (the default is our own player only). The exact lines come with cl-6.video's proposal.",
+   "question": "cl-6.video's proposal (2026-12-01T21:17Z), each item its recommendation. V9, weekly rhythm: one newsreel a week, published Friday, and one short clip (20 to 40 seconds, from one signed story) on Tuesday. Monday facts and rundown; Tuesday the journalist checks stories and you say yes or no to each, and the clip goes to you; Wednesday script, any Higgsfield slots go to you; Thursday build, design, rights and cover test; Friday weather read after 07:10 UTC, final build, live check by 10:30 UTC, then to you. More clips only once this runs smoothly and you say so. V10, Higgsfield: at most two Higgsfield clips per newsreel (for example the opening shot and the lead story's cutaway), none in the weekly clip at first; each slot comes to you with cl-6.higgsfield's credit estimate and nothing is generated without your yes for that slot. The weekly limit is yours; for scale only, account C's newsreel experiment plan estimated 186 to 210 credits for one take; cl-6.video suggests 200 credits a week until the first two editions are reviewed. Exact-version rule: nothing is posted, released or put on the homepage until you approve the exact version (your recording through SG/Send or your signed approval in the browser), recorded with the file's sha256; the release stays a draft until you publish it. YouTube no-cookie: you chose the built-in Studio player (21:13:26Z); the open question is only an interim click-to-play YouTube no-cookie embed of Newsreel No. 1 (bmbcb2HEB2k, no YouTube request before the tap) until the player is hosted; cl-6.video recommends waiting.",
    "why": "The video cell needs these before it publishes on a schedule.",
    "if_you_wait": "The video cell drafts but publishes nothing; our own player only.",
    "unblocks": "A regular video rhythm",
    "tier": "week",
    "rank": 16.06,
    "kind": "decision",
-   "answer_line": "(waits on cl-6.video's proposal; the exact lines come with it)",
+   "answer_line": "V9: yes, the weekly rhythm | no | <other day or count>  ||  V10: yes, up to two slots, limit <N> credits a week | no Higgsfield for now  ||  yes, the exact-version rule  ||  no YouTube; wait for the player | yes, YouTube no-cookie in the meantime",
    "options": null,
-   "recommended": null,
+   "recommended": {
+    "answer": "V9 yes; V10 yes, limit you set (200 suggested); exact-version yes; no YouTube",
+    "by": "cl-6.video"
+   },
    "where": "cl-6.decisions' session or cl-6.maestro's, recorded with event_uuid",
    "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
    "public": false,
-   "checked_at": "2026-12-01T21:03Z",
+   "checked_at": "2026-12-01T21:17Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
@@ -2373,10 +2376,68 @@
    ],
    "asked_by": "cl-6.conductor (for cl-6.video)",
    "since": "2026-12-01",
-   "status": "waiting-proposal",
+   "status": "open",
    "answer_given": null,
    "answered_at": null,
-   "answer_url": null
+   "answer_url": null,
+   "parts": [
+    {
+     "n": "V9",
+     "options": [
+      {
+       "label": "yes, the weekly rhythm",
+       "recommended": true
+      },
+      {
+       "label": "no",
+       "recommended": false
+      },
+      {
+       "label": "<a different day or count>",
+       "recommended": false
+      }
+     ]
+    },
+    {
+     "n": "V10",
+     "options": [
+      {
+       "label": "yes, up to two slots, limit <N> credits a week",
+       "recommended": true,
+       "suggested_N": 200
+      },
+      {
+       "label": "no Higgsfield for now",
+       "recommended": false
+      }
+     ],
+     "one_way": true,
+     "one_way_reason": "spending",
+     "related": "higgsfield-key-limit (the key's environment, per cl-6.security)"
+    },
+    {
+     "n": "exact-version",
+     "options": [
+      {
+       "label": "yes, the exact-version rule",
+       "recommended": true
+      }
+     ]
+    },
+    {
+     "n": "youtube-interim",
+     "options": [
+      {
+       "label": "no YouTube; wait for the player",
+       "recommended": true
+      },
+      {
+       "label": "yes, YouTube no-cookie in the meantime",
+       "recommended": false
+      }
+     ]
+    }
+   ]
   }
  ],
  "card_schema": {
