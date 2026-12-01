@@ -136,3 +136,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T01:06Z  ws-copies-delete added (week, under websummit-citations-scan): delete five unserved *-websummit story folders and three captured session pages, or keep; delete recommended.
 - 2026-12-01T01:35Z  websummit-citations-scan: quick stop built, in security review, not live; 473 -> 10 served files once live.
 - 2026-12-01T02:00Z  ws-sourceless-companies added (later, rank 23): five companies with no source after the Web Summit batch; keep (default) or delete. websummit-citations-scan notes 74 pages lose their graph (dev fixing the gate).
+- 2026-12-01T02:12Z  rights' D25 (whole-host reading of the 11 Nov Web Summit rule): websummit-citations-scan notes 107 files / 284 citations, 77 non-article, due 8 Dec 01:00Z; s8-story-findings gains the scope change (30 article files) and a second question, "ws-rule: whole host (rights' D25, default) | ws-rule: attendee data only".

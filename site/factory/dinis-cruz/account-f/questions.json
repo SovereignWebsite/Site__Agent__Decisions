@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T02:00Z",
+ "updated": "2026-12-01T02:12Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -635,7 +635,7 @@
   },
   {
    "id": "s8-story-findings",
-   "question": "Findings for the S8 lane's journalist and reviewer (another account; no agent can reach it). N5, AMALIA story: the 'In short' still says 5.5 million euros, but the 28 Nov update above it says a press report gives 7.3 million. N2, 'Two studies' story: the 'In short' still says the second paper was read from its abstract only, contradicting the 27 Nov update. N3 (earlier): its provenance block claims 6 outside sources on 3 sites, but the markup shows only arXiv and the licence. N6: 'P2 Sourced' and 'sgit vault' are unexplained in the provenance strip. Sources: PrompTugal__Agent__Synthetic findings-2026-11-27-wake4.md (6d37860) and findings-2026-11-28-wake5.md (d8322ee). Update (cl-6.synthetic wake 7, findings-2026-11-29-wake7.md, commit d8373a7, site v0.1.2481): N2 still stands: the \"In short\" of \"Two studies\" still says the second paper was read from its abstract only, contradicting the 27 Nov update (for the S8 lane's AI journalist and reviewer). N5 still stands, more softly: the AMALIA \"In short\" still gives 5.5 million euros with no hint that sources differ, though the S89 update is candid about it (for the S8 lane's Portugal journalist). The S8 lane is not reachable from account F. New (cl-6.synthetic wake 8, findings-2026-11-29-wake8.md, a3cae16): N13: on today's lead story (curator S90), the \"Where this comes from\" section ends with an internal file path (\"From the curator's map: S90, desks/curator/...json\"). For the S8 lane's Europe journalist and reviewer. New (cl-6.rights' ruling D17, under your 11 Nov Web Summit rule): seven published articles by the S8 lane's journalists, signed with key 9bdecdbf857ccf8b, cite Web Summit attendee or session pages and need dated correction notes and re-signed twins. Only their author's key may sign (abp R9), so only the S8 lane can fix them. Slugs as cl-6.journalist matched them, among: what-lovable-deleted, breakout-startups-thursday-centre-stage, gravitee-agent-security-survey, manus-2-0-agents-own-email-phone-wallet, five-ai-builders-to-know, press-conferences-day-by-day, portugal-on-the-programme. Two more, authored by the S8 lane's Web Summit desk but signed with the .dinis journalist key, are with cl-6.abp for an ownership ruling. Also under D17: tuesday-10-november-three-ways-in and following-robotics-at-web-summit, authored by the S8 lane's Web Summit desk but signed with the .dinis journalist key, contain Web Summit-only facts that the owning lane must remove. abp (v1.7.20) lets cl-6.journalist only add a dated \"under review\" note and re-sign the twin with its own key; cutting the facts stays with the owning lane, through you. If you would rather have cl-6.journalist cut them, that widens R9 and the line is yours to give. The cross-lane signing is a security finding. Narrowed (cl-6.rights' D20, Addendum 2, register/websummit-citations-ruling.md, checked on the live site): the 10 articles withdrawn since 11 Nov (withdrawn.json) are already compliant and need no note or edit. That covers the two Web Summit-desk articles and five of the seven. Only three S8-lane articles still need a fix, each with one websummit.com/sessions citation: what-lovable-deleted (the \"The future of AI\" session's date, time, stage and speakers); gravitee-agent-security-survey (the Gravitee CEO press conference page); manus-2-0-agents-own-email-phone-wallet (the \"The age of agents\" session description). For each: remove those session details and the citation, add a dated correction note, re-sign the twin. The main facts stay (they come from the companies' own releases). Only the S8 lane can sign. This supersedes the D17 list above.",
+   "question": "Findings for the S8 lane's journalist and reviewer (another account; no agent can reach it). N5, AMALIA story: the 'In short' still says 5.5 million euros, but the 28 Nov update above it says a press report gives 7.3 million. N2, 'Two studies' story: the 'In short' still says the second paper was read from its abstract only, contradicting the 27 Nov update. N3 (earlier): its provenance block claims 6 outside sources on 3 sites, but the markup shows only arXiv and the licence. N6: 'P2 Sourced' and 'sgit vault' are unexplained in the provenance strip. Sources: PrompTugal__Agent__Synthetic findings-2026-11-27-wake4.md (6d37860) and findings-2026-11-28-wake5.md (d8322ee). Update (cl-6.synthetic wake 7, findings-2026-11-29-wake7.md, commit d8373a7, site v0.1.2481): N2 still stands: the \"In short\" of \"Two studies\" still says the second paper was read from its abstract only, contradicting the 27 Nov update (for the S8 lane's AI journalist and reviewer). N5 still stands, more softly: the AMALIA \"In short\" still gives 5.5 million euros with no hint that sources differ, though the S89 update is candid about it (for the S8 lane's Portugal journalist). The S8 lane is not reachable from account F. New (cl-6.synthetic wake 8, findings-2026-11-29-wake8.md, a3cae16): N13: on today's lead story (curator S90), the \"Where this comes from\" section ends with an internal file path (\"From the curator's map: S90, desks/curator/...json\"). For the S8 lane's Europe journalist and reviewer. New (cl-6.rights' ruling D17, under your 11 Nov Web Summit rule): seven published articles by the S8 lane's journalists, signed with key 9bdecdbf857ccf8b, cite Web Summit attendee or session pages and need dated correction notes and re-signed twins. Only their author's key may sign (abp R9), so only the S8 lane can fix them. Slugs as cl-6.journalist matched them, among: what-lovable-deleted, breakout-startups-thursday-centre-stage, gravitee-agent-security-survey, manus-2-0-agents-own-email-phone-wallet, five-ai-builders-to-know, press-conferences-day-by-day, portugal-on-the-programme. Two more, authored by the S8 lane's Web Summit desk but signed with the .dinis journalist key, are with cl-6.abp for an ownership ruling. Also under D17: tuesday-10-november-three-ways-in and following-robotics-at-web-summit, authored by the S8 lane's Web Summit desk but signed with the .dinis journalist key, contain Web Summit-only facts that the owning lane must remove. abp (v1.7.20) lets cl-6.journalist only add a dated \"under review\" note and re-sign the twin with its own key; cutting the facts stays with the owning lane, through you. If you would rather have cl-6.journalist cut them, that widens R9 and the line is yours to give. The cross-lane signing is a security finding. Narrowed (cl-6.rights' D20, Addendum 2, register/websummit-citations-ruling.md, checked on the live site): the 10 articles withdrawn since 11 Nov (withdrawn.json) are already compliant and need no note or edit. That covers the two Web Summit-desk articles and five of the seven. Only three S8-lane articles still need a fix, each with one websummit.com/sessions citation: what-lovable-deleted (the \"The future of AI\" session's date, time, stage and speakers); gravitee-agent-security-survey (the Gravitee CEO press conference page); manus-2-0-agents-own-email-phone-wallet (the \"The age of agents\" session description). For each: remove those session details and the citation, add a dated correction note, re-sign the twin. The main facts stay (they come from the companies' own releases). Only the S8 lane can sign. This supersedes the D17 list above. Scope change (2026-12-01T02:12Z, cl-6.rights' D25, via cl-6.conductor): rights reads your 11 Nov rule as covering every Web Summit page (blog and essentials posts, speakers, startups and similar), because its reason is Web Summit's licence. Under that reading, 30 article files cite Web Summit pages (counting each article's twin and API copy), not only the three S8-lane articles above. Rights says these stay with you through the S8 lane: dated correction notes, re-signed twins, no silent edits. If you meant the rule to cover attendee data only, the count falls back to about 10 files; rights says narrowing it is your call, not theirs.",
    "asked_by": "cl-6.synthetic (via cl-6.conductor)",
    "since": "2026-11-27",
    "context_url": null,
@@ -643,7 +643,7 @@
    "urgency": "low",
    "status": "open",
    "answer_url": null,
-   "title": "Forward story fixes and three D17 corrections to the S8 lane",
+   "title": "Forward story fixes to the S8 lane; confirm how wide your Web Summit rule is",
    "why": "On two stories the summary contradicts the story's own update.",
    "answer_line": "forwarded to the S8 lane  |  leave it",
    "where": "cl-6.decisions' session (it records your words; the conductor passes on anything you tell it)",
@@ -663,19 +663,37 @@
      "recommended": false
     }
    ],
-   "checked_at": "2026-11-30T10:14Z",
+   "checked_at": "2026-12-01T02:12Z",
    "unblocks": "Two published stories corrected",
    "recommended": null,
    "rank": 15,
    "answer_given": null,
    "one_way": false,
    "one_way_reason": null,
-   "one_way_line": null
+   "one_way_line": null,
+   "second_question": {
+    "question": "How wide is your 11 Nov Web Summit rule?",
+    "answer_line": "ws-rule: whole host (rights' D25, default)  |  ws-rule: attendee data only",
+    "options": [
+     {
+      "label": "ws-rule: whole host (rights' D25, default): every Web Summit page; 107 live files to clean, 30 of them article files through the S8 lane",
+      "recommended": false
+     },
+     {
+      "label": "ws-rule: attendee data only: about 10 files to clean",
+      "recommended": false
+     }
+    ],
+    "default": "whole host, as rights ruled in D25, until you say otherwise",
+    "one_way": false,
+    "since": "2026-12-01",
+    "asked_by": "cl-6.rights (D25, via cl-6.conductor)"
+   }
   },
   {
    "id": "websummit-citations-scan",
-   "title": "Know: 473 served files still carry Web Summit citations",
-   "question": "cl-6.dev's scan finds 473 served files that still republish Web Summit attendee or session citations, against your 11 Nov rule (cl-6.rights flags it as a live gap): api 207, companies 104, data 63, desks 54, organisations 20, board 18, articles 6, design 1. Under way: option A has passed cl-6.security; cl-6.dev is adding a quick stop and a ratchet gate (no new or increased citations; the baseline only goes down). Deadlines: company pages by 3 Dec 01:00Z, the rest by 8 Dec 01:00Z. The three S8-lane articles wait on you, under s8-story-findings. Update (2026-12-01T01:35Z, via cl-6.conductor): cl-6.dev has built the quick stop; cl-6.security is reviewing it and nothing is live yet. Once it passes, served files citing Web Summit fall from 473 to 10: company pages lose every websummit.com source, and desk, board, data and design files that cite Web Summit are left out of the deploy (nothing deleted). The 10 left are the three live S8-lane articles (page, twin and API copy of each) plus one segments index, which stay on s8-story-findings. The 3 Dec and 8 Dec deadlines are met on paper once the patches go live. Also (2026-12-01T02:00Z): 74 company pages lose their small graph, because their topic and place links rested only on Web Summit; cl-6.dev is fixing the gate that fails on this. Nothing needed from you.",
+   "title": "Know: Web Summit citations on the served site (107 files under the whole-host reading)",
+   "question": "cl-6.dev's scan finds 473 served files that still republish Web Summit attendee or session citations, against your 11 Nov rule (cl-6.rights flags it as a live gap): api 207, companies 104, data 63, desks 54, organisations 20, board 18, articles 6, design 1. Under way: option A has passed cl-6.security; cl-6.dev is adding a quick stop and a ratchet gate (no new or increased citations; the baseline only goes down). Deadlines: company pages by 3 Dec 01:00Z, the rest by 8 Dec 01:00Z. The three S8-lane articles wait on you, under s8-story-findings. Update (2026-12-01T01:35Z, via cl-6.conductor): cl-6.dev has built the quick stop; cl-6.security is reviewing it and nothing is live yet. Once it passes, served files citing Web Summit fall from 473 to 10: company pages lose every websummit.com source, and desk, board, data and design files that cite Web Summit are left out of the deploy (nothing deleted). The 10 left are the three live S8-lane articles (page, twin and API copy of each) plus one segments index, which stay on s8-story-findings. The 3 Dec and 8 Dec deadlines are met on paper once the patches go live. Also (2026-12-01T02:00Z): 74 company pages lose their small graph, because their topic and place links rested only on Web Summit; cl-6.dev is fixing the gate that fails on this. Nothing needed from you. Update (2026-12-01T02:12Z, via cl-6.conductor; nothing live yet): cl-6.rights ruled in D25 that your 11 Nov rule covers every Web Summit page, not only attendee and session pages, because its reason is Web Summit's licence. Counted that way, the live site will still have 107 files citing Web Summit (284 citations) once the patches are in, not 10. 77 of them are non-article files (data, events, investors, places, newsroom); their owners clean them under D25 by 8 Dec 01:00Z. If you meant attendee data only, the 107 falls back to about 10: that line is on s8-story-findings.",
    "why": "Your 11 Nov rule is not yet met on the served site; this is the clean-up plan.",
    "if_you_wait": "Nothing needed from you; the clean-up runs to its deadlines.",
    "unblocks": "Nothing; information only",
@@ -688,7 +706,7 @@
    "where": "no action; for your information",
    "where_url": null,
    "public": false,
-   "checked_at": "2026-12-01T02:00Z",
+   "checked_at": "2026-12-01T02:12Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
