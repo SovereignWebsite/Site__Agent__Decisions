@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T03:04Z",
+ "updated": "2026-12-01T03:06Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -1434,7 +1434,7 @@
   },
   {
    "id": "s9-tagline-write",
-   "question": "S9 tagline: your 16 Nov decision fixed the wording, but no grant covers content/index.md in PrompTugal__News__Website, the only place 'Portugal town by town' is left. One-off write: cl-6.dev, one hand-signed commit, lines 2 and 3 only, security reviews the exact diff first, the one-off is marked used afterwards. Owning the front page is not part of this.",
+   "question": "S9 tagline: your 16 Nov decision fixed the wording, but no grant covers content/index.md in PrompTugal__News__Website, the only place 'Portugal town by town' is left. One-off write: cl-6.dev, one hand-signed commit, lines 2 and 3 only, security reviews the exact diff first, the one-off is marked used afterwards. Owning the front page is not part of this. Linked (2026-12-01T03:06Z): summit-page-oneoff offers the same change as an optional addition; saying yes to it with the addition answers this card too.",
    "asked_by": "cl-6.abp (via cl-6.conductor)",
    "since": "2026-11-27",
    "context_url": null,
@@ -1453,7 +1453,7 @@
    "public": false,
    "deadline": null,
    "options": null,
-   "checked_at": "2026-11-27T19:28Z",
+   "checked_at": "2026-12-01T03:06Z",
    "unblocks": "The front page carries your 16 Nov tagline",
    "recommended": null,
    "rank": 12,
@@ -2105,6 +2105,90 @@
    "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
    "public": false,
    "checked_at": "2026-12-01T02:52Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": null,
+   "asked_by": "cl-6.rights (via cl-6.conductor)",
+   "since": "2026-12-01",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
+   "id": "summit-page-oneoff",
+   "title": "Allow one fix to the Summit page's Web Summit citations",
+   "question": "Under cl-6.rights' D25 (due 8 Dec 01:00Z), content/summit/index.md on the website still cites Web Summit four times. No agent holds a website grant for that file, so cl-6.abp needs your words for a one-off. The grant text below is cl-6.abp's, unchanged. cl-6.abp offers an optional addition covering the old front-page tagline, which is the same change as card s9-tagline-write: if you take the addition, that card is answered too.",
+   "grant_text": "cl-6.dev may make one commit on dev in PrompTugal__News__Website changing only content/summit/index.md: replacing the four Web Summit citations by the sources the correspondent names (AICEP page of 16 Nov, Wikipedia for MEO Arena, fil.pt) in past-tense wording, nothing else in the file or the commit; the correspondent writes the text in its own desk (desks/correspondent/**) first; cl-6.security reviews the exact diff before the push; due 8 Dec 01:00Z; spent after the commit.",
+   "grant_addition": "and, if not yet done, the two lines (title, summary) of content/index.md to the tagline of 16 Nov",
+   "grant_commit": null,
+   "why": "The file's four Web Summit citations are inside D25's scope and nobody may edit it.",
+   "if_you_wait": "The Summit page keeps its Web Summit citations past the 8 Dec deadline.",
+   "unblocks": "D25 for content/summit/index.md (and the tagline, with the addition)",
+   "tier": "now",
+   "rank": 7.6,
+   "kind": "grant",
+   "answer_line": "(set in the next commit: by reference to this grant text)",
+   "options": null,
+   "recommended": {
+    "answer": "yes, with the tagline addition",
+    "by": "cl-6.decisions: one-off, spent after one reviewed commit, and it closes s9-tagline-write as well"
+   },
+   "related": [
+    "s9-tagline-write",
+    "ws-copies-delete",
+    "websummit-citations-scan"
+   ],
+   "where": "cl-6.abp's session or cl-6.decisions', recorded with event_uuid",
+   "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "public": false,
+   "checked_at": "2026-12-01T03:06Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": "2026-12-08T01:00:00Z",
+   "asked_by": "cl-6.abp (via cl-6.conductor)",
+   "since": "2026-12-01",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
+   "id": "outlet-headlines",
+   "title": "Decide whether the homepage may show other outlets' headlines",
+   "question": "The homepage Latest stream and town cards draw on outside outlets (cl-6.rights 8107690, register/outlet-feeds-latest.md, Addendum 2). cl-6.rights checked the three Algarve outlets that feed most items, and none is licensed: Barlavento (rights reserved, quotation only), Postal do Algarve (no terms found), Campeão das Províncias (rights reserved). 84 outlets are not yet checked. Until you decide, the default is the outlet's name as a link with no headline text. cl-6.rights says whether a short headline plus a link counts as lawful quotation is a point of law and your call.",
+   "why": "Showing other outlets' headlines without a licence is a legal risk only you can take.",
+   "if_you_wait": "The homepage shows outlet names as links only.",
+   "unblocks": "Headline text in the Latest stream and town cards",
+   "tier": "week",
+   "rank": 16.3,
+   "kind": "decision",
+   "answer_line": "outlet-headlines: link only  |  outlet-headlines: short headline plus link as quotation, I accept the legal risk  |  outlet-headlines: write to the publishers for a licence  |  outlet-headlines: ask a lawyer",
+   "options": [
+    {
+     "label": "outlet-headlines: link only (the default)",
+     "recommended": false
+    },
+    {
+     "label": "outlet-headlines: short headline plus link as quotation, I accept the legal risk",
+     "recommended": false
+    },
+    {
+     "label": "outlet-headlines: write to the publishers for a licence",
+     "recommended": false
+    },
+    {
+     "label": "outlet-headlines: ask a lawyer",
+     "recommended": false
+    }
+   ],
+   "recommended": null,
+   "where": "cl-6.decisions' session or cl-6.conductor's, recorded with event_uuid",
+   "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+   "public": false,
+   "checked_at": "2026-12-01T03:06Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
