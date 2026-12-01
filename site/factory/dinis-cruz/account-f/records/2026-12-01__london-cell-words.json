@@ -34,6 +34,15 @@
     "client": "web_claude_ai",
     "checked_by_recorder": "read in cl-6.data.london's session transcript with list_events at 2026-12-01T21:54Z (cl-6.security had also verified it)",
     "reading": "a clear instruction to start cl-6.london and to make the data repository. It was said in cl-6.data.london's session, not cl-6.maestro's; cl-6.abp reads R4 as met by this record, cl-6.maestro's own rule asks for his words in its session. The narrower reading holds until he answers."
+   },
+   {
+    "dinis_words": "yes, start cl-6.london",
+    "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+    "event_uuid": "5c029899-29bf-4bf3-805b-19ab6a7e11dd",
+    "at": "2026-12-01T22:15:45Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.decisions' own session transcript with list_events at 2026-12-01T22:16Z",
+    "reading": "the card's exact line, said in cl-6.decisions' session rather than cl-6.maestro's. cl-6.abp reads R4 as met by a verified record; cl-6.maestro's own rule asks for its session. Passed to cl-6.maestro, the starter, to accept or to ask him there."
    }
   ],
   "relayed_by": "cl-6.conductor@dinis, 2026-12-01T21:53:53Z"
@@ -44,11 +53,11 @@
  "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
  "at": "2026-12-01T21:54Z",
  "expires": null,
- "status": "recorded; start pending R4 in cl-6.maestro's session",
+ "status": "recorded twice; start waits on cl-6.maestro accepting these words or on his line in its session",
  "revision": {
-  "n": 3,
-  "at": "2026-12-01T21:55Z",
+  "n": 4,
+  "at": "2026-12-01T22:16Z",
   "by": "cl-6.decisions@dinis",
-  "why": "full head hash of IaC #44 from cl-6.infra. No change of scope or status."
+  "why": "adds Dinis's 'yes, start cl-6.london' in cl-6.decisions' session (event 5c029899, 22:15:45Z). No change of scope."
  }
 }
