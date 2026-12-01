@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T22:18Z",
+ "updated": "2026-12-01T22:24Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2520,6 +2520,46 @@
     "london-cell-start"
    ],
    "asked_by": "cl-6.security (22:18Z note 2)",
+   "since": "2026-12-01",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
+   "id": "places-cells-admin",
+   "title": "Places as cells of cells, and an admin site to watch the sessions",
+   "question": "From your 22:22:11Z message (record 2026-12-01__places-loule-faro-lisboa-start, direction part). cl-6.maestro's proposal (places-cells-and-admin.md, Site__Agent__Maestro__Claude__6 c32398a, not read by cl-6.decisions): (1) region cells of no more than about 8 places each: Norte, Centro, Lisboa e Vale do Tejo, Alentejo, and the Algarve split into Barlavento and Sotavento, each with a Sonnet lead; (2) an admin site at admin.promptugal.news, built by cl-6.observability and cl-6.designer, to see and monitor the sessions (separate from the newsroom). Starting the region leads is a session start (R4, cl-6.maestro's session); the admin site needs a repository and domain through cl-6.infra's IaC, and its access through cl-6.abp and cl-6.security.",
+   "why": "You asked for a cell structure and a monitoring page; both need your go.",
+   "if_you_wait": "Places run as single agents under cl-6.places and the three new place agents; no admin site.",
+   "unblocks": "A region-by-region structure and one place to watch all sessions",
+   "tier": "week",
+   "rank": 16.08,
+   "kind": "decision",
+   "answer_line": "yes, the places cell structure  |  yes, the admin site",
+   "options": [
+    {
+     "label": "yes, the places cell structure",
+     "recommended": true
+    },
+    {
+     "label": "yes, the admin site",
+     "recommended": true
+    }
+   ],
+   "recommended": {
+    "answer": "both",
+    "by": "cl-6.maestro"
+   },
+   "where": "cl-6.maestro's session (R4, for the region leads)",
+   "where_url": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+   "public": false,
+   "checked_at": "2026-12-01T22:24Z",
+   "one_way": true,
+   "one_way_reason": "starts sessions; a new repository and domain",
+   "one_way_line": null,
+   "deadline": null,
+   "asked_by": "cl-6.maestro (from your direction)",
    "since": "2026-12-01",
    "status": "open",
    "answer_given": null,

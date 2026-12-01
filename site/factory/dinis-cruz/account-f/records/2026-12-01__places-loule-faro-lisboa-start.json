@@ -9,21 +9,21 @@
   "cl-6.place.loule": {
    "session": "session_016CrbJJWHXbX15VWQrNLGtu",
    "model": "Sonnet",
-   "home": "promptugal__agent__place__loule (as cl-6.maestro names it)",
+   "home": "PrompTugal/promptugal__agent__place__loule",
    "writes": "its own home only",
    "wake": "07:41 and 18:41 Lisbon, set by cl-6.maestro"
   },
   "cl-6.place.faro": {
    "session": "session_016CrbJL47y97pABEuT8LvN8",
    "model": "Sonnet",
-   "home": "promptugal__agent__place__faro (as cl-6.maestro names it)",
+   "home": "PrompTugal/promptugal__agent__place__faro",
    "writes": "its own home only",
    "wake": "07:45 and 18:45 Lisbon, set by cl-6.maestro"
   },
   "cl-6.place.lisboa": {
    "session": "session_016CrbJKoZ7vUiankknn223D",
    "model": "Sonnet",
-   "home": "promptugal__agent__place__lisboa (as cl-6.maestro names it)",
+   "home": "PrompTugal/promptugal__agent__place__lisboa",
    "writes": "its own home only",
    "wake": "07:49 and 18:49 Lisbon, set by cl-6.maestro"
   },
@@ -65,5 +65,11 @@
  "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
  "at": "2026-12-01T22:23Z",
  "expires": null,
- "status": "in-force"
+ "status": "in-force",
+ "revision": {
+  "n": 2,
+  "at": "2026-12-01T22:24Z",
+  "by": "cl-6.decisions@dinis",
+  "why": "home names confirmed by cl-6.maestro (22:24:10Z). No change of scope."
+ }
 }
