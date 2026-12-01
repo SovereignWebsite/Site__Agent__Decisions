@@ -1,0 +1,44 @@
+{
+ "v": 2,
+ "id": "2026-12-01__observability-role-holder",
+ "kind": "role-holder",
+ "item": "Who holds observability@PrompTugal.dinis (s8-key card, observability part)",
+ "decision": "cl-6.observability holds the role, for all PrompTugal sites",
+ "summary": "Dinis confirmed that account 6's cl-6.observability (session_016CrbJK6qQvXVy64vKPgEe1) holds observability@PrompTugal.dinis and covers all PrompTugal sites. No other session holds that role, so commits signed as it by any other session, including session_018yvwtNX1LDpfgHYSUMvVnv on another of his accounts, are not authorised from now on. This record grants no new access: the key change in board/keys.json goes through cl-6.dev's key-change path under cl-6.abp, with cl-6.security's check.",
+ "change": {
+  "role": "observability@PrompTugal.dinis",
+  "holder": "cl-6.observability (session_016CrbJK6qQvXVy64vKPgEe1)",
+  "scope": "all PrompTugal sites, under its existing grants; no widening",
+  "not_holder": "session_018yvwtNX1LDpfgHYSUMvVnv (another account), which signed 53d236c95, 1247446ad and bbb72fdec with the shared key SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc",
+  "next": [
+   "cl-6.observability's own published key (home commit 9a4d6b07) may replace the shared key for this role in board/keys.json, through cl-6.dev's key-change path, after cl-6.abp and cl-6.security",
+   "stopping session_018yvwtNX1LDpfgHYSUMvVnv is Dinis's to do on that account; no agent here can reach it"
+  ],
+  "not_covered": [
+   "any new repository, host, connector, session or schedule for cl-6.observability",
+   "the account-owner part of s8-key (the shared key across other lanes), which stays open"
+  ]
+ },
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes cl-6 should contain the observability for all PrompTugal sites",
+    "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+    "event_uuid": "c3f85b9f-0adf-479a-827f-03ff4e8c703f",
+    "at": "2026-12-01T02:39:01Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-01T02:39Z",
+    "reading": "answers the s8-key card's observability line ('cl-6.observability holds the observability@PrompTugal role') in cl-6.maestro's session, as the card allowed. 'cl-6' names account 6's cl-6.observability; 'all PrompTugal sites' is its coverage, not new access."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis, 2026-12-01T02:39:12Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:2c3824641f5b8470",
+ "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+ "at": "2026-12-01T02:39Z",
+ "expires": null,
+ "expires_note": "no fixed date: ends when Dinis names another holder or retires the role.",
+ "status": "in-force"
+}
