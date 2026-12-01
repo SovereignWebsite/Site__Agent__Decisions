@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T01:10Z",
+ "updated": "2026-12-01T00:44Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -32,7 +32,7 @@
    "where": "cl-6.decisions' session, or cl-6.dev's or cl-6.abp's; recorded with session and event_uuid (a widening, not a one-way door)",
    "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
    "public": false,
-   "checked_at": "2026-12-01T00:45Z",
+   "checked_at": "2026-12-01T00:30Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
@@ -845,7 +845,7 @@
    "public": false,
    "deadline": null,
    "options": null,
-   "checked_at": "2026-12-01T01:10Z",
+   "checked_at": "2026-12-01T00:40Z",
    "unblocks": "Other-account lanes' commits can be trusted by key",
    "recommended": null,
    "rank": 20,
@@ -1551,7 +1551,7 @@
    "public": false,
    "deadline": null,
    "urgency": "later",
-   "checked_at": "2026-12-01T00:45Z",
+   "checked_at": "2026-12-01T00:30Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
@@ -1797,7 +1797,7 @@
    "where": "to be set with the proposal (cl-6.abp's session for any one-way part)",
    "where_url": null,
    "public": false,
-   "checked_at": "2026-12-01T00:50Z",
+   "checked_at": "2026-12-01T00:30Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,

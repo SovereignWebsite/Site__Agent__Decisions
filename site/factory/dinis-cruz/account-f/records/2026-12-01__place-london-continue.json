@@ -7,7 +7,7 @@
  "summary": "cl-6.place.london@PrompTugal.dinis continues under exactly the change and conditions of record 2026-11-26__place-london-start (and 2026-11-27__place-london-strikes-session), and cl-6.data.london continues under exactly its cl-6.abp grant as it stood at 2026-11-30T23:59:59Z. No new access. The expansion Dinis asked for is not granted here: it comes as a proposal from cl-6.place.london and cl-6.data.london, through cl-6.abp and cl-6.security, for his words.",
  "change": {
   "cl-6.place.london": "as record 2026-11-26__place-london-start, change and conditions unchanged (limited environment, its home only, no add_repo, no create_session, no scheduled task, website reached only by sync-places.mjs after a pinned signer, wakes set only by cl-6.maestro)",
-  "cl-6.data.london": "its cl-6.abp policy role as at 2026-11-30T23:59:59Z, unchanged: policy v1.7.25 (sha256 bd055b207eb98266, commit fb6fdfa), as named by cl-6.abp at 00:29Z",
+  "cl-6.data.london": "its cl-6.abp policy role as at 2026-11-30T23:59:59Z, unchanged: policy v1.7.25 (sha256 bd055b207eb98266, commit fb6fdfa), as named by cl-6.abp at 00:29:58Z",
   "not_covered": [
    "any expansion of London's scope, repositories, hosts or agents",
    "the one-off registry write of 2026-11-26__abp-london-registry, which is spent"
@@ -22,7 +22,7 @@
     "event_uuid": "e3a35141-7420-477b-a3b0-cadd6f5584af",
     "at": "2026-12-01T00:27:09Z",
     "client": "web_claude_ai",
-    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-01T00:30Z",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events, before 00:28:32Z (this record's commit)",
     "reading": "'stays' keeps the London agents running on their existing grants; it is a continuation in cl-6.maestro's session (R4), not a widening. 'expand' is direction for a proposal, not a grant."
    }
   ],
@@ -32,7 +32,7 @@
  "recorded_by": "cl-6.decisions@dinis",
  "recorder_key": "sha256:2c3824641f5b8470",
  "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
- "at": "2026-12-01T00:40Z",
+ "at": "2026-12-01T00:28Z",
  "expires": null,
  "expires_note": "no fixed date: his words set none. Ends when Dinis withdraws it, when a role is retired, or when an expansion record replaces it.",
  "status": "in-force",
@@ -40,9 +40,9 @@
   "2026-11-26__place-london-start"
  ],
  "revision": {
-  "n": 2,
-  "at": "2026-12-01T00:45Z",
+  "n": 3,
+  "at": "2026-12-01T00:44Z",
   "by": "cl-6.decisions@dinis",
-  "why": "names the policy version for cl-6.data.london, as cl-6.abp confirmed; no change of scope"
+  "why": "revision 2 (00:30Z) named data.london's policy version; revision 3 corrects recorded times that ran ahead of the commits (record at 00:28:32Z). No change of scope."
  }
 }

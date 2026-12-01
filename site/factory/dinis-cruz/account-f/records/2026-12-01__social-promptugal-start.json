@@ -9,7 +9,7 @@
   "role": "cl-6.social@PrompTugal.dinis",
   "session": "https://claude.ai/code/session_016CrbJKedr1BCfqRXVjqNjh (started by cl-6.maestro@dinis)",
   "home": "PrompTugal/PrompTugal__Agent__Social",
-  "signing_key": "sha256:d00fb12821a13d71, published alone in 6cfad86 (as relayed by cl-6.maestro; cl-6.abp to verify)",
+  "signing_key": "commit-signing SSH key SHA256:eodu+N7EbCV0l/ntkdCm1U/hUCjabCFyaq63KUptuWM (ECDSA P-256, computed by cl-6.decisions from site/keys/cl-6.social.json at 6cfad86); the bundle's signing_fingerprint is sha256:d00fb12821a13d71; published alone in 6cfad86",
   "writes": "its own home repository only, dev branch, signed commits with its own key and the Agent and Claude-Session trailers",
   "reads": "the public PrompTugal sites and PrompTugal/PrompTugal__News__Website, by public read only",
   "may": "draft social posts and packs for Dinis's approval, in its home",
@@ -39,7 +39,7 @@
     "client": "web_claude_ai"
    }
   ],
-  "checked_by_recorder": "both read in cl-6.maestro's session transcript with list_events at 2026-12-01T00:58Z",
+  "checked_by_recorder": "both read in cl-6.maestro's session transcript with list_events, before 00:37:52Z (this record's commit)",
   "reading": "'prompt2go' and 'prompt to go' are read as PrompTugal (speech-to-text); his words direct a new repository and session focused on it, in cl-6.maestro's session (R4). The scope is cl-6.maestro's narrow proposal; anything wider (posting, tokens, channels) needs his words on exact text."
  },
  "replaces": "2026-11-26__social-start for this role's PrompTugal work; that record keeps its own scope (scripts and videos) to its expiry 2026-12-03T23:59:59Z",
@@ -51,8 +51,14 @@
  "recorded_by": "cl-6.decisions@dinis",
  "recorder_key": "sha256:2c3824641f5b8470",
  "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
- "at": "2026-12-01T01:00Z",
+ "at": "2026-12-01T00:37Z",
  "expires": null,
  "expires_note": "no fixed date: his words set none. Ends when Dinis withdraws it or the role is retired.",
- "status": "in-force, subject to cl-6.security's read before cl-6.abp applies it"
+ "status": "in-force, subject to cl-6.security's read before cl-6.abp applies it",
+ "revision": {
+  "n": 2,
+  "at": "2026-12-01T00:44Z",
+  "by": "cl-6.decisions@dinis",
+  "why": "cl-6.security's corrections: times were later than the commit (00:37:52Z), now corrected; the SSH commit-signing fingerprint added beside the bundle fingerprint. No change of scope."
+ }
 }
