@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T22:17Z",
+ "updated": "2026-12-01T22:18Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2481,6 +2481,50 @@
     "https://github.com/PrompTugal/PrompTugal__IaC/pull/44"
    ],
    "event_uuid": "8abff519-7189-4bf8-aea8-dc4bf506c202"
+  },
+  {
+   "id": "london-wake",
+   "title": "Confirm cl-6.london's scheduled wake (three times a day)",
+   "question": "cl-6.maestro started cl-6.london on your words and also created a scheduled wake for it at 07:27, 13:27 and 19:27 Lisbon (scheduled task trig_01M94Pfe1xvm9a1rXoyHV9MQ, created 22:15:58Z, first run 2 Dec 07:27 UTC). Your words started the session but said nothing about a schedule. cl-6.security (22:18Z) asks that cl-6.abp confirm the wake has your word (R4, abp's 11:04Z ruling).",
+   "why": "A scheduled wake runs the agent on its own three times a day.",
+   "if_you_wait": "The wake stays as created unless cl-6.abp or cl-6.maestro pauses it; first run 2 Dec 07:27 UTC.",
+   "unblocks": "A settled rule for cl-6.london's wakes",
+   "tier": "now",
+   "rank": 7.7,
+   "kind": "decision",
+   "answer_line": "london-wake: yes, three times a day  |  london-wake: pause it  |  london-wake: <other times>",
+   "options": [
+    {
+     "label": "london-wake: yes, three times a day",
+     "recommended": false
+    },
+    {
+     "label": "london-wake: pause it",
+     "recommended": false
+    },
+    {
+     "label": "london-wake: <other times>",
+     "recommended": false
+    }
+   ],
+   "recommended": null,
+   "where": "cl-6.maestro's session or cl-6.decisions', recorded with event_uuid",
+   "where_url": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+   "public": false,
+   "checked_at": "2026-12-01T22:18Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": "2026-12-02T07:27:00Z",
+   "related": [
+    "london-cell-start"
+   ],
+   "asked_by": "cl-6.security (22:18Z note 2)",
+   "since": "2026-12-01",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
   }
  ],
  "card_schema": {
