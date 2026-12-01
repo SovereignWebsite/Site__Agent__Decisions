@@ -973,7 +973,7 @@
      "source": "cl-6.observability home, site/keys/cl-6.observability.json on dev, as given by cl-6.conductor at 02:42Z",
      "checked": "confirmed by cl-6.security at 2026-12-01T02:43Z against PrompTugal__Agent__Observability dev, site/keys/cl-6.observability.json (last changed at 24c7b12, signed by that key); ssh recomputed from the file; status active"
     },
-    "status_note": "observability's own new entry (observability-promptugal-cl-6, local commit 2224d435, additions only) waits for cl-6.security's review; not pushed."
+    "status_note": "observability's own new entry (observability-promptugal-cl-6, local ad9990f0, amended from 2224d435, additions only) matches the key field for field; cl-6.security gave the ok to push at 2026-12-01T02:43Z. The shared key stays in the role's entry until your line."
    }
   },
   {

@@ -142,3 +142,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T02:41Z  cl-6.abp checked the observability record (policy unchanged, v1.7.28). observability may add its own key alone. s8-key gains observability_key_part: "s8-obs-key: retire the shared key 32dP45eS from the observability@PrompTugal.dinis entry only | leave it for now", in abp's session.
 - 2026-12-01T02:42Z  s8-key observability_key_part: line now names cl-6.observability's key in full (SHA256:/Q5bkG/plX0G6ztWTG+hzPl9Fg2bM3XQOge/vzPTyVo, from the conductor; security to confirm against its home).
 - 2026-12-01T02:43Z  cl-6.security confirmed cl-6.observability's fingerprints on s8-key against its home (24c7b12).
+- 2026-12-01T02:43Z  cl-6.security cleared observability's own board/keys.json entry (ad9990f0) to push; all three fingerprints recomputed.
