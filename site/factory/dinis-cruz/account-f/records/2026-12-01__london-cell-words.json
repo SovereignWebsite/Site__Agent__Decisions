@@ -53,11 +53,11 @@
  "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
  "at": "2026-12-01T21:54Z",
  "expires": null,
- "status": "recorded twice; start waits on cl-6.maestro accepting these words or on his line in its session",
+ "status": "superseded for the start by 2026-12-01__london-start-and-news-london (in force)",
  "revision": {
-  "n": 4,
-  "at": "2026-12-01T22:16Z",
+  "n": 5,
+  "at": "2026-12-01T22:17Z",
   "by": "cl-6.decisions@dinis",
-  "why": "adds Dinis's 'yes, start cl-6.london' in cl-6.decisions' session (event 5c029899, 22:15:45Z). No change of scope."
+  "why": "Dinis said the start in cl-6.maestro's session at 22:15:24Z (event 8abff519); start now recorded in 2026-12-01__london-start-and-news-london."
  }
 }

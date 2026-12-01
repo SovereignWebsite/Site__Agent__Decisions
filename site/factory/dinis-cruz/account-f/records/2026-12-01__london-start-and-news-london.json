@@ -1,0 +1,66 @@
+{
+ "v": 2,
+ "id": "2026-12-01__london-start-and-news-london",
+ "kind": "agent-start",
+ "item": "Start cl-6.london; cl-6.place.london leads PrompTugal__News__London",
+ "decision": "start cl-6.london (narrow scope); extend cl-6.place.london's writes to PrompTugal__News__London",
+ "summary": "Dinis, in cl-6.maestro's session (R4), said to start cl-6.london and that cl-6.place.london leads News__London. cl-6.maestro started cl-6.london. This record holds both, with cl-6.maestro's proposed scope. It completes 2026-12-01__london-cell-words.",
+ "change": {
+  "cl-6.london@PrompTugal.dinis": {
+   "session": "session_016CrbJMNFfcsmVDwZ6aRHjv",
+   "role": "lead, London data cell",
+   "home": "PrompTugal/AgileCell__Data__London",
+   "writes": "its own home only; routes work to owners by brief",
+   "not": [
+    "no new API host without a separate reviewed grant",
+    "no posting, connectors, add_repo, sessions or schedules of its own",
+    "PrompTugal__News__Data__London only once IaC #44 is merged and cl-6.abp names it"
+   ],
+   "wake": "set by cl-6.maestro: 07:27, 13:27 and 19:27 Lisbon"
+  },
+  "cl-6.place.london": {
+   "session": "session_016CrbJKifSCoGBhUJDMMjpN",
+   "adds": "push to dev in PrompTugal/PrompTugal__News__London (london.promptugal.news), including its strikes page",
+   "unchanged": "no website writes; its other grants as before",
+   "seed_order": "its key alone first, then cl-6.infra's seed da975be, then the London and strikes pages at the hashes cl-6.security passed",
+   "access": "how its session reaches the repository (a session with that source, or an attach) is cl-6.maestro's and cl-6.abp's to arrange; not granted here"
+  }
+ },
+ "not_covered": [
+  "the strikes session (not in his words)",
+  "Pages, domain or DNS for either London site",
+  "any new host"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "start cl-6.london, and place.london leads News__London",
+    "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+    "event_uuid": "8abff519-7189-4bf8-aea8-dc4bf506c202",
+    "at": "2026-12-01T22:15:24Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-01T22:17Z",
+    "reading": "R4 met in cl-6.maestro's session. 'leads News__London' widens cl-6.place.london's writes to that repository; nothing beyond it."
+   },
+   {
+    "dinis_words": "yes, start cl-6.london",
+    "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+    "event_uuid": "5c029899-29bf-4bf3-805b-19ab6a7e11dd",
+    "at": "2026-12-01T22:15:45Z",
+    "client": "web_claude_ai",
+    "reading": "the same start, said in cl-6.decisions' session"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis, 2026-12-01T22:15:58Z"
+ },
+ "related": [
+  "2026-12-01__london-cell-words"
+ ],
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:2c3824641f5b8470",
+ "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+ "at": "2026-12-01T22:17Z",
+ "expires": null,
+ "status": "in-force"
+}

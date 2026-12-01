@@ -168,3 +168,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T21:55Z  london-cell-words r3: full #44 head 102cc4bd6f38....
 - 2026-12-01T21:55Z  cl-6.abp drafted draft_roles.cl-6.london in policy v1.7.33 (not active): AgileCell__Data__London only; moves to roles when a start record is in force.
 - 2026-12-01T22:16Z  Dinis in cl-6.decisions' session (event 5c029899, 22:15:45Z): 'yes, start cl-6.london'. london-cell-words r4; passed to maestro (starter) and abp.
+- 2026-12-01T22:17Z  recorded 2026-12-01__london-start-and-news-london (in force): Dinis in maestro's session (event 8abff519, 22:15:24Z) 'start cl-6.london, and place.london leads News__London'. london-cell-words r5 points to it; london-cell-start answered.
