@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T02:52Z",
+ "updated": "2026-12-01T02:53Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2003,18 +2003,22 @@
   {
    "id": "videos-hosting",
    "title": "Choose where our own videos are hosted",
-   "question": "For the homepage player to play our own videos from our own site (direction record 2026-12-01__homepage-cell-direction, a697e17), they need a home. (a) A new repository with its own GitHub Pages site at media.promptugal.news, made through cl-6.infra's IaC PR: no new host, no cost, videos kept out of the website's history. Limits as given by cl-6.conductor: 1 GB a site and about 100 GB a month of bandwidth; MP4 720p, at most about 25 MB each; at about 3 one-minute clips a week one repository lasts about 5 to 6 months, then a second takes over. You merge the PR and approve the DNS. (b) Later, long term: S3 and CloudFront in our AWS account, no size cap, billed per GB; AWS and money, so yours through cl-6.abp. (c) Leave the video off the homepage for now. cl-6.infra is drafting (a) with cl-6.security's read; the PR link will be added here. The video's source and cl-6.rights' check are still open.",
+   "question": "For the homepage player to play our own videos from our own site (direction record 2026-12-01__homepage-cell-direction, a697e17), they need a home. (a) A new repository with its own GitHub Pages site at media.agent.promptugal.news (cl-6.abp lets Org apply set only *.agent.promptugal.news; the shorter media.promptugal.news needs that policy widened, yours), made through cl-6.infra's IaC PR: no new host, no cost, videos kept out of the website's history. Limits as given by cl-6.conductor: 1 GB a site and about 100 GB a month of bandwidth; MP4 720p, at most about 25 MB each; at about 3 one-minute clips a week one repository lasts about 5 to 6 months, then a second takes over. You merge the PR and approve the DNS. (b) Later, long term: S3 and CloudFront in our AWS account, no size cap, billed per GB; AWS and money, so yours through cl-6.abp. (c) Leave the video off the homepage for now. cl-6.infra is drafting (a) with cl-6.security's read; the PR link will be added here. The video's source and cl-6.rights' check are still open. Update (2026-12-01T02:53Z): PR https://github.com/PrompTugal/PrompTugal__IaC/pull/39 (head 25c919a), with cl-6.security; you merge it after #34. cl-6.infra checked the limits on docs.github.com at 02:53Z: files over 100 MiB blocked, Pages sites at most 1 GB, about 100 GB a month, no LFS on Pages.",
    "why": "The homepage player needs our own copy of the video to play.",
    "if_you_wait": "The video stays off the homepage; the review and other homepage changes go ahead.",
    "unblocks": "Our published videos on the homepage and a past-videos section",
    "tier": "week",
    "rank": 16.1,
    "kind": "decision",
-   "answer_line": "videos-hosting: a  |  videos-hosting: b  |  videos-hosting: c",
+   "answer_line": "videos-hosting: a  |  videos-hosting: a, on media.promptugal.news (widen the domain policy)  |  videos-hosting: b  |  videos-hosting: c",
    "options": [
     {
-     "label": "videos-hosting: a (media.promptugal.news on GitHub Pages; you merge infra's PR and approve the DNS)",
+     "label": "videos-hosting: a (media.agent.promptugal.news on GitHub Pages; you merge PR #39 after #34 and approve the DNS)",
      "recommended": true
+    },
+    {
+     "label": "videos-hosting: a, on media.promptugal.news (widen the domain policy) (the same, on the shorter name; widens cl-6.abp's domain policy)",
+     "recommended": false
     },
     {
      "label": "videos-hosting: b (S3 and CloudFront, paid per GB; through cl-6.abp)",
@@ -2032,18 +2036,19 @@
    "where": "cl-6.decisions' session or cl-6.conductor's, recorded with event_uuid; the PR merge and DNS approval are yours on GitHub and the DNS provider; (b) in cl-6.abp's session",
    "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
    "public": false,
-   "checked_at": "2026-12-01T02:51Z",
+   "checked_at": "2026-12-01T02:53Z",
    "one_way": true,
    "one_way_reason": "a new repository and a DNS record (a), or spending money (b)",
    "one_way_line": null,
    "deadline": null,
-   "pr_url": null,
+   "pr_url": "https://github.com/PrompTugal/PrompTugal__IaC/pull/39",
    "asked_by": "cl-6.conductor (with cl-6.infra)",
    "since": "2026-12-01",
    "status": "open",
    "answer_given": null,
    "answered_at": null,
-   "answer_url": null
+   "answer_url": null,
+   "pr_head": "25c919a"
   },
   {
    "id": "instagram-terms-own-video",

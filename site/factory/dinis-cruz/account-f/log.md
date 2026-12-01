@@ -146,3 +146,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T02:49Z  recorded 2026-12-01__homepage-cell-direction (direction, no grant): Dinis in cl-6.conductor's session, event 049b28a5 (02:48:29Z; the relayed id 12fe9221 was a tool result). Card homepage-cell-start added (week 16, waits on maestro's proposal, R4).
 - 2026-12-01T02:51Z  videos-hosting added (week 16.1, one-way): a (media.promptugal.news Pages, recommended) | b (S3/CloudFront) | c (off homepage). PR link to follow from infra.
 - 2026-12-01T02:52Z  instagram-terms-own-video added (week 16.2): Dinis or a named person reads Instagram's terms; in-app music cannot move to our site (rights c0d58e3).
+- 2026-12-01T02:53Z  videos-hosting: PR IaC#39 (25c919a), domain now media.agent.promptugal.news, optional widening line, limits checked by infra.
