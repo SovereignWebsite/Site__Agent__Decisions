@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T00:50Z",
+ "updated": "2026-12-01T01:10Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -826,7 +826,7 @@
   },
   {
    "id": "s8-key",
-   "question": "One unpublished SSH key (SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc) signs commits for two other-account lanes: four more S8-lane commits (checker and curator, 10:10 to 15:38Z) and conductor@PrompTugal.jose's 89a121f71 (18:18Z). That lane's three board entries have no ssh field, so the two lanes' commits cannot be told apart. Security review 80cffb1, low. No agent can reach those lanes (cross-account routing stalled). Update (security 09:58Z 28 Nov, review d55b306): the same key signed three more website commits overnight (9754e1c6a curator, 53a5c5703 journalist, 4be47df09 reviewer); content clean; still in no board/keys.json entry and no home site/keys file. Update (security 20:47Z 28 Nov, Agent__Security docs/security/reviews/2026-11-28-2047-wake-review.md): the same key signed 12 more website commits: account C's c.cloudflare, c.notebooks and c.auto-ontology on work/ branches, and another lane's reporter on dev (9fe643d23). One key signing several identities is a shared account key. Content clean. Neither account C nor that lane is reachable from account F. Update (security 09:47Z 29 Nov, Agent__Security docs/security/reviews/2026-11-29-0947-wake-review.md): the same key signed 10 more S8-lane commits on website dev, including S89 and S90. No bad signatures, no leaked keys or contacts. Ask unchanged. Update (security 20:47Z 29 Nov, PrompTugal__Agent__Security docs/security/reviews/2026-11-29-2047-wake-review.md): the key signed five account-C commits on the website's work/c.sgit branch (49735ad21, 56d84c041, 8b28760ac, 93b0b0a23, a253f1b9e). One key now signs for four identities: the S8 lane, the other-account conductor lane, account C's lanes and c.sgit. Content clean. Raised from later to week because the shared key keeps spreading.",
+   "question": "One unpublished SSH key (SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc) signs commits for two other-account lanes: four more S8-lane commits (checker and curator, 10:10 to 15:38Z) and conductor@PrompTugal.jose's 89a121f71 (18:18Z). That lane's three board entries have no ssh field, so the two lanes' commits cannot be told apart. Security review 80cffb1, low. No agent can reach those lanes (cross-account routing stalled). Update (security 09:58Z 28 Nov, review d55b306): the same key signed three more website commits overnight (9754e1c6a curator, 53a5c5703 journalist, 4be47df09 reviewer); content clean; still in no board/keys.json entry and no home site/keys file. Update (security 20:47Z 28 Nov, Agent__Security docs/security/reviews/2026-11-28-2047-wake-review.md): the same key signed 12 more website commits: account C's c.cloudflare, c.notebooks and c.auto-ontology on work/ branches, and another lane's reporter on dev (9fe643d23). One key signing several identities is a shared account key. Content clean. Neither account C nor that lane is reachable from account F. Update (security 09:47Z 29 Nov, Agent__Security docs/security/reviews/2026-11-29-0947-wake-review.md): the same key signed 10 more S8-lane commits on website dev, including S89 and S90. No bad signatures, no leaked keys or contacts. Ask unchanged. Update (security 20:47Z 29 Nov, PrompTugal__Agent__Security docs/security/reviews/2026-11-29-2047-wake-review.md): the key signed five account-C commits on the website's work/c.sgit branch (49735ad21, 56d84c041, 8b28760ac, 93b0b0a23, a253f1b9e). One key now signs for four identities: the S8 lane, the other-account conductor lane, account C's lanes and c.sgit. Content clean. Raised from later to week because the shared key keeps spreading. Update (security 1 Dec 00:40Z, 2026-12-01-0040-wake-review.md): the shared key now also signs as observability@PrompTugal.dinis (53d236c95, 1247446ad, bbb72fdec on website dev), the first .dinis identity on it, plus 22 more S8-lane commits and one more c.sgit commit. Content clean. cl-6.conductor has asked observability to publish a current key of its own; the account-owner part (publish the shared key or stop using it across lanes) still needs you.",
    "asked_by": "cl-6.decisions@dinis",
    "since": "2026-11-27",
    "context_url": null,
@@ -845,7 +845,7 @@
    "public": false,
    "deadline": null,
    "options": null,
-   "checked_at": "2026-11-29T20:52Z",
+   "checked_at": "2026-12-01T01:10Z",
    "unblocks": "Other-account lanes' commits can be trusted by key",
    "recommended": null,
    "rank": 20,
