@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T01:03Z",
+ "updated": "2026-12-01T01:06Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -696,6 +696,47 @@
    "asked_by": "cl-6.conductor (from cl-6.dev's scan and cl-6.rights)",
    "since": "2026-12-01",
    "status": "information",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
+   "id": "ws-copies-delete",
+   "title": "Decide whether to delete held-back Web Summit copies in the website repo",
+   "question": "data/stories/S9-websummit and four more data/stories/*-websummit folders in the website repository hold dev.data's held-back copies of Web Summit-only claims, plus three captured websummit.com session pages in sources/. They are not served (deploy-exclude lists them), but rights' D17 says no copy survives. cl-6.ontologist proposes deleting all five folders in one small patch, read by cl-6.security first; git history keeps them. Deleting data is yours under the website's CLAUDE.md.",
+   "why": "Copies the licence rule says should not survive still sit in the repository.",
+   "if_you_wait": "The copies stay in the repository, unserved.",
+   "unblocks": "The website repository holds no Web Summit-only copies",
+   "tier": "week",
+   "rank": 15.6,
+   "kind": "decision",
+   "answer_line": "ws-copies: delete  |  ws-copies: keep",
+   "options": [
+    {
+     "label": "ws-copies: delete (one small patch, security reads it first; recoverable from git history)",
+     "recommended": true
+    },
+    {
+     "label": "ws-copies: keep",
+     "recommended": false
+    }
+   ],
+   "recommended": {
+    "answer": "ws-copies: delete",
+    "by": "cl-6.conductor and cl-6.ontologist"
+   },
+   "where": "cl-6.decisions' session or cl-6.conductor's, recorded with session and event_uuid",
+   "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+   "public": false,
+   "checked_at": "2026-12-01T01:06Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": null,
+   "notes": "Removed from the tree but kept in git history, so not a one-way door.",
+   "asked_by": "cl-6.ontologist (via cl-6.conductor)",
+   "since": "2026-12-01",
+   "status": "open",
    "answer_given": null,
    "answered_at": null,
    "answer_url": null
