@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T02:57Z",
+ "updated": "2026-12-01T03:04Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -721,12 +721,12 @@
   {
    "id": "ws-copies-delete",
    "title": "Decide whether to delete held-back Web Summit copies in the website repo",
-   "question": "data/stories/S9-websummit and four more data/stories/*-websummit folders in the website repository hold dev.data's held-back copies of Web Summit-only claims, plus three captured websummit.com session pages in sources/. They are not served (deploy-exclude lists them), but rights' D17 says no copy survives. cl-6.ontologist proposes deleting all five folders in one small patch, read by cl-6.security first; git history keeps them. Deleting data is yours under the website's CLAUDE.md. Scope widened (2026-12-01T02:56Z, via cl-6.conductor): cl-6.ontologist found 40 more stored copies of Web Summit pages, data/stories/**/sources/ws-*.json. \"ws-copies: delete\" now covers these 40 as well; \"ws-copies: keep\" keeps them all. Nothing is deleted until you say.",
+   "question": "data/stories/S9-websummit and four more data/stories/*-websummit folders in the website repository hold dev.data's held-back copies of Web Summit-only claims, plus three captured websummit.com session pages in sources/. They are not served (deploy-exclude lists them), but rights' D17 says no copy survives. cl-6.ontologist proposes deleting all five folders in one small patch, read by cl-6.security first; git history keeps them. Deleting data is yours under the website's CLAUDE.md. Scope widened (2026-12-01T02:56Z, via cl-6.conductor): cl-6.ontologist found 40 more stored copies of Web Summit pages, data/stories/**/sources/ws-*.json. \"ws-copies: delete\" now covers these 40 as well; \"ws-copies: keep\" keeps them all. Nothing is deleted until you say. Count final (2026-12-01T03:04Z, cl-6.ontologist via cl-6.conductor): 71 stored copies of Web Summit pages in all: 40 data/stories/**/sources/ws-*.json and 31 sources/websummit-*.json (S3, S35 and the *-websummit folders). They are the last data files in cl-6.rights' D25 scope, due 8 Dec 01:00Z: that deadline cannot be met for them without your answer.",
    "why": "Copies the licence rule says should not survive still sit in the repository.",
    "if_you_wait": "The copies stay in the repository, unserved.",
    "unblocks": "The website repository holds no Web Summit-only copies",
-   "tier": "week",
-   "rank": 15.6,
+   "tier": "now",
+   "rank": 7.5,
    "kind": "decision",
    "answer_line": "ws-copies: delete  |  ws-copies: keep",
    "options": [
@@ -746,18 +746,19 @@
    "where": "cl-6.decisions' session or cl-6.conductor's, recorded with session and event_uuid",
    "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
    "public": false,
-   "checked_at": "2026-12-01T02:56Z",
+   "checked_at": "2026-12-01T03:04Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
-   "deadline": null,
+   "deadline": "2026-12-08T01:00:00Z",
    "notes": "Removed from the tree but kept in git history, so not a one-way door.",
    "asked_by": "cl-6.ontologist (via cl-6.conductor)",
    "since": "2026-12-01",
    "status": "open",
    "answer_given": null,
    "answered_at": null,
-   "answer_url": null
+   "answer_url": null,
+   "stored_copy_count": 71
   },
   {
    "id": "held-infra",

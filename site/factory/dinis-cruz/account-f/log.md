@@ -149,3 +149,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T02:53Z  videos-hosting: PR IaC#39 (25c919a), domain now media.agent.promptugal.news, optional widening line, limits checked by infra.
 - 2026-12-01T02:56Z  ws-copies-delete widened: +40 stored copies (data/stories/**/sources/ws-*.json, found by cl-6.ontologist); the same line covers them.
 - 2026-12-01T02:57Z  homepage-cell-start filled from maestro's proposal (c03fec3): three lines (start cells in maestro's session; Studio player [+YouTube meanwhile]; own vs borrow c.newsreel).
+- 2026-12-01T03:04Z  ws-copies-delete: total 71 stored copies (40 ws-*, 31 websummit-*); raised to now 7.5, deadline 8 Dec 01:00Z (D25).
