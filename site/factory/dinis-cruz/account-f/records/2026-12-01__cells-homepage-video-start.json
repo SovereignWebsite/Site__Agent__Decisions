@@ -1,0 +1,65 @@
+{
+ "v": 2,
+ "id": "2026-12-01__cells-homepage-video-start",
+ "kind": "agent-start",
+ "item": "Start the homepage cell, the video cell and a Higgsfield desk (card homepage-cell-start, part 1)",
+ "decision": "start; narrow scope as proposed by cl-6.maestro",
+ "summary": "Dinis said in cl-6.maestro's session (R4) to start the homepage cell and the video cell, and asked for a Higgsfield agent here. cl-6.maestro started three sessions. This record holds their scope as cl-6.maestro proposed it, which only narrows: each writes only to its own cell home; leads route work to owning agents by brief and never write in other homes; nothing is posted; Higgsfield spends nothing until Dinis sets a limit and its key comes only through the credential form, entered by Dinis. cl-6.abp applies it; cl-6.security reads it.",
+ "change": {
+  "cl-6.homepage@PrompTugal.dinis": {
+   "session": "session_016CrbJMXdDTctjEP1uK8BNj",
+   "role": "lead, homepage cell",
+   "home": "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
+   "writes": "its own home only"
+  },
+  "cl-6.video@PrompTugal.dinis": {
+   "session": "session_016CrbJJoEF5W5sDcpX4tMWj",
+   "role": "lead, video cell",
+   "home": "PrompTugal/AgileCell__Video__PrompTugal-News",
+   "writes": "its own home only"
+  },
+  "cl-6.higgsfield@PrompTugal.dinis": {
+   "session": "session_016CrbJJfRgyAeteFYZzUnwC",
+   "role": "the video cell's Higgsfield desk",
+   "home": "the video cell's home (as cl-6.maestro names it)",
+   "writes": "its own home only",
+   "spend": "none until Dinis sets a limit",
+   "key": "only through the credential form, entered by Dinis; never in chat, files or commits"
+  },
+  "all": [
+   "no posting anywhere",
+   "leads route work to owning agents by brief; no writes in other homes",
+   "no connectors, no add_repo, no create_session, no scheduled tasks unless cl-6.abp grants them",
+   "publishing on the website stays with its existing owners and gates"
+  ]
+ },
+ "not_covered": [
+  "the homepage player choice and own-versus-borrow (card homepage-cell-start parts 2 and 3, still open)",
+  "any spending limit for Higgsfield",
+  "any new host for Higgsfield's API (cl-6.abp and cl-6.security)",
+  "merging (Dinis's question 'why can't the team here merge' is a question, not a grant)"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, start the homepage cell and the video cell also why can't the team here merge (can you also make sure we have an higgsfield agent here since the latest newsroom clips look really good, and I really want to accellarate them here\n\nnote that we have quite a lot of capacity here, since we are on Ultra and have only used 25%\n\nhow many cells do we currently have here?\n\nwhat is the status of the data collection at the moment",
+    "relevant_part": "yes, start the homepage cell and the video cell ... can you also make sure we have an higgsfield agent here since the latest newsroom clips look really good, and I really want to accellarate them here",
+    "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+    "event_uuid": "cdb0e3b6-c800-495a-873a-e412b9678511",
+    "at": "2026-12-01T20:57:12Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-01T20:59Z; the message also carries an image, not recorded here",
+    "reading": "R4 session starts in cl-6.maestro's session for the homepage and video cells; the Higgsfield desk is his request in the same message. The scope is cl-6.maestro's narrow proposal; nothing wider is granted."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis, 2026-12-01T20:59:02Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:2c3824641f5b8470",
+ "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+ "at": "2026-12-01T20:59Z",
+ "expires": null,
+ "expires_note": "no fixed date; ends when Dinis stops a cell or cl-6.maestro retires a role.",
+ "status": "in-force"
+}

@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T04:37Z",
+ "updated": "2026-12-01T20:59Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -1976,14 +1976,14 @@
   {
    "id": "homepage-cell-start",
    "title": "Start the homepage cell and the video cell; choose the homepage player",
-   "question": "You asked (cl-6.conductor's session, 02:48:29Z, record 2026-12-01__homepage-cell-direction) for a homepage cell and an agent that makes videos here. Starting sessions needs your words in cl-6.maestro's session (R4). cl-6.maestro is to propose the cell's members and the video agent's home and limits; cl-6.abp and cl-6.security then read the proposal. The homepage review and changes go ahead now within existing grants. Proposal ready (2026-12-01T02:57Z): cl-6.maestro's cells-proposal.md (Site__Agent__Maestro__Claude__6 c03fec3), relayed by cl-6.conductor. Three answers: (1) in cl-6.maestro's session (R4), starting new leads cl-6.homepage and cl-6.video and asking cl-6.infra's IaC for PrompTugal/AgileCell__Sites__PrompTugal-Homepage and PrompTugal/AgileCell__Video__PrompTugal-News; their grants still go through cl-6.abp and cl-6.security. (2) the homepage player, either session; 'and YouTube in the meantime' ties to the videos-preview card's YouTube line. (3) whether the video cell owns its making or borrows account C's c.newsreel. The 30 Nov video is Newsreel No. 1 by c.newsreel (account C); its credits are asked of c.maestro for cl-6.rights (c0d58e3). Hosting stays on videos-hosting.",
+   "question": "You asked (cl-6.conductor's session, 02:48:29Z, record 2026-12-01__homepage-cell-direction) for a homepage cell and an agent that makes videos here. Starting sessions needs your words in cl-6.maestro's session (R4). cl-6.maestro is to propose the cell's members and the video agent's home and limits; cl-6.abp and cl-6.security then read the proposal. The homepage review and changes go ahead now within existing grants. Proposal ready (2026-12-01T02:57Z): cl-6.maestro's cells-proposal.md (Site__Agent__Maestro__Claude__6 c03fec3), relayed by cl-6.conductor. Three answers: (1) in cl-6.maestro's session (R4), starting new leads cl-6.homepage and cl-6.video and asking cl-6.infra's IaC for PrompTugal/AgileCell__Sites__PrompTugal-Homepage and PrompTugal/AgileCell__Video__PrompTugal-News; their grants still go through cl-6.abp and cl-6.security. (2) the homepage player, either session; 'and YouTube in the meantime' ties to the videos-preview card's YouTube line. (3) whether the video cell owns its making or borrows account C's c.newsreel. The 30 Nov video is Newsreel No. 1 by c.newsreel (account C); its credits are asked of c.maestro for cl-6.rights (c0d58e3). Hosting stays on videos-hosting. Part 1 answered (2026-12-01T20:59Z): in cl-6.maestro's session at 20:57:12Z, with a Higgsfield desk added at your request; record 2026-12-01__cells-homepage-video-start. Parts 2 (player) and 3 (own or borrow) are still open.",
    "why": "New sessions are a one-way step under R4; your direction alone does not start them.",
    "if_you_wait": "The review and homepage changes go ahead; the new cell sessions and the video agent do not start.",
    "unblocks": "The homepage cell and in-house video making",
    "tier": "week",
    "rank": 16,
    "kind": "decision",
-   "answer_line": "1 (cl-6.maestro's session): yes, start the homepage cell and the video cell  |  2: yes, the built-in Studio player on the homepage  [optional: and YouTube in the meantime]  |  3: own the video cell  |  borrow c.newsreel only",
+   "answer_line": "2: yes, the built-in Studio player on the homepage  [optional: and YouTube in the meantime]  |  3: own the video cell  |  borrow c.newsreel only",
    "options": null,
    "recommended": {
     "answer": "1 yes; 2 yes; 3 own the video cell",
@@ -1992,7 +1992,7 @@
    "where": "cl-6.maestro's session (R4), recorded with event_uuid",
    "where_url": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
    "public": false,
-   "checked_at": "2026-12-01T02:57Z",
+   "checked_at": "2026-12-01T20:59Z",
    "one_way": true,
    "one_way_reason": "starting sessions (R4)",
    "one_way_line": "yes, start the homepage cell and the video cell",
@@ -2010,7 +2010,12 @@
      "where": "cl-6.maestro's session (R4)",
      "where_url": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
      "one_way": true,
-     "one_way_reason": "starts sessions; asks for two new repositories through IaC"
+     "one_way_reason": "starts sessions; asks for two new repositories through IaC",
+     "status": "answered",
+     "answer_given": "yes, start the homepage cell and the video cell",
+     "answered_at": "2026-12-01T20:57:12Z",
+     "event_uuid": "cdb0e3b6-c800-495a-873a-e412b9678511",
+     "record": "records/2026-12-01__cells-homepage-video-start.json"
     },
     {
      "n": 2,
