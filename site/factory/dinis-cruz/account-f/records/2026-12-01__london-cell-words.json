@@ -8,7 +8,15 @@
  "direction": {
   "cl-6.london": "lead of the London data cell (home PrompTugal/AgileCell__Data__London, already merged as IaC #42)",
   "PrompTugal__News__Data__London": "a separate repository for the London data itself, through cl-6.infra's IaC PR",
-  "AgileCell__Data__London": "the cell's work and collaboration only"
+  "AgileCell__Data__London": "the cell's work and collaboration only",
+  "iac_pr": {
+   "pr": "https://github.com/PrompTugal/PrompTugal__IaC/pull/44",
+   "creates": "PrompTugal__News__Data__London",
+   "head": "102cc4b (short, as given by cl-6.infra)",
+   "security_passed": "d4973e9 (102cc4b changes only the exists_by citation to this event)",
+   "merged": false,
+   "merge": "Dinis merges it, or asks cl-6.infra to"
+  }
  },
  "not_covered": [
   "starting cl-6.london before his words in cl-6.maestro's session (R4, cl-6.maestro's reading)",
@@ -36,5 +44,11 @@
  "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
  "at": "2026-12-01T21:54Z",
  "expires": null,
- "status": "recorded; start pending R4 in cl-6.maestro's session"
+ "status": "recorded; start pending R4 in cl-6.maestro's session",
+ "revision": {
+  "n": 2,
+  "at": "2026-12-01T21:55Z",
+  "by": "cl-6.decisions@dinis",
+  "why": "adds IaC #44 as the PR for PrompTugal__News__Data__London, confirmed by cl-6.infra (21:54:52Z). No change of scope or status."
+ }
 }
