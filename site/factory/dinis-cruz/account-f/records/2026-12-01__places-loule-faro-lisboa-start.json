@@ -9,21 +9,21 @@
   "cl-6.place.loule": {
    "session": "session_016CrbJJWHXbX15VWQrNLGtu",
    "model": "Sonnet",
-   "home": "PrompTugal/promptugal__agent__place__loule",
+   "home": "PrompTugal/PrompTugal__Agent__Place__Loule",
    "writes": "its own home only",
    "wake": "07:41 and 18:41 Lisbon, set by cl-6.maestro"
   },
   "cl-6.place.faro": {
    "session": "session_016CrbJL47y97pABEuT8LvN8",
    "model": "Sonnet",
-   "home": "PrompTugal/promptugal__agent__place__faro",
+   "home": "PrompTugal/PrompTugal__Agent__Place__Faro",
    "writes": "its own home only",
    "wake": "07:45 and 18:45 Lisbon, set by cl-6.maestro"
   },
   "cl-6.place.lisboa": {
    "session": "session_016CrbJKoZ7vUiankknn223D",
    "model": "Sonnet",
-   "home": "PrompTugal/promptugal__agent__place__lisboa",
+   "home": "PrompTugal/PrompTugal__Agent__Place__Lisboa",
    "writes": "its own home only",
    "wake": "07:49 and 18:49 Lisbon, set by cl-6.maestro"
   },
@@ -31,7 +31,8 @@
    "public sources only, each with its URL and date read",
    "no website writes; its file reaches the site through cl-6.dev's place sync under P11c",
    "no posting, connectors, add_repo, sessions or schedules of its own",
-   "cl-6.places stops running these three homes"
+   "cl-6.places stops running these three homes",
+   "cl-6.security's conditions (22:25Z): each sets a local signer and first commits site/keys/cl-6.place.<name>.json alone, signed by its own key, from its real session; no website effect until P11c is in force and cl-6.dev's sync patch passes cl-6.security"
   ]
  },
  "direction_not_granted": [
@@ -67,9 +68,9 @@
  "expires": null,
  "status": "in-force",
  "revision": {
-  "n": 2,
+  "n": 3,
   "at": "2026-12-01T22:24Z",
   "by": "cl-6.decisions@dinis",
-  "why": "home names confirmed by cl-6.maestro (22:24:10Z). No change of scope."
+  "why": "home names corrected to the real repository names (checked with list_repos at 2026-12-01T22:24Z; cl-6.security's note); cl-6.security's conditions added. No widening."
  }
 }
