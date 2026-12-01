@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T21:17Z",
+ "updated": "2026-12-01T21:54Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2438,6 +2438,45 @@
      ]
     }
    ]
+  },
+  {
+   "id": "london-cell-start",
+   "title": "Confirm the start of cl-6.london in cl-6.maestro's session",
+   "question": "You said \"start cl-6.london\" in cl-6.data.london's session at 21:51:51Z, with a new repository PrompTugal__News__Data__London for the London data (record 2026-12-01__london-cell-words). cl-6.maestro's rule asks for session starts in its own session (R4), and it has asked you. The cell home AgileCell__Data__London is merged; its Pages, domain and DNS stay off until the lead's key commit and cl-6.security's post-review. The data repository comes as a cl-6.infra IaC PR for you to merge.",
+   "why": "The London cell has a home but no lead.",
+   "if_you_wait": "cl-6.data.london keeps preparing its folder for the cell; no lead starts.",
+   "unblocks": "The London data cell",
+   "tier": "week",
+   "rank": 16.07,
+   "kind": "decision",
+   "answer_line": "yes, start cl-6.london (in cl-6.maestro's session)",
+   "options": [
+    {
+     "label": "yes, start cl-6.london",
+     "recommended": true
+    }
+   ],
+   "recommended": {
+    "answer": "yes, start cl-6.london",
+    "by": "your own words at 21:51:51Z"
+   },
+   "where": "cl-6.maestro's session (R4)",
+   "where_url": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+   "public": false,
+   "checked_at": "2026-12-01T21:54Z",
+   "one_way": true,
+   "one_way_reason": "starts a session",
+   "one_way_line": "yes, start cl-6.london",
+   "deadline": null,
+   "related": [
+    "london-data-section"
+   ],
+   "asked_by": "cl-6.maestro (R4)",
+   "since": "2026-12-01",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
   }
  ],
  "card_schema": {

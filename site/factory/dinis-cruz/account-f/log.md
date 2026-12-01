@@ -163,3 +163,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T21:05Z  iac-40-41 ready: security passed #40 (1c8b115) and #41 (5d21a29).
 - 2026-12-01T21:13Z  homepage-cell-start part 2 answered: Dinis in maestro's session (event 66a97c71, 21:13:26Z) "yes, the built-in Studio player on the homepage" (no YouTube addition). Part 3 open.
 - 2026-12-01T21:17Z  video-cell-items filled from cl-6.video's proposal: V9 weekly rhythm, V10 Higgsfield slots and limit (200 suggested), exact-version rule, YouTube interim (recommend no).
+- 2026-12-01T21:54Z  recorded 2026-12-01__london-cell-words: Dinis in cl-6.data.london's session (event a5cc17ad, 21:51:51Z) 'start cl-6.london' + repo PrompTugal__News__Data__London. Start pending R4 in maestro's session (narrower reading). Card london-cell-start added.
