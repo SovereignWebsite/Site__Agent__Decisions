@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T21:01Z",
+ "updated": "2026-12-01T21:03Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2296,6 +2296,78 @@
    "asked_by": "cl-6.security (conditions on the cells record), cl-6.decisions",
    "since": "2026-12-01",
    "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
+   "id": "iac-40-41",
+   "title": "Merge the two new cell homes (IaC #40 and #41)",
+   "question": "cl-6.infra's PRs for the cell homes you started (record 2026-12-01__cells-homepage-video-start, event cdb0e3b6): PrompTugal__IaC #40 makes AgileCell__Sites__PrompTugal-Homepage (head fa35654; it also changes a name rule in build/abp.mjs), #41 makes AgileCell__Video__PrompTugal-News (head 75c6fd7, stacked on #40, base now dev). Merge order: #34, then #40, then #41. Both wait on cl-6.security's pass.",
+   "pr_urls": [
+    "https://github.com/PrompTugal/PrompTugal__IaC/pull/40",
+    "https://github.com/PrompTugal/PrompTugal__IaC/pull/41"
+   ],
+   "why": "The two new cells have no repositories until these merge.",
+   "if_you_wait": "The homepage and video cells work without their homes.",
+   "unblocks": "The homepage and video cells' own repositories",
+   "tier": "week",
+   "rank": 16.02,
+   "kind": "action",
+   "answer_line": "(you merge on GitHub, in order #34, #40, #41, after cl-6.security's pass)",
+   "options": null,
+   "recommended": {
+    "answer": "merge after security's pass, in order",
+    "by": "cl-6.infra and cl-6.conductor"
+   },
+   "where": "GitHub, by you",
+   "where_url": "https://github.com/PrompTugal/PrompTugal__IaC/pull/40",
+   "public": false,
+   "checked_at": "2026-12-01T21:03Z",
+   "one_way": true,
+   "one_way_reason": "merges that create repositories",
+   "one_way_line": null,
+   "deadline": null,
+   "related": [
+    "iac-34-37",
+    "homepage-cell-start"
+   ],
+   "asked_by": "cl-6.infra (via cl-6.conductor)",
+   "since": "2026-12-01",
+   "status": "waiting-security",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
+   "id": "video-cell-items",
+   "title": "Video cell: weekly rhythm, Higgsfield slots, version approval, YouTube no-cookie",
+   "question": "cl-6.conductor lists four video-cell items for you (21:02Z): the weekly rhythm (V9); Higgsfield slots and spend limit (V10, with card higgsfield-key-limit); approval of each exact version before it is published; and YouTube no-cookie embeds (the default is our own player only). The exact lines come with cl-6.video's proposal.",
+   "why": "The video cell needs these before it publishes on a schedule.",
+   "if_you_wait": "The video cell drafts but publishes nothing; our own player only.",
+   "unblocks": "A regular video rhythm",
+   "tier": "week",
+   "rank": 16.06,
+   "kind": "decision",
+   "answer_line": "(waits on cl-6.video's proposal; the exact lines come with it)",
+   "options": null,
+   "recommended": null,
+   "where": "cl-6.decisions' session or cl-6.maestro's, recorded with event_uuid",
+   "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+   "public": false,
+   "checked_at": "2026-12-01T21:03Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": null,
+   "related": [
+    "higgsfield-key-limit",
+    "homepage-cell-start",
+    "videos-preview"
+   ],
+   "asked_by": "cl-6.conductor (for cl-6.video)",
+   "since": "2026-12-01",
+   "status": "waiting-proposal",
    "answer_given": null,
    "answered_at": null,
    "answer_url": null
