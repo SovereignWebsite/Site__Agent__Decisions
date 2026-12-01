@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T00:45Z",
+ "updated": "2026-12-01T00:50Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -1777,6 +1777,37 @@
    "answer_given": null,
    "answered_at": null,
    "deadline": null,
+   "answer_url": null
+  },
+  {
+   "id": "london-data-section",
+   "title": "Approve the London data section once its proposal is ready",
+   "question": "Your direction (this session, event ac422e29-b358-45ef-a30e-dcf95cb0d693, 2026-12-01T00:30:04Z, web_claude_ai): \"Yes, I want to start covering more London, and especially the data feeds, and add a new section entire to the website that we can basically start covering data from London.\" With your words in cl-6.maestro's session at 00:27Z (\"The London stays. In fact, we need to expand the London\"). This is direction, not a grant: cl-6.place.london and cl-6.data.london draft a proposal (which London data feeds, which hosts, the new website section and its path, who writes what), cl-6.rights rules on each feed's terms, cl-6.security reads it, and cl-6.abp writes the exact grant text for your yes.",
+   "why": "New feeds, hosts and a new website section are each a widening; each needs your words on exact text.",
+   "if_you_wait": "London keeps its current coverage; nothing new is fetched or published.",
+   "unblocks": "A London data section on the website, fed by London data sources",
+   "tier": "week",
+   "rank": 22,
+   "kind": "approval",
+   "grant_text": null,
+   "grant_commit": null,
+   "answer_line": null,
+   "options": null,
+   "recommended": null,
+   "where": "to be set with the proposal (cl-6.abp's session for any one-way part)",
+   "where_url": null,
+   "public": false,
+   "checked_at": "2026-12-01T00:50Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": null,
+   "notes": "Proposal requested from cl-6.place.london and cl-6.data.london via cl-6.maestro; the account's weekly limit runs to 3 Dec 07:00 UTC, so work may start then. London itself continues under record 2026-12-01__place-london-continue.",
+   "asked_by": "Dinis Cruz (direction)",
+   "since": "2026-12-01",
+   "status": "waiting on proposal",
+   "answer_given": null,
+   "answered_at": null,
    "answer_url": null
   }
  ],
