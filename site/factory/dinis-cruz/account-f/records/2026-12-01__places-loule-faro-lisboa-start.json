@@ -1,0 +1,69 @@
+{
+ "v": 2,
+ "id": "2026-12-01__places-loule-faro-lisboa-start",
+ "kind": "agent-start",
+ "item": "Start Sonnet place sessions for Loulé, Faro and Lisbon, each on a schedule",
+ "decision": "start three place agents, scheduled, narrow scope as cl-6.maestro proposed",
+ "summary": "Dinis, in cl-6.maestro's session (R4), asked for Loulé, Faro and Lisbon to each have a Sonnet session that starts on a schedule. cl-6.maestro started three. This record holds their scope; his schedule is part of his words. The rest of his message (an admin page to monitor sessions, a cell of cells for Portugal and its regions, and a visualisation) is direction, not a grant.",
+ "change": {
+  "cl-6.place.loule": {
+   "session": "session_016CrbJJWHXbX15VWQrNLGtu",
+   "model": "Sonnet",
+   "home": "promptugal__agent__place__loule (as cl-6.maestro names it)",
+   "writes": "its own home only",
+   "wake": "07:41 and 18:41 Lisbon, set by cl-6.maestro"
+  },
+  "cl-6.place.faro": {
+   "session": "session_016CrbJL47y97pABEuT8LvN8",
+   "model": "Sonnet",
+   "home": "promptugal__agent__place__faro (as cl-6.maestro names it)",
+   "writes": "its own home only",
+   "wake": "07:45 and 18:45 Lisbon, set by cl-6.maestro"
+  },
+  "cl-6.place.lisboa": {
+   "session": "session_016CrbJKoZ7vUiankknn223D",
+   "model": "Sonnet",
+   "home": "promptugal__agent__place__lisboa (as cl-6.maestro names it)",
+   "writes": "its own home only",
+   "wake": "07:49 and 18:49 Lisbon, set by cl-6.maestro"
+  },
+  "all": [
+   "public sources only, each with its URL and date read",
+   "no website writes; its file reaches the site through cl-6.dev's place sync under P11c",
+   "no posting, connectors, add_repo, sessions or schedules of its own",
+   "cl-6.places stops running these three homes"
+  ]
+ },
+ "direction_not_granted": [
+  "an admin page to see and monitor sessions, separate from the newsroom",
+  "a cell made of cells: Portugal, big regions, the Algarve, one per place",
+  "a visualisation like the ones used for the videos"
+ ],
+ "not_covered": [
+  "any website write (P11c sync only)",
+  "any new host",
+  "the website-side P11c grant itself, which has its own record and expiry"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "let do a couple , let's work on Loule , Faro and Lisbon, each should have a sonnet session here that starts on a schedule\n\ndo we have a good admin page (which I think is different from the newsroom, since that should be foused on content) for us to see and monitor these sessions?)\n\nI think we should put all these sessions in a cell In fact it should be a cell made of cells \n\ncell for portugal and all the regions, which contains one for the algarve, which contains one per place, or didn't we also split the algarve in a number of sections? \n\nsince it might also make sense to split portugal in a number of cells (big regions) so that we don't have too many cells (i.e. plances) in one cell\n\nthis really needs a good visualisation (like the ones we have been using for the videos)",
+    "relevant_part": "let's work on Loule , Faro and Lisbon, each should have a sonnet session here that starts on a schedule",
+    "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+    "event_uuid": "537b893f-74f6-4cbb-b6c1-7dfa77f18171",
+    "at": "2026-12-01T22:22:11Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-01T22:23Z",
+    "reading": "R4 met in cl-6.maestro's session; 'starts on a schedule' covers the wakes. The cell structure, admin page and visualisation are direction."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis, 2026-12-01T22:23:15Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:2c3824641f5b8470",
+ "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+ "at": "2026-12-01T22:23Z",
+ "expires": null,
+ "status": "in-force"
+}
