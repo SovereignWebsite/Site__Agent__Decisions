@@ -178,3 +178,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T22:25Z  cl-6.abp verified places record r3; security's conditions in the three roles (policy v1.7.36).
 - 2026-12-01T22:26Z  maestro asked for a data.london grant on News__Data__London from the 21:51:51Z words; the words name the repo but not the writer, and maestro's quote '(data.london's folder moves there)' is not in them. Card data-london-news-data-repo added for his line.
 - 2026-12-01T23:01Z  recorded 2026-12-01__places-cells-and-admin: Dinis in maestro's session (event d16c3b08, 23:00:42Z) 'yes, the places cell structure and yes, the admin site'. Card answered; region leads need their own start records.
+- 2026-12-01T23:35Z  rotation: Dinis in maestro's session (event 69752b83, 23:33:33Z) 'yes, reset the maestro and the other sessions that need rotating, ...'. Handover written: restart.md, now.md, agent.json. Outgoing session stops.
