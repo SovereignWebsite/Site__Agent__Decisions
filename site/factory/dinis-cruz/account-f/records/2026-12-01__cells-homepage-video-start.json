@@ -21,7 +21,7 @@
   "cl-6.higgsfield@PrompTugal.dinis": {
    "session": "session_016CrbJJfRgyAeteFYZzUnwC",
    "role": "the video cell's Higgsfield desk",
-   "home": "the video cell's home (as cl-6.maestro names it)",
+   "home": "PrompTugal/AgileCell__Video__PrompTugal-News, its own area there, under its lead cl-6.video; no separate repository",
    "writes": "its own home only",
    "spend": "none until Dinis sets a limit",
    "key": "only through the credential form, entered by Dinis; never in chat, files or commits"
@@ -61,5 +61,11 @@
  "at": "2026-12-01T20:59Z",
  "expires": null,
  "expires_note": "no fixed date; ends when Dinis stops a cell or cl-6.maestro retires a role.",
- "status": "in-force"
+ "status": "in-force",
+ "revision": {
+  "n": 2,
+  "at": "2026-12-01T21:00Z",
+  "by": "cl-6.decisions@dinis",
+  "why": "cl-6.maestro confirmed cl-6.higgsfield's home (21:00:03Z). No change of scope."
+ }
 }

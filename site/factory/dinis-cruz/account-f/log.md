@@ -155,3 +155,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T03:59Z  s8-story-findings: information on two S8-lane 'Withdrawn' stubs (R1, R2) not in withdrawn.json; dev hides them from home (e21da181).
 - 2026-12-01T04:37Z  home-weather added (week 16.4): MET Norway | declare the home free | leave it value-free (default); rights 64f4b5e.
 - 2026-12-01T20:59Z  recorded 2026-12-01__cells-homepage-video-start: Dinis in maestro's session (event cdb0e3b6, 20:57:12Z) started the homepage and video cells and asked for a Higgsfield desk; narrow scope as maestro proposed. homepage-cell-start part 1 answered; parts 2 and 3 open.
+- 2026-12-01T21:00Z  cells-homepage-video-start revision 2: higgsfield home confirmed by maestro (video cell home, own area).
