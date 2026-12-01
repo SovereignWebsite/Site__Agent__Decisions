@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "id": "2026-12-01__places-cells-and-admin",
+ "kind": "decision",
+ "item": "Places as a cell of cells; admin site to watch the sessions",
+ "decision": "yes to both, as proposed by cl-6.maestro (places-cells-and-admin.md, Site__Agent__Maestro__Claude__6 c32398a)",
+ "summary": "Dinis approved cl-6.maestro's two lines. (1) The places become a cell of cells: a parent AgileCell__Places__PrompTugal, region cells Norte, Centro, Lisboa e Vale do Tejo, Alentejo and Algarve (with Barlavento and Sotavento as sub-cells), no more than about 8 places each, each region with a Sonnet lead. (2) An admin site at admin.promptugal.news, separate from the newsroom, built by cl-6.observability with cl-6.designer. This record approves the structure and the site. It does not itself start any session or grant any access: each region lead starts later in cl-6.maestro's session with its repositories attached, and its scope comes to cl-6.decisions for a start record; repositories and the domain come through cl-6.infra's IaC, which Dinis merges; access goes through cl-6.abp and cl-6.security.",
+ "not_covered": [
+  "starting any region lead (each needs its own start record)",
+  "any repository, domain or DNS (IaC, merged by Dinis)",
+  "any new grant to cl-6.observability or cl-6.designer for the admin site (cl-6.abp, cl-6.security)"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, the places cell structure and yes, the admin site",
+    "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+    "event_uuid": "d16c3b08-305a-421b-a073-e86324c65b06",
+    "at": "2026-12-01T23:00:42Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-01T23:01Z",
+    "reading": "the two lines of card places-cells-admin, word for word, in cl-6.maestro's session. The proposal document was relayed by cl-6.maestro and not read by cl-6.decisions."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis, 2026-12-01T23:01:04Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:2c3824641f5b8470",
+ "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+ "at": "2026-12-01T23:01Z",
+ "expires": null,
+ "status": "in-force"
+}

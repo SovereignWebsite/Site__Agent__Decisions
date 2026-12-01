@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T22:26Z",
+ "updated": "2026-12-01T23:01Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2533,7 +2533,7 @@
    "why": "You asked for a cell structure and a monitoring page; both need your go.",
    "if_you_wait": "Places run as single agents under cl-6.places and the three new place agents; no admin site.",
    "unblocks": "A region-by-region structure and one place to watch all sessions",
-   "tier": "week",
+   "tier": "answered",
    "rank": 16.08,
    "kind": "decision",
    "answer_line": "yes, the places cell structure  |  yes, the admin site",
@@ -2554,17 +2554,19 @@
    "where": "cl-6.maestro's session (R4, for the region leads)",
    "where_url": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
    "public": false,
-   "checked_at": "2026-12-01T22:24Z",
+   "checked_at": "2026-12-01T23:01Z",
    "one_way": true,
    "one_way_reason": "starts sessions; a new repository and domain",
    "one_way_line": null,
    "deadline": null,
    "asked_by": "cl-6.maestro (from your direction)",
    "since": "2026-12-01",
-   "status": "open",
-   "answer_given": null,
-   "answered_at": null,
-   "answer_url": null
+   "status": "answered",
+   "answer_given": "yes, the places cell structure and yes, the admin site",
+   "answered_at": "2026-12-01T23:00:42Z",
+   "answer_url": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+   "event_uuid": "d16c3b08-305a-421b-a073-e86324c65b06",
+   "record": "records/2026-12-01__places-cells-and-admin.json"
   },
   {
    "id": "data-london-news-data-repo",
