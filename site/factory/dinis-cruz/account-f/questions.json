@@ -2122,15 +2122,28 @@
    "question": "Under cl-6.rights' D25 (due 8 Dec 01:00Z), content/summit/index.md on the website still cites Web Summit four times. No agent holds a website grant for that file, so cl-6.abp needs your words for a one-off. The grant text below is cl-6.abp's, unchanged. cl-6.abp offers an optional addition covering the old front-page tagline, which is the same change as card s9-tagline-write: if you take the addition, that card is answered too.",
    "grant_text": "cl-6.dev may make one commit on dev in PrompTugal__News__Website changing only content/summit/index.md: replacing the four Web Summit citations by the sources the correspondent names (AICEP page of 16 Nov, Wikipedia for MEO Arena, fil.pt) in past-tense wording, nothing else in the file or the commit; the correspondent writes the text in its own desk (desks/correspondent/**) first; cl-6.security reviews the exact diff before the push; due 8 Dec 01:00Z; spent after the commit.",
    "grant_addition": "and, if not yet done, the two lines (title, summary) of content/index.md to the tagline of 16 Nov",
-   "grant_commit": null,
+   "grant_commit": "3206ea6281d8c1c17b016d9d7861267ac604d0a4",
    "why": "The file's four Web Summit citations are inside D25's scope and nobody may edit it.",
    "if_you_wait": "The Summit page keeps its Web Summit citations past the 8 Dec deadline.",
    "unblocks": "D25 for content/summit/index.md (and the tagline, with the addition)",
    "tier": "now",
    "rank": 7.6,
    "kind": "grant",
-   "answer_line": "(set in the next commit: by reference to this grant text)",
-   "options": null,
+   "answer_line": "yes to summit-page-oneoff as written in decisions questions.json at 3206ea6281d8c1c17b016d9d7861267ac604d0a4, with the tagline addition  |  yes to summit-page-oneoff as written in decisions questions.json at 3206ea6281d8c1c17b016d9d7861267ac604d0a4  |  summit-oneoff: no",
+   "options": [
+    {
+     "label": "yes to summit-page-oneoff as written in decisions questions.json at 3206ea6281d8c1c17b016d9d7861267ac604d0a4, with the tagline addition",
+     "recommended": true
+    },
+    {
+     "label": "yes to summit-page-oneoff as written in decisions questions.json at 3206ea6281d8c1c17b016d9d7861267ac604d0a4",
+     "recommended": false
+    },
+    {
+     "label": "summit-oneoff: no",
+     "recommended": false
+    }
+   ],
    "recommended": {
     "answer": "yes, with the tagline addition",
     "by": "cl-6.decisions: one-off, spent after one reviewed commit, and it closes s9-tagline-write as well"
