@@ -174,3 +174,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T22:23Z  recorded 2026-12-01__places-loule-faro-lisboa-start (in force): Dinis in maestro's session (event 537b893f, 22:22:11Z); three Sonnet place agents with wakes; admin page and cell-of-cells as direction.
 - 2026-12-01T22:24Z  places record r2 (home names); card places-cells-admin added (week 16.08): region cells and admin.promptugal.news, from maestro's proposal c32398a.
 - 2026-12-01T22:24Z  places record r3: homes PrompTugal__Agent__Place__Loule/Faro/Lisboa (verified in repo list); security's conditions added.
+- 2026-12-01T22:25Z  cl-6.abp applied places-loule-faro-lisboa-start as policy v1.7.35 with homes PrompTugal__Agent__Place__Loule/Faro/Lisboa, matching the verified names (record r3).
