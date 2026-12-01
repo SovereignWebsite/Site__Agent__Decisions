@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T01:35Z",
+ "updated": "2026-12-01T02:00Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -675,7 +675,7 @@
   {
    "id": "websummit-citations-scan",
    "title": "Know: 473 served files still carry Web Summit citations",
-   "question": "cl-6.dev's scan finds 473 served files that still republish Web Summit attendee or session citations, against your 11 Nov rule (cl-6.rights flags it as a live gap): api 207, companies 104, data 63, desks 54, organisations 20, board 18, articles 6, design 1. Under way: option A has passed cl-6.security; cl-6.dev is adding a quick stop and a ratchet gate (no new or increased citations; the baseline only goes down). Deadlines: company pages by 3 Dec 01:00Z, the rest by 8 Dec 01:00Z. The three S8-lane articles wait on you, under s8-story-findings. Update (2026-12-01T01:35Z, via cl-6.conductor): cl-6.dev has built the quick stop; cl-6.security is reviewing it and nothing is live yet. Once it passes, served files citing Web Summit fall from 473 to 10: company pages lose every websummit.com source, and desk, board, data and design files that cite Web Summit are left out of the deploy (nothing deleted). The 10 left are the three live S8-lane articles (page, twin and API copy of each) plus one segments index, which stay on s8-story-findings. The 3 Dec and 8 Dec deadlines are met on paper once the patches go live.",
+   "question": "cl-6.dev's scan finds 473 served files that still republish Web Summit attendee or session citations, against your 11 Nov rule (cl-6.rights flags it as a live gap): api 207, companies 104, data 63, desks 54, organisations 20, board 18, articles 6, design 1. Under way: option A has passed cl-6.security; cl-6.dev is adding a quick stop and a ratchet gate (no new or increased citations; the baseline only goes down). Deadlines: company pages by 3 Dec 01:00Z, the rest by 8 Dec 01:00Z. The three S8-lane articles wait on you, under s8-story-findings. Update (2026-12-01T01:35Z, via cl-6.conductor): cl-6.dev has built the quick stop; cl-6.security is reviewing it and nothing is live yet. Once it passes, served files citing Web Summit fall from 473 to 10: company pages lose every websummit.com source, and desk, board, data and design files that cite Web Summit are left out of the deploy (nothing deleted). The 10 left are the three live S8-lane articles (page, twin and API copy of each) plus one segments index, which stay on s8-story-findings. The 3 Dec and 8 Dec deadlines are met on paper once the patches go live. Also (2026-12-01T02:00Z): 74 company pages lose their small graph, because their topic and place links rested only on Web Summit; cl-6.dev is fixing the gate that fails on this. Nothing needed from you.",
    "why": "Your 11 Nov rule is not yet met on the served site; this is the clean-up plan.",
    "if_you_wait": "Nothing needed from you; the clean-up runs to its deadlines.",
    "unblocks": "Nothing; information only",
@@ -688,7 +688,7 @@
    "where": "no action; for your information",
    "where_url": null,
    "public": false,
-   "checked_at": "2026-12-01T01:35Z",
+   "checked_at": "2026-12-01T02:00Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
@@ -1884,6 +1884,46 @@
    "one_way": true,
    "one_way_reason": "ends the maestro session",
    "one_way_line": null
+  },
+  {
+   "id": "ws-sourceless-companies",
+   "title": "Decide what happens to five companies left with no source",
+   "question": "cl-6.ontologist's Web Summit company batch (home commit 10edb65, not released, with cl-6.security) moves 115 companies off websummit.com. Five are left with no source and no fact at all: eversec, nisos, persona, polygraf-ai and whitespace. Under D17 they get no page; their data folders would hold only the name and website. Deleting data is yours.",
+   "why": "Five company folders would remain with nothing sourced in them.",
+   "if_you_wait": "The default holds: the bare folders stay, unpublished.",
+   "unblocks": "A clean company list",
+   "tier": "later",
+   "rank": 23,
+   "kind": "decision",
+   "answer_line": "sourceless: keep  |  sourceless: delete",
+   "options": [
+    {
+     "label": "sourceless: keep (bare folders stay unpublished, to be re-sourced later; the default)",
+     "recommended": true
+    },
+    {
+     "label": "sourceless: delete (the five folders are removed; git history keeps them)",
+     "recommended": false
+    }
+   ],
+   "recommended": {
+    "answer": "sourceless: keep",
+    "by": "default; nothing is deleted without your words"
+   },
+   "where": "cl-6.decisions' session or cl-6.conductor's, recorded with session and event_uuid",
+   "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+   "public": false,
+   "checked_at": "2026-12-01T02:00Z",
+   "one_way": false,
+   "one_way_reason": null,
+   "one_way_line": null,
+   "deadline": null,
+   "asked_by": "cl-6.ontologist (via cl-6.conductor)",
+   "since": "2026-12-01",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
   }
  ],
  "card_schema": {
