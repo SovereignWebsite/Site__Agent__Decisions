@@ -161,3 +161,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T21:02Z  cl-6.abp applied cells-homepage-video-start revision 2 (0960255) as policy v1.7.30; scope unchanged; will narrow Higgsfield writes once its area's path is named.
 - 2026-12-01T21:03Z  added iac-40-41 (merge order #34, #40, #41; waits on security) and video-cell-items (V9, V10, version approval, YouTube no-cookie; waits on cl-6.video's proposal).
 - 2026-12-01T21:05Z  iac-40-41 ready: security passed #40 (1c8b115) and #41 (5d21a29).
+- 2026-12-01T21:13Z  homepage-cell-start part 2 answered: Dinis in maestro's session (event 66a97c71, 21:13:26Z) "yes, the built-in Studio player on the homepage" (no YouTube addition). Part 3 open.
