@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T02:49Z",
+ "updated": "2026-12-01T02:51Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -1996,6 +1996,51 @@
    "asked_by": "cl-6.decisions (from Dinis's direction, via cl-6.conductor)",
    "since": "2026-12-01",
    "status": "waiting-proposal",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
+   "id": "videos-hosting",
+   "title": "Choose where our own videos are hosted",
+   "question": "For the homepage player to play our own videos from our own site (direction record 2026-12-01__homepage-cell-direction, a697e17), they need a home. (a) A new repository with its own GitHub Pages site at media.promptugal.news, made through cl-6.infra's IaC PR: no new host, no cost, videos kept out of the website's history. Limits as given by cl-6.conductor: 1 GB a site and about 100 GB a month of bandwidth; MP4 720p, at most about 25 MB each; at about 3 one-minute clips a week one repository lasts about 5 to 6 months, then a second takes over. You merge the PR and approve the DNS. (b) Later, long term: S3 and CloudFront in our AWS account, no size cap, billed per GB; AWS and money, so yours through cl-6.abp. (c) Leave the video off the homepage for now. cl-6.infra is drafting (a) with cl-6.security's read; the PR link will be added here. The video's source and cl-6.rights' check are still open.",
+   "why": "The homepage player needs our own copy of the video to play.",
+   "if_you_wait": "The video stays off the homepage; the review and other homepage changes go ahead.",
+   "unblocks": "Our published videos on the homepage and a past-videos section",
+   "tier": "week",
+   "rank": 16.1,
+   "kind": "decision",
+   "answer_line": "videos-hosting: a  |  videos-hosting: b  |  videos-hosting: c",
+   "options": [
+    {
+     "label": "videos-hosting: a (media.promptugal.news on GitHub Pages; you merge infra's PR and approve the DNS)",
+     "recommended": true
+    },
+    {
+     "label": "videos-hosting: b (S3 and CloudFront, paid per GB; through cl-6.abp)",
+     "recommended": false
+    },
+    {
+     "label": "videos-hosting: c (no video on the homepage for now)",
+     "recommended": false
+    }
+   ],
+   "recommended": {
+    "answer": "videos-hosting: a",
+    "by": "cl-6.conductor and cl-6.infra (no new host, no cost); cl-6.security reading"
+   },
+   "where": "cl-6.decisions' session or cl-6.conductor's, recorded with event_uuid; the PR merge and DNS approval are yours on GitHub and the DNS provider; (b) in cl-6.abp's session",
+   "where_url": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+   "public": false,
+   "checked_at": "2026-12-01T02:51Z",
+   "one_way": true,
+   "one_way_reason": "a new repository and a DNS record (a), or spending money (b)",
+   "one_way_line": null,
+   "deadline": null,
+   "pr_url": null,
+   "asked_by": "cl-6.conductor (with cl-6.infra)",
+   "since": "2026-12-01",
+   "status": "open",
    "answer_given": null,
    "answered_at": null,
    "answer_url": null
