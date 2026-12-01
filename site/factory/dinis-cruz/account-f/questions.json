@@ -1,6 +1,6 @@
 {
  "kept_by": "cl-6.decisions@dinis",
- "updated": "2026-12-01T03:06Z",
+ "updated": "2026-12-01T03:08Z",
  "questions": [
   {
    "id": "p11c-extend",
@@ -2156,7 +2156,7 @@
    "where": "cl-6.abp's session or cl-6.decisions', recorded with event_uuid",
    "where_url": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
    "public": false,
-   "checked_at": "2026-12-01T03:06Z",
+   "checked_at": "2026-12-01T03:08Z",
    "one_way": false,
    "one_way_reason": null,
    "one_way_line": null,
@@ -2166,7 +2166,8 @@
    "status": "open",
    "answer_given": null,
    "answered_at": null,
-   "answer_url": null
+   "answer_url": null,
+   "grant_check": "cl-6.abp at 2026-12-01T03:08Z: grant_text identical byte for byte (sha256 c9a53a49279cea690b199febec1de6ae4cc95d4d483d2f9c13c3f012f5a49675); grant_addition matches in words (abp holds no stored copy to hash)"
   },
   {
    "id": "outlet-headlines",
