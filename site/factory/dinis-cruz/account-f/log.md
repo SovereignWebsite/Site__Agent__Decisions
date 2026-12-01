@@ -134,3 +134,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T00:44Z  s8-key corrected per security via maestro: the observability-named commits came from session_018yvwtNX1LDpfgHYSUMvVnv on another of Dinis's accounts; cl-6.observability's own key unused on the website. Added Dinis's part: stop that session; line "cl-6.observability holds the observability@PrompTugal role".
 - 2026-12-01T01:03Z  websummit-citations-scan added (information, beside s8-story-findings): 473 served files with Web Summit citations; dev's quick stop and ratchet gate; deadlines 3 Dec 01:00Z (companies) and 8 Dec 01:00Z (rest).
 - 2026-12-01T01:06Z  ws-copies-delete added (week, under websummit-citations-scan): delete five unserved *-websummit story folders and three captured session pages, or keep; delete recommended.
+- 2026-12-01T01:35Z  websummit-citations-scan: quick stop built, in security review, not live; 473 -> 10 served files once live.
