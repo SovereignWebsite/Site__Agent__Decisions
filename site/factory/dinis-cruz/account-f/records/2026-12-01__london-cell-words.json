@@ -12,7 +12,7 @@
   "iac_pr": {
    "pr": "https://github.com/PrompTugal/PrompTugal__IaC/pull/44",
    "creates": "PrompTugal__News__Data__London",
-   "head": "102cc4b (short, as given by cl-6.infra)",
+   "head": "102cc4bd6f383453089674754ac73dea5e508a98 (as given by cl-6.infra)",
    "security_passed": "d4973e9 (102cc4b changes only the exists_by citation to this event)",
    "merged": false,
    "merge": "Dinis merges it, or asks cl-6.infra to"
@@ -46,9 +46,9 @@
  "expires": null,
  "status": "recorded; start pending R4 in cl-6.maestro's session",
  "revision": {
-  "n": 2,
+  "n": 3,
   "at": "2026-12-01T21:55Z",
   "by": "cl-6.decisions@dinis",
-  "why": "adds IaC #44 as the PR for PrompTugal__News__Data__London, confirmed by cl-6.infra (21:54:52Z). No change of scope or status."
+  "why": "full head hash of IaC #44 from cl-6.infra. No change of scope or status."
  }
 }

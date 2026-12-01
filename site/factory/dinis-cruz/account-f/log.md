@@ -165,3 +165,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-01T21:17Z  video-cell-items filled from cl-6.video's proposal: V9 weekly rhythm, V10 Higgsfield slots and limit (200 suggested), exact-version rule, YouTube interim (recommend no).
 - 2026-12-01T21:54Z  recorded 2026-12-01__london-cell-words: Dinis in cl-6.data.london's session (event a5cc17ad, 21:51:51Z) 'start cl-6.london' + repo PrompTugal__News__Data__London. Start pending R4 in maestro's session (narrower reading). Card london-cell-start added.
 - 2026-12-01T21:55Z  london-cell-words r2: IaC #44 (PrompTugal__News__Data__London, head 102cc4b, security passed d4973e9) confirmed by infra; card updated.
+- 2026-12-01T21:55Z  london-cell-words r3: full #44 head 102cc4bd6f38....
