@@ -1,0 +1,114 @@
+{
+ "v": 2,
+ "id": "2026-12-02__sourced-local-news-mode",
+ "kind": "owner-direction",
+ "item": "PrompTugal's new mode: sourced local news, one agent per town, first pass from non-news sources; stop and restart the working sessions in this mode",
+ "decision": "direct",
+ "summary": "Dinis set a new mode for PrompTugal in the Editor's session (02:29 to 02:40Z) and confirmed it in cl-6.maestro's session (03:03Z). Problem: news organisations block us and too few stories are captured. Mode: map local news town by town, from 1 Jan 2026 week by week, first from sources that are not news organisations (universities, research centres, councils, official bodies, companies, events, Wikipedia/Wikidata), using any RSS feed a news organisation offers, breaking no licence, and recording every source that blocks us or gives no permission, and every search that failed. Shape: one repository and one Sonnet agent per town, woken, researching, writing a folder per ISO week and sources.json, then archived; cadence by place; regional mini-editors and a central data view above them; his LETS loop (Load, Extract, Transform, Save); first batches are explorer runs for schema discovery. First batch: the university towns the Editor proposed (Braga, Porto, Aveiro, Coimbra, Evora) plus Loule, Faro and Lisboa; map tech and AI companies per region; later passes Diario da Republica, then European sources. At 03:03Z he told cl-6.maestro to stop every other working session and restart them in this mode, to restart itself, to rewrite the brief, to start the website and homepage work (the homepage as an aggregator, with its map and visualisation) and to plan handover into existing sessions.",
+ "parts": {
+  "1_mode": {
+   "what": "the strategy above, as direction for every PrompTugal agent",
+   "read_against": [
+    "the Editor's proposals at 02:30:59Z (72680a2f) and 02:37:25Z (0fd25e62), which Dinis agreed to with changes at 02:36:59Z and 02:39:55Z",
+    "cl-6.maestro's summary at 03:01:11Z (8a7146c7), which his 03:03Z words call correct ('you said it correctly here')"
+   ]
+  },
+  "2_town_agents": {
+   "what": "one home and one Sonnet agent per town, first batch Braga, Porto, Aveiro, Coimbra, Evora (new homes, named PrompTugal__Agent__Place__<Town> in the Editor's proposal) plus the existing Loule, Faro and Lisboa homes",
+   "authority_note": "his words in the Editor's session ask for it ('you should start and stop an agent here per area', 'follow the universities, absolutely', 'let's do it'); in cl-6.maestro's session (R4) he says 'we can already have those towns already working in parallel'. He did not type cl-6.maestro's suggested confirmation line naming the five towns; the town list is the Editor's 02:37Z proposal that he agreed to. Each new home still needs an IaC pull request merged by Dinis, and each agent a cl-6.abp grant."
+  },
+  "3_editor_first_pass": {
+   "what": "the Editor runs a first pass itself, under lets/<town>/ in its home, reading official and first-party hosts beyond github.com",
+   "authority_note": "the Editor asked at 02:30:59Z whether to read other hosts on his word; he did not answer that question directly; his 02:39:55Z words 'let's do it. Let's do a first pass, and then you can run this in parallel' are what it acted on. This record holds his words for cl-6.abp to weigh; it is not a host grant."
+  },
+  "4_stop_and_restart": {
+   "what": "cl-6.maestro stops every other session doing work and restarts them in this mode, and resets itself",
+   "note": "session stops and starts are cl-6.maestro's (R4); his words are in its session"
+  },
+  "5_website_homepage": {
+   "what": "start the website and homepage work from what the towns find: the homepage as an aggregator, its map and visualisation, and the town areas",
+   "note": "direction only; every website write stays under the grants in force"
+  },
+  "6_journalist_add_repo": {
+   "what": "'yes to the journalist's website add_repo', typed in the Editor's session at 02:24:09Z",
+   "note": "an attach to a running session is a one-way door that needs his words in cl-6.abp's session; these words are in the Editor's session, so this record holds them as information and grants nothing"
+  }
+ },
+ "not_covered": [
+  "any host grant (cl-6.abp; P29 is still pending for the places)",
+  "any new repository (IaC, merged by Dinis)",
+  "showing more than a title and link from any source before cl-6.rights rules on it",
+  "any website write beyond the grants in force",
+  "the brief at Site__Agent__Maestro__Claude__6 ec45efd, which cl-6.decisions has not read"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes to the journalist's website add_repo",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "c422fce4-2ec5-468b-8d78-dde2937ce529",
+    "at": "2026-12-02T02:24:09Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the session transcript with list_events and get_event at 2026-12-02T03:08Z"
+   },
+   {
+    "dinis_words": "(long message, 2,700 characters, beginning) So here's my thinking. I think at the moment we have two big issues. ... (ending) Where we should map every single one that we can't get data from, and every single one that doesn't give us permission. So let's see what we find.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "a3073cec-0c71-4772-bd49-7683f0a2c7b4",
+    "at": "2026-12-02T02:29:54Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the session transcript with list_events and get_event at 2026-12-02T03:08Z"
+   },
+   {
+    "dinis_words": "but first lets agree on the strategy here",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "083b1b78-04c3-4f83-8461-9b469052d021",
+    "at": "2026-12-02T02:30:09Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the session transcript with list_events and get_event at 2026-12-02T03:08Z"
+   },
+   {
+    "dinis_words": "(long message beginning) Okay, so yes, I agree. I think we should do this for individual. So every agent should do it. I think you should start and stop an agent here per area. ... (ending) and even the European materials, which I want to look next, right? Once we've done the first pass. So, yeah, what do you reckon?",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "86d6e69e-e772-43fa-ba96-9f942fb38cae",
+    "at": "2026-12-02T02:36:59Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the session transcript with list_events and get_event at 2026-12-02T03:08Z"
+   },
+   {
+    "dinis_words": "(long message beginning) No, but I think you need a folder per week. ... And now for the first batch, I actually agree. Follow the universities, absolutely. Maybe add Lollet and Faro and Lisbon just there ... Let's do a first pass, and then you can run this in parallel, right? ... (ending) So each region, we try to find the companies that are there.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "d9e12c59-6d2a-4e96-903d-f9ae88001a5b",
+    "at": "2026-12-02T02:39:55Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the session transcript with list_events and get_event at 2026-12-02T03:08Z"
+   },
+   {
+    "dinis_words": "And in doing our first couple of batches, part of also what we're going to discover is the best way to capture this information. So we basically are doing sort of Explorer schema discovery.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "914022d2-6d7d-4535-ae01-56336f1abc87",
+    "at": "2026-12-02T02:40:15Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the session transcript with list_events and get_event at 2026-12-02T03:08Z"
+   },
+   {
+    "dinis_words": "(long message beginning) Yes, I think you should stop every other session that's doing any work, because we need to restart them all using this mode. And I think you need to restart yourself too. So can you rewrite the current brief? ... (ending) and then the individual areas that we start to populate with this data.",
+    "session": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
+    "event_uuid": "eaf066a7-02d6-4a98-a7ff-653d522f6256",
+    "at": "2026-12-02T03:03:16Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the session transcript with list_events and get_event at 2026-12-02T03:08Z",
+    "reading": "relayed as 'about 03:00 UTC'; the event is 03:03:16Z. It answers cl-6.maestro's 03:01:11Z summary (8a7146c7)."
+   }
+  ],
+  "full_text_note": "the long messages are quoted by their opening and closing words; the full text of each is in its session at the event_uuid",
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMLp6D3PQ3WZ2wNftL), queued 2026-12-02T03:06:59Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-02T03:08Z",
+ "expires": null,
+ "status": "in-force"
+}
