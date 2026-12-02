@@ -1,0 +1,48 @@
+{
+ "v": 2,
+ "id": "2026-12-02__search-start",
+ "kind": "agent-start",
+ "item": "Start cl-6.search@PrompTugal.dinis, the only agent that calls Vertex AI Search",
+ "decision": "yes, as cl-6.maestro proposed at 2026-12-02T01:13:01Z (event 07b4d9e0)",
+ "summary": "Dinis, in cl-6.maestro's session (R4), said yes to cl-6.maestro's proposal for a dedicated search agent. The proposal, read at source by cl-6.decisions: agent cl-6.search@PrompTugal.dinis on Sonnet, the only agent that calls Vertex AI Search (project promptugal-news-apis-billing); it runs searches within the cap, turns results into dated, sourced records and hands them to the place, region, researcher and journalist agents; rule R7 holds (learn from results, publish none); one repository PrompTugal/PrompTugal__Agent__Search for home and data, so no add_repo; cap 50 searches a run, at most 2 runs a day, never from CI; no other session calls the API directly. The proposal's own order: cl-6.infra opens the IaC pull request, cl-6.security reviews it and Dinis merges it; cl-6.abp drafts the grant and Dinis says yes in abp's session; then cl-6.maestro starts the session and its wake.",
+ "change": {
+  "cl-6.search@PrompTugal.dinis": {
+   "model": "Sonnet",
+   "home": "PrompTugal/PrompTugal__Agent__Search (home and data; not yet created)",
+   "writes": "its own home only",
+   "calls": "Vertex AI Search (discoveryengine.googleapis.com, project promptugal-news-apis-billing), and it is the only agent that does",
+   "cap": "50 searches a run, at most 2 runs a day, never from CI",
+   "rule": "R7: learn from results, publish none",
+   "hands_to": "place, region, researcher and journalist agents",
+   "others": "no other session calls the API directly"
+  }
+ },
+ "not_covered": [
+  "creating the repository (PrompTugal__IaC pull request, reviewed by cl-6.security, merged by Dinis)",
+  "the access grant itself (cl-6.abp's P28, policy v1.7.43 at 28a9499; needs Dinis's yes in cl-6.abp's session)",
+  "starting the session and its wake before the repository exists and P28 is in force",
+  "where the key lives: it is on the shared environment, where every PrompTugal session can reach the host; only the rules limit it",
+  "any website write or any new host"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, go ahead with cl-6.search as proposed",
+    "session": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
+    "event_uuid": "4b676603-de2f-49bd-afcf-cf1d3ec55989",
+    "at": "2026-12-02T01:33:31Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with get_event and list_events at 2026-12-02T01:35Z",
+    "reading": "'as proposed' is read as the proposal in cl-6.maestro's message at 2026-12-02T01:13:01Z (event 07b4d9e0-b68a-417c-ae75-278902786988), its last full statement of the proposal before his words; its later messages at 01:14Z and 01:16Z call it 'the search agent proposal above'. cl-6.maestro's relay omitted the proposal's line that no other session calls the API directly; this record keeps it."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMLp6D3PQ3WZ2wNftL, the maestro's successor after the 1 Dec rotation), queued 2026-12-02T01:35:06Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-02T01:35Z",
+ "expires": null,
+ "status": "in-force"
+}
