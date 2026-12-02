@@ -1,0 +1,43 @@
+{
+ "v": 2,
+ "id": "2026-12-02__site-start",
+ "kind": "agent-start",
+ "item": "Start cl-6.site@PrompTugal.dinis on Sonnet, its own home",
+ "decision": "start the role set by 2026-12-02__site-agent-role",
+ "summary": "Dinis typed the start line that 2026-12-02__site-agent-role said was missing. cl-6.site@PrompTugal.dinis, focused on the website except the home page (cl-6.homepage keeps the home page), starts on Sonnet with its own home.",
+ "change": {
+  "cl-6.site@PrompTugal.dinis": {
+   "model": "Sonnet",
+   "home": "its own (proposed PrompTugal/PrompTugal__Agent__Site, asked of cl-6.infra; IaC merged by Dinis)",
+   "focus": "the website except the home page",
+   "started_by": "cl-6.maestro",
+   "role_record": "2026-12-02__site-agent-role"
+  }
+ },
+ "not_covered": [
+  "website write access (cl-6.abp, reported as role v1.7.65 and not read by cl-6.decisions; Dinis's word in cl-6.abp's session if it widens access)",
+  "creating its home repository",
+  "a wake"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "start cl-6.site on Sonnet, its own home",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "fc02d5cb-a19c-47c2-90ee-dfdd27df45ed",
+    "at": "2026-12-02T12:25:58Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-02T12:26Z",
+    "reading": "relayed as 'about 12:10 UTC'; the event is 12:25:58Z. The words match the example line in 2026-12-02__site-agent-role."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-02T12:26:09Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-02T12:26Z",
+ "expires": null,
+ "status": "in-force"
+}
