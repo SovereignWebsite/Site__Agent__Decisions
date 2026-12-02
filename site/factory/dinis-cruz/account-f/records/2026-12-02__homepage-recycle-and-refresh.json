@@ -1,0 +1,63 @@
+{
+ "v": 2,
+ "id": "2026-12-02__homepage-recycle-and-refresh",
+ "kind": "agent-start",
+ "item": "Recycle cl-6.homepage into a new session; refresh most agents for the new mode",
+ "decision": "(a) cl-6.homepage@PrompTugal.dinis is recycled into a new session, named by Dinis; (b) a general direction that most agents be refreshed, naming no others",
+ "summary": "In cl-6.homepage's own session Dinis told it to recycle itself into a new session focused on the new strategy (2026-12-02__sourced-local-news-mode) and to pass that to the maestro. The new homepage brief in his words: a homepage that lets the reader select the week and see what is fresh this week; the map comes back as the centre; clusters shown with many dots and other ways; an aggregator; a place for video, starting with the PrompTugal showreel and the newsreel productions, whose code-made animation and WebGL techniques it should study. In cl-6.maestro's session (R4) he then said that most agents need to be refreshed because they hold the earlier logic, referring to what he told the homepage agent.",
+ "change": {
+  "cl-6.homepage@PrompTugal.dinis": {
+   "old_session": "session_016CrbJMXdDTctjEP1uK8BNj",
+   "successor": "a new session started by cl-6.maestro (R4: his words in the maestro's session refer to it, and his words in its own session name it)",
+   "scope": "unchanged from 2026-12-01__cells-homepage-video-start and cl-6.abp's grant in force; the new direction does not widen access",
+   "brief_from_his_words": [
+    "week selection and 'what's fresh this week'",
+    "the map back at the centre",
+    "clusters with many dots and other presentations",
+    "aggregator",
+    "a place for video: the showreel at promptugal-showreel.video.cells.sovereignweb.site/drafts/live/reel/ and the newsreels at studio.agents.sovereignweb.site/productions/newsreel/v1.2/ and v0.2/",
+    "study their animation and WebGL techniques, taking screenshots"
+   ]
+  },
+  "other_agents": {
+   "what": "general direction: 'most of the agents here need to be refreshed because they had the logic from before'",
+   "names": "none besides the homepage agent; 'most' is not a list",
+   "for_abp": "this record is R4 for cl-6.homepage only. Any other agent's restart under its existing record and grant is cl-6.maestro's to do on this direction together with 2026-12-02__sourced-local-news-mode part 4 ('stop every other session that's doing any work ... restart them all using this mode'); any agent with a new role, new home or wider scope still needs a line naming it."
+  }
+ },
+ "not_covered": [
+  "any wider website or host access for the homepage (cl-6.abp)",
+  "new agents or new homes",
+  "cl-6.maestro's refresh plan (refresh.md), which cl-6.decisions has not read"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "(full message) So I think you should, and maybe drop this also note to the master, I think you should recycle yourself, should create a new session, just focus on a new strategy and the new content that's coming your way, and start creating the homepage with a mode that allows the selection of the week, but also allows to see what's fresh in this week, and have that. Now the map needs to come back, right? Because now that's the center of the universe here, right? And it's about showing all about those particular news and finding ways to, and I think you need to explore multiple ways, even have clusters. Whenever there's a cluster, I think you need to have probably lots of dots and other ways to present it. Yeah, aggregator. I like that. Where are So from a technology point of view, can you take a look at the video that we created? Also, you should put the video here. You need a place here to put the video because we're going to get another one big to present here. So you need to take video. In fact, take a look at http://promptugal-showreel.video.cells.sovereignweb.site/drafts/live/reel/, since we really need to show that video on the home page, and other videos with news\nLike\n\nhttps://studio.agents.sovereignweb.site/productions/newsreel/v1.2/\n\nand https://studio.agents.sovereignweb.site/productions/newsreel/v0.2/ \n\nplease take screenshots of the videos and see how cool is some of this ideas and visualisations (all done in code) that we have here",
+    "session": "https://claude.ai/code/session_016CrbJMXdDTctjEP1uK8BNj",
+    "event_uuid": "f2c7813a-3568-4719-bab0-a6afb9805ead",
+    "at": "2026-12-02T03:19:34Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.homepage's transcript with list_events at 2026-12-02T03:26Z",
+    "reading": "'the master' is read as the maestro, the only role he asks to be told."
+   },
+   {
+    "dinis_words": "As I mentioned to the homepage agent, I think most of the agents here need to be refreshed because they had the logic from before. And also note the videos that I share with that agent, which contain a really good animation and WebGL techniques that I think should be using.",
+    "session": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+    "event_uuid": "dafbf82c-771e-41be-85d6-c1d724109a11",
+    "at": "2026-12-02T03:25:03Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-02T03:26Z",
+    "reading": "relayed as 'about 03:20 UTC'; the event is 03:25:03Z."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJLhMav2zB2keuGiC9H), queued 2026-12-02T03:26:11Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-02T03:26Z",
+ "expires": null,
+ "status": "in-force"
+}
