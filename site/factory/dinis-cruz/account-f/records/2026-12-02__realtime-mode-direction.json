@@ -2,16 +2,18 @@
  "v": 2,
  "id": "2026-12-02__realtime-mode-direction",
  "kind": "owner-direction",
- "item": "Real-time mode for account 6: a very small number of scheduled agents, all others woken through the conductor",
- "decision": "direct (the direction only; cl-6.maestro's adaptation of it is not approved by these words)",
- "summary": "Dinis asked cl-6.maestro to read cl-1.conductor.crm's modes page in detail and see how it could be used very effectively here, 'since this will allow us to have a very small number of agents running on a schedule, and all other agents firing up via the conductor'. That is his direction: move account 6 towards few scheduled agents, with the rest woken by the maestro. His second message was sent at 13:01:50.685Z; cl-6.maestro's proposal appeared at 13:01:52.385Z, 1.7 seconds later. His words continue his own 13:01:18Z request and were not an answer to the proposal. The proposal asked for 'yes, real-time mode as the maestro proposed' and 'yes, start cl-6.clerk on Sonnet, its own home'; neither line appears in the transcript up to this record.",
+ "item": "Real-time mode for account 6: approved for the maestro and one or more conductors; the tree of scheduled and real-time agents still to approve",
+ "decision": "yes to real-time mode for cl-6.maestro and one or more conductors (Dinis 13:03:35Z); the tree of agents is not yet approved",
+ "summary": "Dinis asked cl-6.maestro to read cl-1.conductor.crm's modes page in detail and see how it could be used very effectively here, 'since this will allow us to have a very small number of agents running on a schedule, and all other agents firing up via the conductor'. That is his direction: move account 6 towards few scheduled agents, with the rest woken by the maestro. His second message was sent at 13:01:50.685Z; cl-6.maestro's proposal appeared at 13:01:52.385Z, 1.7 seconds later. His words continue his own 13:01:18Z request and were not an answer to the proposal. The proposal asked for 'yes, real-time mode as the maestro proposed' and 'yes, start cl-6.clerk on Sonnet, its own home'; neither line appears in the transcript up to this record. At 13:03:35Z, after the proposal, he wrote 'yes real-time mode in both you and one (or more conductors)', giving the reason as protecting the maestro's and the conductors' context, and asked for a tree of scheduled and real-time agents. cl-6.maestro says it has dropped cl-6.clerk from its proposal.",
  "parts": {
   "direction": "few agents on a schedule; all other agents woken through the conductor (cl-6.maestro), as in cl-1.conductor.crm's modes page",
   "not_yet_his_word": [
-   "cl-6.maestro's adaptation as written in Site__Agent__Maestro__Claude__6 modes.md at ca8d5ad (not read by cl-6.decisions): which agents keep a schedule, the 4-hour maestro heartbeat, the agents' reporting rule",
-   "cl-6.clerk (a new role; needs his line by name)"
+   "the tree: which conductors, and which agents stay scheduled or become real-time (proposed to him, not answered)",
+   "the agents' reporting rule as written in modes.md ca8d5ad",
+   "naming or starting any new conductor"
   ],
-  "wakes_turned_off": "cl-6.maestro turned off wakes at 13:02Z on its reading of his words. Turning a wake off narrows activity and is within cl-6.maestro's role; this record neither approves nor faults it. Wakes it turned on at 12:57Z on his 'yes, move and turn on the batch A wakes' (728bcbc9) and at 13:00Z on his 'yes, turn on cl-6.observability's wake' (b276148e) were among those it then reviewed."
+  "wakes_turned_off": "cl-6.maestro turned off wakes at 13:02Z on its reading of his words. Turning a wake off narrows activity and is within cl-6.maestro's role; this record neither approves nor faults it. Wakes it turned on at 12:57Z on his 'yes, move and turn on the batch A wakes' (728bcbc9) and at 13:00Z on his 'yes, turn on cl-6.observability's wake' (b276148e) were among those it then reviewed.",
+  "approved": "real-time mode for cl-6.maestro and for one or more conductors: they are woken by messages rather than run on schedules, to protect their context"
  },
  "not_covered": [
   "the agents' reporting rule as a rule binding other agents: it is not in his words",
@@ -36,16 +38,33 @@
     "client": "web_claude_ai",
     "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-02T13:04Z",
     "reading": "server_received 13:01:50.685Z; cl-6.maestro's proposal text (event 4fa96b7a) was created at 13:01:52.385Z, after it. cl-6.maestro's relay says these words were 'given after my proposal'; the transcript shows the reverse. cl-6.maestro then wrote 'I'm taking that as your yes' (13:02:10Z)."
+   },
+   {
+    "dinis_words": "yes real-time mode in both you and one (or more conductors)\n\nsince we have quite a lot of agents here and we need to protect yours and the conductors context\n\ncan you propose a tree (ascii art) for our scheduled + real-time agents here",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "937c7b3a-e158-4de2-ae70-0954e58bb31b",
+    "at": "2026-12-02T13:03:35Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-02T13:06Z",
+    "reading": "comes after cl-6.maestro's 13:01:52Z proposal, so it answers it in part: yes for the maestro and conductors; the tree is asked for, not approved."
    }
   ],
-  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-02T13:03:28Z"
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-02T13:03:28Z; revision 2 relayed queued 2026-12-02T13:05:40Z"
  },
- "for_dinis": "to put cl-6.maestro's adaptation in force, the line it offered is: 'yes, real-time mode as the maestro proposed'; for the clerk: 'yes, start cl-6.clerk on Sonnet, its own home'.",
+ "for_dinis": "the tree of scheduled and real-time agents needs his answer to cl-6.maestro's proposal; a new conductor needs a start line naming it",
  "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
  "recorded_by": "cl-6.decisions@dinis",
  "recorder_key": "sha256:8ac043fc229e731c",
  "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
  "at": "2026-12-02T13:04Z",
  "expires": null,
- "status": "in-force"
+ "status": "in-force",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-02T13:06Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "Dinis's 13:03:35Z words (937c7b3a) approve real-time mode for the maestro and one or more conductors; the tree stays open."
+  }
+ ]
 }
