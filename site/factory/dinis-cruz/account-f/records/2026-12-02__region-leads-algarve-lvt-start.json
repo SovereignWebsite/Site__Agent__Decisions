@@ -1,0 +1,62 @@
+{
+ "v": 2,
+ "id": "2026-12-02__region-leads-algarve-lvt-start",
+ "kind": "agent-start",
+ "item": "Start cl-6.algarve and cl-6.lvt, Sonnet leads of the Algarve and Lisboa e Vale do Tejo places cells",
+ "decision": "yes, as cl-6.maestro proposed at 01:40:22Z and 01:41:00Z",
+ "summary": "Dinis, in cl-6.maestro's session (R4), said yes to starting two region leads as proposed. The proposal, read at source by cl-6.decisions: cl-6.algarve@PrompTugal.dinis and cl-6.lvt@PrompTugal.dinis as Sonnet leads of the Algarve and Lisboa e Vale do Tejo places cells, each with its own cell repository only, waking twice a day just after the place agents' wakes. Loule and Faro report to cl-6.algarve; Lisboa reports to cl-6.lvt. This answers the region-lead start that 2026-12-01__places-cells-and-admin left open for these two regions.",
+ "change": {
+  "cl-6.algarve@PrompTugal.dinis": {
+   "model": "Sonnet",
+   "home": "PrompTugal/AgileCell__Places__Algarve (Barlavento and Sotavento as folders inside it)",
+   "places": [
+    "cl-6.place.loule",
+    "cl-6.place.faro"
+   ],
+   "wake": "twice a day, just after the place agents' wakes (exact times set by cl-6.maestro and cl-6.abp; proposed to abp as CRON_TZ=Europe/Lisbon 9 8,19)"
+  },
+  "cl-6.lvt@PrompTugal.dinis": {
+   "model": "Sonnet",
+   "home": "PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo",
+   "places": [
+    "cl-6.place.lisboa"
+   ],
+   "wake": "twice a day, just after the place agents' wakes (exact times set by cl-6.maestro and cl-6.abp; proposed to abp as CRON_TZ=Europe/Lisbon 19 8,19)"
+  },
+  "all": [
+   "works in its own cell repository only, no add_repo",
+   "no website writes, no connectors, no sessions or schedules of its own",
+   "sends work to its places by brief, from public sources only",
+   "publishes its own key first",
+   "its cell's site stays held until cl-6.security has reviewed it"
+  ]
+ },
+ "not_covered": [
+  "the other region leads (Norte, Centro, Alentejo)",
+  "any website write, domain or DNS",
+  "any new host or connector",
+  "the second part of the same message, a question about which agent leads content as main editor: not a decision"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, start cl-6.algarve and cl-6.lvt as proposed\n\nwho is the agent responsible for content and can play the main editor here?",
+    "relevant_part": "yes, start cl-6.algarve and cl-6.lvt as proposed",
+    "session": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
+    "event_uuid": "076afc36-93ea-450d-957a-8b176b3fa31a",
+    "at": "2026-12-02T01:59:45Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-02T02:00Z",
+    "reading": "'as proposed' is read as cl-6.maestro's messages at 01:40:22Z (event 6aa5636f, the terms and the line) and 01:41:00Z (event 92f96796, repository names and wake timing), restated at 01:41:33Z (b6276483) as abp's draft policy v1.7.45. The exact cron times went to abp, not to Dinis; his yes covers 'twice a day'. cl-6.maestro's relay put his words at about 01:43Z; the event is 01:59:45Z."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMLp6D3PQ3WZ2wNftL), queued 2026-12-02T01:59:54Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-02T02:00Z",
+ "expires": null,
+ "status": "in-force"
+}
