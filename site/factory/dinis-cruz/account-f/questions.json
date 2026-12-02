@@ -3,6 +3,46 @@
  "updated": "2026-12-01T23:01Z",
  "questions": [
   {
+   "id": "decisions-delegation",
+   "title": "Should cl-6.decisions decide account 6's routine asks itself, with a panel of five?",
+   "question": "cl-6.maestro proposed (its session, 13:06:28Z, event 36a53b2d) that cl-6.decisions decide routine asks without you when a panel of five agrees, each member signing with its own key. Panel: cl-6.security@PrompTugal, cl-6.security@dinis, cl-6.rights, cl-6.maestro, cl-6.telemetry; domain voices when touched. It could decide: cl-6.abp's P-numbers that read a host or narrow access; starts, refreshes and wakes in existing roles; IaC homes for roles you named; add_repo for an agent's own role repository. One-way doors and new roles stay yours; any disagreement comes to you. Your 'exactly that setup is perfect :)' (5faf60e8) reached the server at 13:06:28.390Z, 0.34 s before that proposal appeared, after the tree proposal (13:05:25Z). So it cannot be read as a yes to the panel, and a change to cl-6.decisions' own powers needs your words in its session.",
+   "why": "Today every P-number, start and wake comes back to you; the earlier delegation (b.decisions' widening of 26 Nov) expired 30 Nov 23:59Z.",
+   "if_you_wait": "cl-6.decisions keeps recording only your own words; nothing is decided under delegation.",
+   "unblocks": "block 1 (P28, P29, P30/P31, P34, P35, P37, P42, P43, P44, four agent keys, lvt's pin) decided by the panel",
+   "tier": "now",
+   "rank": 7.0,
+   "kind": "decision",
+   "answer_line": "cl-6.decisions decides account 6's routine asks itself (ABP grants, agent starts, refreshes and wakes in existing roles, IaC homes and add_repo for named roles) when the panel of five agrees, one-way doors and new roles excepted; any disagreement comes to me",
+   "options": [
+    {
+     "label": "that line, in cl-6.decisions' session",
+     "recommended": false
+    },
+    {
+     "label": "not yet",
+     "recommended": false
+    }
+   ],
+   "recommended": null,
+   "where": "cl-6.decisions' session",
+   "where_url": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+   "public": false,
+   "checked_at": "2026-12-02T13:07Z",
+   "one_way": true,
+   "one_way_reason": "it changes who decides (the rules themselves)",
+   "one_way_line": null,
+   "deadline": null,
+   "related": [
+    "realtime-mode"
+   ],
+   "asked_by": "cl-6.maestro (13:06:58Z relay)",
+   "since": "2026-12-02",
+   "status": "open",
+   "answer_given": null,
+   "answered_at": null,
+   "answer_url": null
+  },
+  {
    "id": "p11c-extend",
    "title": "Reinstate the place sync grant, which lapsed at midnight",
    "question": "The P11 c grant (record 2026-11-26__abp-p11-c, in force on your words: dev's session, event 8ca6fb3c, 28 Nov 11:23Z) expires today, 30 Nov, at 23:59:59Z. It lets cl-6.dev write the website's place data only by running the signed place sync. Places refreshed all 36 homes this morning (8 dated 30 Nov); dev runs sync-places.mjs after each refresh. Every run so far has been reproduced and passed by security, and no place was stopped. The line below extends it unchanged to 28 Dec; if you want a different date, say it in your own words and I will record them.",
