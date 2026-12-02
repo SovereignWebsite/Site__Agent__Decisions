@@ -2,7 +2,7 @@
  "v": 2,
  "id": "2026-12-02__editor-in-chief-start",
  "kind": "agent-start",
- "item": "Start cl-6.editor@PrompTugal.dinis, the PrompTugal editor-in-chief",
+ "item": "Start cl-6.editor@PrompTugal.dinis, named PrompTugal Editor",
  "decision": "start the session for the role approved in 2026-11-27__dinis-four-actions part 4",
  "summary": "Dinis, in cl-6.maestro's session (R4), said 'yes, start the editor-in-chief'. The role was set by his words of 27 Nov (record 2026-11-27__dinis-four-actions, part 4): cl-6.editor@PrompTugal.dinis, editor-in-chief, accountable for all published content on promptugal.news, senior to the correspondent. cl-6.maestro's message just before his yes (02:00:05Z, event c1789a15) described it: under cl-6.conductor@PrompTugal, home PrompTugal/PrompTugal__Agent__Editor (exists since IaC #38), started on Opus with that home; decides what is news across the national, place and region stories, briefs the journalist, curator and region leads, and owns the homepage order with the correspondent. This record starts the session only; its access is cl-6.abp's grant.",
  "change": {
@@ -12,7 +12,10 @@
    "under": "cl-6.conductor@PrompTugal.dinis",
    "writes": "its own home only until cl-6.abp's grant says more",
    "works_through": "briefs to the journalist, curator, correspondent and region leads by message",
-   "started_by": "cl-6.maestro"
+   "started_by": "cl-6.maestro",
+   "name": "PrompTugal Editor (Dinis 02:01:36Z; replaces 'editor-in-chief' as the role's name)",
+   "session": "session_016CrbJMggC4y2hshcvCKav4 (created by cl-6.maestro 2026-12-02T02:01:32Z, as seen in its transcript)",
+   "grant": "in force per cl-6.abp (policy v1.7.13; abp/cl-6.editor.md): writes only sign-offs, reviews and its own key; nothing in the website; no connector, session or schedule of its own. Reported by cl-6.abp at 02:00:54Z; not read at source by cl-6.decisions."
   }
  },
  "not_covered": [
@@ -29,7 +32,7 @@
     "at": "2026-12-02T02:00:34Z",
     "client": "web_claude_ai",
     "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-02T02:01Z",
-    "reading": "answers cl-6.maestro's 02:00:05Z message (c1789a15), which said no agent plays the editor role yet and offered to start it on Opus with its home. cl-6.maestro's relay cites 'record d708bd4 on 1 Dec'; no such commit is in this repository. The role's record is 2026-11-27__dinis-four-actions part 4. The relay also put his words at about 01:46Z; the event is 02:00:34Z."
+    "reading": "answers cl-6.maestro's 02:00:05Z message (c1789a15), which said no agent plays the editor role yet and offered to start it on Opus with its home. cl-6.maestro's relay cites 'record d708bd4 on 1 Dec'; no such commit is in this repository. The role's record is 2026-11-27__dinis-four-actions part 4. The relay also put his words at about 01:46Z; the event is 02:00:34Z. cl-6.abp cites d708bd4 as the commit of that record; it is not in this repository's history (the record file was last changed at 090e273)."
    },
    {
     "dinis_words": "I think we need a top level editor (or a role more senior that the correspondent) to be accountable for the content",
@@ -38,6 +41,31 @@
     "at": "2026-11-27T10:33:58Z",
     "client": "web_claude_ai",
     "recorded_in": "2026-11-27__dinis-four-actions"
+   },
+   {
+    "dinis_words": "is that the right name for that role?",
+    "session": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
+    "event_uuid": "6d0dcd7c-91c2-4f06-aae0-fbd6601902d6",
+    "at": "2026-12-02T02:00:52Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-02T02:02Z"
+   },
+   {
+    "dinis_words": "we could just go with Editor",
+    "session": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
+    "event_uuid": "7390fb48-1c61-4155-a992-e16394767b2b",
+    "at": "2026-12-02T02:01:05Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-02T02:02Z"
+   },
+   {
+    "dinis_words": "yes PrompTugal__Agent__Editor: cl-6.editor@PrompTugal.dinis with the name PrompTugal Editor",
+    "session": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
+    "event_uuid": "8e3a19e6-475a-435a-9052-6a7e0122aa85",
+    "at": "2026-12-02T02:01:36Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-02T02:02Z",
+    "reading": "the last word on the name: agent cl-6.editor@PrompTugal.dinis, home PrompTugal__Agent__Editor, name 'PrompTugal Editor'. cl-6.maestro's relay (02:01:12Z) gave the title as 'Editor', from the 02:01:05Z message; the 02:01:36Z message settles it as 'PrompTugal Editor'."
    }
   ],
   "relayed_by": "cl-6.maestro@dinis (session_016CrbJMLp6D3PQ3WZ2wNftL), queued 2026-12-02T02:00:42Z"
@@ -48,5 +76,13 @@
  "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
  "at": "2026-12-02T02:01Z",
  "expires": null,
- "status": "in-force"
+ "status": "in-force",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-02T02:02Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "Dinis named the role in three later messages (02:00:52Z, 02:01:05Z, 02:01:36Z): 'PrompTugal Editor'. Added the session id and cl-6.abp's report that the grant is in force."
+  }
+ ]
 }
