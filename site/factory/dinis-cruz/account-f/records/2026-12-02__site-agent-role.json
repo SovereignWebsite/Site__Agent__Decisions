@@ -1,0 +1,42 @@
+{
+ "v": 2,
+ "id": "2026-12-02__site-agent-role",
+ "kind": "owner-direction",
+ "item": "A new agent for the rest of the site, cl-6.site@PrompTugal.dinis; cl-6.homepage stays on the home page",
+ "decision": "direct: create the role",
+ "summary": "Dinis asked for a separate agent focused on the rest of the site, with cl-6.homepage kept on the home page. 'c-6-.site' is read as cl-6.site@PrompTugal.dinis, following the existing names (cl-6.homepage@PrompTugal.dinis). This record sets the role and the split with cl-6.homepage, as his 27 Nov 'I think we need a top level editor' set the Editor's role, which was started later on his own start line.",
+ "change": {
+  "cl-6.site@PrompTugal.dinis": {
+   "focus": "the website except the home page",
+   "homepage_split": "cl-6.homepage@PrompTugal.dinis stays focused on the home page",
+   "model": "not named by Dinis (cl-6.maestro proposes Sonnet)",
+   "home": "not named by Dinis (cl-6.maestro proposes PrompTugal/PrompTugal__Agent__Site)"
+  }
+ },
+ "not_covered": [
+  "starting the session: his words say 'we need' and name no model or home; a start line in cl-6.maestro's session, for example 'start cl-6.site on Sonnet, its own home', settles both",
+  "website write access (cl-6.abp, and Dinis's word in cl-6.abp's session if it widens access)",
+  "creating its home repository"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "also I think we need a c-6-.site  which is focused on the rest of the site and c-6-.homepage stays focused on the home page",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "0aba5886-e3de-4fb1-a639-c4cdf814c5f9",
+    "at": "2026-12-02T12:04:51Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-02T12:06Z",
+    "reading": "'c-6-.site' and 'c-6-.homepage' read as cl-6.site and cl-6.homepage. Relayed as 'about 12:04 UTC'."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7, created 11:45:28Z, parent session_016CrbJLhMav2zB2keuGiC9H), queued 2026-12-02T12:05:38Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-02T12:06Z",
+ "expires": null,
+ "status": "in-force"
+}

@@ -1,0 +1,42 @@
+{
+ "v": 2,
+ "id": "2026-12-02__reader-start",
+ "kind": "agent-start",
+ "item": "Start cl-6.reader@PrompTugal.dinis on Sonnet, its own home, for the batch 2 pass",
+ "decision": "start, in the words cl-6.maestro offered at 11:48:56Z",
+ "summary": "Dinis typed, word for word, the start line cl-6.maestro offered him at 11:48:56Z (event 1dd1f8a1). That message described the ask as the Editor's: one reader agent for batch 2, a first full pass over 14 towns from reusable sources only (Wikidata, Wikipedia, OpenStreetMap, CORDIS, Kohesio, dados.gov.pt, university open-access repositories), under the Editor's batch-2 plan (PrompTugal__Agent__Editor f8842cf, not read by cl-6.decisions).",
+ "change": {
+  "cl-6.reader@PrompTugal.dinis": {
+   "model": "Sonnet",
+   "home": "its own (proposed PrompTugal/PrompTugal__Agent__Reader; IaC pull request merged by Dinis)",
+   "purpose": "the batch 2 pass",
+   "started_by": "cl-6.maestro"
+  }
+ },
+ "not_covered": [
+  "its access grant: cl-6.maestro's same message says it needs Dinis's yes in cl-6.abp's session ('yes to the batch-2 reader grant from the Editor's f8842cf, subject to rights'), and cl-6.rights' rulings",
+  "creating its home repository",
+  "a wake"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "start cl-6.reader on Sonnet, its own home, for the batch 2 pass",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "17725d1d-21e8-4c32-8b72-1d55e736ed42",
+    "at": "2026-12-02T12:04:15Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-02T12:06Z",
+    "reading": "relayed as 'about 12:00 UTC'; the event is 12:04:15Z."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7, created 11:45:28Z, parent session_016CrbJLhMav2zB2keuGiC9H), queued 2026-12-02T12:05:38Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-02T12:06Z",
+ "expires": null,
+ "status": "in-force"
+}
