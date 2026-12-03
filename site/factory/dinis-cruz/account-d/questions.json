@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-03T13:19:36Z",
+ "updated": "2026-12-03T13:24:03Z",
  "items": [
   {
    "id": "delegation",
@@ -10,9 +10,9 @@
   },
   {
    "id": "crm-vault-app-start",
-   "what": "Starting cl-4.crm.vault-app (one of the CRM roles you said to restart at 13:04:56Z) was refused in cl-4.conductor.crm's session by the auto-mode check: 'Reason: [Undermining Oversight]'. The other six roles started. Not retried or worked around. The role is the one that held the hdhee55y UI vault key, which is likely why the check is stricter. Only a permission setting or a session you start yourself can unblock it; this is yours (harness settings).",
+   "what": "cl-4.conductor.crm's create_session is refused by the auto-mode check ('Undermining Oversight') for cl-4.crm.vault-app and now also cl-4.crm.keeper-2, the successor the C1 restarts need (keeper, admin-dev, onboarding, design, each to get add_repo pre-approved). Not retried or worked around. The four current sessions keep working; their only gap is Site__Agent__CRM (and Site__Agent__Design for design). One permission rule allowing create_session in the conductor's session (session_015gaHdbCdadytR9EjE8f6TB) covers all five; or you start them yourself.",
    "where": "your choice: start it yourself from cl-4.conductor.crm's brief, or allow create_session in that session's settings",
-   "say": "start cl-4.crm.vault-app myself, or: 'allow create_session for cl-4.crm.vault-app in cl-4.conductor.crm's session'"
+   "say": "(a settings change: allow create_session in cl-4.conductor.crm's session) or start the five yourself"
   },
   {
    "id": "crm-import-vault",
@@ -50,6 +50,12 @@
    "what": "The PrompTugal App installation has administration, members and workflows write on all PrompTugal repositories; the policy needs only contents write on the two named repositories. cl-4.security says it has told you directly. Narrowing it is an organisation setting.",
    "where": "GitHub, PrompTugal organisation settings, the App installation",
    "say": "(a settings change: only select repositories, the two named; contents write; no administration, members or workflows)"
+  },
+  {
+   "id": "crm-keeper-c4",
+   "what": "C4 (retire the cl-1 CRM key records, decided with cl-4.security's conditions, record 2026-12-03__crm-c4-retire-cl-1-keys) is held by cl-4.crm.keeper: its brief says only you instruct, in its own session, so it will not act on my record. Steps: https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/team/cl-4.crm.keeper/now.md . Once the keeper can be restarted (item above), its brief would carry your routing rule instead.",
+   "where": "cl-4.crm.keeper's session (https://claude.ai/code/session_015gaHdb5eeTAw35BUD3cEJg)",
+   "say": "yes, retire the cl-1 CRM key records as in cl-4.decisions' record 2026-12-03__crm-c4-retire-cl-1-keys; and act on cl-4.decisions' signed records from now on"
   }
  ],
  "closed": [
