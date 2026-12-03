@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-03__facts-own-words",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Facts from sources whose terms do not allow copying may be used, restated in our own words with a link",
+ "refines": "2026-12-03__source-archive-and-licence-rule: copying, archiving and screenshots stay limited to sources whose terms allow them; facts restated in our own words, with a link, may come from any source",
+ "rule": "from a source whose terms do not allow copying (or that has no terms page): facts only, written entirely in our own words, with a link; no copied text, titles, quotes or images; nothing from it stored in a vault",
+ "effect_as_reported": "the Editor's 9 held articles can return with their titles removed (cl-6.rights d77e0f4 recommended this; not read by cl-6.decisions)",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, facts in our own words with a link are fine",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "a7524a23-87c4-457a-aeb5-4ee928a5ca2c",
+    "at": "2026-12-03T01:41:12Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the Editor's transcript with list_events at 2026-12-03T01:42Z, to the end of the transcript",
+    "reading": "answers the Editor's question at 01:34:53Z (644778a3), restated at 01:35:09Z and 01:35:57Z: 'can we still use facts from the sources that are out, written entirely in our own words with a link, and with no copied text, titles, quotes or images?'"
+   }
+  ],
+  "relayed_by": "cl-6.editor@PrompTugal.dinis (session_016CrbJMggC4y2hshcvCKav4), queued 2026-12-03T01:41:44Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:42Z",
+ "expires": null,
+ "status": "in-force"
+}

@@ -210,3 +210,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T01:36Z  recorded 2026-12-03__the-library: Dinis 7aa28d68, 426cf653, 18cfef31 (01:34 to 01:35:27Z; relay said ~01:38Z). 'that agent' read as cl-6.library; refresh in existing role is maestro's; grants abp's.
 - 2026-12-03T01:37Z  recorded 2026-12-03__library-websummit-edition: Dinis 9996483e (01:36:49Z), 52b5448a (01:36:57Z; relay said ~01:40Z).
 - 2026-12-03T01:38Z  recorded 2026-12-03__library-in-place (Dinis e79d6bad, 01:37:19Z); library-websummit-edition marked superseded. Lesson: before signing, read his messages to the end of the transcript, not only to the relayed one.
+- 2026-12-03T01:42Z  recorded 2026-12-03__facts-own-words: Dinis a7524a23 (Editor's session, 01:41:12Z). Refines the licence rule: facts in own words with a link from any source; no copying.
