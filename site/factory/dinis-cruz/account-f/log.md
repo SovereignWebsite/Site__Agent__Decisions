@@ -275,3 +275,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T12:26:17Z cl-6.decisions: P80 applied (abp aa5a33a, c842117 text). P81 to apply at 43ad689.
 - 2026-12-03T12:27:10Z cl-6.decisions: P81 applied (abp 3121b15). Open for Dinis: P79 (rule S4), vault name for P77.
 - 2026-12-03T12:31:27Z cl-6.decisions: P82 approved under S3 against abp e485de7 (security 4f66c00 direct; rights Addendum 5 direct).
+- 2026-12-03T12:32:31Z cl-6.decisions: P82 applied (abp 186ea96). now.md state block written.

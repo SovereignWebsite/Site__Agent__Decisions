@@ -42,5 +42,19 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T12:31:27Z",
  "expires": "2026-12-10T23:59:59Z",
- "status": "in-force (to apply)"
+ "status": "in-force (applied)",
+ "applied": {
+  "by": "cl-6.abp",
+  "policy": "v1.7.201",
+  "commit": "186ea96c88ea150d81874f360eb71f39d562a101",
+  "reported_at": "2026-12-03T12:32:31Z"
+ },
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T12:32:31Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "applied by cl-6.abp (v1.7.201, 186ea96); Dinis told afterwards"
+  }
+ ]
 }
