@@ -1,0 +1,41 @@
+{
+ "v": 2,
+ "id": "2026-12-03__dados-gov-pt-use",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Use dados.gov.pt: its documented API and its open-licence datasets, which Dinis says we have every right to use",
+ "refines": "2026-12-03__official-sources-wikidata-vault, which did not read dados.gov.pt as a robots.txt override: Dinis now says plainly that we should be using it, citing its terms of use",
+ "scope": "dados.gov.pt only. Open-licence datasets only, each dataset's own licence and personal-data law applying, as the terms he linked say (terms read by cl-6.maestro at 02:10Z; not read by cl-6.decisions).",
+ "robots_txt": "he did not mention robots.txt. Maestro reports it answers HTTP 500. Not recorded as a general rule for hosts whose robots.txt blocks reading.",
+ "not_covered": "P49 as a general policy for other hosts: not approved by these words. Applying P49's safeguards to dados.gov.pt (polite rate, honest client name, daily robots.txt check that stops on an explicit disallow) is cl-6.abp's grant, under its own rule on where his words must be.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "https://dados.gov.pt/en/termos-de-utilizacao You just keep getting stuck on this one. Why can't we use the datas.gov.pn? The whole website says the point of this is to publish data sets that are valuable from Portugal. We should be absolutely leveraging this, right? We have all the rights to do it.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "fd1b767e-ac96-4960-b0d3-fc6cc1a42e70",
+    "at": "2026-12-03T02:09:30Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in maestro's transcript with list_events at 2026-12-03T02:11Z, to the end of the transcript",
+    "reading": "'datas.gov.pn' read as dados.gov.pt, the site of the link he gave; answers maestro's 'Waiting on you' item 4 (8f92176f, 02:08:16Z: P49, an email to IMPIC, or both)"
+   },
+   {
+    "dinis_words": "by You, I mean, some of the sessions here.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "c652c10b-e771-4c4d-9850-e1d1c3e8babf",
+    "at": "2026-12-03T02:09:46Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in maestro's transcript with list_events at 2026-12-03T02:11Z, to the end of the transcript",
+    "reading": "'you' in the first message means the agents, not maestro alone"
+   }
+  ],
+  "relayed_by": "cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T02:09:48Z (relay time ~02:10Z)"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T02:11Z",
+ "expires": null,
+ "status": "in-force"
+}
