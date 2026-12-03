@@ -266,3 +266,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T12:17:36Z cl-6.decisions: recorded promptugal-news-move-to-new-site (255c3a8b, 12:16:18Z).
 - 2026-12-03T12:18:13Z cl-6.decisions: recorded p71-parked-p72-yes-keys-blockers (4c2ebdfa, 12:12:46Z).
 - 2026-12-03T12:18:47Z cl-6.decisions: wrote blockers-review-2026-12-03-decisions.md (D1 to D8 and relay costs), companion to abp's review.
+- 2026-12-03T12:19:27Z cl-6.decisions: P76 applied (abp ec26973). P72 applied by abp about 12:12; closes when the Sources replay is in. Domain move: infra asks; his word covers it (ce1cbab); he must remove the domain from the old repository himself.
