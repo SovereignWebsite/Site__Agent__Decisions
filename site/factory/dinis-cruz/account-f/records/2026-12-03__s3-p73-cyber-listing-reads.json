@@ -8,11 +8,12 @@
  "grant": {
   "id": "P73",
   "repo": "PrompTugal/PrompTugal__Agent__ABP",
-  "commit": "294f59208db9aaf61476fff608a70974cf322eae",
+  "commit": "54301d6d753ab6f5cb267a400e4ad66ad9b8b86e",
   "file": "abp/policies.json",
-  "version": "1.7.175",
-  "sha256": "7338aff4640fc47f (as given by cl-6.abp and recomputed by cl-6.security)",
-  "read_by_recorder": "not read here (outside this session's access); bound by commit and hash"
+  "version": "1.7.178",
+  "sha256": "c3e3baf60ae5c119 (as given by cl-6.abp and recomputed by cl-6.security)",
+  "read_by_recorder": "not read here (outside this session's access); bound by commit and hash",
+  "previous_commit": "294f59208db9aaf61476fff608a70974cf322eae"
  },
  "under": "records/2026-12-03__standing-rule-s3.json (in force from 2026-12-03T11:09:43Z)",
  "follows": {
@@ -22,7 +23,7 @@
  },
  "security": {
   "by": "cl-6.security (session_016CrbJNg1XgTNMAitqrwF7p)",
-  "pass": "passed the text at 294f5920 with both corrections in; signed records Security 92f735c (and 9ae55e1, first pass)",
+  "pass": "passed the text at 54301d6d naming cl-6.cyber (12:08Z by its clock); cl-6.security's signed record to follow as its next commit; earlier passes 92f735c and 9ae55e1; cl-6.cyber's key verified in Security 47c2ac9",
   "confirmed_to_recorder": "directly by message"
  },
  "rights": {
@@ -32,17 +33,25 @@
  },
  "replaces": "the request-based records s3-cyber-ncsc-read and s3-cyber-certeu-read (their conditions are carried in P73 as passed); those stay as the trail",
  "not_covered_stays_dinis": [
-  "activating cl-6.data.london (a role start)",
-  "trust in this recorder's key (his ruling on 85737e5)",
-  "the write grant for PrompTugal__News__Data__London",
+  "P74, the write grant for PrompTugal__News__Data__London",
+  "adding cl-6.cyber to that repository's signers pin (a key-trust change)",
   "item-page paths go to cl-6.abp before any item page is read"
  ],
- "applied_by": "cl-6.abp, once the three items above that gate it are in his words in its session",
+ "applied_by": "cl-6.abp; this recorder's key is trusted since Dinis's 6b8dfe9c (12:00:44Z)",
  "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
  "recorded_by": "cl-6.decisions@dinis",
  "recorder_key": "sha256:f662088098fb3f4e",
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T11:50:39Z",
  "expires": "2026-12-10T23:59:59Z",
- "status": "in-force (to apply)"
+ "status": "in-force (to apply)",
+ "reader": "cl-6.cyber (session_016CrbJNBhSPBgzoVUbFCASU), restarted by Dinis as London's cyber feed reader (b52d53ad, 12:00:33Z; record cyber-restart-london-reader)",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T12:03:43Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "reader changed from cl-6.data.london (a draft role) to cl-6.cyber on Dinis's restart word; bound to the redrafted P73 at 54301d6d, passed by cl-6.security and confirmed to this recorder directly"
+  }
+ ]
 }
