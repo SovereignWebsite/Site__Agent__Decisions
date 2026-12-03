@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-03__accept-key-commit-d428ade",
+ "kind": "key-ruling",
+ "item": "Accept the refused key commit d428ade (the eleventh maestro's key, signing e0467879d5021a7c)",
+ "decision": "yes",
+ "summary": "Dinis accepted the eleventh maestro's self-signed key commit in Site__Agent__Maestro__Claude__6, which its Signers gate refused (run 47102225962), with no rewrite of dev, as cl-6.security recommended.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "accept the refused key commit d428ade, no dev rewrite",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "92cc1e2c-6cff-4dbe-b90c-502a6cafc780",
+    "at": "2026-12-03T12:16:31Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T12:17Z",
+    "reading": "the key in d428ade is trusted from its publication; dev is not rewritten"
+   }
+  ]
+ },
+ "key": {
+  "commit": "d428ade",
+  "ssh": "SHA256:RuoI6GY99EHbvCDnUA8/GpuuhWQU2Nij0v7+Hf89Eq8",
+  "signing": "e0467879d5021a7c",
+  "session": "session_016CrbJK661QtBtfLBmMd5LP, child of the tenth maestro (checked with get_session)"
+ },
+ "security": "cl-6.security checked the bytes and the key proof and recommended acceptance (Security cb96282, e9e542d), confirmed to this recorder directly",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:17:00Z",
+ "expires": null,
+ "status": "in-force"
+}
