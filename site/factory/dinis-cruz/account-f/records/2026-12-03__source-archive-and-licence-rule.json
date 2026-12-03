@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "id": "2026-12-03__source-archive-and-licence-rule",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "The vault is our evidence archive of what we collected; only sources whose terms allow copying and distribution are used",
+ "parts": {
+  "rule": "a source is used only if its terms or licence allow us to copy and distribute it; a site whose terms say copyright, do not copy or do not distribute is not used at all",
+  "archive": "for sources that allow it, the vault keeps what we collected as an archive and evidence, with provenance and corrections, like a web archive; a screenshot is stored as well; whether to keep raw HTML or only the text is left open",
+  "relation": "this settles the screenshot point held in 2026-12-03__data-vault-and-our-articles: screenshots and copies only from sources whose terms allow copying; cl-6.rights classifies each source's terms"
+ },
+ "not_covered": [
+  "any host or vault grant (cl-6.abp)",
+  "the raw HTML or text-only choice"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yes, but that's just what the the web archive is doing, and fundamentally, this is what we're doing here. And remember that this is in a vault, so it's kind of like an archive for us to have the reference of the materials that we collected, and we have provenance of what we corrected. So it's actually evidence for us, and also we should store a screenshot of it anyway, also. But and actually, it'd be interesting to see if we actually need to store the raw HTML or if we already just store the text of it, because we could also do that, right? But why can't we store it? All this is public anyway.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "5b4a1276-1e53-4822-b5ee-8ce0d05caa66",
+    "at": "2026-12-03T01:33:16Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:34Z"
+   },
+   {
+    "dinis_words": "And we go for websites that allow us to do that. If the website has the copyright, don't copy, don't distribute, then we just don't use it.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "34d154e8-9e2a-4f5f-a3fa-d8bd58cd79cd",
+    "at": "2026-12-03T01:33:29Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:34Z",
+    "reading": "the second message qualifies the first: archiving and screenshots only for sites that allow it"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:33:46Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:34Z",
+ "expires": null,
+ "status": "in-force"
+}
