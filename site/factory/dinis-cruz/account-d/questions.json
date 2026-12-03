@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-03T13:07:50Z",
+ "updated": "2026-12-03T13:09:59Z",
  "items": [
   {
    "id": "delegation",
@@ -26,6 +26,12 @@
    "where": "your choice",
    "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/briefs/2026-11-24-morning-sync.md",
    "say": "yes to 1 to 6 (or name the changes), or tell me it is settled"
+  },
+  {
+   "id": "historian-abp-keeper",
+   "what": "Site__Agent__Historian's ABP (site/policy/abp.json, sha256 4567215b1258f9dc) names cl-1.crm.historian@SovereignWebsite.dinis as keeper; the work moved to cl-4.crm.historian@dinis (session_015gaHdeN7ghJ6fgY6fAmQq2). Policy files need your yes. Its proposal, which I support: name the keeper by role ('the CRM historian, on whichever account') so future moves need no policy change. Low urgency: it works as cl-1's successor meanwhile and touches nothing in site/policy/.",
+   "where": "cl-4.crm.historian's session (https://claude.ai/code/session_015gaHdeN7ghJ6fgY6fAmQq2)",
+   "say": "yes, name the Historian keeper by role in its ABP"
   }
  ],
  "closed": [
