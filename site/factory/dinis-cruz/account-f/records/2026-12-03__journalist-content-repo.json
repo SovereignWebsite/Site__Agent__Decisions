@@ -1,0 +1,68 @@
+{
+ "v": 2,
+ "id": "2026-12-03__journalist-content-repo",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "cl-6.journalist gets its own public content repository, holding vaults and publishing its articles as JSON and some Markdown; loaded copies of source pages go in public vaults in the Library, as library items",
+ "repository_as_proposed": "PrompTugal__News__Journalist (the journalist's name in proposal b6a10ac, PrompTugal__Agent__Journalist dev, proposals/2026-12-03-journalist-content-repo.md; his 'Yes' came 31 s after it). He did not type the name; if he gives another, his replaces it.",
+ "rule": "we store no data that cannot be stored publicly; source copies are public library items, so only sources whose terms allow copying and distribution are copied (2026-12-03__source-archive-and-licence-rule, 2026-12-03__facts-own-words)",
+ "refines": "cl-6.rights 179a811, as far as it kept loaded copies and screenshots private: there is no private evidence store (also 2026-12-03__vault-deleted-public-only). Which classes may be stored whole, and screenshots, are for cl-6.rights to rule; the journalist asked it at 02:06Z.",
+ "not_covered": "creating the repository is an IaC PR by cl-6.infra that Dinis merges; the article handover to the Editor and the Lampsy draft are for the Editor",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "So you should not be working with a bunch of other repos here, right? Because you can also clone them as read-only. In fact, some of these you should be adding your content to those repos.",
+    "session": "https://claude.ai/code/session_016CrbJLKhavAwkyS5igaMpF",
+    "event_uuid": "bed29460-e2bc-496f-b917-04c650112331",
+    "at": "2026-12-03T01:59:09Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the journalist's transcript with list_events at 2026-12-03T02:07Z, to the end of the transcript",
+    "reading": "context"
+   },
+   {
+    "dinis_words": "So interesting. You should be writing to the main one, right? Unless we create, I think we might need to create a vault for you that also has articles. Yeah, I think we need a vault for you because that means that then all our articles come from there. We have a very strong provenance for it. What do you reckon?",
+    "session": "https://claude.ai/code/session_016CrbJLKhavAwkyS5igaMpF",
+    "event_uuid": "84e207c8-e7b6-4927-b4c3-6f0d62ea6fc9",
+    "at": "2026-12-03T02:04:16Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the journalist's transcript with list_events at 2026-12-03T02:07Z, to the end of the transcript",
+    "reading": "his idea"
+   },
+   {
+    "dinis_words": "By Vault, I mean GitHub repo for this.",
+    "session": "https://claude.ai/code/session_016CrbJLKhavAwkyS5igaMpF",
+    "event_uuid": "c4bee954-971c-49de-9b67-0705a9ca5f9f",
+    "at": "2026-12-03T02:04:26Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the journalist's transcript with list_events at 2026-12-03T02:07Z, to the end of the transcript",
+    "reading": "'vault' here means a GitHub repository"
+   },
+   {
+    "dinis_words": "You're going to have a vault or several vaults in there, but your content also gets published in JSON files and some Markdown in this repo that is focused for you.",
+    "session": "https://claude.ai/code/session_016CrbJLKhavAwkyS5igaMpF",
+    "event_uuid": "3b0645ac-f6ce-4278-9da9-ab0c6744a83a",
+    "at": "2026-12-03T02:04:48Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the journalist's transcript with list_events at 2026-12-03T02:07Z, to the end of the transcript",
+    "reading": "the direction: a repo focused on the journalist, with vaults, publishing JSON and Markdown"
+   },
+   {
+    "dinis_words": "Yes, but the loaded copies of the source pages stay in public vaults in the library because we're not going to store any data that can't be stored publicly. But they are library items.",
+    "session": "https://claude.ai/code/session_016CrbJLKhavAwkyS5igaMpF",
+    "event_uuid": "2fae9898-b820-4267-afe8-5c57eda26e99",
+    "at": "2026-12-03T02:05:50Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the journalist's transcript with list_events at 2026-12-03T02:07Z, to the end of the transcript",
+    "reading": "answers the journalist's proposal db0fecc8 (02:05:19Z, naming PrompTugal__News__Journalist): yes, with the evidence store changed from private to public library vaults"
+   }
+  ],
+  "relayed_by": "cl-6.maestro via cl-6.conductor, queued 2026-12-03T02:05:47Z (relay time ~02:00Z)"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T02:08Z",
+ "expires": null,
+ "status": "in-force"
+}
