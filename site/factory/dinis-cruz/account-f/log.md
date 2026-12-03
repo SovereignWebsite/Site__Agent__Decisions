@@ -265,3 +265,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T12:17:00Z cl-6.decisions: recorded accept-key-commit-d428ade (92cc1e2c, 12:16:31Z). Security: Sources replay 1dd6ca6 waits for a masking commit (private address in the Editor's read log); finding S-2026-12-03-c for cl-6.editor.
 - 2026-12-03T12:17:36Z cl-6.decisions: recorded promptugal-news-move-to-new-site (255c3a8b, 12:16:18Z).
 - 2026-12-03T12:18:13Z cl-6.decisions: recorded p71-parked-p72-yes-keys-blockers (4c2ebdfa, 12:12:46Z).
+- 2026-12-03T12:18:47Z cl-6.decisions: wrote blockers-review-2026-12-03-decisions.md (D1 to D8 and relay costs), companion to abp's review.
