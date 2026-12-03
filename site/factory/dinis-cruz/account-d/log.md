@@ -19,3 +19,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T13:09Z  cl-4.crm.historian: ABP keeper names cl-1; policy change is Dinis's (site/policy/** gated); added historian-abp-keeper to questions.json.
 - 2026-12-03T13:10Z  C8 merged into historian-abp-keeper (by role, covers other CRM agent repos); C9 noted as a Factory seed gap.
 - 2026-12-03T13:11Z  C1: pre-approval carries (historian, ontologist, qa, librarian attached all); restart list is keeper, admin-dev, onboarding, design.
+- 2026-12-03T13:14Z  C8 results: Historian keeper names cl-1; Ontologist, Librarian, QA name cl-1 in 'about' only, keeper unnamed; Sherpa pending. questions.json line updated.
