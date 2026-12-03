@@ -1,0 +1,59 @@
+{
+ "v": 2,
+ "id": "2026-12-03__decisions-6-decides",
+ "kind": "delegation",
+ "item": "cl-6.decisions decides account 6's routine asks with a panel of five",
+ "decision": "delegate",
+ "summary": "Dinis, in cl-6.decisions' own session, delegated account 6's routine asks to cl-6.decisions, decided only when the panel of five agrees, each member a real agent signing its opinion with its own key. Any disagreement goes to Dinis.",
+ "scope": {
+  "may_decide": [
+   "cl-6.abp's grants (P-numbers) for routine asks",
+   "starts, refreshes and wakes of agents in existing roles",
+   "IaC home repositories for roles Dinis has named",
+   "add_repo for an agent's own role repository"
+  ],
+  "never": [
+   "one-way doors: trust in keys, AWS, GitHub App privileges, money, legal commitments, private people's details, deleting, connectors, main, the rules themselves",
+   "new roles"
+  ],
+  "panel": {
+   "chair": "cl-6.decisions (gathers asks, runs blocks, signs records, sends them to cl-6.abp)",
+   "five": [
+    "cl-6.security@PrompTugal.dinis (website, keys, pages)",
+    "cl-6.security@dinis (IaC, factory)",
+    "cl-6.rights (terms, licences)",
+    "cl-6.maestro@dinis (account view, blind spots)",
+    "cl-6.telemetry (cost)"
+   ],
+   "source": "cl-6.maestro's proposal of 2 Dec 13:06:28Z (event 36a53b2d), the proposal this line was written for",
+   "domain_voices": "the Editor, the conductors, cl-6.observability when touched",
+   "abp": "applies signed records; never votes on its own drafts"
+  },
+  "rules": [
+   "a decision needs every one of the five to agree, each opinion signed by its own key and committed; an unsigned opinion (for example a key not yet published) does not count",
+   "any disagreement or abstention goes to Dinis",
+   "each record names this delegation, the block, the opinions and an expiry",
+   "a relaxation of access is a routine ask only if it is an ABP grant of the kinds above; anything wider goes to Dinis"
+  ]
+ },
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "cl-6.decisions decides account 6's routine asks itself (ABP grants, agent starts, refreshes and wakes in existing roles, IaC homes and add_repo for named roles) when the panel of five agrees, one-way doors and new roles excepted; any disagreement comes to me",
+    "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+    "event_uuid": "9273ccfc-4db6-4d0b-9bdf-e87eaea35634",
+    "at": "2026-12-03T00:45:56Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in this session's transcript with list_events at 2026-12-03T00:46Z",
+    "reading": "the exact line on card decisions-delegation, typed in cl-6.decisions' own session"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T00:46Z",
+ "expires": null,
+ "status": "in-force"
+}

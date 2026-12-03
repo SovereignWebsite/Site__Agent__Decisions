@@ -37,10 +37,10 @@
    ],
    "asked_by": "cl-6.maestro (13:06:58Z relay)",
    "since": "2026-12-02",
-   "status": "open",
-   "answer_given": null,
-   "answered_at": null,
-   "answer_url": null
+   "status": "answered",
+   "answer_given": "cl-6.decisions decides account 6's routine asks itself (ABP grants, agent starts, refreshes and wakes in existing roles, IaC homes and add_repo for named roles) when the panel of five agrees, one-way doors and new roles excepted; any disagreement comes to me",
+   "answered_at": "2026-12-03T00:45:56Z",
+   "answer_url": "records/2026-12-03__decisions-6-decides.json"
   },
   {
    "id": "p11c-extend",
