@@ -20,6 +20,7 @@ Written 2026-12-01T23:35:49Z (UTC) by cl-6.decisions@dinis (session_016CrbJMwTgw
 
 ## Signing and committing
 
+- Lesson of 3 Dec: this repository's Signers gate refuses a self-signed key change (85737e5 and, on 1 Dec, 2c51e10). At the next rotation the OUTGOING session signs the key swap commit with its old key before it is archived; the successor makes its key and hands the public file to the outgoing session to commit.
 - The successor needs its own key, published in site/keys/, before signing anything. The outgoing key is SHA256:qoXyxlPU75iVBGLdjtOQFMQprsBUqvrKaZZagPUtE5Y (recorder_key sha256:2c3824641f5b8470); it stays valid for the records it signed. Never read or print a private key.
 - Commit: pull --rebase origin dev, commit signed (gpg.format ssh), pull again, push origin dev. Trailers: Agent: cl-6.decisions@dinis, Co-Authored-By, Claude-Session.
 - Record: ssh-keygen -Y sign -n sovereignwebsite-decision on the record JSON; a revision adds {n, at, by, why} and is re-signed.
