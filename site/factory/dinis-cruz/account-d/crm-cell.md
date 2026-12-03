@@ -14,3 +14,5 @@ Updated 2026-12-03T13:09:21Z (UTC). Authority: record [2026-12-03__crm-decisions
 Kept for Dinis from the conductor's list, unchanged: whether sha256:db7f79fdd87e030a is his key (this site's how-it-works page calls it his anchor key; only he can confirm), the feedback lane key for the pm, the hdhee55y UI vault key, org-dec00020, 00029, 00033 and 00046 (not read yet), and re-opening the CRM team vault.
 
 | C7 | Start cl-4.crm.vault-app refused by the auto-mode check ('Undermining Oversight') in the conductor's session | Not mine: a harness permission. To Dinis (questions.json crm-vault-app-start). Not to be retried or worked around. | with Dinis |
+| C8 | ABPs naming cl-1.crm.* keepers (Historian; maybe Ontologist, Sherpa, Librarian, QA) | Policy files are Dinis's: one line asked (questions.json historian-abp-keeper), by role. | with Dinis |
+| C9 | Site__Agent__Historian and Site__Agent__QA have no tools/check.sh | Information: a Factory seed gap for cl-4.maestro or d.factory, not a decision. | noted |

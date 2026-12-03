@@ -17,3 +17,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T13:09Z  [2026-12-03__crm-c4-retire-cl-1-keys](records/2026-12-03__crm-c4-retire-cl-1-keys.json)  C4 yes with cl-4.security's conditions (76d72e7). C3: security agrees with conditions; counsel pending.
 - 2026-12-03T13:09Z  C6: cl-4.conductor.crm reports Dinis also chose AgileCell__Tool__CRM in d.factory's session (not read at source; same outcome) and that it is requested on SovereignWebsite__IaC dev d307390 for the next org apply.
 - 2026-12-03T13:09Z  cl-4.crm.historian: ABP keeper names cl-1; policy change is Dinis's (site/policy/** gated); added historian-abp-keeper to questions.json.
+- 2026-12-03T13:10Z  C8 merged into historian-abp-keeper (by role, covers other CRM agent repos); C9 noted as a Factory seed gap.
