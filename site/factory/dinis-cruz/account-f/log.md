@@ -235,3 +235,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T11:09:19Z cl-6.decisions: security recommends Dinis's ruling on 85737e5; line sent via the maestro; key proof (promptugal-keyproof) sent to security; restart.md now says the outgoing session signs the next key swap.
 - 2026-12-03T11:09:53Z cl-6.decisions: recorded blackhat-eu-london-task (fb6aaa6c, 11:08:38Z); lifts the London pause for this task only; which site is open for Dinis. Security: key proof verified, key fully checked.
 - 2026-12-03T11:10:41Z cl-6.decisions: recorded maestro-claude-6-own-site (1eccbf34, 11:09:35Z); address and IaC attach his.
+- 2026-12-03T11:11:20Z cl-6.decisions: S3 in force (bf9b7983, 11:09:43Z, abp session, read at source); record r3.
