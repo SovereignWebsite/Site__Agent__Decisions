@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "id": "2026-12-03__cyber-angle-london",
+ "kind": "direction-words",
+ "item": "Cyber security becomes a third angle of the site (AI, Tech and Cyber), with data feeds of recent cyber security events and incidents, run from the London office and its correspondents",
+ "decision": "direction",
+ "summary": "Dinis added cyber security as an angle of the site, so the focus is AI, Tech and Cyber, with data feeds from the latest cyber security events and incidents as real, fresh data, run from the London office and the correspondents there.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "hi , can we add another angle to this site with is cyber security, so our focus is AI, Tech and Cyber , where we will also get data feeds from the latest cyber security events and incidents, which in a way are a great way to have real and fresh data\n\nlet's do this from the London office and the correspondents there",
+    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+    "event_uuid": "9785f919-5868-4f8a-ba1e-0777e685e81e",
+    "at": "2026-12-03T11:41:06Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T11:42Z",
+    "reading": "a direction: the site's focus widens to AI, Tech and Cyber; cyber security events and incidents are a source of data feeds; the London team and its correspondents run it. It lifts the London pause (record london-paused) for this angle too. Each feed and host is a new source that follows this direction, so it comes to cl-6.decisions under S3 after rights' ruling and security's pass."
+   }
+  ]
+ },
+ "limits": [
+  "no new role or repository is approved here ('correspondents' means London's existing roles unless Dinis names new ones)",
+  "feeds carrying personal data about individuals (for example victims named in incident reports) are private data and stay his",
+  "each host needs rights' ruling on its terms first"
+ ],
+ "task_file": "Site__Agent__Maestro__Claude__6 f1615ea, plans/2026-12-03-cyber-angle/task.md, as reported by the maestro; not read here",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T11:42:56Z",
+ "expires": null,
+ "status": "in-force"
+}
