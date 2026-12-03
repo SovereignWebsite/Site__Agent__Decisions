@@ -203,3 +203,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T01:17Z  recorded 2026-12-03__official-sources-wikidata-vault: Dinis 9c43b303 (01:14:54Z), 70e5e85d (01:16:03Z). Wikidata via bulk dumps into a vault; dados.gov.pt wanted by a lawful route, not read as a robots.txt override.
 - 2026-12-03T01:22Z  recorded 2026-12-03__squads-named-start: Dinis 99582e90 (01:21:59Z) 'yes, I name the squads as written, start them on Opus', answering the line in maestro's 248993dd (01:20:58Z). Ten agents named.
 - 2026-12-03T01:28Z  recorded 2026-12-03__data-vault-and-our-articles: Dinis in the Editor's session 9e5b9e63, 4be03f8b, 5c29f1b1, 911af46f (01:21:45Z to 01:25:05Z).
+- 2026-12-03T01:29Z  recorded 2026-12-03__back-office-split-and-seeding: Dinis d52c9da1 (maestro, 01:28:43Z) and 46ac698f, 0e294c96 (infra, 01:25 to 01:26Z). Vault custody and cl-6.vault still wait on his lines.

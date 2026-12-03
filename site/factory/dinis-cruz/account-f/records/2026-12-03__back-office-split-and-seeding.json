@@ -1,0 +1,59 @@
+{
+ "v": 2,
+ "id": "2026-12-03__back-office-split-and-seeding",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Home logistics and working pages move to the back office; admin domain later; seeding order for the four new repositories",
+ "parts": {
+  "1_back_office": {
+   "what": "cl-6.maestro's three recommendations (01:27:23Z, event a0428a27), agreed: (1) all home page logistics blocks (status, data counts, process and team) move to the back office; the home keeps stories, the map, regions and the small video; (2) the proof, decision graph, story board, pieces and desks pages move to the back office, not the public site; (3) the admin domain comes later, after cl-6.security rules on exposure; until then the back office uses GitHub's default address and everything in it is public"
+  },
+  "2_seeding_order": {
+   "what": "cl-6.infra's standing order for PrompTugal__News__Website, PrompTugal__News__Newsroom, AgileCell__Data__PrompTugal-Collection and AgileCell__Sites__PrompTugal-Sources, without Dinis as a step: start each lead; each lead commits its own key first, alone; cl-6.infra adds the seed (CI files byte for byte from PrompTugal__Agent__Infrastructure da975be, a signers pin naming the lead, board/keys.json from the live site at a named commit), or the lead does if cl-6.infra is unreachable; cl-6.security reviews each seed commit",
+   "source": "the order as cl-6.infra reported it (relayed by cl-6.maestro); cl-6.infra's proposal text was not read by cl-6.decisions",
+   "also": "merge IaC #52 (the sources repository); cl-6.infra reports it merged as d69dcb3"
+  }
+ },
+ "not_covered": [
+  "the vault key custody design (Security 412dbe5) and cl-6.vault: both still wait on his lines",
+  "any exposure or domain for the back office"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Agree with your 3.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "d52c9da1-2465-4d07-ad98-269f1f032d64",
+    "at": "2026-12-03T01:28:43Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:29Z",
+    "reading": "answers cl-6.maestro's three numbered recommendations at 01:27:23Z (a0428a27)"
+   },
+   {
+    "dinis_words": "use your order, and merge #52",
+    "session": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
+    "event_uuid": "46ac698f-4c20-431a-a43c-3520ac456ebd",
+    "at": "2026-12-03T01:25:10Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.infra's transcript with list_events at 2026-12-03T01:29Z"
+   },
+   {
+    "dinis_words": "Yes. Use that order, but just make sure that the whole thing doesn't grind to a halt. that needs me as a dependency because that wouldn't work.",
+    "session": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
+    "event_uuid": "0e294c96-2747-4737-9ef3-ebab6b783742",
+    "at": "2026-12-03T01:26:04Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.infra's transcript with list_events at 2026-12-03T01:29Z",
+    "reading": "the order must not have him as a step"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:29:00Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:29Z",
+ "expires": null,
+ "status": "in-force"
+}
