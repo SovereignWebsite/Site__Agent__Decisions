@@ -1,7 +1,21 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-03T15:32:00Z",
+ "updated": "2026-12-03T15:35:00Z",
  "items": [
+  {
+   "id": "three-starts",
+   "from": "cl-8.maestro@dinis (relaying Dinis ~15:33 UTC: \"the decision agent needs to be able to do this\")",
+   "what": "Three actions waiting for a signed record. The panel does not exist yet, so the only authority is your direct word in cl-8.decisions's session. 1) cl-8.conductor.account (session_015gaHdbahPggyFfBF7gmLWZ) starts cl-8.abp first, then cl-8.security, cl-8.strategy, cl-8.accountant, cl-8.counsel, each with its Site__Agent__<Role> as source_url (requests/2026-12-03__cl-8-governance-panel.json, team.md). 2) cl-8.aws.iam (session_015gaHdcGPLcxEsmA31PCVLd) attaches Site__Platform__AWS with push (refused: \"[Unauthorized Access]\"; the same attach worked for cl-8.conductor.aws and cl-8.aws.lambda). 3) cl-8.jml (session_015gaHddTnU9KgfprcGnoNLs) attaches Site__Agent__JML with push (refused twice, same words).",
+   "options": [
+    "yes to all three",
+    "yes to some (say which)",
+    "no"
+   ],
+   "where": "this session only (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B): the record must carry your direct words",
+   "say": "yes: 1) cl-8.conductor.account starts cl-8.abp, cl-8.security, cl-8.strategy, cl-8.accountant and cl-8.counsel; 2) cl-8.aws.iam attaches Site__Platform__AWS with push; 3) cl-8.jml attaches Site__Agent__JML with push",
+   "caution": "the refusals came from each session's own permission check; a signed record may not satisfy it. Each agent reports word for word if refused again.",
+   "status": "open"
+  },
   {
    "id": "panel-starts",
    "from": "cl-8.maestro@dinis and cl-8.decisions@dinis",
