@@ -1,0 +1,38 @@
+{
+ "v": 2,
+ "id": "2026-12-03__accept-key-commit-85737e5",
+ "kind": "key-ruling",
+ "item": "Accept the refused key commit 85737e5 (cl-6.decisions' new key sha256:f662088098fb3f4e)",
+ "decision": "yes",
+ "summary": "Dinis accepted the self-signed key commit that this repository's Signers gate refused, as on 1 December, with no rewrite of dev. cl-6.security had checked the key bytes and a key proof.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "accept the refused key commit 85737e5 (verified by cl-6.security: self-signed, session a child of the maestro's), as on 1 Dec (2c51e10); no dev rewrite",
+    "session": "https://claude.ai/code/session_016CrbJKpf6kzukiBSJjC1ZK",
+    "event_uuid": "6b8dfe9c-4c1d-44da-b7cb-3a7b9417bb76",
+    "at": "2026-12-03T12:00:44Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T12:02Z, to the end of the transcript then (12:01:57Z)",
+    "reading": "the line put to him, typed in cl-6.abp's session: the key in 85737e5 is trusted from its publication; dev is not rewritten; the same applies to the 1 December key commit 2c51e10"
+   }
+  ]
+ },
+ "key": {
+  "signing": "sha256:f662088098fb3f4e",
+  "ssh": "SHA256:tL8LuoaHpCJgq/kRhIgulT5uA0WA8wYVnlebg44oD8Y",
+  "published": "85737e5, 2026-12-03T10:50:22Z",
+  "security": "bytes and key proof checked by cl-6.security (session_016CrbJNg1XgTNMAitqrwF7p)"
+ },
+ "applied_by_abp": "policies.json v1.7.177 (sha256:ccfbfd1d8e2737fa), dev 9f4877ed359adea64e9c3fee4aa3b0460db3bc79, S1.rotations, as cl-6.abp reports",
+ "note": "this record is signed by the key it concerns; its authority is his words above, not the signature",
+ "lesson": "restart.md: at the next rotation the outgoing session signs the key swap before it is archived",
+ "relayed_by": "cl-6.abp, who gave the time as about 11:55Z; at source it is 12:00:44Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:02:33Z",
+ "expires": null,
+ "status": "in-force"
+}
