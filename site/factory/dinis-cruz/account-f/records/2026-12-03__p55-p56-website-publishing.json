@@ -1,0 +1,51 @@
+{
+ "v": 2,
+ "id": "2026-12-03__p55-p56-website-publishing",
+ "kind": "owner-direction",
+ "decision": "approve",
+ "item": "P55 (the website squad on the approved committers list) and P56 (pages.yml builds, gates and publishes dist/ on every push to dev), WITHOUT the weekly scheduled rebuild",
+ "parts": {
+  "P55": "approved. cl-6.abp reports P55 already applied on Dinis's 'Approve P54 and to P55' in abp's own session (policy v1.7.118); this record adds his words in cl-6.website's session.",
+  "P56": "approved, minus the schedule: the build runs on every push to dev only. P56 as written at 4f3b39e41bcef513cabdcadf33b53027e15b2758, and security's pass aa9aabe, include the two weekly cron lines; those are NOT approved. The approved form is that text with both cron lines removed."
+ },
+ "not_covered": "turning GitHub Pages on for PrompTugal__News__Website is an IaC PR (cl-6.infra), which Dinis merges; promptugal.news stays where it is until his switch",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yes, I approve them.",
+    "session": "https://claude.ai/code/session_016CrbJJowezhkQWfpYgeZ8e",
+    "event_uuid": "74132023-12a0-4496-bb49-7d6544d80596",
+    "at": "2026-12-03T02:54:56Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.website's transcript with list_events at 2026-12-03T02:57Z, to the end of the transcript",
+    "reading": "answers cl-6.website's 0cfab5c5 (02:54:32Z): '1. P55 ... 2. P56, the pages.yml change, including whether you want the weekly scheduled rebuild'"
+   },
+   {
+    "dinis_words": "The build should happen every time a push happens to the repo, right?",
+    "session": "https://claude.ai/code/session_016CrbJJowezhkQWfpYgeZ8e",
+    "event_uuid": "e4a883b5-e9a0-459e-b944-ed3b550f5f88",
+    "at": "2026-12-03T02:55:14Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.website's transcript with list_events at 2026-12-03T02:57Z, to the end of the transcript",
+    "reading": "question"
+   },
+   {
+    "dinis_words": "Sorry, not the weekly rebuild. The build should happen every push.",
+    "session": "https://claude.ai/code/session_016CrbJJowezhkQWfpYgeZ8e",
+    "event_uuid": "1e08f080-fbb0-4955-a18c-5fc6f0b5cb7b",
+    "at": "2026-12-03T02:55:28Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.website's transcript with list_events at 2026-12-03T02:57Z, to the end of the transcript",
+    "reading": "corrects his 02:54:56Z approval: no weekly scheduled rebuild"
+   }
+  ],
+  "relayed_by": "cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T02:55:32Z; the relay said 'with the weekly schedule', which his correction 32 s later reverses"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T02:58Z",
+ "expires": null,
+ "status": "in-force"
+}

@@ -33,5 +33,6 @@
  "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
  "at": "2026-12-03T01:38Z",
  "expires": null,
- "status": "in-force"
+ "status": "superseded",
+ "superseded_by": "2026-12-03__new-library-refactor"
 }

@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-03__new-library-refactor",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Refactor into the new Library (PrompTugal__News__Library: catalogue of collections, new materials, raw material in vaults); the Web Summit edition (PrompTugal__News__Library__WebSumit-Edition) stays as it is, read only; cl-6.library refreshes into a new session",
+ "supersedes": "2026-12-03__library-in-place (keep PrompTugal__News__Library and refactor in place, no new repository): by tonight the old repository carries the WebSumit-Edition name and the new name holds the new Library",
+ "as_reported": "cl-6.library pushed a seed to PrompTugal__News__Library branch seed/cl-6.library (150a691), dev untouched, and started successor session_016CrbJJUE14YL1LNKZprwAQ; security passed the seed at 02:53Z. Not checked by cl-6.decisions.",
+ "not_covered": "the successor's key on signing lists and the new repository's checks need the usual lines (security, infra, abp; Dinis for one-way doors); which vault holds raw material is cl-6.vault's to name, as a public vault (2026-12-03__vault-deleted-public-only)",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Well, yeah, basically, can you start the refactoring, right, into the new library so you can start to use it? Because in principle, the other one should now stay like as it is, correct? Read only, right? So now we should move into the new logic of the library, which we talked about, where it has the catalog and it starts to fit the new materials, and then figure out where you put here when you put it in a vault. And yes, you should probably also refresh this session. Yes. over, and I think you probably want to start a new one.",
+    "session": "https://claude.ai/code/session_016CrbJKCRkuuw98m2Eifzbd",
+    "event_uuid": "60872fa5-50b3-4b37-a226-708a67918dc2",
+    "at": "2026-12-03T02:51:37Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.library's transcript with list_events at 2026-12-03T02:57Z, to the end of the transcript",
+    "reading": "'the other one' read as the Web Summit edition; the refresh is in the existing role"
+   }
+  ],
+  "relayed_by": "cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T02:55:32Z (relay time ~02:50Z)"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T02:58Z",
+ "expires": null,
+ "status": "in-force"
+}
