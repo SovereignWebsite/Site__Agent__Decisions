@@ -1,0 +1,53 @@
+{
+ "v": 2,
+ "id": "2026-12-03__p71-parked-p72-yes-keys-blockers",
+ "kind": "decision-words",
+ "item": "P71 parked; P72 yes; one active key per agent per account; review every question that reached him: procedural or real",
+ "decision": "four parts, below",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "\"P71: YouTube replays for the Web Summit channel\" lets drop this for now, we will need to look at this embeding of sessions later\n\nP72: the Sources cell's first commits. yes that is right\n\nThe newsroom key grant: ok ,but please take into account that we now need to support multiple agents across multiple accounts working on the same repo, which means that we will have multiple keys being active at the same time, the key requirement is that we only have one active per account (which means that the handover between old/new sessions of the the same agent, need to do this key retire and new key publish in sequence)\n\nwhat is VERY important is that we don't introduce blockers here that 'procedural' vs 'security/actual-requirement' , so you should actively be investigating why I was asked a question (in collaboration with the decisions agent) and see if those questions and blockers from the Claude agent are actually valid (i.e. warrented an stop, or we can improve our ABPs to take those corner cases into account)",
+    "session": "https://claude.ai/code/session_016CrbJKpf6kzukiBSJjC1ZK",
+    "event_uuid": "4c2ebdfa-2c18-4184-a323-73357d9e00a7",
+    "at": "2026-12-03T12:12:46Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T12:18Z, to the end of the transcript then (12:17:37Z)"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "n": 1,
+   "item": "P71 (YouTube replays for the Web Summit channel)",
+   "decision": "parked",
+   "reading": "dropped for now; embedding of sessions to be looked at later. No YouTube key is created; record youtube-api-key-steps is paused by this word"
+  },
+  {
+   "n": 2,
+   "item": "P72 (the Sources cell's first commits)",
+   "decision": "yes",
+   "reading": "P72 as cl-6.abp put it to him; cl-6.abp applied it (v1.7.188, as it reports). It also matches his 12:13:05Z steps in cl-6.sources' session (record sources-dev-reset-and-reseed)"
+  },
+  {
+   "n": 3,
+   "item": "The Newsroom key grant (cl-6.vault's key in the Newsroom pin)",
+   "decision": "yes, with a rule",
+   "reading": "yes to the key grant, with the rule that many agents across many accounts may work on one repository, so several keys are active at once; the requirement is ONE active key per agent per account, and a session handover retires the old key and publishes the new one in sequence. cl-6.abp drafted P78 (the swap) and P79 (rule S4: same-id key swaps on security's pass) from it"
+  },
+  {
+   "n": 4,
+   "item": "Blockers: procedural or real",
+   "decision": "direction",
+   "reading": "cl-6.abp, with cl-6.decisions, investigates every question that reached him and asks whether it warranted a stop or whether the ABPs can be improved to cover the case; procedural stops should not reach him"
+  }
+ ],
+ "also": "cl-6.abp corrected its applied S3 text: its key-trust carve-out was not his words (v1.7.188)",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:18:13Z",
+ "expires": null,
+ "status": "in-force"
+}
