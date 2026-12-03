@@ -43,5 +43,14 @@
  "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
  "at": "2026-12-03T01:37Z",
  "expires": null,
- "status": "in-force"
+ "status": "superseded",
+ "superseded_by": "2026-12-03__library-in-place",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T01:38Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "Dinis reversed it at 01:37:19Z (e79d6bad), 22 seconds after 52b5448a and before this record was signed; the recorder missed the later message. Superseded by 2026-12-03__library-in-place."
+  }
+ ]
 }

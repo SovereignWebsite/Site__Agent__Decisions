@@ -1,0 +1,37 @@
+{
+ "v": 2,
+ "id": "2026-12-03__library-in-place",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Keep PrompTugal__News__Library and refactor it in place; no rename, no new repository",
+ "summary": "Dinis reversed his 01:36:57Z 'Web Summit edition, then start new' 22 seconds later. PrompTugal__News__Library stays, and cl-6.library refactors it in place for the Library (2026-12-03__the-library); the Web Summit material stays in it as its first collection, frozen (cl-6.maestro's reading).",
+ "supersedes": "2026-12-03__library-websummit-edition (7e2e876)",
+ "parts": {
+  "site": "library.promptugal.news keeps serving from it; any change to its publishing goes to cl-6.security",
+  "raw_material": "raw licensed material stays in the vaults; the repository holds links and hashes only"
+ },
+ "not_covered": [
+  "any grant for cl-6.library (cl-6.abp, P53)"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "All right. So let's keep it in place. Fine.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "e79d6bad-fd05-4082-86fe-2f2b9193105b",
+    "at": "2026-12-03T01:37:19Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:38Z",
+    "reading": "relayed as about 01:42Z; the event is 01:37:19Z"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:37:30Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:38Z",
+ "expires": null,
+ "status": "in-force"
+}
