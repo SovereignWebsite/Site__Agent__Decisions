@@ -1,0 +1,71 @@
+{
+ "v": 2,
+ "id": "2026-12-03__sources-homepage-scouts",
+ "kind": "owner-direction",
+ "item": "Homepage map first and in-page YouTube player; drop sources we cannot access legally; 10 to 30 stories nationwide, more agents allowed",
+ "decision": "direct",
+ "parts": {
+  "1_homepage": {
+   "what": "keep the map first on phones; try the in-page YouTube player keeping YouTube's own origin (answers cl-6.homepage's two questions of 2 Dec 16:39Z and 18:09Z)",
+   "not_covered": "shipping it: a new test and cl-6.security's review of the frame (frame-src) come first"
+  },
+  "2_sources": {
+   "what": "drop every news item from feeds we cannot access legally; focus on the sources we can access; an admin page per region and per source; start the next batch of sources"
+  },
+  "3_scale": {
+   "what": "find 10, 20, 30 sources and stories across the whole country; an amazing homepage; cl-6.maestro may start more agents, including more rights ('legal') agents, and connect the dots",
+   "note": "this covers cl-6.maestro starting agents in existing roles for this work. At 00:44Z it started seven region scouts on PrompTugal__Agent__Reader and two rights helpers on PrompTugal__Agent__Rights (drafts only, cl-6.rights signs), as it reports; cl-6.decisions has not checked those sessions. Their access is cl-6.abp's grants as they stand; this record widens no access."
+  }
+ },
+ "not_covered": [
+  "any new host, grant or website access",
+  "the panel delegation (card decisions-delegation)"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "keep the map first, and iPlayer, keeping the YouTube's origin.",
+    "session": "https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5",
+    "event_uuid": "b124fe20-f0b8-4667-a254-1606e3fcabf0",
+    "at": "2026-12-03T00:34:43Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T00:46Z",
+    "reading": "'iPlayer' read as 'in-page player'; relayed as about 00:35Z."
+   },
+   {
+    "dinis_words": "Okay, so I think we should drop every news from news feeds that we can't access legally, and let's just focus on the sources that we can access, that we have. So do we have a page that I can see every source and the news that we get from it and the data feed that we have from it, right? Sort of like an admin page that I can go per region, per source, and see what's there. And should we start the next batch of sources so we can start to have a lot more coverage?",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "d1eca191-90dc-4105-bf55-d1389e569e8d",
+    "at": "2026-12-03T00:39:06Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T00:46Z",
+    "reading": "relayed as about 00:38Z."
+   },
+   {
+    "dinis_words": "We're currently at 66%, and we have 7 hours to use it. So I think we can go to town. So I think we can literally fire up lots and lots of sessions, connected to their repo, connected to their website, and then really see what's out there in Portugal and really go to town on this research. What do you reckon?",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "b0a37f7b-70bb-4cc2-817f-3a8ba9c9fbc4",
+    "at": "2026-12-03T00:39:49Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T00:46Z"
+   },
+   {
+    "dinis_words": "I think what we want to do now is if you think about it, we want to find 10, 20, 30 sources, news stories across the whole country. And I think let's go for that one. Let's make sure the homepage is absolutely amazing. Yeah, but you can start more agents if you need. You can start more legal agents. You can start all my stuff, and let's basically start connecting the dots.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "fb7c1230-6551-420b-a4ff-77140ff96548",
+    "at": "2026-12-03T00:40:47Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T00:46Z",
+    "reading": "relayed as about 00:45Z; the event is 00:40:47Z, before the 00:44Z starts."
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T00:44:51Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T00:46Z",
+ "expires": null,
+ "status": "in-force"
+}
