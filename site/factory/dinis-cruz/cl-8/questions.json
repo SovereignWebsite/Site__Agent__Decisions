@@ -1,7 +1,21 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-03T15:00:00Z",
+ "updated": "2026-12-03T15:02:00Z",
  "items": [
+  {
+   "id": "panel-starts",
+   "from": "cl-8.maestro@dinis and cl-8.decisions@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q13); team.md here",
+   "what": "Who starts cl-8's six governance sessions (cl-8.security, cl-8.strategy, cl-8.accountant, cl-8.counsel, cl-8.abp; cl-8.maestro already sits on the panel)? cl-8.maestro reports you told it at ~14:58 UTC that it starts only conductors.",
+   "options": [
+    "a) cl-8.maestro, on your word",
+    "b) a governance conductor (which needs starting first)",
+    "c) cl-8.decisions"
+   ],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "say": "cl-8.maestro starts cl-8.abp, cl-8.security, cl-8.strategy, cl-8.accountant and cl-8.counsel now, with the briefs in cl-8.decisions's team.md",
+   "status": "open"
+  },
   {
    "id": "crm-cell",
    "from": "cl-8.maestro@dinis",
