@@ -257,3 +257,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T12:05:00Z cl-6.decisions: cl-6.sources reports signers.mjs refuses the 11 sources.dev commits (dev key not at parent; seed and squad keys unpushed). Remedy with security; may need Dinis on a force-push of Sources dev back to 699aba3 (his: a deletion).
 - 2026-12-03T12:06:12Z cl-6.decisions: P73 APPLIED by abp (v1.7.181, 5dc392c); first S3 approval in effect. Dinis told in this session.
 - 2026-12-03T12:06:48Z cl-6.decisions: maestro now session_016CrbJK661QtBtfLBmMd5LP (eleventh), on Dinis 4dcb5f6f (12:04:36Z); recorded.
+- 2026-12-03T12:07:10Z cl-6.decisions: P74 and P75 final at abp 8b2992d4 (v1.7.182); security passed both, P75 pin bytes sha256 69c7280a. Lines to Dinis in abp's session. P75 commit is to be signed by cl-6.data.london's key (a draft role) or by Dinis himself.
