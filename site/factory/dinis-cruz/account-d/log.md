@@ -18,3 +18,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T13:09Z  C6: cl-4.conductor.crm reports Dinis also chose AgileCell__Tool__CRM in d.factory's session (not read at source; same outcome) and that it is requested on SovereignWebsite__IaC dev d307390 for the next org apply.
 - 2026-12-03T13:09Z  cl-4.crm.historian: ABP keeper names cl-1; policy change is Dinis's (site/policy/** gated); added historian-abp-keeper to questions.json.
 - 2026-12-03T13:10Z  C8 merged into historian-abp-keeper (by role, covers other CRM agent repos); C9 noted as a Factory seed gap.
+- 2026-12-03T13:11Z  C1: pre-approval carries (historian, ontologist, qa, librarian attached all); restart list is keeper, admin-dev, onboarding, design.
