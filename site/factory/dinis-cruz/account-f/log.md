@@ -222,3 +222,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T03:01Z  recorded 2026-12-03__dados-gov-pt-data-in-vaults: Dinis c819e892 (maestro, 03:00:40Z). Open-licence dados.gov.pt files into public vaults, parsers, visualisations. Grant abp's, licences rights'.
 - 2026-12-03T03:02Z  recorded 2026-12-03__wikimedia-polite-updates: Dinis 60c9d2d7 (rights' session, 02:59:59Z). Wikipedia and Wikidata APIs at a polite rate, updates only; query service rests on rights' reading. dados-gov-pt-use r2 adds 28e29df3 (02:58:33Z) on robots.txt.
 - 2026-12-03T03:05Z  recorded 2026-12-03__reader-public-vault-once-then-updates: Dinis 325efb30, 127ef7f4, 0771740c, 45d919b5 (reader's session, 03:03:10 to 03:04:52Z). Read once then updates; public vault with index; reader may write to a vault; grant path abp's.
+- 2026-12-03T10:47Z  handover-2026-12-03.md written at the maestro's reset call; abp's 10:47Z list is open item 1.
