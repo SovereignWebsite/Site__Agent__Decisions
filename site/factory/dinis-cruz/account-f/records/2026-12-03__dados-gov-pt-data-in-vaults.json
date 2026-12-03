@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-03__dados-gov-pt-data-in-vaults",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Download dados.gov.pt data into public vaults, build parsers for it, and build new visualisations where none exist; this is work to do in vaults",
+ "extends": "2026-12-03__dados-gov-pt-use (reading its API and open-licence datasets) to downloading and storing the dataset files",
+ "scope": "open-licence public datasets only, each keeping its licence and credit; stored only in public vaults listed on the vaults page (2026-12-03__vault-deleted-public-only); personal-data law still applies",
+ "not_covered": "the download grant (hosts, rate, which agent) is cl-6.abp's; which licences count as open is cl-6.rights' to confirm; creating the vaults is cl-6.vault's",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "The other thing that's very important on dados.gov.pt is that we should also be grabbing the data. Some of it we can download and store in vaults, so that's okay, right? Because it's all public data. And then we should be building parsers. If they don't exist, we should be building new visualizations. And that's the perfect example of work that we can do in vaults.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "c819e892-065c-4b27-88b4-da4320ba5dbf",
+    "at": "2026-12-03T03:00:40Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in maestro's transcript with list_events at 2026-12-03T03:02Z, to the end of the transcript",
+    "reading": "'some of it' read as the datasets whose licence allows storing and redistribution"
+   }
+  ],
+  "relayed_by": "cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T03:01:05Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T03:02Z",
+ "expires": null,
+ "status": "in-force"
+}
