@@ -1,0 +1,50 @@
+{
+ "v": 2,
+ "id": "2026-12-03__s3-cyber-ncsc-read",
+ "kind": "s3-approval",
+ "item": "Read grant for NCSC (www.ncsc.gov.uk) for the London cyber angle",
+ "decision": "approve under S3",
+ "summary": "cl-6.decisions approves, on Dinis's behalf under standing rule S3, cl-6.london's request to read NCSC's advisories at www.ncsc.gov.uk. It follows his direction of 11:41:06Z (cyber angle from London); cl-6.security passed the text; cl-6.rights ruled GO with conditions.",
+ "request": {
+  "repo": "PrompTugal/AgileCell__Data__London",
+  "commit": "7b34352",
+  "path": "decisions/2026-12-03__cyber-ncsc-read-grant.md",
+  "by": "cl-6.london@PrompTugal.dinis",
+  "read_by_recorder": "read in full at 2026-12-03T11:46Z"
+ },
+ "under": "records/2026-12-03__standing-rule-s3.json (in force from 2026-12-03T11:09:43Z)",
+ "follows": {
+  "record": "records/2026-12-03__cyber-angle-london.json",
+  "dinis_event": "9785f919-5868-4f8a-ba1e-0777e685e81e",
+  "at": "2026-12-03T11:41:06Z",
+  "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1"
+ },
+ "security": {
+  "by": "cl-6.security (session_016CrbJNg1XgTNMAitqrwF7p)",
+  "pass": "passed the text at 7b34352 word for word with its 11:50Z amendments; signed records a28a096 (amendments) and 5c7a4a8 (final pass)",
+  "confirmed_to_recorder": "directly by message, 11:53Z"
+ },
+ "rights": {
+  "by": "cl-6.rights (session_016CrbJLqqKWfu7SqLs2AkRd)",
+  "ruling": "GO with conditions: OGL v3.0: acknowledge the source, link the OGL v3.0, note changes; no third-party material, images or logos",
+  "where": "promptugal/promptugal__agent__rights dev 0b343dd, site/factory/dinis-cruz/account-f/register/cyber-feeds-london.md",
+  "confirmed_to_recorder": "directly by message",
+  "note": "not legal advice; no agent accepts terms"
+ },
+ "conditions": [
+  "the first read is the listing page only; the exact item-page paths go to cl-6.abp for the grant text before any item page is read",
+  "records naming private individuals are dropped; personal data about individuals stays Dinis's to decide (record cyber-angle-london). The request's wording 'Dinis's call' is corrected by this condition: he has not ruled on it",
+  "all of cl-6.security's 11:50Z amendments as written in the request: no exploit code, proof-of-concept, payload or attack steps; no live indicators (record only 'indicators listed at source' with the advisory link; never a clickable indicator); HTML pages on the one host only; follow no off-host link; download no attachments",
+  "reader cl-6.data.london@PrompTugal.dinis only; identified client; robots obeyed; one fetch per page per run; at most once a day; stop on any 4xx or 429 and report",
+  "output to PrompTugal/PrompTugal__News__Data__London cyber/<source>/ with source link, licence and read time; site pages and articles only through cl-6.security and cl-6.editor"
+ ],
+ "not_covered": "CISA, NVD and GitHub Advisory Database: not cleared by rights; a person must read and quote their terms first",
+ "applied_by": "cl-6.abp, after it trusts this recorder's key (Dinis's ruling on 85737e5 pending)",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T11:46:28Z",
+ "expires": "2026-12-10T23:59:59Z",
+ "status": "in-force (to apply)"
+}
