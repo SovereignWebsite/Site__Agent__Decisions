@@ -1,12 +1,18 @@
 {
  "about": "Open items for Dinis on account 4 (CRM, AWS, Gmail), kept by cl-4.decisions@dinis. Each has where to say it and the exact line. Most urgent first.",
- "updated": "2026-12-03T12:37:04Z",
+ "updated": "2026-12-03T12:38:32Z",
  "items": [
   {
    "id": "delegation",
    "what": "Let cl-4.decisions decide account 4's routine asks when its panel agrees, as cl-6.decisions does for account 6 (record account-f/records/2026-12-03__decisions-6-decides). Until you say it, I only gather asks and record your words.",
    "where": "this session (https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q)",
    "say": "cl-4.decisions decides account 4's routine asks itself (starts, refreshes and wakes in existing roles, add_repo for an agent's own role repository, routine grants) when its panel agrees; one-way doors, AWS, Gmail sending, money, keys, private people's details, connectors, main and new roles excepted; any disagreement comes to me"
+  },
+  {
+   "id": "sherpa-go",
+   "what": "cl-4.sherpa waits for your go before its first read-only pass over account 4's CRM, AWS and Gmail areas (it will take the confirmed list from cl-4.maestro).",
+   "where": "cl-4.sherpa's session (https://claude.ai/code/session_015gaHdbMTu4qJYrDzF3H3fD)",
+   "say": "go"
   },
   {
    "id": "crm-decisions-read",
