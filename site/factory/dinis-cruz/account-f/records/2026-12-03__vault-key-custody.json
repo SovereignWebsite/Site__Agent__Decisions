@@ -1,0 +1,46 @@
+{
+ "v": 2,
+ "id": "2026-12-03__vault-key-custody",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Vault keys: held by the maestro and a vault agent, not Dinis; each vault's public read-only key published in GitHub; nothing private in any repo or vault",
+ "parts": {
+  "custody": "the write keys of every vault go to cl-6.maestro and to a vault agent; Dinis is not a custodian ('don't worry about me'); the custodians move the keys when they refresh",
+  "read_key": "each vault's public read-only key goes in GitHub, so the vaults can be opened from the website",
+  "rule": "nothing private may end up in a repository or a vault; everything stored is open; double check",
+  "vault_agent": "he asks for 'a Vault agent' but does not name it or its model. 'cl-6.vault' is cl-6.maestro's name. As with cl-6.site (2026-12-02__site-agent-role), this sets the role; naming and starting it needs his line, for example 'yes, I name cl-6.vault@PrompTugal.dinis in the newsroom squad, on Opus'"
+ },
+ "not_covered": [
+  "Security's custody design 412dbe5 as written (sealed envelopes, his recovery key, 30-day rotation): his words set custodians that differ from it (no recovery key for him) and do not approve the document itself",
+  "naming or starting cl-6.vault",
+  "any grant: keys are a one-way door, and cl-6.abp's rule wants his words in its session; this record holds them for cl-6.abp to weigh"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "So the keys, and also give this to the maestro. The keys, you should be giving this to the maestro, and you should be giving to a Vault key, a Vault agent, and you should also be putting the public read-only key in GitHub, because we should be able to open and see these vaults directly from the website. And this is the same thing for every vault that we create here, which is why it's so critical that there's nothing private that ends up in the repo and the vault, which is okay because everything we have here is open. But again, just double check.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "0a9dab55-8bdf-4108-98ff-e05024422a10",
+    "at": "2026-12-03T01:29:53Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the Editor's transcript with list_events at 2026-12-03T01:31Z"
+   },
+   {
+    "dinis_words": "So just to confirm, the key custodian is, don't worry about me, it's fine. At the end of the day, right, these repos, once the read key is published, we could always recover them, right? So we just can't make changes. So the custodian here is you give it to the maestro, and you give it to the vault. And they're the ones who need to make sure that when they refresh, the keys get moved.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "7db09b0e-c403-49d8-89a2-7e6cdbf78dc2",
+    "at": "2026-12-03T01:30:51Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the Editor's transcript with list_events at 2026-12-03T01:31Z"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:31:27Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:31Z",
+ "expires": null,
+ "status": "in-force"
+}
