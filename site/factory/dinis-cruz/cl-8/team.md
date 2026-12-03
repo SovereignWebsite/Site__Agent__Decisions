@@ -12,7 +12,7 @@ The same panel as cl-6.decisions (account-f): security, strategy, maestro, accou
 | Agent | Agent repository (push) | State |
 |---|---|---|
 | cl-8.security@dinis | SovereignWebsite/Site__Agent__Security | up 15:50 UTC (session_015gaHddcx8PKamMQtxSQBJJ, signing sha256:9771252654fb6454, f8fe6e3; opinions at site/factory/dinis-cruz/cl-8/opinions/) |
-| cl-8.strategy@dinis | SovereignWebsite/Site__Agent__Strategy | started 15:46 UTC (session_015gaHdegf9H28BaMyWdBy8s) |
+| cl-8.strategy@dinis | SovereignWebsite/Site__Agent__Strategy | up 15:51 UTC (session_015gaHdegf9H28BaMyWdBy8s, signing sha256:00e2183007813e6f; opinions at site/factory/dinis-cruz/cl-8/opinions/) |
 | cl-8.maestro@dinis | SovereignWebsite/Site__Agent__Maestro | running (session_015gaHdcBLUVvLxR1NVuC3P6) |
 | cl-8.accountant@dinis | SovereignWebsite/Site__Agent__Accountant | up 15:49 UTC (session_015gaHdb5u2jLRdPWwdEs5qb, key sha256:ab09008ed278f612; opinions at site/factory/dinis-cruz/cl-8/opinions/<id>.json) |
 | cl-8.counsel@dinis | SovereignWebsite/Site__Agent__Counsel | started 15:46 UTC (session_015gaHdb9CD4BV8MNpyGauUt) |
