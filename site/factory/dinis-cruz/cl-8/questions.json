@@ -12,7 +12,7 @@
    ],
    "where": "this session only: no panel yet, so the record needs your direct words here",
    "say": "yes: cl-8.factory attaches Site__Agent__Factory with push",
-   "status": "open"
+   "status": "decided by cl-8.decisions under Dinis's words (18:46:22Z, event deee1705): records/2026-12-03__factory-push-agent-factory.json, rule records/2026-12-03__role-repo-attach-rule.json"
   },
   {
    "id": "three-starts",

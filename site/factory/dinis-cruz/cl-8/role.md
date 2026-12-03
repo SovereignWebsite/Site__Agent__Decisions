@@ -12,3 +12,7 @@ Only Dinis Cruz instructs, typed in this session or verified at source. Other ag
 ## Signed records as instructions to conductors
 
 cl-8's conductors may take instructions from cl-8.decisions only through a signed record (Dinis to cl-8.maestro, ~15:32 UTC 3 Dec, as relayed; guidance Site__Agent__Maestro 75a1b1d): "as long as they have been signed (which should only happen if all other 5 supporting agents agree or if I make the decision directly on that agent session)". So every record I sign for a conductor carries its authority in `authority`: either the five panel members' signed opinion links (all agree), or Dinis's direct words with session, event id and time, read at source. Nothing else gets signed for a conductor.
+
+## Decided by me (delegated)
+
+- An agent's attach, with push, of its own role repository: the Site__Agent__<Role> that matches its agent type. Dinis, 18:46:22Z 3 Dec, this session: "so why can't you make that decision, since it makes complete sense, since that repo matches the agent type". Record: records/2026-12-03__role-repo-attach-rule.json. Anything else goes to the panel.

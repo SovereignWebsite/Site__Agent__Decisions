@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "id": "2026-12-03__role-repo-attach-rule",
+ "kind": "delegation",
+ "item": "cl-8.decisions decides an agent's attach, with push, of its own role repository (the Site__Agent__<Role> that matches its agent type)",
+ "summary": "Dinis, asked about factory-push, said cl-8.decisions should make such a decision itself because the repository matches the agent type. Reading: when the repository is the agent's own role repository, named for its type (cl-8.factory and Site__Agent__Factory; cl-8.jml and Site__Agent__JML; cl-8.<role> and Site__Agent__<Role>), cl-8.decisions decides and signs the record without asking him. Any other repository, or a mismatch, goes to the panel, and to him where the panel cannot agree. Dinis may correct this reading at any time.",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "so why can't you make that decision, since it makes complete sense, since that repo matches the agent type",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "deee1705-addf-41bc-9fba-8020058340fb",
+    "at": "2026-12-03T18:46:22Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T18:47Z"
+   }
+  ],
+  "also": [
+   {
+    "what": "Dinis's rule that each agent has its own role repository where it pushes everything (~14:53 UTC, cl-8.maestro's setup-map.md, relayed)"
+   },
+   {
+    "what": "precedent: cl-6.decisions's delegation lists 'add_repo for an agent's own role repository' as routine (account-f/records/2026-12-03__decisions-6-decides.json)"
+   }
+  ]
+ },
+ "scope": {
+  "decides": [
+   "add_repo with push for an agent's own Site__Agent__<Role> repository, where the role matches the agent's name"
+  ],
+  "never": [
+   "any other repository",
+   "main",
+   "keys and trust",
+   "new roles"
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-03T18:48:00Z",
+ "status": "in-force"
+}
