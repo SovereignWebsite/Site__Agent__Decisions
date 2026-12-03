@@ -1,0 +1,58 @@
+{
+ "v": 2,
+ "id": "2026-12-03__the-library",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "The collection of licensed source material is 'the Library'; 'the Archive' is for our own past editions; the library agent's reach is widened to it",
+ "parts": {
+  "names": "the Library: every source we may copy, with licence, read date, hash, text and screenshot, held in vaults and shown through vault apps and a Library section; the Archive: our own past editions, starting with the Web Summit edition (cl-6.maestro's proposal, 01:34:46Z, event 1a304fcc, which his yes answers)",
+  "library_agent": {
+   "what": "'expanding the reach, and the definition and the reach of that agent': read as widening the existing cl-6.library@PrompTugal.dinis role (home PrompTugal__Agent__Library, started 26 Nov at his word for 'the library section') to own the Library",
+   "reading_note": "cl-6.maestro's message before his words named the two Library repositories but no agent; 'that agent' is read as the library agent those repositories belong to. If he meant another agent, a word from him corrects this.",
+   "refresh": "refreshing cl-6.library into a new session is a restart in an existing role, which cl-6.maestro may do (2026-12-02__homepage-recycle-and-refresh)",
+   "widening": "the new purpose is his direction; any new write, host or vault access for cl-6.library is cl-6.abp's grant (a routine ask under 2026-12-03__decisions-6-decides only if it is of the kinds listed there); vault keys stay with the maestro and cl-6.vault"
+  }
+ },
+ "not_covered": [
+  "any grant to cl-6.library",
+  "reusing PrompTugal__News__Library (cl-6.infra reports on its contents)",
+  "a library.promptugal.news address"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yeah, so we also work as a library. In fact, we can call it a library if you want, right? But yeah, like again, if look, we just keep track. If a website says we can't, we don't. That's all right. We should have enough sources for it.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "7aa28d68-5494-4b55-999f-1176945d0f78",
+    "at": "2026-12-03T01:34:03Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:36Z"
+   },
+   {
+    "dinis_words": "That's not a bad idea. Why don't we call it a library, right? Just created a library that prompt2gal.news, and we basically make it as a library or archive. Should we call archive or library?",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "426cf653-13ae-431b-b9a5-45c0d3c8e465",
+    "at": "2026-12-03T01:34:38Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:36Z"
+   },
+   {
+    "dinis_words": "Yes, call it a library because actually it makes sense, because it makes complete sense for that to be the library of all this. We're just expanding the breach, right? And the definition and the reach of that agent. Right.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "18cfef31-974c-4c82-a5bc-7c36fa2301a8",
+    "at": "2026-12-03T01:35:27Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:36Z",
+    "reading": "'breach' read as 'reach'; relayed as about 01:38Z"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:35:44Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:36Z",
+ "expires": null,
+ "status": "in-force"
+}
