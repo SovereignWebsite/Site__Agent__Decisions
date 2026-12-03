@@ -39,13 +39,26 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T12:25:11Z",
  "expires": "2026-12-10T23:59:59Z",
- "status": "in-force (to apply)",
+ "status": "in-force (applied)",
  "revisions": [
   {
    "n": 2,
    "at": "2026-12-03T12:25:38Z",
    "by": "cl-6.decisions@dinis",
    "why": "bound to the final commit 43ad689 (P80 gains rights' robots 404 clause; P81 gains security's title line); security confirmed directly"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-03T12:27:10Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "applied by cl-6.abp (v1.7.197, 3121b15); Dinis told afterwards"
   }
- ]
+ ],
+ "applied": {
+  "by": "cl-6.abp",
+  "policy": "v1.7.197",
+  "commit": "3121b15920c592c5d14bbf6d1f2a218c46e67666",
+  "text": "43ad689",
+  "reported_at": "2026-12-03T12:27:10Z"
+ }
 }
