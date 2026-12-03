@@ -1,7 +1,19 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-03T15:35:00Z",
+ "updated": "2026-12-03T15:48:00Z",
  "items": [
+  {
+   "id": "factory-push",
+   "from": "cl-8.maestro@dinis",
+   "what": "cl-8.factory@dinis (session_015gaHddopy7Uj8n2ps4xuff) attaches SovereignWebsite/Site__Agent__Factory with push. It holds nine signed commits locally (32a90d3 to 0fbf6c9); its attach was refused: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" A fresh session would lose its key and those commits. Same pattern as cl-8.jml, whose attach worked once a signed record with your direct word existed.",
+   "options": [
+    "yes",
+    "no"
+   ],
+   "where": "this session only: no panel yet, so the record needs your direct words here",
+   "say": "yes: cl-8.factory attaches Site__Agent__Factory with push",
+   "status": "open"
+  },
   {
    "id": "three-starts",
    "from": "cl-8.maestro@dinis (relaying Dinis ~15:33 UTC: \"the decision agent needs to be able to do this\")",
