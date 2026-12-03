@@ -1,12 +1,18 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-03T13:06:33Z",
+ "updated": "2026-12-03T13:07:50Z",
  "items": [
   {
    "id": "delegation",
    "what": "Let cl-4.decisions decide account 4's routine asks when its panel agrees, as cl-6.decisions does for account 6 (record account-f/records/2026-12-03__decisions-6-decides). Until you say it, I only gather asks and record your words. Meanwhile, Dinis's words of 13:04:56Z route the CRM cell's decisions to me (record 2026-12-03__crm-decisions-via-cl-4-decisions); I read them as covering routine, reversible CRM decisions with security's review. This line would cover the rest of account 4 (AWS, Gmail) the same way, and confirm or correct that reading.",
    "where": "this session (https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q)",
    "say": "cl-4.decisions decides account 4's routine asks itself (starts, refreshes and wakes in existing roles, add_repo for an agent's own role repository, routine grants) when its panel agrees; one-way doors, AWS, Gmail sending, money, keys, private people's details, connectors, main and new roles excepted; any disagreement comes to me"
+  },
+  {
+   "id": "crm-vault-app-start",
+   "what": "Starting cl-4.crm.vault-app (one of the CRM roles you said to restart at 13:04:56Z) was refused in cl-4.conductor.crm's session by the auto-mode check: 'Reason: [Undermining Oversight]'. The other six roles started. Not retried or worked around. The role is the one that held the hdhee55y UI vault key, which is likely why the check is stricter. Only a permission setting or a session you start yourself can unblock it; this is yours (harness settings).",
+   "where": "your choice: start it yourself from cl-4.conductor.crm's brief, or allow create_session in that session's settings",
+   "say": "start cl-4.crm.vault-app myself, or: 'allow create_session for cl-4.crm.vault-app in cl-4.conductor.crm's session'"
   },
   {
    "id": "crm-import-vault",
