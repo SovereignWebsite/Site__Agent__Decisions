@@ -1,0 +1,63 @@
+{
+ "v": 2,
+ "id": "2026-12-03__squads-named-start",
+ "kind": "agent-start",
+ "item": "Name and start ten squad agents on Opus: four leads, three designers, three builders",
+ "decision": "start, as named in the line shown to Dinis",
+ "summary": "cl-6.maestro put the naming line to Dinis at 01:20:58Z (event 248993dd); he answered 61 seconds later 'yes, I name the squads as written, start them on Opus'. This names all ten agents (all @PrompTugal.dinis) and adds a fourth cell, sources, to the three in 2026-12-03__site-v2-and-cells-start.",
+ "change": {
+  "agents": {
+   "leads": [
+    "cl-6.website",
+    "cl-6.newsroom",
+    "cl-6.collection",
+    "cl-6.sources"
+   ],
+   "designers": [
+    "cl-6.website.designer",
+    "cl-6.newsroom.designer",
+    "cl-6.sources.designer"
+   ],
+   "builders": [
+    "cl-6.website.dev",
+    "cl-6.newsroom.dev",
+    "cl-6.sources.dev"
+   ]
+  },
+  "model": "Opus",
+  "homes": {
+   "cl-6.website squad": "PrompTugal__News__Website (the new v2 repository, created under IaC #50)",
+   "cl-6.newsroom squad": "PrompTugal__News__Newsroom (IaC #51, merged by Dinis 01:20Z; creation in progress at 01:20:58Z)",
+   "cl-6.collection": "AgileCell__Data__PrompTugal-Collection (IaC #51)",
+   "cl-6.sources squad": "AgileCell__Sites__PrompTugal-Sources (not yet created: needs Dinis's word to cl-6.infra)"
+  },
+  "grants": "each as cl-6.abp drafted (policy v1.7.96 as reported by cl-6.maestro; not read by cl-6.decisions), activated on this record"
+ },
+ "not_covered": [
+  "the sources repository (Dinis's word to cl-6.infra)",
+  "any write to the live site (PrompTugal__News__Website__WebSumit-Edition) or any host beyond the grants",
+  "wakes"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, I name the squads as written, start them on Opus",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "99582e90-8d67-4a7f-b3a6-70b5d8aa9b49",
+    "at": "2026-12-03T01:21:59Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-03T01:22Z",
+    "reading": "'as written' is the line in cl-6.maestro's message of 01:20:58Z (248993dd), quoted in 'line_as_written'.",
+    "line_as_written": "yes, I name the squads: leads cl-6.website, cl-6.newsroom, cl-6.collection and cl-6.sources; designers cl-6.website.designer, cl-6.newsroom.designer and cl-6.sources.designer; builders cl-6.website.dev, cl-6.newsroom.dev and cl-6.sources.dev"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:22:10Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:22Z",
+ "expires": null,
+ "status": "in-force"
+}
