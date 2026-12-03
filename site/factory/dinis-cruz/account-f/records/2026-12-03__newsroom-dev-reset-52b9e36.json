@@ -3,7 +3,7 @@
  "id": "2026-12-03__newsroom-dev-reset-52b9e36",
  "kind": "grant-words",
  "item": "Reset PrompTugal__News__Newsroom dev to 52b9e36, dropping 5fc4368 (cl-6.vault's self-signed key file that broke the signers gate and Pages)",
- "decision": "yes (probable reading)",
+ "decision": "yes",
  "summary": "Dinis said \"yes on the above\" in cl-6.vault's session. cl-6.vault read it as yes to the Newsroom dev reset. The message just before his yes was about the maestro's guidance; the reset ask was in the message before that, which said his word belonged in cl-6.newsroom's session. His aside ('I might have already done that on the other sessions') fits the reset.",
  "authority": {
   "dinis": [
@@ -15,6 +15,15 @@
     "client": "web_claude_ai",
     "checked_by_recorder": "read at source with get_event at 2026-12-03T11:13Z; the two vault messages before it read with list_events",
     "reading": "probably yes to the reset of Newsroom dev to 52b9e36, as cl-6.vault read it. Not certain: the message directly above (65061f57, 11:06:14Z) was about the guidance. The same message also asks where the vaults page with the embedded viewer is (a question, not a decision)."
+   },
+   {
+    "dinis_words": "force-push dev back to 52b9e36",
+    "session": "https://claude.ai/code/session_016CrbJKMsYVwcwdnRBvYFU2",
+    "event_uuid": "41b6c7c1-b677-4c0d-93df-dece4e1395ab",
+    "at": "2026-12-03T12:03:07Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T12:04Z",
+    "reading": "the reset itself, in cl-6.newsroom's own session; it settles the earlier probable reading"
    }
   ]
  },
@@ -42,5 +51,15 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T11:13:12Z",
  "expires": null,
- "status": "recorded (reading probable; needs his word in newsroom's session to act)"
+ "status": "in-force (done)",
+ "done": "cl-6.newsroom force-pushed dev with lease from 5fc4368 to 52b9e36 at 12:03:24Z (its tool output in its session); cl-6.security agreed beforehand, as newsroom reports",
+ "still_open": "re-committing cl-6.vault's key under cl-6.newsroom's key (8a90768) and trusting it in the Newsroom pin: his 12:03:07Z words name only the reset; his earlier 'yes on the above' is the only word on the key, and it is a probable reading. Trust in a new pin key is his.",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T12:04:13Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "Dinis gave the reset in cl-6.newsroom's session (41b6c7c1, 12:03:07Z); newsroom did it. Status probable -> in force (done)."
+  }
+ ]
 }
