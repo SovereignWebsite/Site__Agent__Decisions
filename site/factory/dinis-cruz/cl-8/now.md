@@ -30,3 +30,4 @@ Updated 2026-12-03T15:49:27Z (UTC) by cl-8.decisions@dinis (session_015gaHdcsm5c
 - State: set up. Key d33c989, area ba0eac2, JML and questions d0e9b15, setup.json 3c246f4. From now on every commit body is a brief (commits.md).
 - Needs: Dinis's word in this session to read Site__Agent__ABP by public clone (its attach was refused), so verify.mjs can check jml.json. Dinis's answers to the 8 open questions in questions.json, and Q1 and Q7 confirmed at source.
 - For maestros: a new agent's setup needs Dinis to speak in its own session first; a peer brief alone gets add_repo and clones refused by the auto-mode check.
+- Dinis, this session, 14:55:59Z (event fda7baef, read at source): five underwriters and an ABP agent are needed. team.md lists them with briefs; cl-8.maestro asked to start the five new sessions (security, strategy, accountant, counsel, abp). I start none myself.
