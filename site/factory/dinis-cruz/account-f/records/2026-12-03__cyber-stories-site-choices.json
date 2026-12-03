@@ -1,0 +1,57 @@
+{
+ "v": 2,
+ "id": "2026-12-03__cyber-stories-site-choices",
+ "kind": "delegated-decision",
+ "item": "Site choices for the cyber stories (first s34 NCSC, s35 CERT-EU): AI, Tech and Cyber layout, International placement, licence link",
+ "decision": "three parts, below",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "go with A",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "942ce9f1-4117-4f5d-a844-e1c364925e3b",
+    "at": "2026-12-03T12:52:38Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T12:53Z",
+    "reading": "option A of cl-6.website.designer's mocks (PrompTugal__News__Website 392cf30)"
+   },
+   {
+    "dinis_words": "Okay, so those are decisions that I think again the decision can do ... we don't relicense things. We use the license that people connect",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "42b7f567-08e2-4337-bee1-200556743934",
+    "at": "2026-12-03T12:52:16Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source; full words in records/2026-12-03__licence-rule-and-source-of-data.json",
+    "reading": "the remaining choices are delegated to cl-6.decisions"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "n": 1,
+   "item": "AI, Tech and Cyber layout",
+   "decision": "option A, by Dinis",
+   "detail": "a small 'AI, Tech and Cyber' panel below each week's Portuguese stories, kicker 'International · <source>', in the week of the item's news_date, never leading, not on the map or in town or region pages; plus a /topics/ai-tech-cyber/ page"
+  },
+  {
+   "n": 2,
+   "item": "International placement (cb2d645)",
+   "decision": "yes, by cl-6.decisions",
+   "detail": "items from non-Portuguese sources carry town and region 'International' in their data, so no Portuguese place is implied; consistent with option A, which keeps them off the map and the town and region pages"
+  },
+  {
+   "n": 3,
+   "item": "OGL v3.0 licence link (ac7f993)",
+   "decision": "yes, by cl-6.decisions",
+   "detail": "each item shows its source's own licence with credit and link (OGL v3.0 for NCSC; CC BY 4.0 for CERT-EU, with a change note), as his rule says: never relicense"
+  }
+ ],
+ "conditions": "cl-6.website builds through cl-6.security's pass; P73's publishing conditions hold (no live indicators, no exploit detail, no named individuals)",
+ "decided_by": "Dinis Cruz (part 1); cl-6.decisions@dinis on his delegation (parts 2 and 3)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:53:50Z",
+ "expires": null,
+ "status": "in-force"
+}
