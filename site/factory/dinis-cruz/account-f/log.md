@@ -286,3 +286,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T13:17:03Z cl-6.decisions: IaC #61 head 0df8c75 passed by security (32fc98d); keysChange change dropped. Line for Dinis in cl-6.infra's session: accept refused key commit 0bb2190 and merge #61. Then #59/#60 renewed passes.
 - 2026-12-03T14:21:02Z cl-6.decisions: iac-59-60-61-by-decisions on Dinis 9e869a90 (14:19:39Z): #61 approved; #60, #59 on security passes. IaC merges in his directions now come to decisions.
 - 2026-12-03T14:22:00Z cl-6.decisions: recorded ios-developer-account-f in part (account B start words not readable here).
+- 2026-12-03T14:23:00Z cl-6.decisions: IaC #61 merged 709d2e4. #59 b1b83c7 and #60 72e6c49 with security.

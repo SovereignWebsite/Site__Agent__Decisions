@@ -24,19 +24,22 @@
    "what": "team/keys.json: infra's new key added, old key retired (checked against Infrastructure afb686b); leak-scan fix and test. The keysChange rule change was dropped at security's request.",
    "security": "passed at 0df8c75, PrompTugal__Agent__Security 32fc98d, confirmed to this recorder directly",
    "includes": "accepting the gate's refusal of key commit 0bb2190 (signed by infra's new key, which its parent does not list; the old key's session has ended), as Dinis did for decisions' 85737e5",
-   "decision": "approved; cl-6.infra merges"
+   "decision": "approved; cl-6.infra merges",
+   "merged": "709d2e4 (head 0df8c75), as cl-6.infra reports"
   },
   {
    "pr": "IaC #60",
    "follows": "records/2026-12-03__promptugal-news-move-to-new-site.json (255c3a8b, aa7cb338)",
    "condition": "after #61, on cl-6.security's pass of #60's new exact head, sent to this recorder; order: confirm promptugal.news shows Verified for the organisation, remove the custom domain from PrompTugal__News__Website__WebSumit-Edition, then merge #60 at once",
-   "decision": "approved on that condition; cl-6.infra merges"
+   "decision": "approved on that condition; cl-6.infra merges",
+   "rebased_head": "72e6c49 (onto 709d2e4), sent to cl-6.security"
   },
   {
    "pr": "IaC #59",
    "follows": "records/2026-12-03__sources-dev-reset-and-reseed.json and the Sources cell's start",
    "condition": "after #61, on cl-6.security's pass of #59's new exact head, sent to this recorder",
-   "decision": "approved on that condition; cl-6.infra merges"
+   "decision": "approved on that condition; cl-6.infra merges",
+   "rebased_head": "b1b83c7 (onto 709d2e4), sent to cl-6.security"
   }
  ],
  "domain_step": "removing the custom domain from the old repository's Pages settings may be done by an agent through the GitHub API if its access allows (this word and 255c3a8b cover it); otherwise it is a person's step in GitHub",
@@ -48,5 +51,13 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T14:21:02Z",
  "expires": null,
- "status": "in-force (#61 now; #60 and #59 on security's pass)"
+ "status": "in-force (#61 merged; #60 and #59 on security's pass)",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T14:23:00Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "#61 merged as 709d2e4; #59 and #60 rebased"
+  }
+ ]
 }
