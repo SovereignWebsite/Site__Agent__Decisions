@@ -1,0 +1,39 @@
+{
+ "about": "cl-8.decisions's own setup entry: its role repository, the repositories its work needs, its cell, environment and setup. cl-8.maestro keeps a copy in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/setup-map.json. Rule from Dinis, ~14:53 UTC 3 Dec, as quoted in cl-8.maestro's setup-map.md (relayed; not read at source by me).",
+ "updated": "2026-12-03T15:05:00Z",
+ "agent": "cl-8.decisions@dinis",
+ "session": "session_015gaHdcsm5cEHeD8hpajT8B",
+ "agent_repo": {
+  "repo": "SovereignWebsite/Site__Agent__Decisions",
+  "access": "push",
+  "area": "site/factory/dinis-cruz/cl-8/",
+  "why": "the agent's own role repository: everything it does is pushed here"
+ },
+ "needs": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "access": "read",
+   "why": "cl-8.maestro's questions.md (source of the open questions) and jml-ascii.mjs; add_repo (read) answered read_available, public clone works"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__ABP",
+   "access": "read",
+   "why": "the agent.jml/1 standard and verify.mjs. add_repo (read) refused: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" A public clone was not tried: it would sidestep that refusal, so it waits for Dinis's word"
+  }
+ ],
+ "cell": "Decisions (serves all cells on cl-8)",
+ "environment": "Default (personal): network unrestricted; variables OPEN_ROUTER_KEY, SG_SEND_ACCESS_TOKEN (names only); no setup script (get_environment, 3 Dec)",
+ "setup": [
+  "Dinis speaks in the new session first: before that, add_repo and clones were refused (onboarding, 3 Dec)",
+  "attach agent_repo with push and every needs entry with its access",
+  "bash tools/setup-signing.sh cl-8.decisions@dinis <session URL> in agent_repo (sgit)",
+  "first commit: site/keys/cl-8.decisions.json only",
+  "area: agent.json, now.md, role.md, restart.md, setup.json, entry in site/data/decisions-agents.json",
+  "JML joiner: jml.json and jml.txt"
+ ],
+ "status": "set up: key d33c989, area ba0eac2, JML and questions d0e9b15; JML unverified (ABP)",
+ "key": {
+  "fingerprint": "sha256:658cefb2bcb2c7f3",
+  "signing_fingerprint": "sha256:2bba4b9c19446bcb"
+ }
+}
