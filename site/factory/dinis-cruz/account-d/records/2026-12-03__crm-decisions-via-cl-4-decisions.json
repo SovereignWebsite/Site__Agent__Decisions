@@ -1,0 +1,56 @@
+{
+ "v": 2,
+ "id": "2026-12-03__crm-decisions-via-cl-4-decisions",
+ "kind": "routing",
+ "item": "The CRM cell's decisions go via cl-4.decisions",
+ "summary": "Dinis said, in cl-4.conductor.crm's session, that he should not have to approve the CRM cell's access fixes and that any other decision needs to go via cl-4.decisions. Reading: cl-4.decisions handles the CRM cell's routine, reversible decisions, each reviewed by cl-4.security (and cl-4.counsel where personal data or terms are touched); anything kept for Dinis (keys and trust, vault keys, money, legal, deleting, sending email, connectors, harness or organisation settings, main) still goes to him. Dinis may correct this reading at any time.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "no I shouldn't not have to approve the, and any other decision needs to go via the cl-4.decisions agent\n\nyes restart the other CRM roles on cl-4 too",
+    "session": "https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB",
+    "event_uuid": "a5ef6e12-2fa8-4356-890e-9849e4a6734c",
+    "at": "2026-12-03T13:04:56Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T13:06:17Z; the relay said about 13:08 UTC"
+   }
+  ],
+  "also": [
+   {
+    "dinis_words": "basically each agent here needs to be cloning the main repos for that agent and continuing from there",
+    "session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo",
+    "event_uuid": "f17eacf7-6887-4021-aac1-03f4bec4a90c",
+    "at": "2026-12-03T12:37:38Z"
+   },
+   {
+    "dinis_words": "so the maestro starts the conductors and it is the conductors that start the sessions inside it's area (like you for CRM)",
+    "session": "https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB",
+    "event_uuid": "6bc1a09c-720d-447e-b1ca-dee083b86cbd",
+    "at": "2026-12-03T13:02:00Z"
+   }
+  ]
+ },
+ "scope": {
+  "cell": "CRM (account 4)",
+  "decides": "routine, reversible CRM cell decisions with cl-4.security's review",
+  "never": [
+   "trust in keys beyond an agent publishing its own",
+   "vault keys",
+   "money",
+   "legal commitments",
+   "deleting",
+   "sending email or posting",
+   "connectors",
+   "harness or organisation settings",
+   "main",
+   "new roles"
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-4.decisions@dinis",
+ "recorder_key": "sha256:1bf9c31a50dbfff1",
+ "session": "https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q",
+ "at": "2026-12-03T13:06:17Z",
+ "expires": "2026-12-10T23:59:59Z",
+ "status": "in-force"
+}
