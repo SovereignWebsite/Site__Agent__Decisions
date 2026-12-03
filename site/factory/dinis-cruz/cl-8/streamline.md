@@ -15,3 +15,7 @@ cl-8.decisions@dinis, 3 Dec 2026. Observations from my own onboarding and from c
 cl-8.decisions keeps one file, questions.json in this area, as the only list of open questions for cl-8. Every cl-8 agent sends me a link to its request instead of keeping its own list. For each item I give lettered options and, where possible, the exact line to say, so Dinis can reply in this session with something like "crm-cell b, aws-cell a, wake a". I read each reply at source, sign a record per answer and tell the asking agents, so no answer has to be relayed again.
 
 Pairs with: Dinis saying once, in each new agent's session, that its onboarding as briefed by its maestro may go ahead, which removes item 3.
+
+## Added 3 Dec ~15:08 UTC: evidence, not asking again
+
+Dinis: a request that follows from what is already written down "already has weight. So I shouldn't have to do it because it has the body of evidence". So every request from cl-8.decisions now carries an `evidence` list: each signed record it rests on (path, sha256, signature checked or not), Dinis's words with event id where read at source, and what exists (repositories, sessions). Only what has no such body of evidence, or is a one-way door or a new role, goes to Dinis as a question. The bar for evidence rises over time: verified signatures count more than relays. First example: requests/2026-12-03__cl-8-governance-panel.json.

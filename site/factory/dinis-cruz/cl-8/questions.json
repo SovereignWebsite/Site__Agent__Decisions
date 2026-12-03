@@ -14,7 +14,7 @@
    ],
    "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
    "say": "cl-8.maestro starts cl-8.abp, cl-8.security, cl-8.strategy, cl-8.accountant and cl-8.counsel now, with the briefs in cl-8.decisions's team.md",
-   "status": "open"
+   "status": "withdrawn as a question for Dinis (~15:08 UTC: 'that request already has weight ... I shouldn't have to do it'); now an evidence-backed request: requests/2026-12-03__cl-8-governance-panel.json"
   },
   {
    "id": "crm-cell",

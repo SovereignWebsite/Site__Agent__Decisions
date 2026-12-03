@@ -249,6 +249,30 @@
         "quote": "start, stop or change a session or scheduled task"
       },
       "note": "never: listed under Never in role.md"
+    },
+    {
+      "group": "governance",
+      "id": "panel",
+      "label": "Panel of five underwriters exists",
+      "status": "missing",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json",
+        "quote": "records 2026-11-24__panel-of-five, 2026-11-24__panel-real-agents"
+      },
+      "note": "requested with evidence; no session started yet"
+    },
+    {
+      "group": "governance",
+      "id": "abp-agent",
+      "label": "ABP agent to ask",
+      "status": "missing",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md",
+        "quote": "cl-8.abp@dinis (Site__Agent__ABP): to start"
+      },
+      "note": "requested; ABP questions wait on it"
     }
   ]
 }

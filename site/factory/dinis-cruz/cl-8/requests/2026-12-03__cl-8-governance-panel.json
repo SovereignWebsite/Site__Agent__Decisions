@@ -1,0 +1,82 @@
+{
+ "v": 1,
+ "id": "2026-12-03__cl-8-governance-panel",
+ "agent": "cl-8.decisions@dinis",
+ "account": "cl-8",
+ "asked_at": "2026-12-03T15:10:00Z",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "title": "Start cl-8's decisions panel and ABP agent: cl-8.security, cl-8.strategy, cl-8.accountant, cl-8.counsel, cl-8.abp",
+ "kind": "access",
+ "claim": "Not a new decision. Every account has a decisions agent whose decisions are underwritten by a panel of real agents, each in its own session signing with its own key; cl-8 is an account with a decisions agent, so its panel follows from records already in force. This request applies them; it creates no new role.",
+ "evidence": [
+  {
+   "what": "Every account has its own decisions agent",
+   "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/records/2026-11-24__account-decision-agents.json",
+   "sha256": "4a446ddce7110d25",
+   "signature": "verified: Good sovereignwebsite-decision signature for decisions.b@SovereignWebsite.dinis (keys/allowed_signers)",
+   "dinis_words_at": "2026-11-24T14:26:40Z, event 38064ade"
+  },
+  {
+   "what": "A panel of five reviews every decision",
+   "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/records/2026-11-24__panel-of-five.json",
+   "sha256": "5d63359ee94876b2",
+   "signature": "verified, decisions.b",
+   "dinis_words_at": "2026-11-24T00:23:56Z, event 957b3d19"
+  },
+  {
+   "what": "Reviewers are real agents in their own sessions with their own keys; core panel: decisions, security, strategy, the account's maestro, accountant; counsel when needed",
+   "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/records/2026-11-24__panel-real-agents.json",
+   "sha256": "cc9ff30d9669b478",
+   "signature": "verified, decisions.b",
+   "dinis_words_at": "2026-11-24T00:34:52Z, event a6453d1e"
+  },
+  {
+   "what": "Precedent: account 6 runs this panel and lists agent starts in existing roles as routine",
+   "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-f/records/2026-12-03__decisions-6-decides.json",
+   "sha256": "c16222d1bcdf3b0b",
+   "signature": "NOT verified against the current keys/cl-6.decisions.json (key likely rotated since); weight it lower",
+   "dinis_words_at": "2026-12-03T00:45:56Z, event 9273ccfc"
+  },
+  {
+   "what": "Dinis, for cl-8 itself",
+   "source": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+   "dinis_words": "you need 5 other agents to underwrite a lot of your decisions, correct? You also need an ABP agent here, so you can ask questions to it",
+   "at": "2026-12-03T14:55:59Z, event fda7baef, web, read at source"
+  },
+  {
+   "what": "Dinis: such requests carry their evidence and should not need his word again",
+   "source": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+   "dinis_words": "that request already has weight. So I shouldn't have to do it because it has the body of evidence ... In fact, this should be part of the JML for every account.",
+   "at": "2026-12-03, ~15:08 UTC, this session"
+  },
+  {
+   "what": "The roles' agent repositories exist",
+   "source": "list_repos, 2026-12-03T14:56Z",
+   "quote": "Site__Agent__Security, Site__Agent__Strategy, Site__Agent__Accountant, Site__Agent__Counsel, Site__Agent__ABP: all present, push"
+  }
+ ],
+ "open_point": "panel-real-agents (24 Nov) moved counsel out of the core five and put accountant in; Dinis today lists security, strategy, accountant and counsel. I ask for all four plus cl-8.abp; counsel sits as reviewer when personal data or terms are touched, as the record says, unless Dinis says otherwise.",
+ "change": {
+  "sessions": [
+   "cl-8.abp@dinis (Site__Agent__ABP)",
+   "cl-8.security@dinis (Site__Agent__Security)",
+   "cl-8.strategy@dinis (Site__Agent__Strategy)",
+   "cl-8.accountant@dinis (Site__Agent__Accountant)",
+   "cl-8.counsel@dinis (Site__Agent__Counsel)"
+  ],
+  "briefs": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md"
+ },
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false,
+  "new_role": false
+ },
+ "recommendation": "start all five now, cl-8.abp first, each with its agent repository as source_url",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md"
+ ]
+}
