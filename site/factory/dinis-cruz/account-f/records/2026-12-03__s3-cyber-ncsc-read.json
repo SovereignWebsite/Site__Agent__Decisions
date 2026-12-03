@@ -10,7 +10,8 @@
   "commit": "7b34352",
   "path": "decisions/2026-12-03__cyber-ncsc-read-grant.md",
   "by": "cl-6.london@PrompTugal.dinis",
-  "read_by_recorder": "read in full at 2026-12-03T11:46Z"
+  "read_by_recorder": "read in full at 2026-12-03T11:46Z",
+  "amended_commit": "ee4bb98"
  },
  "under": "records/2026-12-03__standing-rule-s3.json (in force from 2026-12-03T11:09:43Z)",
  "follows": {
@@ -22,7 +23,8 @@
  "security": {
   "by": "cl-6.security (session_016CrbJNg1XgTNMAitqrwF7p)",
   "pass": "passed the text at 7b34352 word for word with its 11:50Z amendments; signed records a28a096 (amendments) and 5c7a4a8 (final pass)",
-  "confirmed_to_recorder": "directly by message, 11:53Z"
+  "confirmed_to_recorder": "directly by message, 11:53Z",
+  "pass_amended": "also passed at ee4bb98 (signed nuOliDde), 11:55Z, confirmed to the recorder directly"
  },
  "rights": {
   "by": "cl-6.rights (session_016CrbJLqqKWfu7SqLs2AkRd)",
@@ -46,5 +48,13 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T11:46:28Z",
  "expires": "2026-12-10T23:59:59Z",
- "status": "in-force (to apply)"
+ "status": "in-force (to apply)",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T11:46:55Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "cl-6.london wrote this recorder's two conditions into the request (ee4bb98); cl-6.security passed that text. No change in substance."
+  }
+ ]
 }
