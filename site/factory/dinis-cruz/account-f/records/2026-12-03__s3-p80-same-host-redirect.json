@@ -8,11 +8,12 @@
  "grant": {
   "id": "P80",
   "repo": "PrompTugal/PrompTugal__Agent__ABP",
-  "commit": "c8421172ea2882943d83256091d2d82ecc681313",
+  "commit": "43ad68949781fb2f3e1196addc4e0eb4111d6aeb",
   "file": "abp/policies.json",
-  "version": "1.7.193",
-  "sha256": "eabc9c94e7c52847 (recomputed by cl-6.security)",
-  "read_by_recorder": "not read here; bound by commit and hash"
+  "version": "1.7.195",
+  "sha256": "cd8396d1baafcd7f (recomputed by cl-6.security)",
+  "read_by_recorder": "not read here; bound by commit and hash",
+  "previous_commit": "c8421172ea2882943d83256091d2d82ecc681313"
  },
  "under": "records/2026-12-03__standing-rule-s3.json",
  "follows": {
@@ -31,7 +32,8 @@
  "security": {
   "by": "cl-6.security",
   "pass": "passes at c842117 with rights' changes in; signed record Security 5c2b82a (earlier 836e741)",
-  "confirmed_to_recorder": "directly by message"
+  "confirmed_to_recorder": "directly by message",
+  "final_pass": "passes at 43ad689; signed record Security c935548; confirmed to the recorder directly"
  },
  "rights": {
   "by": "cl-6.rights",
@@ -40,7 +42,8 @@
    "a moved feed address stops the run (safe side)",
    "'unreadable' robots should except a plain 404, which P73 and P81 treat as no file (NCSC)"
   ],
-  "confirmed_to_recorder": "directly by message"
+  "confirmed_to_recorder": "directly by message",
+  "final": "Addendum 4 (7f2adf5): P80 with the robots plain-404 clause written in; P81 matches"
  },
  "not_covered": "a rule change beyond redirects; any new host",
  "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
@@ -49,5 +52,13 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T12:24:40Z",
  "expires": null,
- "status": "in-force (to apply)"
+ "status": "in-force (to apply)",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T12:25:38Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "bound to the final commit 43ad689 (P80 gains rights' robots 404 clause; P81 gains security's title line); security confirmed directly"
+  }
+ ]
 }

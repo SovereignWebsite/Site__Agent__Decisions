@@ -8,11 +8,12 @@
  "grant": {
   "id": "P81",
   "repo": "PrompTugal/PrompTugal__Agent__ABP",
-  "commit": "dd8b928a53787a6edb3b08e362bcbd56119a606c",
+  "commit": "43ad68949781fb2f3e1196addc4e0eb4111d6aeb",
   "file": "abp/policies.json",
-  "version": "1.7.194",
-  "sha256": "2a43db315864455f (recomputed by cl-6.security)",
-  "read_by_recorder": "not read here; bound by commit and hash"
+  "version": "1.7.195",
+  "sha256": "cd8396d1baafcd7f (recomputed by cl-6.security)",
+  "read_by_recorder": "not read here; bound by commit and hash",
+  "previous_commit": "dd8b928a53787a6edb3b08e362bcbd56119a606c"
  },
  "under": "records/2026-12-03__standing-rule-s3.json",
  "follows": [
@@ -22,12 +23,14 @@
  "security": {
   "by": "cl-6.security",
   "pass": "passes at dd8b928a; feed rules: DTDs and entities off, a DOCTYPE stops the read, descriptions plain text and capped if ever kept, item links only https on the feed's host; signed record Security 1263bc9",
-  "confirmed_to_recorder": "directly by message"
+  "confirmed_to_recorder": "directly by message",
+  "final_pass": "passes at 43ad689; signed record Security c935548; confirmed to the recorder directly"
  },
  "rights": {
   "by": "cl-6.rights",
   "ruling": "Addendum 2 (d0773ae): CERT-EU /2026 listing and RSS under CC BY 4.0; NCSC news RSS under OGL v3.0; blog feed left out. Read P81 v2 at c842117 and agrees; dd8b928a adds only security's narrowing lines",
-  "confirmed_to_recorder": "directly by message"
+  "confirmed_to_recorder": "directly by message",
+  "final": "Addendum 4 (7f2adf5): P80 with the robots plain-404 clause written in; P81 matches"
  },
  "also_at_this_commit": "P80, unchanged from c842117 (approved in records/2026-12-03__s3-p80-same-host-redirect.json)",
  "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
@@ -36,5 +39,13 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T12:25:11Z",
  "expires": "2026-12-10T23:59:59Z",
- "status": "in-force (to apply)"
+ "status": "in-force (to apply)",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T12:25:38Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "bound to the final commit 43ad689 (P80 gains rights' robots 404 clause; P81 gains security's title line); security confirmed directly"
+  }
+ ]
 }
