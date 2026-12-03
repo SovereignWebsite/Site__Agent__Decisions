@@ -21,7 +21,7 @@ The same panel as cl-6.decisions (account-f): security, strategy, maestro, accou
 
 | Agent | Agent repository (push) | State |
 |---|---|---|
-| cl-8.abp@dinis | SovereignWebsite/Site__Agent__ABP | to start |
+| cl-8.abp@dinis | SovereignWebsite/Site__Agent__ABP | started 15:46 UTC (session_015gaHdcZxXDiojSYYZHfQcK) |
 
 Answers questions on the Agent Base Policy (what a role may do, which grants exist), and keeps the agent.jml/1 standard and verify.mjs readable for cl-8. First question waiting for it: my JML checklist could not be verified because add_repo for Site__Agent__ABP was refused in my session.
 
