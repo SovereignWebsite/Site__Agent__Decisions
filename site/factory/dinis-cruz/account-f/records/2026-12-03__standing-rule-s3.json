@@ -33,7 +33,7 @@
   "still his: new roles and repositories, deleting anything, spending money, private data, anything outside a past direction"
  ],
  "held_because": "restart.md (rules held): one-way doors, rules among them, need his words in cl-6.abp's session; S3's text says the same; and S3 widens this recorder's own authority, so this recorder does not put it in force on a reading of its own",
- "to_put_in_force": "Dinis, in cl-6.abp's session (session_016CrbJLnbr219cU3eVRGxBW): \"yes to standing rule S3 as recorded in decisions records/2026-12-03__standing-rule-s3.json\"; or, in cl-6.decisions' own session: \"S3 is in force from my yes in the maestro's session\"",
+ "to_put_in_force": "Dinis, in cl-6.abp's session (now session_016CrbJKpf6kzukiBSJjC1ZK; the earlier one, session_016CrbJLnbr219cU3eVRGxBW, is being archived): \"yes to standing rule S3 as recorded in decisions records/2026-12-03__standing-rule-s3.json\"; or, in cl-6.decisions' own session: \"S3 is in force from my yes in the maestro's session\"",
  "relayed_by": "the outgoing cl-6.decisions (session_016CrbJLZR6mP6QgFcCjnV5a), passing on the old maestro's ask; its 'about 10:50Z' was 10:51:26Z at source",
  "decided_by": "Dinis Cruz (his words)",
  "recorded_by": "cl-6.decisions@dinis",
@@ -41,5 +41,13 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T10:52:36Z",
  "expires": null,
- "status": "held"
+ "status": "held",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T10:53:16Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "cl-6.abp moved to a new session after the reset; the line now names it. Nothing else changed; status still held."
+  }
+ ]
 }

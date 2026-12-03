@@ -225,3 +225,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T10:47Z  handover-2026-12-03.md written at the maestro's reset call; abp's 10:47Z list is open item 1.
 
 - 2026-12-03T10:52:42Z cl-6.decisions (session_016CrbJJrtksvQEMgWN86g4X): recorded 2026-12-03__standing-rule-s3 as held. Words read at source (event 7bff5c02, 10:51:26Z, web); S3 text shown before it (8b1dfc55, 10:47:49Z). Held because rules need his words in cl-6.abp's session and S3 widens this role's own authority.
+- 2026-12-03T10:53:16Z cl-6.decisions: reset words verified (5ccbe303, 10:45:59Z). S3 record r2: abp line now names abp's new session session_016CrbJKpf6kzukiBSJjC1ZK (key sha256:b606b04a3d138294, 57b0663).
