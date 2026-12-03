@@ -16,6 +16,15 @@
     "attachment": "one screenshot of the old site's top bar (not reproduced here)",
     "checked_by_recorder": "read at source with get_event at 2026-12-03T12:17Z",
     "reading": "as cl-6.homepage reads it: point promptugal.news at the new site, and carry the old site's top sites bar (links to the data, weather, videos and civic sites) onto the new site. This closes the maestro's open item (a), the DNS flip, which was his."
+   },
+   {
+    "dinis_words": "can you ask the infra agent to make this change?",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "aa7cb338-e282-4e84-9119-db4b535ef52b",
+    "at": "2026-12-03T13:11:46Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T13:12Z",
+    "reading": "his word that cl-6.infra makes the change: merging IaC #60 (which touches policy/) is covered by his words; cl-6.infra still waits for cl-6.security's pass on the exact head"
    }
   ]
  },
@@ -26,5 +35,19 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T12:17:36Z",
  "expires": null,
- "status": "in-force"
+ "status": "in-force",
+ "iac": {
+  "pr": "IaC #60",
+  "head": "223454a (draft, as cl-6.infra reported at 12:20Z)",
+  "merge": "cl-6.infra, on his 13:11:46Z word, after cl-6.security's pass on the exact head"
+ },
+ "still_his_by_hand": "removing promptugal.news from PrompTugal__News__Website__WebSumit-Edition in GitHub (IaC cannot); then checking the new site shows Verified",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T13:12:26Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "his 13:11:46Z word asks cl-6.infra to make the change"
+  }
+ ]
 }

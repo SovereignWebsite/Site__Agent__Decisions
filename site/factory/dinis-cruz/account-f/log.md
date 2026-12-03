@@ -281,3 +281,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T12:44:02Z cl-6.decisions: recorded wakes-moved-and-blockers-with-decisions (c66cc22e 12:38:05Z; a6f151c4 12:42:38Z).
 - 2026-12-03T12:53:17Z cl-6.decisions: recorded licence-rule-and-source-of-data (42b7f567, 12:52:16Z); three cyber site choices delegated to decisions.
 - 2026-12-03T12:53:50Z cl-6.decisions: cyber-stories-site-choices: A (Dinis 942ce9f1), International placement yes, OGL link yes (delegated).
+- 2026-12-03T13:12:26Z cl-6.decisions: move record r2: Dinis aa7cb338 (13:11:46Z) asks infra to make the change.
