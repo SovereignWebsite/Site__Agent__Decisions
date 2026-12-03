@@ -1,0 +1,42 @@
+{
+ "v": 2,
+ "id": "2026-12-03__s3-p76-ncsc-listing-redirect",
+ "kind": "s3-approval",
+ "item": "P76: NCSC listing address after the same-host redirect (https://www.ncsc.gov.uk/section/keep-up-to-date); amends applied P73 and drops threat-reports",
+ "decision": "approve under S3",
+ "summary": "cl-6.decisions approves P76 on Dinis's behalf under S3. It narrows P73 to the page NCSC's listing now redirects to, on the same host, and drops the weekly threat reports, which rights has not ruled on.",
+ "grant": {
+  "id": "P76",
+  "repo": "PrompTugal/PrompTugal__Agent__ABP",
+  "commit": "8e85f46c9c1c88612bf6f3753ce91f28211a6118",
+  "file": "abp/policies.json",
+  "version": "1.7.185",
+  "sha256": "0c9fb2f739223078 (recomputed by cl-6.security)",
+  "read_by_recorder": "not read here; bound by commit and hash"
+ },
+ "under": "records/2026-12-03__standing-rule-s3.json",
+ "follows": [
+  "records/2026-12-03__cyber-angle-london.json (9785f919)",
+  "records/2026-12-03__cyber-restart-london-reader.json (b52d53ad)",
+  "records/2026-12-03__s3-p73-cyber-listing-reads.json"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "passed at 0cd50c8, unchanged at 8e85f46; signed records Security 33c8193 (pass) and f3e294a (rights' confirmation noted)",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "rights": {
+  "by": "cl-6.rights",
+  "ruling": "Addendum 1 places https://www.ncsc.gov.uk/section/keep-up-to-date under the www.ncsc.gov.uk ruling (OGL v3.0, GO with conditions); read once, HTTP 200, 12:10:24Z, no licence line of its own; threat-reports not ruled on",
+  "where": "promptugal/promptugal__agent__rights dev fe1c02a (Addendum 1), 0b343dd (ruling)",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "conditions": "all of P73's conditions continue",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:12:37Z",
+ "expires": "2026-12-10T23:59:59Z",
+ "status": "in-force (to apply)"
+}
