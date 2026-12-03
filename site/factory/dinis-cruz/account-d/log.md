@@ -29,3 +29,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T13:24Z  C1 restart blocked (keeper-2 start refused, 'Undermining Oversight'), folded into crm-vault-app-start; C4 held by the keeper pending Dinis's word in its session (crm-keeper-c4).
 - 2026-12-03T13:24Z  F1 carried out: IaC dev 524562d, 3812bd8 (rebased, same patch-ids); record revision 3.
 - 2026-12-03T13:29Z  C10 joins lane to Dinis (crm-joins-lane); org-dec00020 noted as covered by cl-1.maestro's re-seal batch.
+- 2026-12-03T13:51Z  jml.json rewritten to the agent.jml/1 standard (cl-4.abp 1893464), by hand.
