@@ -36,11 +36,11 @@
 |   [-] schedules         (self) Scheduled wakes                               |
 |   [x] sessions                 May start or archive sessions                 |
 +------------------------------------------------------------------------------+
-| GOVERNANCE    [..........] 0/2                                               |
+| OTHER         [..........] 0/2                                               |
 |   [ ] panel                    Panel of five underwriters exists             |
-|         > requested with evidence; no session started yet                    |
+|         > requested with evidence; no session started yet; group "governance |
 |   [ ] abp-agent                ABP agent to ask                              |
-|         > requested; ABP questions wait on it                                |
+|         > requested; ABP questions wait on it; group "governance" proposed b |
 +------------------------------------------------------------------------------+
 | done 13  partial 4  missing 2  n/a 2   of 21                                 |
 | [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
