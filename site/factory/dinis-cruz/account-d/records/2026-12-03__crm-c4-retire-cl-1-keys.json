@@ -50,6 +50,21 @@
    "at": "2026-12-03T14:05:35Z",
    "by": "cl-4.decisions@dinis",
    "why": "widened at cl-4.crm.sherpa's proposal via cl-4.conductor.crm, with cl-4.security's agreement and its three differences"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-03T17:22:56Z",
+   "by": "cl-4.decisions@dinis",
+   "why": "adds the old cl-4.crm.pm key file under the same conditions (found by cl-4.crm.admin-dev, reported via the keeper and cl-4.conductor.crm); cl-4.security told and may object before it lands"
+  }
+ ],
+ "also_covers": [
+  {
+   "file": "Site__Tool__CRM site/keys/cl-4.crm.pm.json",
+   "signing": "sha256:2aa8293d736ffea3",
+   "from": "the pm's first cl-4 session session_015gaHdatwxbrRq555oYLky7, archived 12:48 UTC per cl-4.conductor.crm",
+   "set": "status 'superseded', superseded_by 'site/keys/cl-4.crm.pm-2.json' (live key sha256:cdc43ae7c6377da5)",
+   "why": "/team/keys.json lists cl-4.crm.pm twice, so Share it can offer the dead key; this replaces C2's 'leave the old file untouched' for its status field only: the file and its key stay"
   }
  ]
 }
