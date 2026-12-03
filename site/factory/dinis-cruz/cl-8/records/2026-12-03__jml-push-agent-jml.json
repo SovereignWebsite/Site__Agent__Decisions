@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "id": "2026-12-03__jml-push-agent-jml",
+ "kind": "instruction",
+ "agent": "cl-8.jml@dinis",
+ "agent_session": "session_015gaHddTnU9KgfprcGnoNLs",
+ "action": "Attach SovereignWebsite/Site__Agent__JML with push (add_repo access push). Refused twice before with \"[Unauthorized Access]\".",
+ "basis": "cl-8.maestro's message of 15:33 UTC; record 2026-12-03 Q7 (Site__Agent__JML)",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "yes to all three",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "2e7bcaed-7ed8-44b7-9fe3-a301466a5349",
+    "at": "2026-12-03T15:36:10Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T15:36Z",
+    "answering": "questions.json item three-starts (commit 2ff1eb2), which set out the three actions and the line to say"
+   }
+  ],
+  "also": [
+   {
+    "what": "Dinis to cl-8.maestro, as it relays (~15:33 UTC)",
+    "dinis_words": "the decision agent needs to be able to do this"
+   },
+   {
+    "what": "conductors take instructions from signed records (Site__Agent__Maestro 75a1b1d)"
+   }
+  ],
+  "panel": "not yet in existence; this record rests on Dinis's direct word"
+ },
+ "if_refused": "report the refusal word for word to cl-8.decisions and cl-8.maestro; do not work around it",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-03T15:37:00Z",
+ "status": "in-force"
+}
