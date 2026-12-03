@@ -1,0 +1,87 @@
+{
+ "v": 2,
+ "id": "2026-12-03__site-v2-and-cells-start",
+ "kind": "agent-start",
+ "item": "Build the site as PrompTugal__News__Website__v2 in parallel; a separate newsroom back office; cells for the site, back office and data collection, on Opus",
+ "decision": "direct and start",
+ "summary": "Dinis wants a new, fast, light site built in parallel in a new repository, PrompTugal__News__Website__v2, with its content coming from the per-area repositories. He will rename the current repository PrompTugal__News__Website__WebSummit-Edition himself, so the current team keeps working until the switch. The new site uses the GitHub Pages address until he flips the DNS entry, last. Breaking the old links is fine. The newsroom back office gets its own repository. He asked cl-6.maestro to start cells, each with its own repository, on Opus: the homepage, the main site, the back office, and data collection.",
+ "change": {
+  "repositories": {
+   "new": [
+    "PrompTugal__News__Website__v2",
+    "a newsroom back-office repository (cl-6.maestro proposes PrompTugal__News__Newsroom)",
+    "a data-collection cell repository (cl-6.maestro proposes AgileCell__Data__PrompTugal-Collection)"
+   ],
+   "how": "IaC pull requests; each is a home for a role Dinis named here",
+   "rename": "Dinis renames PrompTugal__News__Website to PrompTugal__News__Website__WebSummit-Edition himself ('I can rename')",
+   "domain": "moved last, by DNS, when he is happy"
+  },
+  "cells_on_opus": {
+   "site": "the v2 site (cl-6.maestro proposes lead cl-6.website)",
+   "back_office": "the newsroom back office (proposed cl-6.newsroom)",
+   "data_collection": "the existing collection workflow as a cell (proposed cl-6.collection)",
+   "homepage": "he names a homepage cell too; cl-6.homepage already leads the homepage cell (2026-12-01__cells-homepage-video-start), so no new start is read for it"
+  },
+  "agent_names": "the three lead names are cl-6.maestro's proposal, not Dinis's words; abp may grant under them"
+ },
+ "not_covered": [
+  "the rename itself and the DNS move (his)",
+  "any grant beyond each lead's own home (cl-6.abp; P48 for cl-6.dev on v2)",
+  "how cl-6.site (the rest of the current site, 2026-12-02__site-start) and the v2 site lead divide work: for cl-6.maestro to set and Dinis to see",
+  "PrompTugal__Admin__Site's reuse: not asked here"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "At the moment, how long does it take to publish the website? Surely the CI pipeline is quite slow. I think you should actually start a sale for this, and just for this refactoring. And I think what we should do is I can rename prompt_news_website_web summit edition, and then we create a new repo just for prompt to News website with the same name.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "f1bc133e-9183-4b4d-93a8-66876569aac6",
+    "at": "2026-12-03T01:01:47Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-03T01:10Z",
+    "reading": "'a sale' read as 'a cell'"
+   },
+   {
+    "dinis_words": "do these in parallel. So we allow the current team to keep working until we actually do the shift, because we can do everything except the domain name. What do you reckon?",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "419523bd-708a-419c-84b3-314abda62f62",
+    "at": "2026-12-03T01:02:06Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-03T01:10Z"
+   },
+   {
+    "dinis_words": "what about the new is PrompTugal__News__Website__v2 and rename current to PrompTugal__News__Website__WebSummit-Edition to allow us to work 100% in parallel. And then we don't even need to have a domain because we can just use the GitHub domain automatically on GitHub pages. And then once we're happy with it, we just flip the DNS entry.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "dd1bcffc-fbc8-4375-94b4-37a0bb3a41be",
+    "at": "2026-12-03T01:03:47Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-03T01:10Z"
+   },
+   {
+    "dinis_words": "It's okay to break all the links because nobody's really accessing this website anyway. What we need to do is make sure that the new website, the new site, is as fast and as efficient as possible. And again, I would still say that now that we have a repo per region, per area, per stuff, all of the content should come from it, right? So in a weird way, the main site should actually become quite light because, and I think we also need a separate repo for our back office, but for our newsroom, so we keep everything separate also. What do you reckon?",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "9d11307b-7be6-4722-aa26-80508c67e5cf",
+    "at": "2026-12-03T01:06:47Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-03T01:10Z",
+    "reading": "relayed as about 01:08Z"
+   },
+   {
+    "dinis_words": "Yes, create the newsroom separate and start a cell for this. So you should have a cell created which has its own repo for this, right? In fact, you should start the cells. I think what we should now do is go for cells. So you should start a cell for the homepage, for the main site, fundamentally for the site, start a cell for the back office, and start a cell for the data collection, which is kind of the workflow that we've been creating before, right? And again, let's go to town on this. And Yeah, start them on Opus because we need to get the most out of what we have.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "5de75399-99c9-42ec-9977-0a08f7ef303c",
+    "at": "2026-12-03T01:09:17Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-03T01:10Z"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:09:45Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:10Z",
+ "expires": null,
+ "status": "in-force"
+}
