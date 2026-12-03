@@ -1,0 +1,58 @@
+{
+ "v": 2,
+ "id": "2026-12-03__route-through-decisions",
+ "kind": "direction-words",
+ "item": "Open decision lines go through cl-6.decisions first; permission-check prompts in agents' own sessions are exceptions",
+ "decision": "direction",
+ "summary": "Dinis asked why open decision requests do not go through cl-6.decisions, asked the maestro to update its and new sessions' start guidance on a site, and said harness permission prompts should be the exceptions, quoting the maestro's four examples.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "on those decisions requests, why can't we do then via the decisions agent?",
+    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+    "event_uuid": "4e0744be-9d1d-4030-b8bb-c0831806b2e0",
+    "at": "2026-12-03T11:03:38Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T11:06Z, with the maestro's message before them",
+    "reading": "open lines meant for him go to cl-6.decisions first; he sees only what falls outside his past words or what this role may not decide"
+   },
+   {
+    "dinis_words": "ok, so you need then to update your (and the new sessions startup) guidance (which should be on one of our sites (since all agents and cells have sites to publish info like this)",
+    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+    "event_uuid": "df2b1e6b-d975-4b7f-80dd-1639f703f399",
+    "at": "2026-12-03T11:04:31Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T11:06Z, with the maestro's message before them",
+    "reading": "the maestro writes that routing into its own and new sessions' start guidance, published on a site"
+   },
+   {
+    "dinis_words": "yes but these should be the exceptions\n\n\"\n\n* Collection's force-push to replace a wrongly signed commit;\n* resetting the Newsroom's dev branch;\n* the Editor installing a tool;\n* me creating or moving scheduled tasks.\n\n\"",
+    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+    "event_uuid": "d91f22d5-a44e-453e-9a81-d918cfe1428c",
+    "at": "2026-12-03T11:05:17Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T11:06Z, with the maestro's message before them",
+    "reading": "prompts from each session's own permission check, of the kinds quoted, are to be exceptions, not the routine; his yes answers the maestro's 11:04:25Z message, which offered one-off allow rules per repository for him to approve once"
+   }
+  ]
+ },
+ "prompt": {
+  "event_uuid": "4ae47a43-3148-4935-9797-2d6d56771c40",
+  "at": "2026-12-03T11:04:25Z",
+  "by": "cl-6.maestro@dinis",
+  "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1"
+ },
+ "limits": [
+  "this direction does not put standing rule S3 in force; S3 remains held (records/2026-12-03__standing-rule-s3.json)",
+  "it approves no allow rule: each repository's allow rules are drafted and approved by Dinis once",
+  "it changes nothing this role may decide: without S3, routing to cl-6.decisions means triage and the exact line for Dinis"
+ ],
+ "relayed_by": "cl-6.maestro, who gave the third message as '11:07Z'; at source it is 11:05:17Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T11:06:36Z",
+ "expires": null,
+ "status": "in-force"
+}
