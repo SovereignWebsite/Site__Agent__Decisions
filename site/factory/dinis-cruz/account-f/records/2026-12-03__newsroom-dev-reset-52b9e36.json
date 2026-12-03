@@ -1,0 +1,46 @@
+{
+ "v": 2,
+ "id": "2026-12-03__newsroom-dev-reset-52b9e36",
+ "kind": "grant-words",
+ "item": "Reset PrompTugal__News__Newsroom dev to 52b9e36, dropping 5fc4368 (cl-6.vault's self-signed key file that broke the signers gate and Pages)",
+ "decision": "yes (probable reading)",
+ "summary": "Dinis said \"yes on the above\" in cl-6.vault's session. cl-6.vault read it as yes to the Newsroom dev reset. The message just before his yes was about the maestro's guidance; the reset ask was in the message before that, which said his word belonged in cl-6.newsroom's session. His aside ('I might have already done that on the other sessions') fits the reset.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes on the above (alhough I think I might have already done that on the other sessions)",
+    "session": "https://claude.ai/code/session_016CrbJMrTJZkw1QL3JafqyP",
+    "event_uuid": "c3e82a6a-3656-4a25-b207-fb2092618bea",
+    "at": "2026-12-03T11:06:36Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T11:13Z; the two vault messages before it read with list_events",
+    "reading": "probably yes to the reset of Newsroom dev to 52b9e36, as cl-6.vault read it. Not certain: the message directly above (65061f57, 11:06:14Z) was about the guidance. The same message also asks where the vaults page with the embedded viewer is (a question, not a decision)."
+   }
+  ]
+ },
+ "prompts": [
+  {
+   "event_uuid": "7f545e7d-fcad-4aa0-8c0a-9504248ae415",
+   "at": "2026-12-03T11:04:40Z",
+   "by": "cl-6.vault",
+   "text_part": "Your word on the dev reset, given in cl-6.newsroom's session. The site can't deploy until then."
+  },
+  {
+   "event_uuid": "65061f57-0dd1-4de3-bd35-ec4735ea7d1a",
+   "at": "2026-12-03T11:06:14Z",
+   "by": "cl-6.vault",
+   "text_part": "about the maestro's reset-and-start guidance"
+  }
+ ],
+ "checked_elsewhere": "no word of his in cl-6.newsroom's session session_016CrbJKMsYVwcwdnRBvYFU2 between 10:59:44Z and 11:12:36Z (list_events). If newsroom has a newer session, not checked.",
+ "kind_of_decision": "a dev reset drops a commit, so it is a deletion and his, outside S3; security agreed conditions, as the maestro reported",
+ "harness": "the reset is a force-push in cl-6.newsroom's session; its own permission check needs his words there whatever this record says",
+ "to_make_certain": "Dinis, in cl-6.newsroom's session: \"reset dev to 52b9e36 and re-commit the vault key under your key (8a90768)\"",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T11:13:12Z",
+ "expires": null,
+ "status": "recorded (reading probable; needs his word in newsroom's session to act)"
+}

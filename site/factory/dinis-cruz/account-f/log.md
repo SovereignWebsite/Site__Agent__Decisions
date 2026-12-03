@@ -237,3 +237,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T11:10:41Z cl-6.decisions: recorded maestro-claude-6-own-site (1eccbf34, 11:09:35Z); address and IaC attach his.
 - 2026-12-03T11:11:20Z cl-6.decisions: S3 in force (bf9b7983, 11:09:43Z, abp session, read at source); record r3.
 - 2026-12-03T11:12:18Z cl-6.decisions: recorded agents-report-to-maestro (56b59008, 11:10:50Z, a question; rule wording is the maestro's). Black Hat EU read request from London: 9dd6ca5 in AgileCell__Data__London, waiting on rights (session unknown) and security.
+- 2026-12-03T11:13:12Z cl-6.decisions: recorded newsroom-dev-reset-52b9e36 from Dinis in vault's session (c3e82a6a, 11:06:36Z), reading probable; no word in newsroom's session 10:59 to 11:12Z.
