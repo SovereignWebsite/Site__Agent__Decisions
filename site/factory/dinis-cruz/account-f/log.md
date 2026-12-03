@@ -255,3 +255,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T12:04:13Z cl-6.decisions: Newsroom reset record r2: Dinis 41b6c7c1 (12:03:07Z) in newsroom's session; done. Vault key re-commit (8a90768) not named in his words; open. Security record for P73/P74 pass at 54301d6: 77f1c94.
 - 2026-12-03T12:04:44Z cl-6.decisions: recorded sources-dev-push-11-commits (1003d054, 12:03:21Z). P75 (cyber pin in News__Data__London) drafted by abp; line to Dinis with P74 once security gives pin bytes.
 - 2026-12-03T12:05:00Z cl-6.decisions: cl-6.sources reports signers.mjs refuses the 11 sources.dev commits (dev key not at parent; seed and squad keys unpushed). Remedy with security; may need Dinis on a force-push of Sources dev back to 699aba3 (his: a deletion).
+- 2026-12-03T12:06:12Z cl-6.decisions: P73 APPLIED by abp (v1.7.181, 5dc392c); first S3 approval in effect. Dinis told in this session.

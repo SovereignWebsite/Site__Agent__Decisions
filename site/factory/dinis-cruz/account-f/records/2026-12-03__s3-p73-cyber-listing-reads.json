@@ -44,7 +44,7 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T11:50:39Z",
  "expires": "2026-12-10T23:59:59Z",
- "status": "in-force (to apply)",
+ "status": "in-force (applied)",
  "reader": "cl-6.cyber (session_016CrbJNBhSPBgzoVUbFCASU), restarted by Dinis as London's cyber feed reader (b52d53ad, 12:00:33Z; record cyber-restart-london-reader)",
  "revisions": [
   {
@@ -52,6 +52,19 @@
    "at": "2026-12-03T12:03:43Z",
    "by": "cl-6.decisions@dinis",
    "why": "reader changed from cl-6.data.london (a draft role) to cl-6.cyber on Dinis's restart word; bound to the redrafted P73 at 54301d6d, passed by cl-6.security and confirmed to this recorder directly"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-03T12:06:12Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "cl-6.abp applied P73 (v1.7.181, 5dc392c) with rights' extra conditions as tightenings; Dinis told afterwards, as S3 requires"
   }
- ]
+ ],
+ "applied": {
+  "by": "cl-6.abp",
+  "policy": "v1.7.181",
+  "commit": "5dc392c0bae2f2c57ed3a4fca9ade79d063d6116",
+  "reported_at": "2026-12-03T12:06:12Z",
+  "tightenings": "rights' extra conditions added: robots.txt re-read each run, stop on 5xx, CERT-EU refused-bot names, 'otherwise noted' check"
+ }
 }
