@@ -23,6 +23,15 @@
     "client": "web_claude_ai",
     "checked_by_recorder": "read at source with list_events at 2026-12-03T12:44Z",
     "reading": "disable the tenth maestro's heartbeat and create the same wakes, bound to the current sessions of the roles whose wakes were bound to archived sessions"
+   },
+   {
+    "dinis_words": "yes, disable the three old wakes too",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "80b5d0d4-344d-485e-8b66-4f3ea32d7422",
+    "at": "2026-12-03T13:11:53Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T13:13Z",
+    "reading": "disable trig_01DhEHhLtSEtLYVQKq9Jt2bf, trig_01MzAd3PsDG8FtCVSxpCyCHT and trig_01BUpw79RhptKc9Y4AXotyZj"
    }
   ]
  },
@@ -35,12 +44,20 @@
   },
   "by": "cl-6.maestro (eleventh), same crons and prompts"
  },
- "still_open": "the three old wakes (homepage trig_01DhEHhLtSEtLYVQKq9Jt2bf, abp trig_01MzAd3PsDG8FtCVSxpCyCHT, security trig_01BUpw79RhptKc9Y4AXotyZj) remain enabled on archived sessions; his words named only trig_013. Disabling them is a scheduled-task change, his",
+ "still_open": "none: the three old wakes were disabled by the maestro on his 13:11:53Z word, as it reports; replacements run on the current sessions",
  "decided_by": "Dinis Cruz (his words)",
  "recorded_by": "cl-6.decisions@dinis",
  "recorder_key": "sha256:f662088098fb3f4e",
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T12:44:02Z",
  "expires": null,
- "status": "in-force"
+ "status": "in-force",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T13:13:12Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "his word to disable the three old wakes (80b5d0d4)"
+  }
+ ]
 }
