@@ -1,0 +1,43 @@
+{
+ "v": 2,
+ "id": "2026-12-03__more-scouts-and-rights-helpers",
+ "kind": "agent-start",
+ "decision": "start",
+ "item": "Start cl-6.rights.helper.3 and cl-6.rights.helper.4 on Sonnet, and more scouts now, in parallel; show every city we cover on a map",
+ "parts": {
+  "rights_helpers": "cl-6.rights.helper.3 and cl-6.rights.helper.4 on Sonnet: named by reference. His 'add yes to threes' is read as 'yes to these', answering maestro's line in f29ba39d (02:15:19Z): 'yes, start cl-6.rights.helper.3 and cl-6.rights.helper.4 on Sonnet'.",
+  "scouts": "'add more scouts now' is his word to start more scouts. He gave no number and no names. Maestro named four after his message, on Sonnet, splitting the large regions by district: cl-6.scout.norte.2 (Porto, Vila Real, Braganca), cl-6.scout.centro.2 (Viseu, Guarda, Castelo Branco), cl-6.scout.lvt.2 (Setubal, Santarem), cl-6.scout.alentejo.2 (Beja, Portalegre). Those names and that split are maestro's, not seen by him before the start; his correction replaces them.",
+  "map": "every city we cover is shown on a map (who builds it is maestro's to assign)"
+ },
+ "not_covered": "host grants for the new agents are cl-6.abp's; his question 'have you done all of the Algarve ones?' is maestro's to answer",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Great. Do we need to start a couple more scouts to really do a good first pass at all our cities?",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "8269cf08-08b7-4b47-b97e-33a47eb95cf5",
+    "at": "2026-12-03T02:15:09Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in maestro's transcript with list_events at 2026-12-03T02:18Z, to the end of the transcript",
+    "reading": "his question; maestro answered 'not yet' and offered the rights-helper line"
+   },
+   {
+    "dinis_words": "Yes, add yes to threes, but also add more scouts now because I think you're misunderstanding. Adding scouts does scale because it happens in parallel, right? And if you have, you know, the right helper, then they should work, right? Um, but yeah, and make sure that every one of those cities we capture that on a map that we're addressing. And have you done all of the Algarve ones?",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "882fc7b3-9ae6-4ca8-9b28-676718c25a66",
+    "at": "2026-12-03T02:16:31Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in maestro's transcript with list_events at 2026-12-03T02:18Z, to the end of the transcript",
+    "reading": "yes to the rights-helper line (f29ba39d, 72 s earlier, seen), overriding maestro's 'not yet' on scouts"
+   }
+  ],
+  "relayed_by": "cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T02:16:50Z (relay time ~02:15Z)"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T02:18Z",
+ "expires": null,
+ "status": "in-force"
+}
