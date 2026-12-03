@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "id": "2026-12-03__ios-developer-account-f",
+ "kind": "start-words",
+ "item": "cl-6.dev.ios on account F (session_016CrbJLabYaRPavZ26FmFHv): fixes to the PrompTugal iOS app, first Apple's 2.5.19 rejection",
+ "decision": "recorded in part",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "do we have here on this account the an agent that can work on the PrompTugal iOS app?",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "9b784bde-4f89-489b-bbfc-5ef09277209c",
+    "at": "2026-12-03T13:12:18Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T14:22Z"
+   },
+   {
+    "dinis_words": "[image] we need to fix this on the current release",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "bdbc807c-7a63-40c0-80f6-b5023686b39b",
+    "at": "2026-12-03T13:12:32Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T14:22Z",
+    "note": "the image is Apple's 2.5.19 rejection, as the maestro reports; not viewed here"
+   },
+   {
+    "dinis_words": "the iOS app is on account B, ask b.maestro and that team should already push the debrief for you, so hopefully you can see it there.",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "9e869a90-fb1e-4df9-b30f-5f0ef681ed76",
+    "at": "2026-12-03T14:19:39Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T14:22Z"
+   }
+  ]
+ },
+ "not_read_here": "the start words themselves are in account B sessions (the iOS conductor's: 'we need to make a number of fixes to this app, but I want to this on account cl-6'; b.maestro's, about 13:38Z), as relayed in Site__Agent__Maestro__Claude__6 inbox/2026-12-03__from-b-maestro__ios-developer-and-web-archive.md. This recorder cannot read account B sessions; ask b.maestro for event ids, or Dinis may say the start here",
+ "reading": "his words in account F show he wants the iOS fixes done on this account and the current release fixed; the role start (R4) rests on his account B words, not yet read at source here",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T14:22:00Z",
+ "expires": null,
+ "status": "recorded (start word not read at source)"
+}
