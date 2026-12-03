@@ -25,3 +25,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T13:18Z  d.factory's five request files received (IaC 35eab0b); linked in factory.md.
 - 2026-12-03T13:19Z  F1 yes at a new head meeting security's condition 1 (record factory-f1-signers-network); F2 yes at a8296a1 (record factory-f2-app-promptugal-record); App grant narrowing to Dinis.
 - 2026-12-03T13:22Z  F2 carried out: IaC dev 514fb4e (rebased, same patch-id); record revision 2. F1 new head fc7ac0f sent to cl-4.security.
+- 2026-12-03T13:23Z  F1 yes at fc7ac0f (record revision 2; security agree 994200a).

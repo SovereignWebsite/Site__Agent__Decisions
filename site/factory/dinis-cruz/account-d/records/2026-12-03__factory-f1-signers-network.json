@@ -23,7 +23,7 @@
  "kind": "decision",
  "item": "F1: signer-check seed fix (SovereignWebsite__IaC work/factory.d-signers-network)",
  "request": "https://github.com/SovereignWebsite/SovereignWebsite__IaC/blob/35eab0b/policy/proposals/decision-requests/2026-12-03__signers-network.json",
- "decision": "yes, but not at b06c38e: at a new head that meets cl-4.security's first condition, read by cl-4.security before the push",
+ "decision": "yes: push work/factory.d-signers-network at fc7ac0f6dc668c40710eb65be3d89b876a3aa5cb to SovereignWebsite__IaC dev",
  "scope": {
   "repository": "SovereignWebsite/SovereignWebsite__IaC",
   "branch": "dev",
@@ -33,8 +33,8 @@
    "seed/managed-history.json",
    "test/run.mjs"
   ],
-  "base": "b06c38e plus the change below",
-  "head": "to be named by cl-4.security's re-read"
+  "base": "b06c38e^ (two commits: b06c38e and fc7ac0f)",
+  "head": "fc7ac0f6dc668c40710eb65be3d89b876a3aa5cb"
  },
  "conditions": [
   "before a home trusts a run's head as its start point, check that signers.mjs and the workflow file at that head are Factory-managed versions (blob hashes in seed/managed-history.json) and skip any run whose files are not; or keep whole-history checking for homes until then; add a test with a run whose head carries a changed signers.yml",
@@ -48,6 +48,21 @@
    "opinion": "agree-with-conditions",
    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-03__F1-iac-signers-network.json",
    "commit": "7271862"
+  },
+  {
+   "by": "cl-4.security@dinis",
+   "opinion": "agree",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-03__F1-iac-signers-network-r2.json",
+   "commit": "994200a",
+   "head": "fc7ac0f"
+  }
+ ],
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T13:23:41Z",
+   "by": "cl-4.decisions@dinis",
+   "why": "head fc7ac0f meets condition 1 (Factory-managed blob ids gate the start point; whole history otherwise or with no list; test added); cl-4.security agrees at that head (994200a); only the four recorded paths changed since b06c38e^"
   }
  ]
 }
