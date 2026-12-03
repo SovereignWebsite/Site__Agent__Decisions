@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-03__maestro-claude-6-own-site",
+ "kind": "direction-words",
+ "item": "Site__Agent__Maestro__Claude__6 gets its own site, working with the main Site__Agent__Maestro site",
+ "decision": "yes",
+ "summary": "Dinis agreed that the account 6 maestro repository should have its own site, working in collaboration with the main Site__Agent__Maestro site, so agent guidance is published on a site.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes agree Site__Agent__Maestro__Claude__6 that should have it's own site, should work in collaboration with the main  Site__Agent__Maestro site",
+    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+    "event_uuid": "1eccbf34-b17e-447f-946f-dbe9d62ba03d",
+    "at": "2026-12-03T11:09:35Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T11:10Z",
+    "reading": "option A as the maestro put it: its own Pages site from dev, through a SovereignWebsite__IaC pull request. The main maestro site stays and links with it."
+   }
+  ]
+ },
+ "follows": "records/2026-12-03__route-through-decisions.json (df2b1e6b: guidance on one of our sites)",
+ "limits": [
+  "the site address is not named in his words: maestro-f.agents.sovereignweb.site is the maestro's proposal and is his to confirm",
+  "the IaC pull request is merged by Dinis",
+  "attaching SovereignWebsite__IaC to a running session is his (a one-way door); no attach is approved here"
+ ],
+ "request": "Site__Agent__Maestro__Claude__6 dev 6eec4be, site/factory/dinis-cruz/account-f/iac-requests/2026-12-03__maestro-claude-6-pages.md, as reported by the maestro; not read here",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T11:10:41Z",
+ "expires": null,
+ "status": "in-force"
+}
