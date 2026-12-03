@@ -19,12 +19,21 @@
   ]
  },
  "security": "S-2026-12-03-b, Security 2f087a7 and 33c8193, confirmed to this recorder directly: steps as above; e316f6f kept on a local ref; replay only after security's range-diff pass",
- "p72": "security said P72 (abp 8e85f46) should be applied first; whether cl-6.abp applied it before 12:13Z is not known here. His words in the doing session stand on their own for these pushes.",
+ "p72": "applied by cl-6.abp at about 12:12 by its clock; closed with the replay",
  "decided_by": "Dinis Cruz (his words)",
  "recorded_by": "cl-6.decisions@dinis",
  "recorder_key": "sha256:f662088098fb3f4e",
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T12:14:34Z",
  "expires": null,
- "status": "in-force (steps 1 and 2 done; 3 pending security)"
+ "status": "in-force (done)",
+ "done": "dev complete: 73edf05 (squad keys), replay 1dd6ca6 with masking fix 4d9aa2f, agent area 085d7af; signers passing, as cl-6.sources reports",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T12:20:38Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "replay in; all three steps done; P72 closed"
+  }
+ ]
 }
