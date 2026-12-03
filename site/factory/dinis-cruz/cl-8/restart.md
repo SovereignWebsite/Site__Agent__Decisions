@@ -9,3 +9,4 @@ For a fresh session of cl-8.decisions@dinis in SovereignWebsite/Site__Agent__Dec
 5. Expect the auto-mode check to refuse repository attaches and clones until Dinis has spoken in the session (onboarding, 3 Dec). Do not work around a refusal; record it word for word here and tell cl-8.maestro.
 6. Records: v2 format as account-d/records/, signed with ssh-keygen -Y sign -n sovereignwebsite-decision (.sig).
 7. Every commit body is a brief, per cl-8.maestro's commits.md (Site__Agent__Maestro site/factory/dinis-cruz/cl-8/commits.md): "Dinis said:" (exact words, time, session) when acting on his word, then "State:", "Needs:", "For maestros:" as they apply. The same lines go into now.md. My brief: Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/cl-8.decisions.md.
+7. A record signed for a conductor carries its authority: five signed panel opinions, all agreeing, or Dinis's direct words with event id (role.md).
