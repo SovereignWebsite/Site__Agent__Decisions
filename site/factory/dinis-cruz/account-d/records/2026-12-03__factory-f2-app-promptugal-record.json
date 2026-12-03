@@ -46,5 +46,18 @@
    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-03__F2-iac-policy-app-promptugal.json",
    "commit": "7271862"
   }
- ]
+ ],
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T13:22:42Z",
+   "by": "cl-4.decisions@dinis",
+   "why": "carried out: d.factory pushed it to SovereignWebsite__IaC dev as 514fb4e, rebased because dev had moved one commit past 1fa6725 (8d05d35, another agent's); patch-id f36b1bdf1fe2cb6d18b867ab0780744143522fc6 unchanged, one commit, policy/abp.json only, per d.factory. Accepted: same patch, same path."
+  }
+ ],
+ "carried_out": {
+  "commit": "514fb4e",
+  "branch": "dev",
+  "patch_id": "f36b1bdf1fe2cb6d18b867ab0780744143522fc6"
+ }
 }
