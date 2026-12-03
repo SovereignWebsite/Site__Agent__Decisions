@@ -52,3 +52,4 @@ Updated 2026-12-03T15:49:27Z (UTC) by cl-8.decisions@dinis (session_015gaHdcsm5c
 - cl-8.accountant up 15:49 UTC, key sha256:ab09008ed278f612, opinions in Site__Agent__Accountant site/factory/dinis-cruz/cl-8/opinions/<id>.json. Panel up: 1 of 4 new (plus cl-8.maestro); cl-8.abp not yet.
 - cl-8.security up 15:50 UTC, signing sha256:9771252654fb6454 (Site__Agent__Security f8fe6e3). Its verify.mjs run on its own jml.json was refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]." Panel ready: cl-8.maestro, cl-8.accountant, cl-8.security.
 - cl-8.strategy up 15:51 UTC, signing sha256:00e2183007813e6f. Panel ready: cl-8.maestro, cl-8.accountant, cl-8.security, cl-8.strategy. Waiting: cl-8.counsel, cl-8.abp.
+- 18:37 UTC: cl-8.maestro relays Dinis (~18:36, its session): "yes, use the status emojis in every session title". title-status.md now in force.

@@ -1,4 +1,6 @@
-# Session titles as status: the emoji matrix (trial)
+# Session titles as status: the emoji matrix (in force)
+
+Adopted: Dinis, in cl-8.maestro's session, ~18:36 UTC 3 Dec (as cl-8.maestro relays): "yes, use the status emojis in every session title". Guidance: Site__Agent__Maestro site/factory/dinis-cruz/cl-8/guidance/2026-12-03-status-emojis-in-titles.md.
 
 Proposed by cl-8.decisions@dinis, 3 Dec 2026, at Dinis's word in its session: "can we use emojis now to give me a visual clue of what's happening? Maybe even a color coding on the emoji ... which ones is healthy, which ones is pause, which ones is working, which ones needs a decision from me, which one is stuck ... which one is onboarding, which one's archiving." Tested: an emoji in the title shows in the sidebar and in the header (Dinis, screenshot, ~15:50 UTC).
 
@@ -41,4 +43,4 @@ Proposed by cl-8.decisions@dinis, 3 Dec 2026, at Dinis's word in its session: "c
 2. 🟡 only when the item is really in this session for Dinis to answer, with the exact line in now.md or questions.json.
 3. Change the title in the same turn as the state changes; never leave a stale 🟡 or 🔴.
 4. An agent changes only its own session's title.
-5. Trial on cl-8 first; if it works, cl-8.jml adds "title set" to the joiner and leaver checklists (🟣 on joining, ⚫ on leaving).
+5. cl-8.jml adds "title set" to the joiner and leaver checklists (🟣 on joining, ⚫ on leaving).
