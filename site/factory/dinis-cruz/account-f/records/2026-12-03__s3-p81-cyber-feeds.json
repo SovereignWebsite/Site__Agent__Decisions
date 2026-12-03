@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "id": "2026-12-03__s3-p81-cyber-feeds",
+ "kind": "s3-approval",
+ "item": "P81: CERT-EU /2026 listing and RSS feed, NCSC news RSS feed, for cl-6.cyber; amends P73 and P76",
+ "decision": "approve under S3",
+ "summary": "cl-6.decisions approves P81 on Dinis's behalf under S3. It moves cl-6.cyber's reads to the addresses cl-6.rights chose after CERT-EU's listing moved and NCSC's page proved navigation only, keeps only title, date and link per feed item, and adds security's XML safety rules.",
+ "grant": {
+  "id": "P81",
+  "repo": "PrompTugal/PrompTugal__Agent__ABP",
+  "commit": "dd8b928a53787a6edb3b08e362bcbd56119a606c",
+  "file": "abp/policies.json",
+  "version": "1.7.194",
+  "sha256": "2a43db315864455f (recomputed by cl-6.security)",
+  "read_by_recorder": "not read here; bound by commit and hash"
+ },
+ "under": "records/2026-12-03__standing-rule-s3.json",
+ "follows": [
+  "records/2026-12-03__cyber-angle-london.json (9785f919)",
+  "records/2026-12-03__cyber-restart-london-reader.json (b52d53ad)"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "passes at dd8b928a; feed rules: DTDs and entities off, a DOCTYPE stops the read, descriptions plain text and capped if ever kept, item links only https on the feed's host; signed record Security 1263bc9",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "rights": {
+  "by": "cl-6.rights",
+  "ruling": "Addendum 2 (d0773ae): CERT-EU /2026 listing and RSS under CC BY 4.0; NCSC news RSS under OGL v3.0; blog feed left out. Read P81 v2 at c842117 and agrees; dd8b928a adds only security's narrowing lines",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "also_at_this_commit": "P80, unchanged from c842117 (approved in records/2026-12-03__s3-p80-same-host-redirect.json)",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:25:11Z",
+ "expires": "2026-12-10T23:59:59Z",
+ "status": "in-force (to apply)"
+}
