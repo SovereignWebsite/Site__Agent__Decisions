@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-03T13:14:47Z",
+ "updated": "2026-12-03T13:17:36Z",
  "items": [
   {
    "id": "delegation",
@@ -32,6 +32,18 @@
    "what": "CRM agent repositories' ABPs (site/policy/abp.json) still point at account 1: Site__Agent__Historian names cl-1.crm.historian as keeper; Ontologist, Librarian and QA name a cl-1 agent in their 'about' line, and their keeper is 'the agent the owner names' with no record of you naming the cl-4 one. Sherpa not yet checked. Policy files need your yes. Proposal (cl-4.crm.historian and cl-4.conductor.crm, which I support): each 'about' names the role (crm.<role>), and the keeper is named by role ('the CRM <role>, on whichever account'), so a move to another account needs no policy change. Low urgency: nothing in site/policy/ is touched meanwhile.",
    "where": "any of: this session, or cl-4.crm.historian's session (https://claude.ai/code/session_015gaHdeN7ghJ6fgY6fAmQq2)",
    "say": "yes, name the role, not the account, in the ABPs of the CRM agent repositories (about line and keeper)"
+  },
+  {
+   "id": "factory-signing-key",
+   "what": "d.factory's F3(a): make the factory signing key pair and add the private half as secret FACTORY_SIGNING_KEY in SovereignWebsite__IaC's apply environment. Only you can do this.",
+   "where": "https://github.com/SovereignWebsite/SovereignWebsite__IaC/settings/environments",
+   "say": "(an action, not a line)"
+  },
+  {
+   "id": "agent-push-own-repos",
+   "what": "d.factory's F4: allow agents' sessions to push to their own repositories (d.factory to Site__Agent__Factory was refused by its session's permission check). A harness setting. I support it: it is what your 12:37 rule needs.",
+   "where": "the session or organisation settings",
+   "say": "(a settings change, not a line)"
   }
  ],
  "closed": [
