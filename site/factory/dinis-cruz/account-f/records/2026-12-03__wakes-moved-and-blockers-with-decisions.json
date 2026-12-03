@@ -1,0 +1,46 @@
+{
+ "v": 2,
+ "id": "2026-12-03__wakes-moved-and-blockers-with-decisions",
+ "kind": "decision-words",
+ "item": "Disable the tenth maestro's heartbeat and recreate the wakes for the new sessions; the maestro works through the blockers with cl-6.decisions",
+ "decision": "yes",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "can you work with the decision agent on those blockers?",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "c66cc22e-de50-4e2d-a21e-4ad8e78ad9e5",
+    "at": "2026-12-03T12:38:05Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T12:44Z",
+    "reading": "the maestro and cl-6.decisions sort the open blockers together (procedural or real), as his 4c2ebdfa asked of abp and decisions"
+   },
+   {
+    "dinis_words": "disable trig_013KD2DWdKUtHANTCEbSi1mQ and create the same wakes for the new sessions",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "a6f151c4-6f45-41e5-b338-b4eebf68da5f",
+    "at": "2026-12-03T12:42:38Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T12:44Z",
+    "reading": "disable the tenth maestro's heartbeat and create the same wakes, bound to the current sessions of the roles whose wakes were bound to archived sessions"
+   }
+  ]
+ },
+ "done_as_reported": {
+  "disabled": "trig_013KD2DWdKUtHANTCEbSi1mQ",
+  "created": {
+   "homepage": "trig_01SxMVzFNVijsKBdw3t1x7Pq",
+   "abp": "trig_01CW9qYYE9XYtRRy7nvAjdUc",
+   "security": "trig_01NMiuxzdsqpybUUDr36Lzz3"
+  },
+  "by": "cl-6.maestro (eleventh), same crons and prompts"
+ },
+ "still_open": "the three old wakes (homepage trig_01DhEHhLtSEtLYVQKq9Jt2bf, abp trig_01MzAd3PsDG8FtCVSxpCyCHT, security trig_01BUpw79RhptKc9Y4AXotyZj) remain enabled on archived sessions; his words named only trig_013. Disabling them is a scheduled-task change, his",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:44:02Z",
+ "expires": null,
+ "status": "in-force"
+}

@@ -278,3 +278,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T12:32:31Z cl-6.decisions: P82 applied (abp 186ea96). now.md state block written.
 - 2026-12-03T12:36:59Z cl-6.decisions: P82a approved under S3 against abp 885469f (security 89bf2c0 direct; rights Addendum 6 as reported).
 - 2026-12-03T12:37:59Z cl-6.decisions: P82a applied (abp 3021646).
+- 2026-12-03T12:44:02Z cl-6.decisions: recorded wakes-moved-and-blockers-with-decisions (c66cc22e 12:38:05Z; a6f151c4 12:42:38Z).
