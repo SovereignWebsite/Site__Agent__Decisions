@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-03T15:02:00Z",
+ "updated": "2026-12-03T15:32:00Z",
  "items": [
   {
    "id": "panel-starts",
@@ -52,7 +52,11 @@
     "b) only through the repositories"
    ],
    "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
-   "status": "open"
+   "status": "answered (as relayed by cl-8.maestro, 15:30 UTC; not read at source)",
+   "answer": {
+    "reading": "all maestros can message each other via commits, commit messages and, in some cases, vaults",
+    "relayed_by": "cl-8.maestro@dinis"
+   }
   },
   {
    "id": "wake",

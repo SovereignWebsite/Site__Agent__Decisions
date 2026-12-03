@@ -20,7 +20,7 @@
  ],
  "now_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
  "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/restart.md",
- "updated": "2026-12-03T15:00:00Z",
+ "updated": "2026-12-03T15:32:00Z",
  "panel": {
   "cl-8.security@dinis": "to start",
   "cl-8.strategy@dinis": "to start",
@@ -31,5 +31,8 @@
  "abp_agent": {
   "cl-8.abp@dinis": "to start"
  },
- "team": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md"
+ "team": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md",
+ "account_conductor": {
+  "cl-8.conductor.account@dinis": "session_015gaHdbahPggyFfBF7gmLWZ"
+ }
 }
