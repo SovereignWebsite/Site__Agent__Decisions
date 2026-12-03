@@ -35,7 +35,7 @@
  "at": "2026-12-01T00:28Z",
  "expires": null,
  "expires_note": "no fixed date: his words set none. Ends when Dinis withdraws it, when a role is retired, or when an expansion record replaces it.",
- "status": "in-force",
+ "status": "paused",
  "supersedes_lapse_of": [
   "2026-11-26__place-london-start"
  ],
@@ -44,5 +44,6 @@
   "at": "2026-12-01T00:42Z",
   "by": "cl-6.decisions@dinis",
   "why": "revision 2 (00:30Z) named data.london's policy version; revision 3 corrects recorded times that ran ahead of the commits (record at 00:28:32Z). No change of scope."
- }
+ },
+ "paused_by": "2026-12-03__london-paused"
 }

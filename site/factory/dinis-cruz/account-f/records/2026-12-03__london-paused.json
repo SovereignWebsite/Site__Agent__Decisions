@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-03__london-paused",
+ "kind": "owner-direction",
+ "decision": "pause",
+ "item": "Stop all London work for now, data collection included; focus on getting Portugal done properly",
+ "pauses": [
+  "2026-12-01__london-start-and-news-london",
+  "2026-12-01__place-london-continue"
+ ],
+ "not_covered": "nothing is deleted; London can be looked at later on his word",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "So we're still having the research agents going around and finding materials, right? Our scouts are still finding stuff. By the way, you can stop everything related to London for now. We don't need to do anything in London, even the data collection. It's okay. We can look at it later. Let's just get Portugal done properly.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "6e38ae6b-bb68-456b-bded-36c9432b6b56",
+    "at": "2026-12-03T01:48:50Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in maestro's transcript with list_events at 2026-12-03T01:49Z, to the end of the transcript",
+    "reading": "read directly in maestro's transcript; not yet relayed to cl-6.decisions"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:50Z",
+ "expires": null,
+ "status": "in-force"
+}

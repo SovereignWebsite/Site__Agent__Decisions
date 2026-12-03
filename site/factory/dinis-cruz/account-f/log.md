@@ -211,3 +211,6 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T01:37Z  recorded 2026-12-03__library-websummit-edition: Dinis 9996483e (01:36:49Z), 52b5448a (01:36:57Z; relay said ~01:40Z).
 - 2026-12-03T01:38Z  recorded 2026-12-03__library-in-place (Dinis e79d6bad, 01:37:19Z); library-websummit-edition marked superseded. Lesson: before signing, read his messages to the end of the transcript, not only to the relayed one.
 - 2026-12-03T01:42Z  recorded 2026-12-03__facts-own-words: Dinis a7524a23 (Editor's session, 01:41:12Z). Refines the licence rule: facts in own words with a link from any source; no copying.
+- 2026-12-03T01:50Z  recorded 2026-12-03__knowledge-cell-start: Dinis 46a83833 (01:45:25Z), 81738f2b (01:48:01Z), 31400873 (01:48:17Z) in maestro's session, answering proposal bce1f8fc (01:45:37Z, seen). Names cl-6.knowledge, .designer, .dev by reference to the proposal; he did not type its line.
+- 2026-12-03T01:50Z  recorded 2026-12-03__vault-deleted-public-only: Dinis 1ff2b3c2 (Editor's session, 01:46:31Z). No private vaults; a public page listing every shared vault. Editor reports 9m3pidg7 deleted 01:47:43Z; no public vault yet.
+- 2026-12-03T01:50Z  recorded 2026-12-03__london-paused: Dinis 6e38ae6b (maestro, 01:48:50Z). london-start-and-news-london and place-london-continue marked paused and re-signed.

@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-03__vault-deleted-public-only",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "No private vaults: delete the private vault; share data only in public vaults; publish a page on the website listing every vault we share",
+ "rule": "we keep nothing private in vaults; every vault we share is listed on a public page of the website",
+ "refines": "2026-12-03__vault-key-custody (custody of read keys stays; a private vault is no longer kept) and 2026-12-03__facts-own-words (nothing from sources that do not allow copying goes in any vault)",
+ "effect_as_reported": "the Editor reports deleting vault 9m3pidg7 (344 files) at 01:47:43Z and that no public vault yet exists, so his 'already moved' is not yet true; not checked by cl-6.decisions",
+ "not_covered": "which agent builds the vault list page, and which data goes into a public vault, are for maestro and the squads; rights rules still apply to anything put in a public vault",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "delete the vault. You shouldn't be keeping anything private. And you already moved the data into a public vault, correct? This is why we have to have a page that lists every single vault that we share on the website, which is also what we do in Ask It to AI and other websites.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "1ff2b3c2-79bd-403a-95f8-a47ff9a260f6",
+    "at": "2026-12-03T01:46:31Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the Editor's transcript with list_events at 2026-12-03T01:49Z, to the end of the transcript",
+    "reading": "'the vault' read as 9m3pidg7, the private vault cl-6.security@PrompTugal had asked about at 01:43Z"
+   }
+  ],
+  "relayed_by": "cl-6.editor@PrompTugal.dinis (session_016CrbJMggC4y2hshcvCKav4), about 01:48Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:50Z",
+ "expires": null,
+ "status": "in-force"
+}

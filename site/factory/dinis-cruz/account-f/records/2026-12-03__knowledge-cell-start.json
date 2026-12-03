@@ -1,0 +1,49 @@
+{
+ "v": 2,
+ "id": "2026-12-03__knowledge-cell-start",
+ "kind": "agent-start",
+ "decision": "start",
+ "item": "Start a knowledge cell on Opus: cl-6.knowledge (lead), cl-6.knowledge.designer and cl-6.knowledge.dev, repository AgileCell__Sites__PrompTugal-Knowledge",
+ "scope_as_proposed": "a separate knowledge website with graph navigation; Wikidata first (CC0); Wikipedia later, under CC BY-SA on that site only, once cl-6.rights has ruled; data in a public vault run by cl-6.vault, which the site reads; a later address such as knowledge.promptugal.news is not decided",
+ "names_the_agents": "yes, by reference: his reply names the repository from maestro's proposal and says 'start that straight away'; the proposal (bce1f8fc, 01:45:37Z) defined the cell as a lead, a designer and a builder and named all three agents in its suggested line. He did not type the line itself. If he wants other names, his correction replaces these.",
+ "not_covered": "Wikidata live query service (disallowed by its robots.txt) is not opened by this; the lawful data route is still cl-6.collection's to find. No DNS, no signing-list keys (those are one-way doors needing his line); grants are abp's.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "So I think we actually need a Wikidata or Wikipedia site on its own, because I think the amount of data and the amount of sources and the amount of management deserves a separate website. What do you reckon? And even different navigation.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "46a83833-7197-45e7-aa5b-bd27059bbeb7",
+    "at": "2026-12-03T01:45:25Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in maestro's transcript with list_events at 2026-12-03T01:49Z, to the end of the transcript",
+    "reading": "his own idea, which maestro's proposal answered"
+   },
+   {
+    "dinis_words": "Yeah, I really like that. We can start that straight away and start to have the first versions of that knowledge website. Really, really like it AgileCell__Sites__PrompTugal-Knowledge",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "81738f2b-716e-4436-a4b7-85d78628418c",
+    "at": "2026-12-03T01:48:01Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in maestro's transcript with list_events at 2026-12-03T01:49Z, to the end of the transcript",
+    "reading": "answers maestro's proposal bce1f8fc (01:45:37Z, about 2.5 minutes earlier, so seen) and its reminder cfb002e2 (01:45:44Z)"
+   },
+   {
+    "dinis_words": "Yeah, keep building. We still have some good bandwidth. Let's do as much as we can.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "31400873-5256-45c3-aa5d-e2d762b22585",
+    "at": "2026-12-03T01:48:17Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in maestro's transcript with list_events at 2026-12-03T01:49Z, to the end of the transcript",
+    "reading": "general encouragement; not read as approval of any specific one-way door"
+   }
+  ],
+  "relayed_by": "cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7), about 01:49Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:50Z",
+ "expires": null,
+ "status": "in-force"
+}

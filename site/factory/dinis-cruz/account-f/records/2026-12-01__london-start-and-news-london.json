@@ -62,5 +62,6 @@
  "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
  "at": "2026-12-01T22:17Z",
  "expires": null,
- "status": "in-force"
+ "status": "paused",
+ "paused_by": "2026-12-03__london-paused"
 }
