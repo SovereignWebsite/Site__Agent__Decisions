@@ -205,3 +205,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T01:28Z  recorded 2026-12-03__data-vault-and-our-articles: Dinis in the Editor's session 9e5b9e63, 4be03f8b, 5c29f1b1, 911af46f (01:21:45Z to 01:25:05Z).
 - 2026-12-03T01:29Z  recorded 2026-12-03__back-office-split-and-seeding: Dinis d52c9da1 (maestro, 01:28:43Z) and 46ac698f, 0e294c96 (infra, 01:25 to 01:26Z). Vault custody and cl-6.vault still wait on his lines.
 - 2026-12-03T01:31Z  recorded 2026-12-03__vault-key-custody: Dinis 0a9dab55, 7db09b0e (Editor's session, 01:29:53Z, 01:30:51Z). Custodians maestro and a vault agent; read keys public. cl-6.vault not named by him; design 412dbe5 not approved as written.
+- 2026-12-03T01:32Z  vault-key-custody r2: Dinis 066cb344 (01:31:32Z) names cl-6.vault (newsroom, Opus) and confirms custodians. Design 412dbe5 not approved as a whole. His 01:31:58Z question on a 'private record' (344aefc2) is maestro's to answer.

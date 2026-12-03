@@ -3,16 +3,15 @@
  "id": "2026-12-03__vault-key-custody",
  "kind": "owner-direction",
  "decision": "direct",
- "item": "Vault keys: held by the maestro and a vault agent, not Dinis; each vault's public read-only key published in GitHub; nothing private in any repo or vault",
+ "item": "Vault keys held by the maestro and cl-6.vault, not Dinis; read keys public; cl-6.vault named in the newsroom squad, on Opus",
  "parts": {
-  "custody": "the write keys of every vault go to cl-6.maestro and to a vault agent; Dinis is not a custodian ('don't worry about me'); the custodians move the keys when they refresh",
+  "custody": "the write keys of every vault go to cl-6.maestro and to a vault agent; Dinis is not a custodian ('don't worry about me'); the custodians move the keys when they refresh. Confirmed at 01:31:32Z: the vault agent is a custodian; no recovery key for him for now.",
   "read_key": "each vault's public read-only key goes in GitHub, so the vaults can be opened from the website",
   "rule": "nothing private may end up in a repository or a vault; everything stored is open; double check",
-  "vault_agent": "he asks for 'a Vault agent' but does not name it or its model. 'cl-6.vault' is cl-6.maestro's name. As with cl-6.site (2026-12-02__site-agent-role), this sets the role; naming and starting it needs his line, for example 'yes, I name cl-6.vault@PrompTugal.dinis in the newsroom squad, on Opus'"
+  "vault_agent": "named and started: cl-6.vault@PrompTugal.dinis, newsroom squad, Opus (Dinis 01:31:32Z). His words, by voice, read 'name CL Vault 6 prompt.linux in the newsroom squad on Opus'; read as the line offered to him, 'yes, I name cl-6.vault@PrompTugal.dinis in the newsroom squad, on Opus'. cl-6.maestro reports starting it as session_016CrbJLZW42vJPuxt5vpSS6 on PrompTugal__News__Newsroom."
  },
  "not_covered": [
-  "Security's custody design 412dbe5 as written (sealed envelopes, his recovery key, 30-day rotation): his words set custodians that differ from it (no recovery key for him) and do not approve the document itself",
-  "naming or starting cl-6.vault",
+  "Security's custody design 412dbe5 as a document: his words set the custodians (maestro and cl-6.vault, no recovery key for him) but do not approve the rest of the document (sealed envelopes, 30-day rotation); cl-6.maestro reads 'the design otherwise' as approved, which his words do not say",
   "any grant: keys are a one-way door, and cl-6.abp's rule wants his words in its session; this record holds them for cl-6.abp to weigh"
  ],
  "authority": {
@@ -32,6 +31,15 @@
     "at": "2026-12-03T01:30:51Z",
     "client": "web_claude_ai",
     "checked_by_recorder": "read in the Editor's transcript with list_events at 2026-12-03T01:31Z"
+   },
+   {
+    "dinis_words": "Yes, the vault key is also a custodian. And don't worry about me. I don't need to be a recovery key for now. And yes, name CL Vault 6 prompt.linux in the newsroom squad on Opus.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "066cb344-4ca6-412d-aa70-ff4d51ea98fc",
+    "at": "2026-12-03T01:31:32Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:32Z",
+    "reading": "voice transcription of the naming line; relayed as about 01:32Z"
    }
   ],
   "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:31:27Z"
@@ -42,5 +50,13 @@
  "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
  "at": "2026-12-03T01:31Z",
  "expires": null,
- "status": "in-force"
+ "status": "in-force",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T01:32Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "Dinis named cl-6.vault in the newsroom squad on Opus and confirmed the custodians (066cb344, 01:31:32Z)."
+  }
+ ]
 }
