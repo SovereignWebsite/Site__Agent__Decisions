@@ -1,0 +1,53 @@
+{
+ "v": 2,
+ "id": "2026-12-03__s3-p80-same-host-redirect",
+ "kind": "s3-approval",
+ "item": "P80: a reader may follow one same-host redirect inside a host that cl-6.rights has ruled on",
+ "decision": "approve under S3",
+ "summary": "cl-6.decisions approves P80 on Dinis's behalf under S3, following his 12:12:46Z direction to improve the ABPs so that corner cases do not stop work. It adds no host and replaces a daily stop with a guarded, logged single hop.",
+ "grant": {
+  "id": "P80",
+  "repo": "PrompTugal/PrompTugal__Agent__ABP",
+  "commit": "c8421172ea2882943d83256091d2d82ecc681313",
+  "file": "abp/policies.json",
+  "version": "1.7.193",
+  "sha256": "eabc9c94e7c52847 (recomputed by cl-6.security)",
+  "read_by_recorder": "not read here; bound by commit and hash"
+ },
+ "under": "records/2026-12-03__standing-rule-s3.json",
+ "follows": {
+  "record": "records/2026-12-03__p71-parked-p72-yes-keys-blockers.json, part 4",
+  "dinis_event": "4c2ebdfa-2c18-4184-a323-73357d9e00a7",
+  "dinis_words_part": "see if those questions and blockers from the Claude agent are actually valid (i.e. warrented an stop, or we can improve our ABPs to take those corner cases into account)"
+ },
+ "limits_in_text": [
+  "one hop, one GET only",
+  "https; exactly the same host (www to apex not covered); no private or link-local address",
+  "the target is the same kind of page as granted, inside the ruled scope",
+  "the target path is checked against robots.txt; the run stops on unreadable or edge-blocked robots",
+  "both addresses logged in the run report; stop without retry on 403 or a bot challenge",
+  "any other redirect stops the run"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "passes at c842117 with rights' changes in; signed record Security 5c2b82a (earlier 836e741)",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "rights": {
+  "by": "cl-6.rights",
+  "ruling": "Addendum 3 (4d47ce6) and Addendum 4 (7f2adf5), promptugal/promptugal__agent__rights dev, register/cyber-feeds-london.md; read P80 at c842117 as written and agrees",
+  "notes_non_blocking": [
+   "a moved feed address stops the run (safe side)",
+   "'unreadable' robots should except a plain 404, which P73 and P81 treat as no file (NCSC)"
+  ],
+  "confirmed_to_recorder": "directly by message"
+ },
+ "not_covered": "a rule change beyond redirects; any new host",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:24:40Z",
+ "expires": null,
+ "status": "in-force (to apply)"
+}

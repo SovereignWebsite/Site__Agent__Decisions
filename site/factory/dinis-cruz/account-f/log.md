@@ -269,3 +269,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T12:19:27Z cl-6.decisions: P76 applied (abp ec26973). P72 applied by abp about 12:12; closes when the Sources replay is in. Domain move: infra asks; his word covers it (ce1cbab); he must remove the domain from the old repository himself.
 - 2026-12-03T12:20:38Z cl-6.decisions: Sources fix done (replay 1dd6ca6 + 4d9aa2f); P72 closed. Sources Pages via IaC #59 waits on security and Dinis's merge.
 - 2026-12-03T12:20:54Z cl-6.decisions: domain move is IaC #60 (draft, head 223454a); touches policy/, so merge is Dinis's. Order: website bar live, security pass, Dinis removes domain from the old repo, then merge.
+- 2026-12-03T12:24:40Z cl-6.decisions: P80 approved under S3 against abp c842117 (security 5c2b82a, rights 4d47ce6/7f2adf5, both direct). P81 waits for security's XML-safety lines.
