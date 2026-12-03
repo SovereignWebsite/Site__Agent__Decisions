@@ -1,0 +1,52 @@
+{
+ "v": 2,
+ "id": "2026-12-03__licence-rule-and-source-of-data",
+ "kind": "direction-words",
+ "item": "Site choices for the cyber stories go to cl-6.decisions; never relicense; we become a source of data; maestros run on Opus",
+ "decision": "four parts, below",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Okay, so those are decisions that I think again the decision can do, but also, yeah, look, what we do is we don't relicense things. We use the license that people connect, right? So so when we look at open government license, right, that's fine. It just means we can use it. Just important that now we are really moving into us finding new content, which basically means that we are the ones that become the source of data. And I think that's the interesting thing. I think the direction of travel that we're now going is that we are now the ones that will basically analyzing and connecting the dots to the official information. We're just going to do it at the scale way.\n\nAlso notice that you suddenly you are on Sonnet. You should never be Sonnet. Maestros should always be on Opus. Again, that's the guidelines.",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "42b7f567-08e2-4337-bee1-200556743934",
+    "at": "2026-12-03T12:52:16Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T12:53Z, to the end of the transcript then (12:52:44Z)"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "n": 1,
+   "item": "the open site choices for the cyber stories (International placement cb2d645; AI, Tech and Cyber mock A or B, designer 392cf30; the OGL v3.0 licence link ac7f993), as the maestro identifies 'those decisions'",
+   "decision": "delegated to cl-6.decisions",
+   "reading": "he says the decisions agent can make them; cl-6.decisions decides with cl-6.homepage, cl-6.website and cl-6.security as needed, and records each"
+  },
+  {
+   "n": 2,
+   "item": "licence rule",
+   "decision": "rule",
+   "reading": "we never relicense; we use and show the licence the source gives (for example OGL v3.0 for NCSC, CC BY 4.0 for CERT-EU), with its credit and link"
+  },
+  {
+   "n": 3,
+   "item": "direction",
+   "decision": "direction",
+   "reading": "PrompTugal is now finding new content and becomes a source of data itself: analysing and connecting the dots to official information, at scale"
+  },
+  {
+   "n": 4,
+   "item": "maestro model",
+   "decision": "rule",
+   "reading": "maestro sessions always run on Opus, never Sonnet; the eleventh maestro (Sonnet) is to be moved to Opus"
+  }
+ ],
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:53:17Z",
+ "expires": null,
+ "status": "in-force"
+}
