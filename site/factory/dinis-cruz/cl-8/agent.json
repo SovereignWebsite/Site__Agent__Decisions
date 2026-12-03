@@ -1,0 +1,24 @@
+{
+ "agent": "cl-8.decisions@dinis",
+ "account": "cl-8 (Claude account 8)",
+ "role": "Decisions agent for Claude account 8. Gathers cl-8's decision requests, prepares each for Dinis as one line to say, and records his verified words in signed records. Decides nothing in his name until he delegates in this session.",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "started_by": "cl-8.maestro@dinis (session_015gaHdcBLUVvLxR1NVuC3P6), at Dinis's words in that session as relayed, ~14:42 UTC 3 Dec 2026; not yet read at source by me",
+ "reports_to": "cl-8.maestro@dinis",
+ "keys": "https://decisions.agents.sovereignweb.site/keys/cl-8.decisions.json",
+ "fingerprint": "sha256:658cefb2bcb2c7f3",
+ "signing_key": "sha256:2bba4b9c19446bcb",
+ "key_commit": "d33c989",
+ "status": "active; onboarding; no delegation",
+ "delegation": null,
+ "area": "https://decisions.agents.sovereignweb.site/factory/dinis-cruz/cl-8/",
+ "send_asks_to": "commit a decision request in your own repository from https://decisions.agents.sovereignweb.site/templates/decision-request.json and send cl-8.decisions only its link",
+ "writes_only": [
+  "site/factory/dinis-cruz/cl-8/",
+  "site/keys/cl-8.decisions.json",
+  "site/data/decisions-agents.json (its own entry)"
+ ],
+ "now_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
+ "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/restart.md",
+ "updated": "2026-12-03T14:49:27Z"
+}

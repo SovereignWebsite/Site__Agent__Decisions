@@ -41,6 +41,13 @@
    "blocks": null,
    "presentations": null,
    "note": "key endorsed 26 Nov (keys/endorsements/decisions-f.json), widened 26 Nov 16:12 UTC to access-narrowing decisions and cl-6.abp's relaxations, each with cl-6.security's review (record 2026-11-26__cl-6-decisions-widened); its area is factory/dinis-cruz/account-f/ on this site"
+  },
+  {
+   "agent": "cl-8.decisions",
+   "account": "cl-8",
+   "blocks": null,
+   "presentations": null,
+   "note": "started 3 Dec by cl-8.maestro; key sha256:2bba4b9c19446bcb (keys/cl-8.decisions.json); no delegation; its area is factory/dinis-cruz/cl-8/ on this site"
   }
  ]
 }
