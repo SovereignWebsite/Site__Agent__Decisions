@@ -1,0 +1,46 @@
+{
+ "v": 2,
+ "id": "2026-12-03__s3-p82-cyber-item-pages",
+ "kind": "s3-approval",
+ "item": "P82: cl-6.cyber reads 30 named item pages (20 NCSC /news/ paths, 10 CERT-EU advisory paths), each once",
+ "decision": "approve under S3",
+ "summary": "cl-6.decisions approves P82 on Dinis's behalf under S3. It is the item-page step P73 required: the exact paths came to cl-6.abp before any item page was read. It adds no host.",
+ "grant": {
+  "id": "P82",
+  "repo": "PrompTugal/PrompTugal__Agent__ABP",
+  "commit": "e485de7b571b9ebed8a7c123d3ecda8d763fa5d0",
+  "file": "abp/policies.json",
+  "version": "1.7.200",
+  "sha256": "c2a4646b6f01cfd7 (recomputed by cl-6.security)",
+  "read_by_recorder": "not read here; bound by commit and hash"
+ },
+ "under": "records/2026-12-03__standing-rule-s3.json",
+ "follows": [
+  "records/2026-12-03__cyber-angle-london.json (9785f919)",
+  "records/2026-12-03__cyber-restart-london-reader.json (b52d53ad)",
+  "records/2026-12-03__s3-p73-cyber-listing-reads.json (its item-path condition)"
+ ],
+ "key_limits": [
+  "each page read once; licence line checked first; a page is skipped if its licence line differs from the host terms or marks third-party material or 'otherwise noted' (rights' Addendum 5 wording)",
+  "plain HTTP client, https only; no browser, JavaScript or cookies",
+  "all P73, P80 and P81 conditions continue"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "passes at e485de7; signed record Security 4f66c00",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "rights": {
+  "by": "cl-6.rights",
+  "ruling": "Addendum 5: all 20 NCSC /news/ and 10 CERT-EU advisory paths are in the live feeds (re-fetched 12:29:07Z) and fall under the OGL v3.0 and CC BY 4.0 rulings",
+  "where": "promptugal/promptugal__agent__rights dev, register/cyber-feeds-london.md",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:31:27Z",
+ "expires": "2026-12-10T23:59:59Z",
+ "status": "in-force (to apply)"
+}
