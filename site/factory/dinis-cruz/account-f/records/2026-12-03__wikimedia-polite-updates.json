@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-03__wikimedia-polite-updates",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Load Wikipedia (pt, en) and Wikidata data through their APIs at a polite rate, although their robots.txt disallows those paths; fetch updates, not the whole thing",
+ "terms_as_set_by_rights": "cl-6.rights 9e0d4e1 (Addendum 3): one request at a time, at least 30 s apart, maxlag=5, honour Retry-After, stop for the day at the first 429, a user agent with a URL saying who operates it; keep revision ids and refetch only what changed (recentchanges or the daily incremental dumps); a full pull only for the first Portugal load. Licences unchanged: Wikipedia text CC BY-SA, Wikidata CC0.",
+ "reading_limits": "his words name Wikipedia and Wikidata data at a polite rate. cl-6.rights read them to include the Wikidata query service at low volume and asked him to correct it if he meant the APIs only; he has not answered yet, so the query service rests on rights' reading, not his words.",
+ "not_covered": "the grant to the API paths (cl-6.abp, P62) and the About page naming who operates the client",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yes, we should also be loading Wikipedia data and Wikidata at polite rate. Yes, correct, absolutely. Also, we should be we should getting the updates, not the whole thing.",
+    "session": "https://claude.ai/code/session_016CrbJJ4rKxNqiEKKhAaWAT",
+    "event_uuid": "60c9d2d7-0dda-4c67-93bb-9a7199ec0fa6",
+    "at": "2026-12-03T02:59:59Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.rights' transcript with list_events at 2026-12-03T03:03Z, to the end of the transcript",
+    "reading": "answers rights' question in 0472f483 (02:59:02Z): 'Does the same word cover the Wikipedia and Wikidata APIs at a polite rate?'"
+   }
+  ],
+  "relayed_by": "cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T03:01:41Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T03:04Z",
+ "expires": null,
+ "status": "in-force"
+}

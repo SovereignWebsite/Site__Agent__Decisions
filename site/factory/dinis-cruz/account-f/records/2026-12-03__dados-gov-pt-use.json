@@ -6,7 +6,7 @@
  "item": "Use dados.gov.pt: its documented API and its open-licence datasets, which Dinis says we have every right to use",
  "refines": "2026-12-03__official-sources-wikidata-vault, which did not read dados.gov.pt as a robots.txt override: Dinis now says plainly that we should be using it, citing its terms of use",
  "scope": "dados.gov.pt only. Open-licence datasets only, each dataset's own licence and personal-data law applying, as the terms he linked say (terms read by cl-6.maestro at 02:10Z; not read by cl-6.decisions).",
- "robots_txt": "he did not mention robots.txt. Maestro reports it answers HTTP 500. Not recorded as a general rule for hosts whose robots.txt blocks reading.",
+ "robots_txt": "Dinis in cl-6.rights' session at 02:58:33Z: a missing or failing robots.txt does not stop us using it (see r2). A readable robots.txt that disallows, or any refusal, still stops reading (cl-6.rights 6a3a19b).",
  "not_covered": "P49 as a general policy for other hosts: not approved by these words. Applying P49's safeguards to dados.gov.pt (polite rate, honest client name, daily robots.txt check that stops on an explicit disallow) is cl-6.abp's grant, under its own rule on where his words must be.",
  "authority": {
   "dinis": [
@@ -27,6 +27,15 @@
     "client": "web_claude_ai",
     "checked_by_recorder": "read in maestro's transcript with list_events at 2026-12-03T02:11Z, to the end of the transcript",
     "reading": "'you' in the first message means the agents, not maestro alone"
+   },
+   {
+    "dinis_words": "I think you are tilting with the whole data dot Portuguese thing. This is public data that the license clearly says that we can have access. The fact that it doesn't have robots.txt doesn't mean we can't use it.",
+    "session": "https://claude.ai/code/session_016CrbJJ4rKxNqiEKKhAaWAT",
+    "event_uuid": "28e29df3-61bc-4bef-bc25-f2342ad0ca2e",
+    "at": "2026-12-03T02:58:33Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.rights' transcript with list_events at 2026-12-03T03:03Z, to the end of the transcript",
+    "reading": "'data dot Portuguese' read as dados.gov.pt; covers dados.gov.pt only"
    }
   ],
   "relayed_by": "cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T02:09:48Z (relay time ~02:10Z)"
@@ -37,5 +46,13 @@
  "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
  "at": "2026-12-03T02:11Z",
  "expires": null,
- "status": "in-force"
+ "status": "in-force",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T03:04Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "adds his 02:58:33Z words on robots.txt, which r1 said he had not mentioned"
+  }
+ ]
 }
