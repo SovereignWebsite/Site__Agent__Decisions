@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-03__agents-report-to-maestro",
+ "kind": "direction-words",
+ "item": "Agents keep the maestro up to date with what they do and with Dinis's decisions and actions in their sessions",
+ "decision": "direction",
+ "summary": "Dinis asked whether all agents are told to keep the maestro up to date with a summary of their work and of the decisions and actions he makes in their sessions. The maestro read this as wanting it and wrote the practice into its guidance (7995f8b, section 6a).",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "also , do all the agents have instructions to keep you up-to-date with a summary of what they are doing and any decisions and actions I make in those sessions",
+    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+    "event_uuid": "56b59008-58b9-4676-b58f-c24869278ef5",
+    "at": "2026-12-03T11:10:50Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T11:12Z, to the end of the transcript then (11:12:00Z)",
+    "reading": "a question that shows what he wants: every agent reports its work and his decisions and actions in its session to the maestro. The detailed rule (quote his words with session link, event id and time; copy cl-6.decisions to record; one line on finish, start or block; keep agent.json and now.md current) is the maestro's wording, not his."
+   }
+  ]
+ },
+ "practice": "Site__Agent__Maestro__Claude__6 guidance 7995f8b, section 6a, as reported by the maestro; not read here",
+ "for_this_role": "a report of his words from another agent is a pointer, not a source: this role still reads each word at source before recording it",
+ "limits": [
+  "it grants no access and widens no authority"
+ ],
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T11:12:18Z",
+ "expires": null,
+ "status": "in-force"
+}

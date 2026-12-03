@@ -236,3 +236,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T11:09:53Z cl-6.decisions: recorded blackhat-eu-london-task (fb6aaa6c, 11:08:38Z); lifts the London pause for this task only; which site is open for Dinis. Security: key proof verified, key fully checked.
 - 2026-12-03T11:10:41Z cl-6.decisions: recorded maestro-claude-6-own-site (1eccbf34, 11:09:35Z); address and IaC attach his.
 - 2026-12-03T11:11:20Z cl-6.decisions: S3 in force (bf9b7983, 11:09:43Z, abp session, read at source); record r3.
+- 2026-12-03T11:12:18Z cl-6.decisions: recorded agents-report-to-maestro (56b59008, 11:10:50Z, a question; rule wording is the maestro's). Black Hat EU read request from London: 9dd6ca5 in AgileCell__Data__London, waiting on rights (session unknown) and security.
