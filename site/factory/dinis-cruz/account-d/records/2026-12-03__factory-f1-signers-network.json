@@ -63,6 +63,20 @@
    "at": "2026-12-03T13:23:41Z",
    "by": "cl-4.decisions@dinis",
    "why": "head fc7ac0f meets condition 1 (Factory-managed blob ids gate the start point; whole history otherwise or with no list; test added); cl-4.security agrees at that head (994200a); only the four recorded paths changed since b06c38e^"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-03T13:24:31Z",
+   "by": "cl-4.decisions@dinis",
+   "why": "carried out by d.factory: SovereignWebsite__IaC dev 524562d and 3812bd8, rebased onto 514fb4e, patch-ids unchanged, the four recorded paths only, per d.factory"
   }
- ]
+ ],
+ "carried_out": {
+  "branch": "dev",
+  "commits": {
+   "524562d": "was b06c38e, patch-id d763409e91e6033d5eb62c52152532ff3f70c221",
+   "3812bd8": "was fc7ac0f, patch-id 6a7af515d0bdd2cdbfe3728f32a5a08349bde4ea"
+  },
+  "rebased_onto": "514fb4e"
+ }
 }
