@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-03__sources-dev-reset-and-reseed",
+ "kind": "push-words",
+ "item": "Reset PrompTugal/AgileCell__Sites__PrompTugal-Sources dev to 699aba3, re-push the lead key, seed and squad keys, then replay the 11 dev commits",
+ "decision": "yes",
+ "summary": "Dinis gave cl-6.sources the three steps of security's fix S-2026-12-03-b in its own session. cl-6.sources force-pushed dev from e316f6f to 699aba3 with lease, then pushed 29232f1, 0e7b751 and 73edf05, each passing signers.mjs, as it reports. The replay of the 11 commits is with cl-6.sources.dev after security's range-diff pass.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "1. Reset origin dev of the Sources repository to 699aba3.\n2. Re-push 29232f1 (lead), 0e7b751 (seed) and 73edf05 (squad keys).\n3. Replay the 11 dev commits (699aba3..e316f6f) unchanged on top.",
+    "session": "https://claude.ai/code/session_016CrbJMdLGQqFXceLRcq66z",
+    "event_uuid": "3890dfe7-196d-47b0-a5a0-0fd2edc89f33",
+    "at": "2026-12-03T12:13:05Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T12:14Z",
+    "reading": "his own words for the force-push (a deletion, his) and for the seed and squad-key pushes, in the session that does them; they cover what P72 was drafted to grant"
+   }
+  ]
+ },
+ "security": "S-2026-12-03-b, Security 2f087a7 and 33c8193, confirmed to this recorder directly: steps as above; e316f6f kept on a local ref; replay only after security's range-diff pass",
+ "p72": "security said P72 (abp 8e85f46) should be applied first; whether cl-6.abp applied it before 12:13Z is not known here. His words in the doing session stand on their own for these pushes.",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:14:34Z",
+ "expires": null,
+ "status": "in-force (steps 1 and 2 done; 3 pending security)"
+}
