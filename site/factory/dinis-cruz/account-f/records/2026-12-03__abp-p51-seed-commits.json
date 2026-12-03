@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-03__abp-p51-seed-commits",
+ "kind": "grant-words",
+ "item": "P51: each of the four leads makes one commit adding CI files and a signers pin to its own repository",
+ "decision": "yes",
+ "summary": "Dinis approved P51 at the exact commit in cl-6.abp's session.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes to P51 as written in policies.json at commit f0d309198dae06d1e7215beac7b89d1facceb21f",
+    "session": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+    "event_uuid": "8a3c272e-2a10-4adb-851f-e53d2d99140e",
+    "at": "2026-12-03T01:38:25Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T10:59Z; the prompt before it read with get_event too",
+    "reading": "P51 exactly as at f0d30919; the force-push of dev is not in P51 and stays his"
+   }
+  ]
+ },
+ "prompt": {
+  "event_uuid": "a6aa32e3-394f-4ca2-a8fb-d676e0dcc323",
+  "at": "2026-12-03T01:38:17Z",
+  "by": "cl-6.abp"
+ },
+ "abp_applied": "v1.7.107, commit 8464e4b",
+ "applied_by_abp": "already applied by the outgoing cl-6.abp on its own rule; this record adds the trail",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T10:59:16Z",
+ "expires": null,
+ "status": "in-force"
+}

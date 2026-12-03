@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-03__abp-p66-back-office",
+ "kind": "grant-words",
+ "item": "P66: the back office pages",
+ "decision": "yes",
+ "summary": "Dinis approved P66 at the exact commit in cl-6.abp's session.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes to P66 as written in policies.json at commit 93ad87f0a328ecd0e33dc5c44b8a04caf0bfd334",
+    "session": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+    "event_uuid": "76790602-47b9-4df0-b49b-b5fc10ec06c4",
+    "at": "2026-12-03T10:46:33Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T10:59Z; the prompt before it read with get_event too",
+    "reading": "P66 exactly as at 93ad87f0"
+   }
+  ]
+ },
+ "prompt": {
+  "event_uuid": "21a40f80-fbef-4ed4-9a70-2f19a884a02f",
+  "at": "2026-12-03T10:39:03Z",
+  "by": "cl-6.abp"
+ },
+ "abp_applied": "v1.7.164, commit 9513a00",
+ "applied_by_abp": "already applied by the outgoing cl-6.abp on its own rule; this record adds the trail",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T10:59:16Z",
+ "expires": null,
+ "status": "in-force"
+}

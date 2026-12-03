@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "id": "2026-12-03__abp-yes-the-others",
+ "kind": "grant-words",
+ "item": "\"yes the others\": P52, P58, P63, P68 and P69, each once its own inputs arrive",
+ "decision": "yes",
+ "summary": "In the same message as his P66 yes, Dinis said \"and yes the others\". The prompt he answered (21a40f80) listed as still open: P52, P58 and P69 (waiting on rights' class), P63 (rights' volume check), P68 (rights' Addendum 7 and the reader's container size), and the vault write grant (waiting on cl-6.vault's paths).",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "and yes the others",
+    "session": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+    "event_uuid": "76790602-47b9-4df0-b49b-b5fc10ec06c4",
+    "at": "2026-12-03T10:46:33Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T10:59Z; the prompt before it read with get_event too",
+    "reading": "his yes to P52, P58, P63, P68 and P69 as they stand when their inputs arrive; each is applied only once its named input (rights' class, rights' volume check, rights' Addendum 7, the container size) is in and security has passed the final text. Not covered: the vault write grant (no text exists yet, and keys are a one-way door), and P44, P45 and P47, which were not in that prompt."
+   }
+  ]
+ },
+ "prompt": {
+  "event_uuid": "21a40f80-fbef-4ed4-9a70-2f19a884a02f",
+  "at": "2026-12-03T10:39:03Z",
+  "by": "cl-6.abp"
+ },
+ "applied_by_abp": "not applied: the outgoing cl-6.abp recorded the yes in each of P52, P58, P63, P68 and P69 and applied none, each still waiting on its inputs",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T10:59:16Z",
+ "expires": null,
+ "status": "in-force (conditional)"
+}

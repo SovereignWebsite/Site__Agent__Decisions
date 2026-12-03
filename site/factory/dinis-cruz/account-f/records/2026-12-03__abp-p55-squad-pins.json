@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-03__abp-p55-squad-pins",
+ "kind": "grant-words",
+ "item": "P55: the website, newsroom and sources leads each make one commit adding named squad members to signers-pin.json",
+ "decision": "yes",
+ "summary": "Dinis approved P55 in cl-6.abp's session. He gave no hash; the only P55 text put to him was 05a4da0b, already passed by security.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Okay. Approve P54 and to P55.",
+    "session": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+    "event_uuid": "af03b88c-adcd-4ff9-b9ae-c26dd3341a3e",
+    "at": "2026-12-03T01:53:12Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T10:59Z; the prompt before it read with get_event too",
+    "reading": "P55 as written at commit 05a4da0b42638d1ba34a3227ef22cc611ddb9106, the text in abp's prompt"
+   }
+  ]
+ },
+ "prompt": {
+  "event_uuid": "4d2b46af-9910-4250-af58-1a77be21939d",
+  "at": "2026-12-03T01:52:58Z",
+  "by": "cl-6.abp"
+ },
+ "abp_applied": "v1.7.118, commit f193b38",
+ "applied_by_abp": "already applied by the outgoing cl-6.abp on its own rule; this record adds the trail",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T10:59:16Z",
+ "expires": null,
+ "status": "in-force"
+}

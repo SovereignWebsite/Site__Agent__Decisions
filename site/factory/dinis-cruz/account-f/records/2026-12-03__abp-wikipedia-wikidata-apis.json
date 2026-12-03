@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-03__abp-wikipedia-wikidata-apis",
+ "kind": "grant-words",
+ "item": "Reading the Wikipedia and Wikidata APIs (P62 for Wikidata, P67 for Wikipedia pt and en)",
+ "decision": "yes",
+ "summary": "Dinis, in cl-6.abp's session, allowed reading the Wikipedia and Wikidata APIs at a polite rate, updates only, on rights' terms 9e0d4e1, though their robots.txt disallows /w/ and /api/. abp wrote P62 and P67 from these words; P67 was applied after security's pass.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yes: read the Wikipedia and Wikidata APIs at a polite rate, updates only, on rights' terms 9e0d4e1, even though their robots.txt disallows /w/ and /api/",
+    "session": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+    "event_uuid": "30768197-7926-4583-acf1-cc46d059e136",
+    "at": "2026-12-03T03:10:52Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T10:59Z; the prompt before it read with get_event too",
+    "reading": "the APIs only, at a polite rate, updates only, on rights' terms 9e0d4e1; P62 and P67 are abp's grants written from these words. Whether the Wikidata query service is included is not settled by these words (handover open item 4)"
+   }
+  ]
+ },
+ "prompt": {
+  "note": "abp's message just before (72d1a93b, 03:10:47Z) is about Porto and Águeda, not this; the line answers a card put to him elsewhere"
+ },
+ "abp_applied": "P62 at 49ca0a7 (v1.7.145, 15fc9a9); P67 at 3a83da8 after security's pass",
+ "applied_by_abp": "already applied by the outgoing cl-6.abp on its own rule; this record adds the trail",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T10:59:16Z",
+ "expires": null,
+ "status": "in-force"
+}

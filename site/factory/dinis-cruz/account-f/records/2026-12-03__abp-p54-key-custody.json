@@ -1,0 +1,36 @@
+{
+ "v": 2,
+ "id": "2026-12-03__abp-p54-key-custody",
+ "kind": "grant-words",
+ "item": "P54: how the maestro and cl-6.vault hold and hand over vault write keys",
+ "decision": "yes",
+ "summary": "Dinis approved P54 in cl-6.abp's session, 14 seconds after abp named the commit and advised waiting for security's re-read. He gave no hash; the only P54 text put to him was 93541a49.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Okay. Approve P54 and to P55.",
+    "session": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+    "event_uuid": "af03b88c-adcd-4ff9-b9ae-c26dd3341a3e",
+    "at": "2026-12-03T01:53:12Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T10:59Z; the prompt before it read with get_event too",
+    "reading": "P54 as written at commit 93541a49e5b08008dccc7da2af88b92f8d6cea9c, the text in abp's prompt"
+   }
+  ]
+ },
+ "prompt": {
+  "event_uuid": "4d2b46af-9910-4250-af58-1a77be21939d",
+  "at": "2026-12-03T01:52:58Z",
+  "by": "cl-6.abp"
+ },
+ "note": "abp's prompt said the P54 text still spoke of private vaults, which Dinis's later 'no private vaults' decision (record vault-deleted-public-only) rules out, and that security was re-reading it. Dinis said yes before security answered. Where P54 speaks of private vaults, the later decision governs; narrower wins. Security's re-read is still to be confirmed.",
+ "abp_applied": "v1.7.118, commit f193b38",
+ "applied_by_abp": "already applied by the outgoing cl-6.abp on its own rule; this record adds the trail",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T10:59:16Z",
+ "expires": null,
+ "status": "in-force"
+}

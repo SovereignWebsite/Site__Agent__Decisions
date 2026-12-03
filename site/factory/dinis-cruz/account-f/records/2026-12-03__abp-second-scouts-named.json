@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-03__abp-second-scouts-named",
+ "kind": "grant-words",
+ "item": "Naming four second scouts and their signing with their own keys",
+ "decision": "yes",
+ "summary": "Dinis, in cl-6.abp's session, named the four second scouts and said they sign with their own keys, per security 6a93155.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, I name cl-6.scout.norte.2, cl-6.scout.centro.2, cl-6.scout.lvt.2 and cl-6.scout.alentejo.2\". Also: \"yes, the second scouts sign with their own keys, per security 6a93155\"",
+    "session": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+    "event_uuid": "35f059a2-264f-40a6-b9ec-2e66da1a0c78",
+    "at": "2026-12-03T03:11:23Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T10:59Z; the prompt before it read with get_event too",
+    "reading": "names exactly four new roles: cl-6.scout.norte.2, .centro.2, .lvt.2, .alentejo.2; each signs with its own key as security set out at 6a93155. Quote marks are as typed."
+   }
+  ]
+ },
+ "prompt": {
+  "note": "the line answers a card put to him elsewhere; abp's message just before (72d1a93b) is on another subject. Security checked the naming after."
+ },
+ "abp_applied": "activated in v1.7.145, commit 15fc9a9",
+ "applied_by_abp": "already applied by the outgoing cl-6.abp on its own rule; this record adds the trail",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T10:59:16Z",
+ "expires": null,
+ "status": "in-force"
+}
