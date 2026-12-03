@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-03__cyber-restart-london-reader",
+ "kind": "start-words",
+ "item": "Restart cl-6.cyber as London's cyber feed reader",
+ "decision": "yes",
+ "summary": "Dinis told the maestro to restart cl-6.cyber as London's cyber feed reader. The maestro started a successor on PrompTugal__Agent__Cyber and archived the stalled 1 December successor.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, restart cl-6.cyber as London's cyber feed reader",
+    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+    "event_uuid": "b52d53ad-d87f-4bdd-9479-09f0b9cd5b26",
+    "at": "2026-12-03T12:00:33Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T12:01Z, to the end of the transcript then (12:01:10Z)",
+    "reading": "cl-6.cyber, an existing role, restarts as the reader of London's cyber feeds; it replaces cl-6.data.london as the named reader for P73 and the store grant P74. It is his word in the maestro's session, which R4 requires for starts."
+   }
+  ]
+ },
+ "started": {
+  "session": "https://claude.ai/code/session_016CrbJNBhSPBgzoVUbFCASU",
+  "repository": "PrompTugal__Agent__Cyber",
+  "by": "cl-6.maestro, as it reports"
+ },
+ "consequence": "P73 and P74 were written for cl-6.data.london; cl-6.abp redrafts them for cl-6.cyber, security passes the new text, and this recorder re-signs P73 under S3. cl-6.data.london stays a draft role and needs no line.",
+ "relayed_by": "cl-6.maestro, who gave the time as about 11:50Z; at source it is 12:00:33Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:01:41Z",
+ "expires": null,
+ "status": "in-force"
+}
