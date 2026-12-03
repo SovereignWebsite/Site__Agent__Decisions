@@ -3,7 +3,7 @@
  "id": "2026-12-03__ios-developer-account-f",
  "kind": "start-words",
  "item": "cl-6.dev.ios on account F (session_016CrbJLabYaRPavZ26FmFHv): fixes to the PrompTugal iOS app, first Apple's 2.5.19 rejection",
- "decision": "recorded in part",
+ "decision": "yes",
  "authority": {
   "dinis": [
    {
@@ -30,6 +30,16 @@
     "at": "2026-12-03T14:19:39Z",
     "client": "web_claude_ai",
     "checked_by_recorder": "read at source with list_events at 2026-12-03T14:22Z"
+   },
+   {
+    "dinis_words": "done, GitHub app access added for the iOS repo",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "35981b83-0dcf-4a40-9ade-b8df0fca013e",
+    "at": "2026-12-03T18:33:26Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T18:34Z",
+    "reading": "he added the GitHub App's access to PrompTugal/PrompTugal__App__iOS himself, so cl-6.dev.ios can push the Apple 2.5.19 fix; this account F word also confirms he wants cl-6.dev.ios working here",
+    "relayed_as": "about 17:20Z by the maestro; at source 18:33:26Z"
    }
   ]
  },
@@ -41,5 +51,13 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T14:22:00Z",
  "expires": null,
- "status": "recorded (start word not read at source)"
+ "status": "in-force (his account F words; the account B start words still not read here)",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T18:34:05Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "his 18:33:26Z word: GitHub App access added for the iOS repository"
+  }
+ ]
 }

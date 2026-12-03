@@ -289,3 +289,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T14:23:00Z cl-6.decisions: IaC #61 merged 709d2e4. #59 b1b83c7 and #60 72e6c49 with security.
 - 2026-12-03T14:23:45Z cl-6.decisions: security passed #59 b1b83c7 and #60 72e6c49 (61da9c4). #59 may merge; #60 waits on Dinis (Verified, domain removal).
 - 2026-12-03T14:28:10Z cl-6.decisions: IaC #59 merged 58f5932. #60 waits on Dinis in infra's session.
+- 2026-12-03T18:34:05Z cl-6.decisions: iOS record r2: Dinis added GitHub App access to PrompTugal__App__iOS (35981b83, 18:33:26Z; relayed as 17:20Z).
