@@ -1,0 +1,52 @@
+{
+ "v": 2,
+ "id": "2026-12-03__iac-59-60-61-by-decisions",
+ "kind": "delegated-decision",
+ "item": "IaC #61 (infra key rotation and leak-scan fix), #60 (promptugal.news to the new site), #59 (Sources Pages): approved by cl-6.decisions on Dinis's word; and IaC merges that carry out his directions come to cl-6.decisions",
+ "decision": "approve, on conditions below",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "the iOS app is on account B, ask b.maestro and that team should already push the debrief for you, so hopefully you can see it there.\n\n\nAll of those decisions by the decision agent. Because why is it blocking them?",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "9e869a90-fb1e-4df9-b30f-5f0ef681ed76",
+    "at": "2026-12-03T14:19:39Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T14:21Z, to the end of the transcript then (14:20:22Z)",
+    "reading": "'those decisions' are cl-6.infra's three lines put to him by the maestro: merge IaC #61 after security's pass; check promptugal.news Verified, remove it from WebSumit-Edition, merge #60; merge #59 after security. He hands all three to cl-6.decisions and asks why they reached him. Read with S3: an IaC merge that carries out a direction he has already given, after cl-6.security's pass on the exact head, is cl-6.decisions' to approve."
+   }
+  ]
+ },
+ "approvals": [
+  {
+   "pr": "IaC #61",
+   "head": "0df8c75",
+   "what": "team/keys.json: infra's new key added, old key retired (checked against Infrastructure afb686b); leak-scan fix and test. The keysChange rule change was dropped at security's request.",
+   "security": "passed at 0df8c75, PrompTugal__Agent__Security 32fc98d, confirmed to this recorder directly",
+   "includes": "accepting the gate's refusal of key commit 0bb2190 (signed by infra's new key, which its parent does not list; the old key's session has ended), as Dinis did for decisions' 85737e5",
+   "decision": "approved; cl-6.infra merges"
+  },
+  {
+   "pr": "IaC #60",
+   "follows": "records/2026-12-03__promptugal-news-move-to-new-site.json (255c3a8b, aa7cb338)",
+   "condition": "after #61, on cl-6.security's pass of #60's new exact head, sent to this recorder; order: confirm promptugal.news shows Verified for the organisation, remove the custom domain from PrompTugal__News__Website__WebSumit-Edition, then merge #60 at once",
+   "decision": "approved on that condition; cl-6.infra merges"
+  },
+  {
+   "pr": "IaC #59",
+   "follows": "records/2026-12-03__sources-dev-reset-and-reseed.json and the Sources cell's start",
+   "condition": "after #61, on cl-6.security's pass of #59's new exact head, sent to this recorder",
+   "decision": "approved on that condition; cl-6.infra merges"
+  }
+ ],
+ "domain_step": "removing the custom domain from the old repository's Pages settings may be done by an agent through the GitHub API if its access allows (this word and 255c3a8b cover it); otherwise it is a person's step in GitHub",
+ "standing_reading": "from this word on, IaC merges that carry out his existing directions are approved by cl-6.decisions after cl-6.security's pass on the exact head; new repositories, new roles, deletions, money and private data stay his, as S3 says",
+ "also_in_message": "the iOS app is on account B; the maestro is to ask b.maestro for that team's debrief",
+ "decided_by": "cl-6.decisions@dinis on Dinis's word (9e869a90)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T14:21:02Z",
+ "expires": null,
+ "status": "in-force (#61 now; #60 and #59 on security's pass)"
+}

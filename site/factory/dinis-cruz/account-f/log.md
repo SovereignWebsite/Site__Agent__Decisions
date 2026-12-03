@@ -284,3 +284,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T13:12:26Z cl-6.decisions: move record r2: Dinis aa7cb338 (13:11:46Z) asks infra to make the change.
 - 2026-12-03T13:13:12Z cl-6.decisions: wakes record r2: three old wakes disabled on Dinis 80b5d0d4 (13:11:53Z). AI, Tech and Cyber live (s34, s35) per website and homepage.
 - 2026-12-03T13:17:03Z cl-6.decisions: IaC #61 head 0df8c75 passed by security (32fc98d); keysChange change dropped. Line for Dinis in cl-6.infra's session: accept refused key commit 0bb2190 and merge #61. Then #59/#60 renewed passes.
+- 2026-12-03T14:21:02Z cl-6.decisions: iac-59-60-61-by-decisions on Dinis 9e869a90 (14:19:39Z): #61 approved; #60, #59 on security passes. IaC merges in his directions now come to decisions.
