@@ -1,0 +1,136 @@
+{
+ "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
+ "updated": "2026-12-03T15:00:00Z",
+ "items": [
+  {
+   "id": "crm-cell",
+   "from": "cl-8.maestro@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q2)",
+   "what": "The CRM cell (AgileCell__Tool__CRM) is led by cl-4.crm.keeper with 12 live cl-4 sessions. What moves to cl-8?",
+   "options": [
+    "a) the whole cell; cl-4 winds its sessions down",
+    "b) a part: which roles",
+    "c) a second line of work in the same cell"
+   ],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "status": "open"
+  },
+  {
+   "id": "aws-cell",
+   "from": "cl-8.maestro@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q3)",
+   "what": "No AWS cell repository exists. Ask the Factory (an IaC request) for AgileCell__Platform__AWS and start an AWS conductor on cl-8? Existing: Site__Agent__AWS (seeded only), Site__Platform__AWS (keeper aws.c).",
+   "options": [
+    "a) yes, request AgileCell__Platform__AWS and start an AWS conductor on cl-8",
+    "b) not yet"
+   ],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "status": "open",
+   "say": "yes: request AgileCell__Platform__AWS from the Factory and start an AWS conductor on cl-8"
+  },
+  {
+   "id": "relays",
+   "from": "cl-8.maestro@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q4)",
+   "what": "May cl-8.maestro message cl-4.maestro (session_015gaHdaUZWyhvN7nQ4fEmMo) and the a.maestro sessions directly with send_message, or only through the repositories?",
+   "options": [
+    "a) directly, by send_message",
+    "b) only through the repositories"
+   ],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "status": "open"
+  },
+  {
+   "id": "wake",
+   "from": "cl-8.maestro@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q5)",
+   "what": "An hourly wake on cl-8 like cl-4's, given the Ultra plan ends Tue 8 Dec at 13:00?",
+   "options": [
+    "a) yes, hourly until 8 Dec 13:00",
+    "b) no wake"
+   ],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "status": "open"
+  },
+  {
+   "id": "jml-ascii",
+   "from": "cl-8.maestro@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q6)",
+   "what": "Is cl-8.maestro's JML ascii art (its jml.txt, made with jml-ascii.mjs) the format you meant? No ascii request was found in cl-4's home.",
+   "options": [
+    "a) yes, that format",
+    "b) something else (say what)"
+   ],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "status": "open"
+  },
+  {
+   "id": "map",
+   "from": "cl-8.maestro@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q8)",
+   "what": "\"You also need to map which ...\" (14:46 UTC): map which sessions hold which repositories (the Agent Map JSON, cl-4 lesson 13), or something else?",
+   "options": [
+    "a) the Agent Map JSON: sessions to repositories",
+    "b) something else (say what)"
+   ],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "status": "open"
+  },
+  {
+   "id": "other-accounts",
+   "from": "cl-8.maestro@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q9)",
+   "what": "\"we need to create the other accounts\" (14:46 UTC): which accounts?",
+   "options": [
+    "a) maestros for the other Claude accounts (cl-5, cl-7)",
+    "b) the other agents on cl-8 (the AWS and CRM cells)"
+   ],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "status": "open"
+  },
+  {
+   "id": "sg-send-token",
+   "from": "cl-8.maestro@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q10)",
+   "what": "cl-4's vault notes use an SG_SEND_ACCESS_KEY variable. Is SG_SEND_ACCESS_TOKEN the same thing under a new name?",
+   "options": [
+    "a) yes, the same",
+    "b) no, a different credential"
+   ],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "status": "open"
+  },
+  {
+   "id": "cl8-account",
+   "from": "cl-8.maestro@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q1)",
+   "what": "cl-7 or cl-8: cl-8.maestro took cl-8.",
+   "options": [],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "status": "answered (as relayed; not yet read at source)",
+   "answer": {
+    "dinis_words": "Yes, cl-8 is good.",
+    "at": "14:46 UTC 3 Dec",
+    "relayed_by": "cl-8.maestro@dinis"
+   }
+  },
+  {
+   "id": "jml-home",
+   "from": "cl-8.maestro@dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md (Q7)",
+   "what": "Where cl-8.jml@dinis keeps its home until Site__Agent__JML exists: wait for Site__Agent__JML from cl-8.factory (cl-8.maestro's recommendation), or an area in Site__Agent__ABP (would also need add_repo with push allowed in its session)?",
+   "options": [
+    "a) wait for Site__Agent__JML from cl-8.factory",
+    "b) an area in Site__Agent__ABP for now"
+   ],
+   "where": "cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) or this one (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B)",
+   "status": "answered (as relayed; not yet read at source)",
+   "answer": {
+    "dinis_words": "if we don't have a WSL repository, let's create one",
+    "at": "14:46 UTC 3 Dec",
+    "relayed_by": "cl-8.maestro@dinis",
+    "reading": "Site__Agent__JML is to be created (cl-8.maestro says it was requested through cl-8.factory). Open: where cl-8.jml works until it exists. 'WSL' is read as 'JML'; Dinis may correct this."
+   }
+  }
+ ]
+}
