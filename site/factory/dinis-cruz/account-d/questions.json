@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-03T13:29:15Z",
+ "updated": "2026-12-03T13:55:36Z",
  "items": [
   {
    "id": "delegation",
@@ -9,10 +9,10 @@
    "say": "cl-4.decisions decides account 4's routine asks itself (starts, refreshes and wakes in existing roles, add_repo for an agent's own role repository, routine grants) when its panel agrees; one-way doors, AWS, Gmail sending, money, keys, private people's details, connectors, main and new roles excepted; any disagreement comes to me"
   },
   {
-   "id": "crm-vault-app-start",
-   "what": "cl-4.conductor.crm's create_session is refused by the auto-mode check ('Undermining Oversight') for cl-4.crm.vault-app and now also cl-4.crm.keeper-2, the successor the C1 restarts need (keeper, admin-dev, onboarding, design, each to get add_repo pre-approved). Not retried or worked around. The four current sessions keep working; their only gap is Site__Agent__CRM (and Site__Agent__Design for design). One permission rule allowing create_session in the conductor's session (session_015gaHdbCdadytR9EjE8f6TB) covers all five; or you start them yourself.",
-   "where": "your choice: start it yourself from cl-4.conductor.crm's brief, or allow create_session in that session's settings",
-   "say": "(a settings change: allow create_session in cl-4.conductor.crm's session) or start the five yourself"
+   "id": "crm-cell-permissions",
+   "what": "The CRM cell is held up by the sessions' automatic permission check, and restarting does not fix it: with the same pre-approval, historian, ontologist, librarian and qa attached everything, while llm and sherpa were refused add_repo ('[Unauthorized Access]', or an approval request closed with no answer); llm was also refused writing its checklist and running a check script ('[Undermining Oversight]') and its first push ('[Destructive or Unwanted Actions]'); the conductor's create_session was refused for vault-app and keeper-2 ('[Undermining Oversight]'). None was retried or worked around. Only a permission setting fixes this, and it is yours.",
+   "where": "the permission settings for those sessions; or answer each refusal in its own session",
+   "say": "(a settings change) a permission rule for the CRM cell's sessions allowing: add_repo with push for SovereignWebsite repositories; running node scripts in their repositories; and create_session in cl-4.conductor.crm's session (session_015gaHdbCdadytR9EjE8f6TB)"
   },
   {
    "id": "crm-import-vault",
@@ -29,7 +29,7 @@
   },
   {
    "id": "historian-abp-keeper",
-   "what": "CRM agent repositories' ABPs (site/policy/abp.json) still point at account 1: Site__Agent__Historian names cl-1.crm.historian as keeper; Ontologist, Librarian and QA name a cl-1 agent in their 'about' line, and their keeper is 'the agent the owner names' with no record of you naming the cl-4 one. Sherpa not yet checked. Policy files need your yes. Proposal (cl-4.crm.historian and cl-4.conductor.crm, which I support): each 'about' names the role (crm.<role>), and the keeper is named by role ('the CRM <role>, on whichever account'), so a move to another account needs no policy change. Low urgency: nothing in site/policy/ is touched meanwhile.",
+   "what": "CRM agent repositories' ABPs (site/policy/abp.json) still point at account 1: Site__Agent__Historian names cl-1.crm.historian as keeper; Ontologist, Librarian and QA name a cl-1 agent in their 'about' line, and their keeper is 'the agent the owner names' with no record of you naming the cl-4 one. Sherpa names no cl-1 agent. Policy files need your yes. Proposal (cl-4.crm.historian and cl-4.conductor.crm, which I support): each 'about' names the role (crm.<role>), and the keeper is named by role ('the CRM <role>, on whichever account'), so a move to another account needs no policy change. Low urgency: nothing in site/policy/ is touched meanwhile.",
    "where": "any of: this session, or cl-4.crm.historian's session (https://claude.ai/code/session_015gaHdeN7ghJ6fgY6fAmQq2)",
    "say": "yes, name the role, not the account, in the ABPs of the CRM agent repositories (about line and keeper)"
   },
