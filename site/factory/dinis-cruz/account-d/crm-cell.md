@@ -16,3 +16,4 @@ Kept for Dinis from the conductor's list, unchanged: whether sha256:db7f79fdd87e
 | C7 | Start cl-4.crm.vault-app refused by the auto-mode check ('Undermining Oversight') in the conductor's session | Not mine: a harness permission. To Dinis (questions.json crm-vault-app-start). Not to be retried or worked around. | with Dinis |
 | C8 | ABPs naming cl-1.crm.* keepers (Historian; maybe Ontologist, Sherpa, Librarian, QA) | Policy files are Dinis's: one line asked (questions.json historian-abp-keeper), by role. | with Dinis |
 | C9 | Site__Agent__Historian and Site__Agent__QA have no tools/check.sh | Information: a Factory seed gap for cl-4.maestro or d.factory, not a decision. | noted |
+| C10 | Joins reach nobody: sealed to an ended cl-1 key, sign-up lane not set up | (a) lane vault and token and (b) the recipient key are Dinis's; recommended: his own key (1 Dec rule; session keys end). questions.json crm-joins-lane. | with Dinis |
