@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "id": "2026-12-03__standing-rule-s3",
+ "kind": "standing-rule",
+ "item": "Standing rule S3: cl-6.decisions may approve, on Dinis's behalf, what follows a direction he has already given, once security has passed it and rights has ruled",
+ "decision": "yes (words recorded)",
+ "summary": "Dinis said \"yes to standing rule S3\" in the old cl-6.maestro session, four minutes after the maestro showed him the full S3 text. S3's own text, and this role's restart.md, ask for a rule to be said in cl-6.abp's session. The words are recorded here; the rule is held until he says it there, or tells this role that his yes in the maestro's session is enough.",
+ "rule_text_as_shown": "Standing rule S3: when cl-6.security has passed it, and cl-6.rights has ruled where terms are involved, cl-6.decisions may approve on my behalf anything that follows a direction I have already given: new sources and reads, downloads into public vaults, publishing to GitHub Pages, squad keys and setup commits for cells I have named. cl-6.abp applies it and I am told afterwards. Still mine: new roles and repositories, deleting anything, spending money, private data, and anything outside a past direction.",
+ "shown": {
+  "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+  "event_uuid": "8b1dfc55-0474-4c91-8a1b-de7975e2bf5d",
+  "at": "2026-12-03T10:47:49Z",
+  "by": "cl-6.maestro@dinis (old session)",
+  "context": "Fix 1 of the maestro's answer to Dinis's 10:45:59Z question (event 5ccbe303) about why he still gets many yes-only decisions; the text says 'said once in cl-6.abp's session'"
+ },
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes to standing rule S3",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "7bff5c02",
+    "at": "2026-12-03T10:51:26Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T10:52Z, to the end of the transcript (the last event then was the maestro's at 10:51:40Z); the S3 text was shown in full before his yes",
+    "rest_of_message": "also you should have changed your title since you are in the process of handover (and this session should then be archived when the handover is done)"
+   }
+  ]
+ },
+ "conditions": [
+  "each use needs cl-6.security's pass, and cl-6.rights' ruling where terms are involved",
+  "only what follows a direction Dinis has already given, named in the record that uses S3",
+  "cl-6.abp applies; Dinis is told afterwards",
+  "still his: new roles and repositories, deleting anything, spending money, private data, anything outside a past direction"
+ ],
+ "held_because": "restart.md (rules held): one-way doors, rules among them, need his words in cl-6.abp's session; S3's text says the same; and S3 widens this recorder's own authority, so this recorder does not put it in force on a reading of its own",
+ "to_put_in_force": "Dinis, in cl-6.abp's session (session_016CrbJLnbr219cU3eVRGxBW): \"yes to standing rule S3 as recorded in decisions records/2026-12-03__standing-rule-s3.json\"; or, in cl-6.decisions' own session: \"S3 is in force from my yes in the maestro's session\"",
+ "relayed_by": "the outgoing cl-6.decisions (session_016CrbJLZR6mP6QgFcCjnV5a), passing on the old maestro's ask; its 'about 10:50Z' was 10:51:26Z at source",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T10:52:36Z",
+ "expires": null,
+ "status": "held"
+}
