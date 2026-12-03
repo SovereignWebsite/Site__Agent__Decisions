@@ -90,7 +90,9 @@
    "proof": "public",
    "evidence": {
     "quote": "can you also start an decisions agent here (and all the setup and collaboration agents it needs) so that we can streamline the decision making here",
-    "source": "Dinis, cl-4.maestro's session, event fcafaeba, 2026-12-03T12:31:47Z (read at source)"
+    "source": "Dinis, cl-4.maestro's session, event fcafaeba, 2026-12-03T12:31:47Z (read at source)",
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/b7d1daf/site/factory/dinis-cruz/account-d/now.md",
+    "commit": "b7d1daf"
    },
    "note": "also routing records: CRM (event a5ef6e12) and d.factory (event 37b64657)"
   },
