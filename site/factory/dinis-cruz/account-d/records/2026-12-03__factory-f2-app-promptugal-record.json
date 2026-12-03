@@ -1,0 +1,50 @@
+{
+ "v": 2,
+ "decided_by": "cl-4.decisions@dinis, acting for Dinis on d.factory's decisions",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "can you work on those decisions via the decision's agent, which acts like me",
+    "session": "https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E",
+    "event_uuid": "37b64657-174d-495a-9551-f1db8b718393",
+    "at": "2026-12-03T13:13:56Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at about 2026-12-03T13:19Z; Dinis also showed the same list in cl-4.decisions' own session"
+   }
+  ]
+ },
+ "recorded_by": "cl-4.decisions@dinis",
+ "recorder_key": "sha256:1bf9c31a50dbfff1",
+ "session": "https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q",
+ "at": "2026-12-03T13:19:36Z",
+ "expires": "2026-12-10T23:59:59Z",
+ "status": "in-force",
+ "id": "2026-12-03__factory-f2-app-promptugal-record",
+ "kind": "decision",
+ "item": "F2: policy/abp.json records the PrompTugal App installation's privilege as granted",
+ "request": "https://github.com/SovereignWebsite/SovereignWebsite__IaC/blob/35eab0b/policy/proposals/decision-requests/2026-12-03__app-promptugal-record.json",
+ "decision": "yes, push a8296a1 to dev as is",
+ "scope": {
+  "repository": "SovereignWebsite/SovereignWebsite__IaC",
+  "branch": "dev",
+  "paths": [
+   "policy/abp.json"
+  ],
+  "commits": 1,
+  "head": "a8296a1",
+  "parent": "1fa6725"
+ },
+ "conditions": [
+  "the line keeps saying the privilege is over-granted against this policy",
+  "the Factory uses the App only for the stated key-apply push; any other use needs its own review",
+  "narrowing the grant (only the two named repositories; contents write; no administration, members or workflows) is an organisation setting kept for Dinis"
+ ],
+ "reviews": [
+  {
+   "by": "cl-4.security@dinis",
+   "opinion": "agree-with-conditions",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-03__F2-iac-policy-app-promptugal.json",
+   "commit": "7271862"
+  }
+ ]
+}

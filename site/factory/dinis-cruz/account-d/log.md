@@ -23,3 +23,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T13:15Z  Dinis in this session asked to be signed into the team so records link to him. Plan: pki.sgit.ai agent flow (operated-by his anchor sha256:db7f79fdd87e030a, he confirms with 'operates' for a week). Adopting my existing key with a locally added command was refused by the auto-mode check ('Undermining Oversight'); not worked around; asked Dinis which way.
 - 2026-12-03T13:17Z  d.factory's asks F1 to F4 (Dinis, d.factory session, event 37b64657, 13:13:56Z, read at source): F1, F2 to cl-4.security; F3(a), F4 to Dinis; F3(b) recommended to each repository's keeper.
 - 2026-12-03T13:18Z  d.factory's five request files received (IaC 35eab0b); linked in factory.md.
+- 2026-12-03T13:19Z  F1 yes at a new head meeting security's condition 1 (record factory-f1-signers-network); F2 yes at a8296a1 (record factory-f2-app-promptugal-record); App grant narrowing to Dinis.

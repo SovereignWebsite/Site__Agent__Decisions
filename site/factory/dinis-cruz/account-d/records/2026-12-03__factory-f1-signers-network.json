@@ -1,0 +1,53 @@
+{
+ "v": 2,
+ "decided_by": "cl-4.decisions@dinis, acting for Dinis on d.factory's decisions",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "can you work on those decisions via the decision's agent, which acts like me",
+    "session": "https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E",
+    "event_uuid": "37b64657-174d-495a-9551-f1db8b718393",
+    "at": "2026-12-03T13:13:56Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at about 2026-12-03T13:19Z; Dinis also showed the same list in cl-4.decisions' own session"
+   }
+  ]
+ },
+ "recorded_by": "cl-4.decisions@dinis",
+ "recorder_key": "sha256:1bf9c31a50dbfff1",
+ "session": "https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q",
+ "at": "2026-12-03T13:19:36Z",
+ "expires": "2026-12-10T23:59:59Z",
+ "status": "in-force",
+ "id": "2026-12-03__factory-f1-signers-network",
+ "kind": "decision",
+ "item": "F1: signer-check seed fix (SovereignWebsite__IaC work/factory.d-signers-network)",
+ "request": "https://github.com/SovereignWebsite/SovereignWebsite__IaC/blob/35eab0b/policy/proposals/decision-requests/2026-12-03__signers-network.json",
+ "decision": "yes, but not at b06c38e: at a new head that meets cl-4.security's first condition, read by cl-4.security before the push",
+ "scope": {
+  "repository": "SovereignWebsite/SovereignWebsite__IaC",
+  "branch": "dev",
+  "paths": [
+   "seed/*/.github/ci/signers.mjs",
+   "seed/home-template/tools/check.sh",
+   "seed/managed-history.json",
+   "test/run.mjs"
+  ],
+  "base": "b06c38e plus the change below",
+  "head": "to be named by cl-4.security's re-read"
+ },
+ "conditions": [
+  "before a home trusts a run's head as its start point, check that signers.mjs and the workflow file at that head are Factory-managed versions (blob hashes in seed/managed-history.json) and skip any run whose files are not; or keep whole-history checking for homes until then; add a test with a run whose head carries a changed signers.yml",
+  "keep .github/** behind the owner's yes in each home's ABP",
+  "note in the commit that branch protection on dev (no force push) keeps the ancestor rule meaningful",
+  "the retry part is agreed as is"
+ ],
+ "reviews": [
+  {
+   "by": "cl-4.security@dinis",
+   "opinion": "agree-with-conditions",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-03__F1-iac-signers-network.json",
+   "commit": "7271862"
+  }
+ ]
+}

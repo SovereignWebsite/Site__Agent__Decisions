@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-03T13:17:36Z",
+ "updated": "2026-12-03T13:19:36Z",
  "items": [
   {
    "id": "delegation",
@@ -44,6 +44,12 @@
    "what": "d.factory's F4: allow agents' sessions to push to their own repositories (d.factory to Site__Agent__Factory was refused by its session's permission check). A harness setting. I support it: it is what your 12:37 rule needs.",
    "where": "the session or organisation settings",
    "say": "(a settings change, not a line)"
+  },
+  {
+   "id": "app-grant-narrow",
+   "what": "The PrompTugal App installation has administration, members and workflows write on all PrompTugal repositories; the policy needs only contents write on the two named repositories. cl-4.security says it has told you directly. Narrowing it is an organisation setting.",
+   "where": "GitHub, PrompTugal organisation settings, the App installation",
+   "say": "(a settings change: only select repositories, the two named; contents write; no administration, members or workflows)"
   }
  ],
  "closed": [
