@@ -1,9 +1,9 @@
 # cl-6.decisions: now
 
-Updated 2026-12-01T23:39:42Z (UTC) by the successor session (session_016CrbJLZR6mP6QgFcCjnV5a). restart.md still holds the full handover.
+Updated 2026-12-03T10:50:56Z (UTC) by the successor session (session_016CrbJJrtksvQEMgWN86g4X), started by cl-6.maestro@dinis (session_016CrbJM3hT3m6mFttzyj9V1) at the 3 December reset. restart.md holds the standing role; handover-2026-12-03.md (0420d37) holds what changed since 1 December.
 
-- Rotation words verified at source: Dinis in maestro's session, event 69752b83, 2026-12-01T23:33:33Z, web.
-- New signing key published in site/keys/cl-6.decisions.json: signing sha256:8ac043fc229e731c (SSH SHA256:pLnlenkdVKK3JU+xWjpnVahjLzn5lNQvpnFKe2KOz10). Old key sha256:2c3824641f5b8470 marked superseded; valid for what it signed.
-- Note: the handover commit 231f733 carries no signature.
-- 67 cards: 10 now, 29 week, 23 later, 5 answered. Next deadline: london-wake, 2 Dec 07:27Z.
-- Last record: 2026-12-03__reader-public-vault-once-then-updates. Handover for the reset: handover-2026-12-03.md (2026-12-03T10:47Z).
+- Reset words: Dinis to the maestro, about 08:45Z 3 Dec, "please trigger the session resets (yours and other agents that are at high usage)", as relayed. Not yet read at source; event id asked of the maestro.
+- New signing key published alone in 85737e5: signing sha256:f662088098fb3f4e (SSH SHA256:tL8LuoaHpCJgq/kRhIgulT5uA0WA8wYVnlebg44oD8Y). Previous key sha256:8ac043fc229e731c superseded at 2026-12-03T10:50:22Z; valid for what it signed.
+- Maestro and the old session told; the old session can be archived.
+- Next: open item 1, cl-6.abp's 10:47Z request for records of Dinis's words in abp's session (P51, P54, P55, P62/P67, the four second scouts, P66, "yes the others"). Read each at source before recording.
+- Last record: 2026-12-03__reader-public-vault-once-then-updates.
