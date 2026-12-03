@@ -37,11 +37,11 @@
 |   [x] sessions                 May start or archive sessions                 |
 +------------------------------------------------------------------------------+
 | OTHER         [..........] 0/2                                               |
-|   [ ] panel                    Panel of five underwriters exists             |
-|         > requested with evidence; no session started yet; group "governance |
-|   [ ] abp-agent                ABP agent to ask                              |
-|         > requested; ABP questions wait on it; group "governance" proposed b |
+|   [~] panel                    Panel of five underwriters exists             |
+|         > five started 15:46 UTC; not yet set up                             |
+|   [~] abp-agent                ABP agent to ask                              |
+|         > cl-8.abp started 15:46 UTC; not yet set up                         |
 +------------------------------------------------------------------------------+
-| done 13  partial 4  missing 2  n/a 2   of 21                                 |
+| done 13  partial 6  missing 0  n/a 2   of 21                                 |
 | [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
 +==============================================================================+

@@ -9,6 +9,6 @@ First: 2026-12-03__account-conductor (Dinis, 15:28:28Z, this session).
 | Record | Agent | Outcome |
 |---|---|---|
 | 2026-12-03__account-conductor | cl-8.maestro | done: cl-8.conductor.account started 15:30 UTC (session_015gaHdbahPggyFfBF7gmLWZ) |
-| 2026-12-03__account-conductor-starts-governance | cl-8.conductor.account | refused: create_session for cl-8.abp, "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]." Waits on Dinis in its session |
+| 2026-12-03__account-conductor-starts-governance | cl-8.conductor.account | first refused at create_session ("[Destructive or Unwanted Actions]"); done ~15:46 UTC after Dinis's word in its session ("yes, start all five, cl-8.abp first"): all five started |
 | 2026-12-03__aws-iam-push-platform-aws | cl-8.aws.iam | not retried: the agent will not act on a peer-relayed record against its permission check; successor session starts with Site__Platform__AWS as source |
 | 2026-12-03__jml-push-agent-jml | cl-8.jml | done 15:40 UTC: read Dinis's words at source, attach with push worked; key 120b2b9, area 0be8d93 in Site__Agent__JML |
