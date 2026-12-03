@@ -1,0 +1,37 @@
+{
+ "v": 2,
+ "id": "2026-12-03__s3-p82a-certeu-footer",
+ "kind": "s3-approval",
+ "item": "P82a: CERT-EU pages whose only copyright line is the site's general footer ('All rights reserved') are read under CC BY 4.0",
+ "decision": "approve under S3",
+ "summary": "cl-6.decisions approves the amendment P82a on Dinis's behalf under S3. It follows cl-6.rights' Addendum 6: CERT-EU's general footer is not an 'otherwise noted' line, so CC BY 4.0 governs the advisory text under the earlier conditions. It adds no host, path or method.",
+ "grant": {
+  "id": "P82a (field amendment_pending in P82)",
+  "repo": "PrompTugal/PrompTugal__Agent__ABP",
+  "commit": "885469f33115e75f711af9c2acc2cc2ca442bd5a",
+  "file": "abp/policies.json",
+  "version": "1.7.202",
+  "sha256": "98e22199ba9ee114 (recomputed by cl-6.security)",
+  "read_by_recorder": "not read here; bound by commit and hash"
+ },
+ "under": "records/2026-12-03__standing-rule-s3.json",
+ "amends": "records/2026-12-03__s3-p82-cyber-item-pages.json",
+ "security": {
+  "by": "cl-6.security",
+  "pass": "passes at 885469f; P82's grant text unchanged; signed record Security 89bf2c0",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "rights": {
+  "by": "cl-6.rights",
+  "ruling": "Addendum 6 (a94c6cf), promptugal/promptugal__agent__rights dev, register/cyber-feeds-london.md, as cl-6.london and cl-6.abp report and security cites",
+  "confirmed_to_recorder": "not directly; reported by cl-6.london and cl-6.abp and cited by cl-6.security"
+ },
+ "residual": "rights notes a small residual doubt that a person could settle by writing to services@cert.europa.eu; not a condition; a person's act, offered to Dinis as optional",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:36:59Z",
+ "expires": "2026-12-10T23:59:59Z",
+ "status": "in-force (to apply)"
+}
