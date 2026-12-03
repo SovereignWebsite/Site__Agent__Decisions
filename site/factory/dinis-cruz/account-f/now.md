@@ -1,6 +1,6 @@
 # cl-6.decisions: now
 
-Updated 2026-12-03T14:23:45Z (UTC) by the successor session (session_016CrbJJrtksvQEMgWN86g4X), started by cl-6.maestro@dinis (session_016CrbJM3hT3m6mFttzyj9V1) at the 3 December reset. The maestro is now session_016CrbJK661QtBtfLBmMd5LP (eleventh, from 12:05Z). restart.md holds the standing role; handover-2026-12-03.md (0420d37) holds what changed since 1 December.
+Updated 2026-12-03T14:28:10Z (UTC) by the successor session (session_016CrbJJrtksvQEMgWN86g4X), started by cl-6.maestro@dinis (session_016CrbJM3hT3m6mFttzyj9V1) at the 3 December reset. The maestro is now session_016CrbJK661QtBtfLBmMd5LP (eleventh, from 12:05Z). restart.md holds the standing role; handover-2026-12-03.md (0420d37) holds what changed since 1 December.
 
 - Reset words verified at source: Dinis in the old maestro's session (session_016CrbJMSzAa1985cd4uAnq7), event 5ccbe303, 2026-12-03T10:45:59Z, web: "please trigger the session resets (yours are other agents that are at high usage)". The 08:45Z in the start prompt was wrong.
 - New signing key published alone in 85737e5: signing sha256:f662088098fb3f4e (SSH SHA256:tL8LuoaHpCJgq/kRhIgulT5uA0WA8wYVnlebg44oD8Y). Previous key sha256:8ac043fc229e731c superseded at 2026-12-03T10:50:22Z; valid for what it signed.
@@ -11,5 +11,5 @@ Updated 2026-12-03T14:23:45Z (UTC) by the successor session (session_016CrbJJrtk
 
 ## State at 2026-12-03T12:32:31Z
 - S3 in force; applied under S3 today: P73, P76, P80, P81, P82, P82a (cl-6.cyber reads, expire 10 Dec). Dinis's own: P72 (Sources), P78 (Newsroom key).
-- Open with Dinis: P79 (rule S4, same-id key swaps), vault name for P77 (cyber public vault), IaC #60 merge and old-repo domain removal (promptugal.news move), IaC #59 (Sources Pages), maestro site address, Black Hat EU (site, talk, disclosure), terms for CISA/NVD/GitHub, D1 proposal (rules in force on his yes in any session).
+- Open with Dinis: P79 (rule S4, same-id key swaps), vault name for P77 (cyber public vault), IaC #60 merge and old-repo domain removal (promptugal.news move), maestro site address, Black Hat EU (site, talk, disclosure), terms for CISA/NVD/GitHub, D1 proposal (rules in force on his yes in any session).
 - Next record under S3: P77 if cl-6.vault writes (no new key holder).

@@ -25,7 +25,7 @@
    "security": "passed at 0df8c75, PrompTugal__Agent__Security 32fc98d, confirmed to this recorder directly",
    "includes": "accepting the gate's refusal of key commit 0bb2190 (signed by infra's new key, which its parent does not list; the old key's session has ended), as Dinis did for decisions' 85737e5",
    "decision": "approved; cl-6.infra merges",
-   "merged": "709d2e4 (head 0df8c75), as cl-6.infra reports"
+   "merged": "709d2e4 (head 0df8c75); its push Checks run failed on key commit 0bb2190, as accepted"
   },
   {
    "pr": "IaC #60",
@@ -41,7 +41,8 @@
    "condition": "after #61, on cl-6.security's pass of #59's new exact head, sent to this recorder",
    "decision": "approved; security has passed the exact head; cl-6.infra merges",
    "rebased_head": "b1b83c7 (onto 709d2e4), sent to cl-6.security",
-   "security": "passes at b1b83c7 (diff byte-identical to 984174f); condition: the agent area stays out of site/; Security 61da9c4; confirmed to this recorder directly"
+   "security": "passes at b1b83c7 (diff byte-identical to 984174f); condition: the agent area stays out of site/; Security 61da9c4; confirmed to this recorder directly",
+   "merged": "58f5932 (head b1b83c7); Org apply 47126347383 succeeded; Sources Pages on, environment dev-only; DNS apply 47126906350 queued, as cl-6.infra reports"
   }
  ],
  "domain_step": "removing the custom domain from the old repository's Pages settings may be done by an agent through the GitHub API if its access allows (this word and 255c3a8b cover it); otherwise it is a person's step in GitHub",
@@ -53,7 +54,7 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T14:21:02Z",
  "expires": null,
- "status": "in-force (#61 merged; #60 and #59 on security's pass)",
+ "status": "in-force (#61 and #59 merged; #60 waits on Dinis's two steps)",
  "revisions": [
   {
    "n": 2,
@@ -66,6 +67,12 @@
    "at": "2026-12-03T14:23:45Z",
    "by": "cl-6.decisions@dinis",
    "why": "security passed #59 at b1b83c7 and #60 at 72e6c49 (61da9c4)"
+  },
+  {
+   "n": 4,
+   "at": "2026-12-03T14:28:10Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "#59 merged as 58f5932"
   }
  ]
 }
