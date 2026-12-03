@@ -14,3 +14,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T13:06Z  record 2026-12-03__crm-decisions-via-cl-4-decisions (Dinis, event a5ef6e12, 13:04:56Z, read at source); CRM items C1 to C6 triaged in crm-cell.md: C1, C2 not decisions; C5 yes; C3, C4 to the panel; C6 waits on a proposed name.
 - 2026-12-03T13:07Z  C7: cl-4.crm.vault-app start refused by auto-mode ('Undermining Oversight'); to Dinis.
 - 2026-12-03T13:08Z  C6 decided: AgileCell__Tool__CRM. C2 and C5 passed to pm and keeper by the conductor. C1 restart ordered after the keeper's landing queue.
+- 2026-12-03T13:09Z  [2026-12-03__crm-c4-retire-cl-1-keys](records/2026-12-03__crm-c4-retire-cl-1-keys.json)  C4 yes with cl-4.security's conditions (76d72e7). C3: security agrees with conditions; counsel pending.

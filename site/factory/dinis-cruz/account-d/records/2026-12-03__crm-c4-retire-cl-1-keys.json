@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-03__crm-c4-retire-cl-1-keys",
+ "kind": "decision",
+ "item": "C4: retire the cl-1 CRM key records in Site__Tool__CRM",
+ "decision": "yes, with cl-4.security's conditions",
+ "detail": "Set status 'retired' (or 'superseded' with superseded_by naming the cl-4 successor) on site/keys/cl-1.conductor.crm.json (signing sha256:0025ce31c00108f9), cl-1.crm.keeper.json (sha256:9999e1cddff904dc) and cl-1.crm.keeper-2.json (sha256:a878298c587e589f); an ended timestamp may sit beside it. 'ended' is not a status the signer check reads.",
+ "conditions": [
+  "keep each file and its public key; delete nothing, so past commits stay verifiable",
+  "before it lands, settle the three unmerged branches holding their commits (work/crm.design.workshop-prototypes, work/crm.conductor.team, work/crm.conductor.team2): merge first, have a live agent re-sign, or leave them unmerged knowing their next push fails",
+  "the commit says the three sessions' archive state was not checked from account 4, unless account 1 or Dinis confirms it first",
+  "vault access those agents held (CRM team vault, hdhee55y) is not changed by this and stays with Dinis"
+ ],
+ "who_acts": "cl-4.crm.keeper lands it; cl-4.conductor.crm routes it",
+ "reviews": [
+  {
+   "by": "cl-4.security@dinis",
+   "opinion": "agree-with-conditions",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-03__C4-end-cl-1-crm-keys.json",
+   "commit": "76d72e7"
+  }
+ ],
+ "authority": "record 2026-12-03__crm-decisions-via-cl-4-decisions (Dinis, event a5ef6e12, 2026-12-03T13:04:56Z)",
+ "decided_by": "cl-4.decisions@dinis under that routing",
+ "recorded_by": "cl-4.decisions@dinis",
+ "recorder_key": "sha256:1bf9c31a50dbfff1",
+ "session": "https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q",
+ "at": "2026-12-03T13:09:21Z",
+ "expires": "2026-12-10T23:59:59Z",
+ "status": "in-force",
+ "reversible": "yes: set the status back to active"
+}
