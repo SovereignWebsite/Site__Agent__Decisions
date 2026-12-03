@@ -1,0 +1,49 @@
+{
+ "v": 2,
+ "id": "2026-12-03__official-sources-wikidata-vault",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Go with the official sources we have; Wikidata through a vault; dados.gov.pt wanted, by a lawful route",
+ "summary": "After cl-6.maestro explained (01:15:07Z, event 7cc5dcd3) that Wikidata and dados.gov.pt were held only because of how we fetched them (Wikidata's robots.txt disallows the live query path; dados.gov.pt's robots.txt answered with a server error), and offered three routes (Wikimedia's bulk downloads; re-check dados.gov.pt or take files from publishers' own sites; or decide official APIs are fine despite robots.txt, 'say it to the Editor'), Dinis said to go with the official sources we have and add more, and that Wikidata data can be put in a vault and read from there.",
+ "parts": {
+  "1_official_first": "go with everything official we have now, and add more as sources clear",
+  "2_wikidata": "take Wikidata data once (cl-6.maestro's route 1: Wikimedia's bulk downloads) into a vault, and have agents read the vault, not the live query service; cl-6.rights confirms Wikimedia's terms for the dumps",
+  "3_dados_gov_pt": {
+   "what": "he wants dados.gov.pt's datasets used ('we totally should be able to access that')",
+   "reading": "recorded as a wish to find a lawful route (cl-6.maestro's route 2: re-check its robots.txt, or take each dataset from its publisher's own site), NOT as a decision to read despite an unreadable robots.txt. Overriding the robots.txt rule (route 3) would change a rule, and he did not choose it in these words; cl-6.maestro told him to say route 3 to the Editor if he wanted it. 'datos.gov.uk' in his words is read as dados.gov.pt, the site under discussion."
+  }
+ },
+ "not_covered": [
+  "any host grant (cl-6.abp)",
+  "reading any host whose robots.txt disallows or cannot be read"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yes, that's fine. Let's just go with everything official, stuff that we have, and it's okay. We'll see what we have, and then we start adding more, you know. But I don't understand. Why can't we use Wikidata materials? Also, I mean, why can't we use the data sets from datas.gov? What's wrong with those?",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "9c43b303-882b-40f7-a81e-c52879888c11",
+    "at": "2026-12-03T01:14:54Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-03T01:17Z"
+   },
+   {
+    "dinis_words": "So for Wikidata, if you need to put big data, you can use a Vault for that, which is a fine, but we can use a Vault, and then you can then access the data from there instead of having to go there and just then get the new information. Literally, datos.gov.uk, like we totally should be able to access that.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "70e5e85d-6a85-455c-bea5-f27bb850e82e",
+    "at": "2026-12-03T01:16:03Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's session transcript with list_events at 2026-12-03T01:17Z"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:16:21Z"
+ },
+ "for_dinis": "if you want dados.gov.pt (or Wikidata's live service) read even though its robots.txt disallows or cannot be read, say so to the Editor or here: that is route 3, a rule change.",
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:17Z",
+ "expires": null,
+ "status": "in-force"
+}
