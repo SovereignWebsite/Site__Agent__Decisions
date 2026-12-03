@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-03T13:55:36Z",
+ "updated": "2026-12-03T14:02:50Z",
  "items": [
   {
    "id": "delegation",
@@ -62,6 +62,12 @@
    "what": "C10: joins to the CRM reach nobody today. The site seals joins to sha256:950adceec035da7a (the ended account 1 onboarding key), and the sign-up lane (send/onboarding.json) is not set up. Two things only you can give: (a) a vault id and append token for the sign-up lane; (b) which key joins are sealed to. My recommendation for (b): one of your own keys, not an agent session key. A join holds a person's details, so your 1 Dec rule (agents never hold a key to confidential data) points there, and a session key also breaks at every restart. The cell re-points the code once both are given.",
    "where": "cl-4.crm.onboarding's session (https://claude.ai/code/session_015gaHddBBaqDjAkKcxhZNTt) or cl-4.conductor.crm's",
    "say": "(a) the lane's vault id and token, set where the onboarding agent can read it without printing it; (b) 'seal joins to my key <fingerprint>'"
+  },
+  {
+   "id": "crm-walk-vault",
+   "what": "C11: cl-4.crm.sherpa's walk 20 (making a vault on the CRM, two browsers) needs an access token in the browser; agents hold none and will not handle one, so part 2 waits. Recommendation (sherpa, conductor, and mine): you make one walk vault with made-up data and share it to sherpa's walk keys by QR; that keeps tokens out of agents entirely. Walk: https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/aae52af/site/factory/dinis-cruz/cl-4/cl-4.crm.sherpa/walks/2026-12-03__walk-20-part-1-make-a-vault-v0.1.266/README.md",
+   "where": "cl-4.crm.sherpa's session",
+   "say": "(an action: make the walk vault and share it by QR to sherpa's walk keys) or say how a token should reach a test browser"
   }
  ],
  "closed": [
