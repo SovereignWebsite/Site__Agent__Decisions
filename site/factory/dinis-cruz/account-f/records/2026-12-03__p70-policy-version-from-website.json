@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "id": "2026-12-03__p70-policy-version-from-website",
+ "kind": "direction-words",
+ "item": "P70: agents read the current policy version from the policy repository's website (abp.agent.promptugal.news)",
+ "decision": "yes",
+ "summary": "Dinis, in cl-6.security's session, agreed with how agents learn the policy version (abp's notice of version and fingerprint, or the public README) and added that they should also be able to read it from that repository's website. cl-6.abp wrote P70 from these words; security passed its text at 7a3a314a.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yes, agree. and they should also be able to get access via the website of that repo, since all repos here have a website connected to it",
+    "session": "https://claude.ai/code/session_016CrbJKgXxEmneR8fKwoPhS",
+    "event_uuid": "e98e5030-d5e1-4cf2-b9d4-9c175cdf84ba",
+    "at": "2026-12-03T10:47:46Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T11:00Z, with the message it answers",
+    "reading": "agreement with security's 09:53:36Z note (no new repository access; abp sends each agent the version and fingerprint; any agent may read the public README), plus reading the policy version from the repository's public website. It widens no repository access."
+   }
+  ]
+ },
+ "prompt": {
+  "event_uuid": "b279703e-4f6b-472d-a6be-f363ddc87a11",
+  "at": "2026-12-03T09:53:36Z",
+  "by": "cl-6.security",
+  "session": "https://claude.ai/code/session_016CrbJKgXxEmneR8fKwoPhS"
+ },
+ "grant": {
+  "id": "P70",
+  "text_commit": "7a3a314a55db5bf56663b675524d679bf8e17492",
+  "security": "passed 10:51Z, as reported by the old abp; not re-read here"
+ },
+ "note": "said in cl-6.security's session, not cl-6.abp's; it reads a public page only, so it is not a one-way door. The word came 54 minutes after the note it answers.",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T11:00:50Z",
+ "expires": null,
+ "status": "in-force"
+}
