@@ -1,0 +1,57 @@
+{
+ "v": 2,
+ "id": "2026-12-03__reader-public-vault-once-then-updates",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "cl-6.reader reads each source once, then only updates; it stores what it reads in a public vault with an index; cl-6.reader may write to a vault; ask cl-6.vault for guidance",
+ "scope": "public vaults only, listed on the vaults page (2026-12-03__vault-deleted-public-only); only what may be stored publicly (open-licence data with licence and credit kept; 2026-12-03__journalist-content-repo, 2026-12-03__dados-gov-pt-data-in-vaults)",
+ "not_covered": "the vault write path in the reader's grant is cl-6.abp's to name; creating and publishing the vaults is cl-6.vault's; whether Wikipedia text may sit in a public vault is cl-6.rights' to confirm",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "think what's very important for these websites is that you should only read it once, right? And you should only then get the updates. So that's why you have a vault, because you can put the vault, and the vault you can put by data, and then we have an index, and then we can access it from there. Does that make sense?",
+    "session": "https://claude.ai/code/session_016CrbJM1rKywdqwFF8QR4aE",
+    "event_uuid": "325efb30-b72d-44f5-b5a5-db859387c2f4",
+    "at": "2026-12-03T03:03:10Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.reader's transcript with list_events at 2026-12-03T03:06Z, to the end of the transcript",
+    "reading": "read once, then updates; vault with an index"
+   },
+   {
+    "dinis_words": "make that vault public, which we can access. Because remember that there's very efficient ways to access Vault data directly, although it's encrypted, it's still super fast.",
+    "session": "https://claude.ai/code/session_016CrbJM1rKywdqwFF8QR4aE",
+    "event_uuid": "127ef7f4-44d9-4b7b-be47-96b655db9d5a",
+    "at": "2026-12-03T03:04:04Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.reader's transcript with list_events at 2026-12-03T03:06Z, to the end of the transcript",
+    "reading": "the vault is public"
+   },
+   {
+    "dinis_words": "yes you can write to a vault.",
+    "session": "https://claude.ai/code/session_016CrbJM1rKywdqwFF8QR4aE",
+    "event_uuid": "0771740c-05ef-4dc5-9bcc-e079acadf013",
+    "at": "2026-12-03T03:04:23Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.reader's transcript with list_events at 2026-12-03T03:06Z, to the end of the transcript",
+    "reading": "answers the reader's 10e4583f (03:04:14Z), which said it has no grant that writes to a vault: cl-6.reader may write to one"
+   },
+   {
+    "dinis_words": "ask for guidance if you need on how to use vaults. In fact, we should have a vault agent already set up.",
+    "session": "https://claude.ai/code/session_016CrbJM1rKywdqwFF8QR4aE",
+    "event_uuid": "45d919b5-431a-427a-9de9-9cd2f9ac95af",
+    "at": "2026-12-03T03:04:52Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.reader's transcript with list_events at 2026-12-03T03:06Z, to the end of the transcript",
+    "reading": "'vault agent' read as cl-6.vault"
+   }
+  ],
+  "relayed_by": "cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T03:05:02Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T03:06Z",
+ "expires": null,
+ "status": "in-force"
+}
