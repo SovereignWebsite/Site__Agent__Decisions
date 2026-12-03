@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-03__blackhat-eu-london-task",
+ "kind": "direction-words",
+ "item": "London team: a Black Hat EU mapping and articles on sessions that intersect with PrompTugal's coverage; and links to sessions when he is asked to look at one",
+ "decision": "direction",
+ "summary": "Dinis asked the maestro to capture a task for the London team: map Black Hat EU (where he is speaking and attending), using the work planned on a sovereign website focused on it, and write a set of articles on important sessions that intersect with what PrompTugal has been covering. He also asked that any request to look at another session carry its link.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "when asking for me to look at another session can you give me the link\n\ncan you also capture the task to the London team to do a mapping (levering the working we are going to do on a sovereign website focused on this) for the BlackHat EU (which I'm speaking at and going) and set of articles about important sessions that intersect with what we have been covering here at PrompTugal",
+    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+    "event_uuid": "fb6aaa6c-e0bc-4628-aa7b-b68633c04576",
+    "at": "2026-12-03T11:08:38Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T11:09Z",
+    "reading": "a task for the London team, limited to the Black Hat EU mapping and those articles. It is later than his 01:48:50Z pause of everything London (record london-paused), so it lifts that pause for this task only; the rest of London stays paused. 'a sovereign website focused on this' is work still to come, so it is a new site: creating its repository or address is his, not covered by this direction. Every request to him to look at a session carries that session's link."
+   }
+  ]
+ },
+ "limits": [
+  "no new role, repository, site or address is approved by this record",
+  "sources and reads for the mapping follow the usual rules: security's pass and rights' ruling; S3 is held",
+  "publishing articles goes through the existing newsroom flow"
+ ],
+ "open_for_dinis": "which sovereign website: a new site for Black Hat EU (its repository and address are his to approve) or an existing one",
+ "task_file": "Site__Agent__Maestro__Claude__6 dev 8b1880b, plans/2026-12-03-blackhat-eu/task.md, as reported by the maestro; not read here",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T11:09:53Z",
+ "expires": null,
+ "status": "in-force"
+}

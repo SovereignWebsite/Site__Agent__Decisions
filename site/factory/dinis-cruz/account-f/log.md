@@ -233,3 +233,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T11:06:36Z cl-6.decisions: recorded route-through-decisions (4e0744be, df2b1e6b, d91f22d5; the last relayed as 11:07Z, at source 11:05:17Z). S3 still held.
 - 2026-12-03T11:08:26Z cl-6.decisions: security flagged the key commit; Signers run for 85737e5 is failure, all later success; 1 Dec 2c51e10 the same. Told security and abp; dev not rewritten.
 - 2026-12-03T11:09:19Z cl-6.decisions: security recommends Dinis's ruling on 85737e5; line sent via the maestro; key proof (promptugal-keyproof) sent to security; restart.md now says the outgoing session signs the next key swap.
+- 2026-12-03T11:09:53Z cl-6.decisions: recorded blackhat-eu-london-task (fb6aaa6c, 11:08:38Z); lifts the London pause for this task only; which site is open for Dinis. Security: key proof verified, key fully checked.
