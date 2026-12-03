@@ -1,0 +1,48 @@
+{
+ "v": 2,
+ "id": "2026-12-03__account-conductor",
+ "kind": "structure",
+ "item": "cl-8 gets an account (governance) conductor that does account-level conductor actions, including starting the decisions panel and the ABP agent",
+ "summary": "Dinis, in cl-8.decisions's session, answered who starts cl-8's governance peers: a governance conductor, which he suggests calling an account conductor: the conductor for account-level actions, as against conductors for a project or area. Reading: cl-8.maestro, which starts conductors (Dinis ~14:58 UTC, as it reports), starts the account conductor; the account conductor then starts cl-8.abp, cl-8.security, cl-8.strategy, cl-8.accountant and cl-8.counsel per requests/2026-12-03__cl-8-governance-panel.json. The name (account or governance conductor) is his suggestion, not yet settled; Dinis may correct this reading at any time.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes we need a governance conductor (what about account conductor) which is the one that does conductor actions that are account level , vs project / area level",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "ac25dbf9-5d9d-4910-8036-460bab13b0eb",
+    "at": "2026-12-03T15:28:28Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T15:29Z"
+   }
+  ],
+  "also": [
+   {
+    "what": "the request this answers",
+    "path": "site/factory/dinis-cruz/cl-8/requests/2026-12-03__cl-8-governance-panel.json"
+   },
+   {
+    "what": "cl-8.maestro's Q13",
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/questions.md"
+   }
+  ]
+ },
+ "scope": {
+  "account_conductor_does": [
+   "account-level conductor actions",
+   "starts the governance peers: cl-8.abp, cl-8.security, cl-8.strategy, cl-8.accountant, cl-8.counsel"
+  ],
+  "not": [
+   "project or area conductor work (AWS, CRM cells keep their own conductors)"
+  ]
+ },
+ "open": [
+  "name: account conductor or governance conductor",
+  "its agent repository (Site__Agent__Conductor, as cl-8.conductor.aws uses, is the likely home)"
+ ],
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-03T15:30:00Z",
+ "status": "in-force"
+}

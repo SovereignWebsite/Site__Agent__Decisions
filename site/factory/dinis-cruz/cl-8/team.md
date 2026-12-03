@@ -34,4 +34,5 @@ Start each session with its agent repository attached (source_url) and Dinis's w
 - **cl-8.maestro**: same flow, as the account view: who is affected, which sessions, what it costs in time before the plan ends (Tue 8 Dec 13:00).
 - **cl-8.accountant**: same flow. Focus: money and usage: AWS spend, plan limits, anything paid. Money itself stays with Dinis.
 - **cl-8.counsel**: same flow. Focus: personal data and platform terms (CRM contacts, mail, consent to be named, AWS and Google terms). No legal advice outside the team; no legal commitment.
+- **Starter:** the cl-8 account conductor (record records/2026-12-03__account-conductor.json), started by cl-8.maestro.
 - **cl-8.abp**: answers questions from any cl-8 agent on the ABP and JML standard, with the file and line it rests on, in its area at site/factory/dinis-cruz/cl-8/answers/<id>.md. Proposes ABP changes as requests to Dinis through cl-8.decisions; changes nothing in force itself.

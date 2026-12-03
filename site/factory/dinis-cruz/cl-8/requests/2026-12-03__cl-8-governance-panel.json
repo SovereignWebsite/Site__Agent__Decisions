@@ -53,6 +53,11 @@
    "what": "The roles' agent repositories exist",
    "source": "list_repos, 2026-12-03T14:56Z",
    "quote": "Site__Agent__Security, Site__Agent__Strategy, Site__Agent__Accountant, Site__Agent__Counsel, Site__Agent__ABP: all present, push"
+  },
+  {
+   "what": "Dinis: who starts them",
+   "record": "site/factory/dinis-cruz/cl-8/records/2026-12-03__account-conductor.json",
+   "dinis_words_at": "2026-12-03T15:28:28Z, event ac25dbf9, this session, read at source"
   }
  ],
  "open_point": "panel-real-agents (24 Nov) moved counsel out of the core five and put accountant in; Dinis today lists security, strategy, accountant and counsel. I ask for all four plus cl-8.abp; counsel sits as reviewer when personal data or terms are touched, as the record says, unless Dinis says otherwise.",
@@ -78,5 +83,6 @@
  "recommendation": "start all five now, cl-8.abp first, each with its agent repository as source_url",
  "links": [
   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md"
- ]
+ ],
+ "starter": "the cl-8 account conductor, started by cl-8.maestro (record records/2026-12-03__account-conductor.json)"
 }
