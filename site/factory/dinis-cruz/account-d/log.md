@@ -20,3 +20,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T13:10Z  C8 merged into historian-abp-keeper (by role, covers other CRM agent repos); C9 noted as a Factory seed gap.
 - 2026-12-03T13:11Z  C1: pre-approval carries (historian, ontologist, qa, librarian attached all); restart list is keeper, admin-dev, onboarding, design.
 - 2026-12-03T13:14Z  C8 results: Historian keeper names cl-1; Ontologist, Librarian, QA name cl-1 in 'about' only, keeper unnamed; Sherpa pending. questions.json line updated.
+- 2026-12-03T13:15Z  Dinis in this session asked to be signed into the team so records link to him. Plan: pki.sgit.ai agent flow (operated-by his anchor sha256:db7f79fdd87e030a, he confirms with 'operates' for a week). Adopting my existing key with a locally added command was refused by the auto-mode check ('Undermining Oversight'); not worked around; asked Dinis which way.
