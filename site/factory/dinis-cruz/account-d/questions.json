@@ -1,30 +1,12 @@
 {
- "about": "Open items for Dinis on account 4 (CRM, AWS, Gmail), kept by cl-4.decisions@dinis. Each has where to say it and the exact line. Most urgent first.",
- "updated": "2026-12-03T12:38:32Z",
+ "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
+ "updated": "2026-12-03T12:39:31Z",
  "items": [
   {
    "id": "delegation",
    "what": "Let cl-4.decisions decide account 4's routine asks when its panel agrees, as cl-6.decisions does for account 6 (record account-f/records/2026-12-03__decisions-6-decides). Until you say it, I only gather asks and record your words.",
    "where": "this session (https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q)",
    "say": "cl-4.decisions decides account 4's routine asks itself (starts, refreshes and wakes in existing roles, add_repo for an agent's own role repository, routine grants) when its panel agrees; one-way doors, AWS, Gmail sending, money, keys, private people's details, connectors, main and new roles excepted; any disagreement comes to me"
-  },
-  {
-   "id": "sherpa-go",
-   "what": "cl-4.sherpa waits for your go before its first read-only pass over account 4's CRM, AWS and Gmail areas (it will take the confirmed list from cl-4.maestro).",
-   "where": "cl-4.sherpa's session (https://claude.ai/code/session_015gaHdbMTu4qJYrDzF3H3fD)",
-   "say": "go"
-  },
-  {
-   "id": "crm-decisions-read",
-   "what": "Read access to SovereignWebsite/Site__Agent__Decisions-CRM from this session, so I can see the CRM team's open asks and not duplicate them. add_repo was refused here by the auto-mode check; I did not work around it.",
-   "where": "this session",
-   "say": "yes, attach SovereignWebsite/Site__Agent__Decisions-CRM read-only to cl-4.decisions"
-  },
-  {
-   "id": "old-d-decisions",
-   "what": "The old d.decisions session (idle since 26 Nov, never confirmed, endorsement expired 30 Nov) is overtaken by this one. Its asks were the role confirmation, a relay, a settings rule, transcripts, archiving 89 sessions and which counsel stays; none is about CRM, AWS or Gmail. Recommend leaving it off the keep list.",
-   "where": "cl-4.maestro's session, in the wind-down list",
-   "say": "archive d.decisions; cl-4.decisions replaces it"
   },
   {
    "id": "crm-import-vault",
@@ -45,6 +27,22 @@
    "id": "helpers",
    "closed_at": "2026-12-03T12:37:04Z",
    "how": "cl-4.maestro started cl-4.security (session_015gaHdc7Q6Wq6vkCSkckysY), cl-4.counsel (session_015gaHda71UMJjMhSxMcTB1d) and cl-4.sherpa (session_015gaHdbMTu4qJYrDzF3H3fD) at 12:36Z, reading Dinis's 12:31:47Z words 'and all the setup and collaboration agents it needs' as covering them; no separate yes was asked. Checked with get_session: all three running."
+  },
+  {
+   "id": "sherpa-go",
+   "closed_at": "2026-12-03T12:39:31Z",
+   "how": "setup step: per Dinis's rule, cl-4.sherpa continues from its repositories without a separate go"
+  },
+  {
+   "id": "crm-decisions-read",
+   "closed_at": "2026-12-03T12:39:31Z",
+   "how": "setup step, not a choice for Dinis; still blocked here by the session's auto-mode check on add_repo (a tool permission, not a decision)"
+  },
+  {
+   "id": "old-d-decisions",
+   "closed_at": "2026-12-03T12:39:31Z",
+   "how": "session wind-down belongs to cl-4.maestro's keep list, which Dinis already asked for"
   }
- ]
+ ],
+ "rule": "Dinis in cl-4.maestro's session, event f17eacf7, 2026-12-03T12:37:38Z (web, read at source): \"ok, so this is completely wrong and it means that our onboarding and setup guidance is still not correct ... basically each agent here needs to be cloning the main repos for that agent and continuing from there\". Setup steps are not decisions for him."
 }
