@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "id": "2026-12-03__cyber-data-to-public-vault",
+ "kind": "direction-words",
+ "item": "London's cyber data is saved to a public vault, not pushed to a GitHub repository; weak signals from Wikipedia and from references are in scope",
+ "decision": "direction",
+ "summary": "Dinis answered P74 and P75 (a push grant and pin change for PrompTugal__News__Data__London) by saying that, as in all other cases, the data goes to a public vault whose read key is published on the site. He noted there is no private data and only legally accessible data is consumed and mapped, and that the cyber angle also takes weak signals from sources such as Wikipedia and from references in what is collected; those references are what read the target sites.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "P74 and P75 - as with all the other cases, this needs to be saved on a public vault (i.e. a vault that we add the public read key to the site). there is no private data here and we are only consuming and mapping data that we can access legally (on cyber this will also include weak signals that we get from sources like wikipedia, and references from what we collect, those are the ones that actually read the target sites)",
+    "session": "https://claude.ai/code/session_016CrbJKpf6kzukiBSJjC1ZK",
+    "event_uuid": "3cb00fa2-705c-48bf-ab6e-41365c3a61fa",
+    "at": "2026-12-03T12:08:30Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T12:09Z, to the end of the transcript then (12:09:19Z)",
+    "reading": "not a yes to P74 or P75 as written. A direction: cyber data lands in a public vault (read key published on the site), as the earlier vault records already set (vault-deleted-public-only, data-vault-and-our-articles); no GitHub push grant or pin change is needed for it. Weak signals from Wikipedia and from references found in collected items are in scope for the cyber angle."
+   }
+  ]
+ },
+ "consequences": [
+  "P74 and P75 are held by cl-6.abp (v1.7.184, dev 9383008) and will be redrafted for a public vault",
+  "a grant for cl-6.cyber to write into a public vault follows this direction and S3 names 'downloads into public vaults', so it can come to cl-6.decisions under S3 after security's pass, with vault key custody as in record vault-key-custody",
+  "each new host for weak signals (Wikipedia for cl-6.cyber, reference sites) still needs rights' ruling, security's pass and its own grant; existing Wikipedia and Wikidata grants (P62, P67) belong to their named readers"
+ ],
+ "his_note_recorded_not_tested": "'there is no private data here': incident data that names individuals is still dropped, as P73's conditions say",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:09:44Z",
+ "expires": null,
+ "status": "in-force"
+}
