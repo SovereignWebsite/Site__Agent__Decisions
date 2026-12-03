@@ -1,0 +1,48 @@
+{
+ "v": 2,
+ "id": "2026-12-03__s3-p73-cyber-listing-reads",
+ "kind": "s3-approval",
+ "item": "P73: NCSC (www.ncsc.gov.uk) and CERT-EU (cert.europa.eu) listing reads for the London cyber angle",
+ "decision": "approve under S3 (the read grant only)",
+ "summary": "cl-6.decisions approves P73's read grant on Dinis's behalf under standing rule S3, as written at the commit below. It follows his cyber angle direction (9785f919); cl-6.security passed this exact text; cl-6.rights ruled GO with conditions on both hosts.",
+ "grant": {
+  "id": "P73",
+  "repo": "PrompTugal/PrompTugal__Agent__ABP",
+  "commit": "294f59208db9aaf61476fff608a70974cf322eae",
+  "file": "abp/policies.json",
+  "version": "1.7.175",
+  "sha256": "7338aff4640fc47f (as given by cl-6.abp and recomputed by cl-6.security)",
+  "read_by_recorder": "not read here (outside this session's access); bound by commit and hash"
+ },
+ "under": "records/2026-12-03__standing-rule-s3.json (in force from 2026-12-03T11:09:43Z)",
+ "follows": {
+  "record": "records/2026-12-03__cyber-angle-london.json",
+  "dinis_event": "9785f919-5868-4f8a-ba1e-0777e685e81e",
+  "at": "2026-12-03T11:41:06Z"
+ },
+ "security": {
+  "by": "cl-6.security (session_016CrbJNg1XgTNMAitqrwF7p)",
+  "pass": "passed the text at 294f5920 with both corrections in; signed records Security 92f735c (and 9ae55e1, first pass)",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "rights": {
+  "by": "cl-6.rights",
+  "ruling": "GO with conditions for both hosts, promptugal/promptugal__agent__rights dev 0b343dd, register/cyber-feeds-london.md",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "replaces": "the request-based records s3-cyber-ncsc-read and s3-cyber-certeu-read (their conditions are carried in P73 as passed); those stay as the trail",
+ "not_covered_stays_dinis": [
+  "activating cl-6.data.london (a role start)",
+  "trust in this recorder's key (his ruling on 85737e5)",
+  "the write grant for PrompTugal__News__Data__London",
+  "item-page paths go to cl-6.abp before any item page is read"
+ ],
+ "applied_by": "cl-6.abp, once the three items above that gate it are in his words in its session",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T11:50:39Z",
+ "expires": "2026-12-10T23:59:59Z",
+ "status": "in-force (to apply)"
+}
