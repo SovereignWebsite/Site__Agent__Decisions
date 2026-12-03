@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "id": "2026-12-03__youtube-api-key-steps",
+ "kind": "direction-words",
+ "item": "YouTube Data API key steps for cl-6.data (Web Summit channel metadata); the grant is P71",
+ "decision": "direction",
+ "summary": "Dinis told cl-6.data to go ahead with the YouTube API key steps: cl-6.rights rules on YouTube's API terms; cl-6.abp grants a keyed read of one channel, metadata only, kept at most 30 days; Dinis creates a restricted key and saves it himself as a network secret, so no agent sees it; then one run.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "go ahead with the YouTube API key steps",
+    "session": "https://claude.ai/code/session_016CrbJJKUtCUXi5dhrb3Ahs",
+    "event_uuid": "9ddf3cd2-2cb6-45ef-8a4e-eff0a38045fe",
+    "at": "2026-12-03T10:48:55Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T11:14Z",
+    "reading": "go-ahead for the steps as the maestro set them out to him at 10:49:31Z (old maestro session, event 9a275f70): rights confirms the terms; abp grants reading for one channel, metadata only, kept at most 30 days; he creates the key and saves it himself; then one run. Creating and saving the key stays his own act."
+   }
+  ]
+ },
+ "under_s3": "P71 follows this direction. This role signs P71 under S3 (records/2026-12-03__standing-rule-s3.json) once cl-6.security has passed P71's text and the collector patch; cl-6.rights has ruled class E with conditions (register/youtube-data-api.md, 10:56Z, as cl-6.data reports; not read here). Not signed yet.",
+ "limits": [
+  "no agent sees, stores or prints the key; it travels only as the header the proxy adds",
+  "one channel, metadata only, kept at most 30 days (YouTube's API terms)",
+  "abp applies nothing signed by this recorder until Dinis rules on the refused key commit 85737e5"
+ ],
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T11:14:09Z",
+ "expires": null,
+ "status": "in-force"
+}

@@ -238,3 +238,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T11:11:20Z cl-6.decisions: S3 in force (bf9b7983, 11:09:43Z, abp session, read at source); record r3.
 - 2026-12-03T11:12:18Z cl-6.decisions: recorded agents-report-to-maestro (56b59008, 11:10:50Z, a question; rule wording is the maestro's). Black Hat EU read request from London: 9dd6ca5 in AgileCell__Data__London, waiting on rights (session unknown) and security.
 - 2026-12-03T11:13:12Z cl-6.decisions: recorded newsroom-dev-reset-52b9e36 from Dinis in vault's session (c3e82a6a, 11:06:36Z), reading probable; no word in newsroom's session 10:59 to 11:12Z.
+- 2026-12-03T11:14:09Z cl-6.decisions: recorded youtube-api-key-steps (9ddf3cd2, 10:48:55Z). P71 to be signed under S3 after security passes. Pending pointers to record: newsroom (3 words, no ids), sources.dev (f08dc5ce and an earlier mid-turn word).
