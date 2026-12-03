@@ -253,3 +253,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T12:02:33Z cl-6.decisions: key accepted (6b8dfe9c, 12:00:44Z). Of 44 records dated 3 Dec, 24 verify against the previous key sha256:8ac043fc229e731c (session_016CrbJLZR6mP6QgFcCjnV5a), 20 against mine; none against neither.
 - 2026-12-03T12:03:43Z cl-6.decisions: P73 record r2 re-signed for cl-6.cyber against abp 54301d6d (security confirmed directly).
 - 2026-12-03T12:04:13Z cl-6.decisions: Newsroom reset record r2: Dinis 41b6c7c1 (12:03:07Z) in newsroom's session; done. Vault key re-commit (8a90768) not named in his words; open. Security record for P73/P74 pass at 54301d6: 77f1c94.
+- 2026-12-03T12:04:44Z cl-6.decisions: recorded sources-dev-push-11-commits (1003d054, 12:03:21Z). P75 (cyber pin in News__Data__London) drafted by abp; line to Dinis with P74 once security gives pin bytes.

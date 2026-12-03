@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-03__sources-dev-push-11-commits",
+ "kind": "push-words",
+ "item": "cl-6.sources.dev pushes its 11 signed commits to AgileCell__Sites__PrompTugal-Sources dev",
+ "decision": "yes",
+ "summary": "Dinis told cl-6.sources.dev to push its 11 commits; it rebased them onto dev 699aba3 and pushed 699aba3..e316f6f at 12:03:43Z, as it reports.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "push your 11 commits",
+    "session": "https://claude.ai/code/session_016CrbJLx8qcDVmmNFpbHEub",
+    "event_uuid": "1003d054-d953-4720-9cb5-e06e42a75c78",
+    "at": "2026-12-03T12:03:21Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T12:04Z",
+    "reading": "the 11 commits cl-6.sources.dev held (head c615848 before rebase); his word in that session, which its permission check needs"
+   }
+  ]
+ },
+ "note": "the seed (signers pin) and squad-keys commit for this repository are still unpushed in the lead's session, so the signers check could not run on these commits; P72 covers that seed and is not yet applied",
+ "earlier_words": "his 02:53Z and 03:12:05Z (f08dc5ce) lines in this session named the then lead's commits b102b10 and aa3623d, which this session did not hold; nothing was pushed on them",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:04:44Z",
+ "expires": null,
+ "status": "in-force (done)"
+}
