@@ -32,3 +32,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T13:51Z  jml.json rewritten to the agent.jml/1 standard (cl-4.abp 1893464), by hand.
 - 2026-12-03T13:55Z  C1 and C7 merged into crm-cell-permissions (restarts do not fix the refusals); C8 final.
 - 2026-12-03T14:02Z  C11 walk vault token to Dinis (crm-walk-vault).
+- 2026-12-03T14:04Z  C4 widening proposed (every cl-1.crm.* key on the CRM site); sent to cl-4.security before extending the record.
