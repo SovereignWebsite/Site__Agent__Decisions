@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-03__maestro-eleventh-session",
+ "kind": "start-words",
+ "item": "The maestro moves to an eleventh session (Sonnet)",
+ "decision": "yes",
+ "summary": "Dinis told the tenth maestro to continue in a new session; it started the eleventh, session_016CrbJK661QtBtfLBmMd5LP, on Sonnet, which publishes key d428ade, as it reports. Agents report there from now.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "ok, I moved some to Sonnet, let's continue on a new session for you",
+    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+    "event_uuid": "4dcb5f6f-dcbf-456e-a37e-abb3731a6649",
+    "at": "2026-12-03T12:04:36Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T12:06Z",
+    "reading": "a maestro rotation: the tenth maestro hands over to a new session"
+   }
+  ]
+ },
+ "new_session": {
+  "id": "session_016CrbJK661QtBtfLBmMd5LP",
+  "created": "2026-12-03T12:05:01Z",
+  "parent": "session_016CrbJM3hT3m6mFttzyj9V1 (checked with get_session)",
+  "model": "sonnet",
+  "key": "d428ade, as it reports; not checked here (security checks keys)"
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:06:48Z",
+ "expires": null,
+ "status": "in-force"
+}
