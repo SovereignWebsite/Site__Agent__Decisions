@@ -33,3 +33,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T13:55Z  C1 and C7 merged into crm-cell-permissions (restarts do not fix the refusals); C8 final.
 - 2026-12-03T14:02Z  C11 walk vault token to Dinis (crm-walk-vault).
 - 2026-12-03T14:04Z  C4 widening proposed (every cl-1.crm.* key on the CRM site); sent to cl-4.security before extending the record.
+- 2026-12-03T14:05Z  C4 widened (record revision 2) with cl-4.security's agreement (19236d9): all cl-1.crm.* keys on the CRM site; admin-dev after C3; cl-1-maestro excluded.

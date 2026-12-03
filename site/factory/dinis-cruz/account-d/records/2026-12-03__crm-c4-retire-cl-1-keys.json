@@ -18,6 +18,13 @@
    "opinion": "agree-with-conditions",
    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-03__C4-end-cl-1-crm-keys.json",
    "commit": "76d72e7"
+  },
+  {
+   "by": "cl-4.security@dinis",
+   "opinion": "agree-with-conditions",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-03__C4b-retire-all-cl-1-crm-keys.json",
+   "commit": "19236d9",
+   "for": "the widening"
   }
  ],
  "authority": "record 2026-12-03__crm-decisions-via-cl-4-decisions (Dinis, event a5ef6e12, 2026-12-03T13:04:56Z)",
@@ -28,5 +35,21 @@
  "at": "2026-12-03T13:09:21Z",
  "expires": "2026-12-10T23:59:59Z",
  "status": "in-force",
- "reversible": "yes: set the status back to active"
+ "reversible": "yes: set the status back to active",
+ "detail_widened": "Widened to every cl-1.crm.* key the CRM site publishes (Site__Tool__CRM site/keys/ and crm/team/keys/), with the same conditions, except: cl-1.crm.admin-dev is retired only after C3 (81707ee, which it signs) lands or is re-signed; cl-1-maestro is out of scope (a pinned trusted sender in build-site.mjs, a trust root kept for Dinis); crm/team/keys files get a status field added.",
+ "conditions_widened": [
+  "All C4 conditions carry over: status 'retired', or 'superseded' with superseded_by naming the cl-4 successor; files kept; archive state noted as not checked from account 4.",
+  "In crm/team/keys/ the files have no status today: add it to each, in the same shape people.mjs reads, so /team/ 'Share with me' stops offering them. Check the built /team/ page after the change and list what it still offers.",
+  "cl-1.crm.admin-dev differs: its key signs about 90 unmerged branches, including work/crm.admin-dev.ask-how2 (81707ee), which is C3. Do not retire it until C3 has landed or been re-signed and pushed by a live cl-4 agent. Say in the record that the other admin-dev branches are abandoned and will fail the signer check if ever pushed to dev.",
+  "Leave cl-1-maestro-sovereignwebsite out: it is not cl-1.crm.*, and build-site.mjs pins it as a TRUSTED sender whose sealed codes the site opens. Removing or retiring it changes a trust root, which is kept for Dinis.",
+  "Vault membership is not in this repository: none of these fingerprints appears in a vault reader or write list on dev, but any CRM vault sealed to a cl-1 key is unchanged by this and stays with Dinis (resealing or dropping)."
+ ],
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T14:05:35Z",
+   "by": "cl-4.decisions@dinis",
+   "why": "widened at cl-4.crm.sherpa's proposal via cl-4.conductor.crm, with cl-4.security's agreement and its three differences"
+  }
+ ]
 }
