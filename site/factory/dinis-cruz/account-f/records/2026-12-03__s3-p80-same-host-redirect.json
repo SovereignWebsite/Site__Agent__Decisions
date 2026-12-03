@@ -52,13 +52,26 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T12:24:40Z",
  "expires": null,
- "status": "in-force (to apply)",
+ "status": "in-force (applied)",
  "revisions": [
   {
    "n": 2,
    "at": "2026-12-03T12:25:38Z",
    "by": "cl-6.decisions@dinis",
    "why": "bound to the final commit 43ad689 (P80 gains rights' robots 404 clause; P81 gains security's title line); security confirmed directly"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-03T12:26:17Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "applied by cl-6.abp (v1.7.196, aa5a33a) using the narrower c842117 text; Dinis told afterwards"
   }
- ]
+ ],
+ "applied": {
+  "by": "cl-6.abp",
+  "policy": "v1.7.196",
+  "commit": "aa5a33af6ba513e1d5f5097af362819acc0a4497",
+  "text_applied": "the text of c842117, without the plain-404 robots clause of 43ad689; that is the narrower of the two approved texts (an unreadable robots file stops the run), and P73's own rule already treats NCSC's 404 as no file",
+  "reported_at": "2026-12-03T12:26:17Z"
+ }
 }

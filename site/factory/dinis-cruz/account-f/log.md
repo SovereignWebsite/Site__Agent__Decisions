@@ -272,3 +272,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T12:24:40Z cl-6.decisions: P80 approved under S3 against abp c842117 (security 5c2b82a, rights 4d47ce6/7f2adf5, both direct). P81 waits for security's XML-safety lines.
 - 2026-12-03T12:25:11Z cl-6.decisions: P81 approved under S3 against abp dd8b928a (security 1263bc9 direct; rights Addendum 2 direct). P80 also present unchanged at dd8b928a.
 - 2026-12-03T12:25:38Z cl-6.decisions: P80 and P81 records re-bound to abp 43ad689 (security c935548 direct).
+- 2026-12-03T12:26:17Z cl-6.decisions: P80 applied (abp aa5a33a, c842117 text). P81 to apply at 43ad689.
