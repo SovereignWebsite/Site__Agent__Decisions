@@ -208,3 +208,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T01:32Z  vault-key-custody r2: Dinis 066cb344 (01:31:32Z) names cl-6.vault (newsroom, Opus) and confirms custodians. Design 412dbe5 not approved as a whole. His 01:31:58Z question on a 'private record' (344aefc2) is maestro's to answer.
 - 2026-12-03T01:34Z  recorded 2026-12-03__source-archive-and-licence-rule: Dinis 5b4a1276 (01:33:16Z), 34d154e8 (01:33:29Z). Only sources whose terms allow copy and distribution; vault as evidence archive.
 - 2026-12-03T01:36Z  recorded 2026-12-03__the-library: Dinis 7aa28d68, 426cf653, 18cfef31 (01:34 to 01:35:27Z; relay said ~01:38Z). 'that agent' read as cl-6.library; refresh in existing role is maestro's; grants abp's.
+- 2026-12-03T01:37Z  recorded 2026-12-03__library-websummit-edition: Dinis 9996483e (01:36:49Z), 52b5448a (01:36:57Z; relay said ~01:40Z).

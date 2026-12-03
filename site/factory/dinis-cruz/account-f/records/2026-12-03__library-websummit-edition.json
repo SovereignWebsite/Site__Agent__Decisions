@@ -1,0 +1,47 @@
+{
+ "v": 2,
+ "id": "2026-12-03__library-websummit-edition",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Rename PrompTugal__News__Library to its Web Summit edition and start a new Library repository",
+ "parts": {
+  "rename": "PrompTugal__News__Library becomes PrompTugal__News__Library__WebSummit-Edition (or the same spelling as the website's renamed repository), as was done for the website; a repository rename is done by Dinis himself (Org apply cannot rename)",
+  "new": "a new PrompTugal__News__Library is created for the Library (2026-12-03__the-library), run by the refreshed cl-6.library; it is a home for a role Dinis has named, through IaC",
+  "site": "library.promptugal.news is served today from the old repository (cl-6.infra, 01:38Z); the new repository gets no address until cl-6.security rules, as for the website",
+  "raw_material": "per cl-6.infra and cl-6.security: raw licensed material stays in the vaults; the public repository holds links and hashes only"
+ },
+ "not_covered": [
+  "the exact new name's spelling (Dinis's when he renames)",
+  "any grant for cl-6.library (cl-6.abp, P53)",
+  "moving library.promptugal.news"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "with the library. That feels very much like the Web Summit edition. Should we do the same thing and refactor it?",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "9996483e-fd1b-4107-bc66-6a1c561940f8",
+    "at": "2026-12-03T01:36:49Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:37Z"
+   },
+   {
+    "dinis_words": "We also call it Dash Web Summit Edition. And then start new.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "52b5448a-24b6-4fc2-b50f-6304325cba38",
+    "at": "2026-12-03T01:36:57Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:37Z",
+    "reading": "'Dash Web Summit Edition' read as the '-WebSummit-Edition' suffix used for the website; relayed as about 01:40Z"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:37:14Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:37Z",
+ "expires": null,
+ "status": "in-force"
+}
