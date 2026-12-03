@@ -1,0 +1,69 @@
+{
+ "v": 2,
+ "id": "2026-12-03__data-vault-and-our-articles",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Collected data into a vault; content pages one or two levels deep stay on our own domain, with sources quoted as references",
+ "parts": {
+  "1_vault": {
+   "what": "move the collected data into a vault (first 'have cl-6.collection take the files into the vault', then the Editor told to do it, asking the maestro how if needed)",
+   "done_as_reported": "the Editor reports SG/Send vault 9m3pidg7 on dev.send.sgraph.ai, 679 data files plus manifest and README (not checked by cl-6.decisions)"
+  },
+  "2_our_articles": {
+   "what": "content pages one or two levels deep stay on our own domain: our own articles and text, direct quotes or rewritten material from official sources, with the sources as references, not links out to third-party sites; only sources that allow quoting and reference are used",
+   "guidance": "he asked for it to be written as official guidance and shared with the homepage and site agents; the Editor reports it at PrompTugal__Agent__Editor 2a1608f, strategy/2026-12-03__our-articles-on-our-domain.md (not read by cl-6.decisions)"
+  },
+  "3_screenshots": {
+   "what": "'probably start taking screenshots of them, which we store in a vault'",
+   "note": "direction only: a screenshot copies a third party's page, so each source's terms come first (cl-6.rights)"
+  }
+ },
+ "not_covered": [
+  "any host or vault grant beyond those in force (cl-6.abp)",
+  "quoting any source whose terms cl-6.rights has not cleared"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "have cl-6.collection take the files into the vault",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "9e5b9e63-7bef-42b5-bf2a-fb195046fa4d",
+    "at": "2026-12-03T01:21:45Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the Editor's session transcript with list_events at 2026-12-03T01:28Z"
+   },
+   {
+    "dinis_words": "So you need to move that data into a vault, right? And do you know how to use vaults? If not, ask the maestro for how to set up a vault, and you have the API key here already available.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "4be03f8b-b2af-45c2-b826-b4eb01ac2da9",
+    "at": "2026-12-03T01:23:10Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the Editor's session transcript with list_events at 2026-12-03T01:28Z"
+   },
+   {
+    "dinis_words": "Now, from an editor point of view, it's very important, and I think I'm not sure I've been clear on this. It's very important that the content pages, especially 1 or 2 levels deep of the website, should never go into a third-party website, which is why I'm saying that we now need to have the ability to quote and write our own articles and write our own text and quote, literally direct quotes, or recycle or rewrite our own materials from the official sources. So our articles should be inside our website, should not just be a link to another website. We will quote them as references. We need to probably start taking screenshots of them, which we store in a vault. But the second and third pages of our website should all be inside of our domain. We should not be going to a third-party website. Why? We need to make sure that our sources allow us to quote and to use them as references for this.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "5c29f1b1-b7e5-4044-8194-dc247d5743f4",
+    "at": "2026-12-03T01:24:48Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the Editor's session transcript with list_events at 2026-12-03T01:28Z"
+   },
+   {
+    "dinis_words": "Probably you need to write this as official guidance, and then you need to share this with the homepage and the site agents.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "911af46f-44c7-4845-9ea6-177b130eab96",
+    "at": "2026-12-03T01:25:05Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the Editor's session transcript with list_events at 2026-12-03T01:28Z"
+   }
+  ],
+  "relayed_by": "cl-6.editor@PrompTugal.dinis (session_016CrbJMggC4y2hshcvCKav4), queued 2026-12-03T01:28:10Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:28Z",
+ "expires": null,
+ "status": "in-force"
+}
