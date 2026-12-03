@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-03__promptugal-news-move-to-new-site",
+ "kind": "direction-words",
+ "item": "Move promptugal.news to the new site (PrompTugal/PrompTugal__News__Website), keeping the old site's top bar of links to the data and other sites",
+ "decision": "yes",
+ "summary": "Dinis said to move the domain to the new site, which he finds much better, and not to lose the old site's top banner, because its links to the data and other sites matter.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes move it \n\nhttps://promptugal.github.io/PrompTugal__News__Website/ looks much better, but don't lose entirely the top banner from the current site, since those links to the data and other sites are very important",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "255c3a8b-4049-443a-951a-4cb02902496e",
+    "at": "2026-12-03T12:16:18Z",
+    "client": "web_claude_ai",
+    "attachment": "one screenshot of the old site's top bar (not reproduced here)",
+    "checked_by_recorder": "read at source with get_event at 2026-12-03T12:17Z",
+    "reading": "as cl-6.homepage reads it: point promptugal.news at the new site, and carry the old site's top sites bar (links to the data, weather, videos and civic sites) onto the new site. This closes the maestro's open item (a), the DNS flip, which was his."
+   }
+  ]
+ },
+ "who": "cl-6.website adds the bar; cl-6.infra makes the domain change through the usual IaC route; cl-6.homepage checks the live domain after, as cl-6.homepage reports",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T12:17:36Z",
+ "expires": null,
+ "status": "in-force"
+}
