@@ -14,11 +14,6 @@
    "repo": "SovereignWebsite/Site__Agent__Maestro",
    "access": "read",
    "why": "cl-8.maestro's questions.md (source of the open questions) and jml-ascii.mjs; add_repo (read) answered read_available, public clone works"
-  },
-  {
-   "repo": "SovereignWebsite/Site__Agent__ABP",
-   "access": "read",
-   "why": "the agent.jml/1 standard and verify.mjs. add_repo (read) refused: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" A public clone was not tried: it would sidestep that refusal, so it waits for Dinis's word"
   }
  ],
  "cell": "Decisions (serves all cells on cl-8)",
@@ -35,5 +30,12 @@
  "key": {
   "fingerprint": "sha256:658cefb2bcb2c7f3",
   "signing_fingerprint": "sha256:2bba4b9c19446bcb"
- }
+ },
+ "asks_not_reads": [
+  {
+   "agent": "cl-8.abp@dinis",
+   "for": "the agent.jml/1 standard, verify.mjs results and any ABP question",
+   "why": "Dinis, 3 Dec ~15:00 UTC in this session: an ABP agent answers, rather than this agent opening repositories it should not have access to"
+  }
+ ]
 }

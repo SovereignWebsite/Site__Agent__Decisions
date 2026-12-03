@@ -26,7 +26,7 @@
 +------------------------------------------------------------------------------+
 | REPOSITORIES  [..........] 0/1                                               |
 |   [~] repos                    Repositories and access                       |
-|         > ABP attach refused (auto mode); verify.mjs not run                 |
+|         > ABP is not read here: asked of cl-8.abp (to start)                 |
 +------------------------------------------------------------------------------+
 | ACCESS        [########..] 4/5                                               |
 |   [~] connectors        (self) Connectors                                    |
