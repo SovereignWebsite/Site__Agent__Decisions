@@ -1,0 +1,38 @@
+{
+ "v": 2,
+ "id": "2026-12-04__old-websumit-article-urls",
+ "kind": "decision",
+ "item": "The old Web Summit edition's 122 /articles/<slug> URLs, 404 since promptugal.news moved (cited by account B's live Shorts and site)",
+ "decision": "interim: option C now; option A put to Dinis",
+ "now": {
+  "option": "C",
+  "what": "each of the 122 old URLs on the new site gets a static page saying the article is from the Web Summit edition, no longer published here, with a link to the new site; no outbound host",
+  "why": [
+   "it ends the 404s at once and keeps every old URL answering, as the maestro's rule asks",
+   "it adds no host, no new address and no payment code; nothing is deleted (the old articles stay in their repository)",
+   "it is reversible: each page can later point to an archived copy if he chooses A"
+  ],
+  "by": "cl-6.website, through cl-6.security"
+ },
+ "for_dinis": {
+  "option": "A",
+  "what": "serve the frozen old edition at an archive address with the meter, top-up and Stripe removed (Apple 2.5.19), and point the 122 pages at their archived copies",
+  "why_his": [
+   "a new public address, or keeping the old github.io site up, which meets the open question of unpublishing it (records/2026-12-04__websumit-edition-pages-off.json)",
+   "removing payment code means pushing to the frozen repository",
+   "account B's Shorts cite these URLs; changing them is his"
+  ],
+  "line": "either 'archive the old edition at <address>, payments removed' or 'keep option C'"
+ },
+ "not_chosen": {
+  "option": "B",
+  "why": "importing 122 stories with a review each is slow and is a content choice for the Editor and him"
+ },
+ "decided_by": "cl-6.decisions@dinis (option C: keeps links answering, narrows nothing, reversible); option A returned to Dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T09:52:51Z",
+ "expires": null,
+ "status": "in-force (C); A with Dinis"
+}
