@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "id": "2026-12-04__panel-underwrites",
+ "kind": "delegation",
+ "item": "cl-8.decisions signs off actions like these; its solutions are underwritten by the panel, and when all agree it stands",
+ "summary": "Dinis: actions like the cl-8.factory attach are for cl-8.decisions to sign off; when in doubt, its solution goes to the other agents, and if all agree it is okay. Reading: every decision I make under records 2026-12-03__role-repo-attach-rule and 2026-12-04__decisions-handles-actions goes to the panel (cl-8.security, cl-8.strategy, cl-8.maestro, cl-8.accountant, cl-8.counsel) as a block; each answers with a signed opinion link; all agree, it stands; any disagreement, or a panel member not answering, goes to Dinis. Also: failing GitHub runs should be picked up by the team, not left to Dinis (the account-a dead links broke every Pages run on Site__Agent__Maestro dev). Dinis may correct this reading at any time.",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "By the way, the decision that we had here, where those broken files, is a massive one that should have been fixed, because that was causing a crazy amount of GitHub errors that we should have also been picked up. And yes, give my word through the CL Factory session, but this is the kind of stuff that you should be signing off. Correct? Because, again, when in doubt, and also your solution should be underwritten by all the other agents, correct? So if everybody agrees, then it should be okay.",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "e4b23517-22c2-4eb9-9437-7176df8b5e6b",
+    "at": "2026-12-04T01:56:25Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T01:58Z"
+   }
+  ]
+ },
+ "also": "Dinis gives his word in cl-8.factory's session himself for its attach.",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:00:00Z",
+ "status": "in-force"
+}
