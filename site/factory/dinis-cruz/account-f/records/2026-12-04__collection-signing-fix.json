@@ -1,0 +1,36 @@
+{
+ "v": 2,
+ "id": "2026-12-04__collection-signing-fix",
+ "kind": "delegated-decision",
+ "item": "PrompTugal/AgileCell__Data__PrompTugal-Collection dev: replace c7dcf95 (signed by the shared container key 32dP45eS) with cl-6.collection's own signed branch",
+ "decision": "authorised by cl-6.decisions on Dinis's word",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "can you authorize that Collection for me?",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "f3c8a766-2b2a-4729-8bb7-2aeac1bcea1a",
+    "at": "2026-12-04T15:08:19Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source; full message in records/2026-12-04__archive-dados-collection-and-data-first.json part 5",
+    "reading": "he hands the Collection fix to cl-6.decisions"
+   }
+  ]
+ },
+ "step": "git push --force-with-lease=dev:c7dcf95669c9fdf7f708e5a41972de3e7ac2ccb8 origin 49931e7ec0b95c5985c483f70d1157fccd535632:dev",
+ "effect": "drops only c7dcf95; dev becomes fc392b5 + f378f26 (same tree as c7dcf95, re-signed) + 5022928 (restart.md) + 29001e6 and 49931e7 (dados plan notes), all signed by cl-6.collection's checked key ja1lHPBV",
+ "security": {
+  "by": "cl-6.security",
+  "finding": "S-2026-12-03-a; ruling 99ac4dc (3 Dec); exact steps fc958d6 (4 Dec)",
+  "confirmed_to_recorder": "directly by message, 15:11Z",
+  "after": "signers.mjs on dev must exit 0; security post-reviews and closes the finding"
+ },
+ "who": "cl-6.collection, in its own session; its permission check may still ask for words typed there",
+ "decided_by": "cl-6.decisions@dinis on Dinis's delegation (f3c8a766)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T15:11:38Z",
+ "expires": null,
+ "status": "in-force"
+}

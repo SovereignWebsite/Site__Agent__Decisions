@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "id": "2026-12-04__debrief-decks-and-maestro-nudges",
+ "kind": "direction-words",
+ "item": "Data mapping and visualisation first; a visual, descriptive, data-driven debrief deck for Dinis; every maestro makes one; maestros nudge him across sessions",
+ "decision": "direction",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "If you haven't already, I really want to start seeing that data mapping and that understanding and that visualization of the data mapping. In fact, can you ask one of the team members to create a deck for me that contains a full debrief of where we are, what's been going on, and what's the main objectives of this? So this should be a very visual and interactive, and not interactive, but visual and descriptive and data-driven deck.\n\nthe kind of decks that actually I need to receive from every maestro. So can you add a note? So every maestro should be making one of these, and then you can let each other maestro know that this is happening, so that you guys can nudge me when I'm talking to one maestro. So there's an escalation process there.",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "30f7fceb-9f3e-4b38-9b92-22b3c60c7197",
+    "at": "2026-12-04T15:09:59Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T15:11Z",
+    "reading": "(1) he wants to see the data mapping and its visualisation soon; (2) a team member makes him a deck: full debrief of where we are, what has happened and the main objectives, visual, descriptive and data-driven (not interactive); (3) every maestro makes such decks for him; (4) maestros tell each other, so any maestro he is talking to can nudge him on the others' open items: an escalation route"
+   }
+  ]
+ },
+ "as_reported": "the maestro asked cl-6.website.designer for the deck and wrote an outbox note to all maestros (d5dec12) and guidance 6b on status titles (6438d9b)",
+ "relayed_by": "cl-6.maestro, as about 15:15Z; at source 15:09:59Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T15:11:38Z",
+ "expires": null,
+ "status": "in-force"
+}

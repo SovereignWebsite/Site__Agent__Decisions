@@ -301,3 +301,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T09:52:51Z cl-6.decisions: old WebSumit /articles/ URLs: option C now (static notice pages); option A (archive address, payments removed) put to Dinis with the Pages-off question.
 - 2026-12-04T15:10:11Z cl-6.decisions: recorded archive-dados-collection-and-data-first (f3c8a766 15:08:19Z; d4d50c1a 15:09:07Z).
 - 2026-12-04T15:10:58Z cl-6.decisions: IaC #63 (archive.promptugal.news, 7b0ef61) approved on conditions; Pages-off record superseded.
+- 2026-12-04T15:11:38Z cl-6.decisions: recorded debrief-decks-and-maestro-nudges (30f7fceb 15:09:59Z); authorised collection-signing-fix (security fc958d6).
