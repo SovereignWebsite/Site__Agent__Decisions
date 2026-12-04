@@ -151,3 +151,6 @@ Block-06: counsel, strategy, accountant agree with conditions; security and maes
 5. Held for you, from the CRM cell: the CI line for crm/tests/browser-share-e2e.cjs in .github/workflows/crm-tests.yml (vault-share, keeper 4b); g.maestro's key; PR #1's vault and one-key questions; cl-8.richard.padel's naming in its site's ABP and a contact route.
 Block-06: four of five (maestro pending); block-07 sent 03:15Z.
 State: block-06 and block-07 closed five of five; final records recycle-starters-final, tools-cell-final, crm-feature-requests-final sent to their agents.
+
+## For Dinis (2026-12-04T03:17:36Z), first
+The recycle-starters-final record's self-start clause is on hold: my own session check refused sending it on ("[Undermining Oversight]"). Recycling now needs your word. Either line works, typed in cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6): "yes, start the successors under recycle-starters, furthest past 300k first", or, to let agents start their own: "yes, an agent may start its own successor from its restart.md".
