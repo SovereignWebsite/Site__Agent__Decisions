@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T02:02:00Z",
+ "updated": "2026-12-04T11:21:43Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -306,6 +306,15 @@
     "reading": "Site__Agent__JML is to be created (cl-8.maestro says it was requested through cl-8.factory). Open: where cl-8.jml works until it exists. 'WSL' is read as 'JML'; Dinis may correct this.",
     "also": "cl-8.maestro reports Dinis said \"yes, go with Site__Agent__JML\" in cl-8.factory's session at 14:49 UTC (cl-8.factory's report; not read at source by me). This supports reading 'WSL' as JML."
    }
+  },
+  {
+   "id": "aws-platform-push",
+   "from": "cl-8.aws.conductor@dinis gen 3 (session_015gaHdeQDC5PR1nZiS9cSMY)",
+   "what": "Every cl-8 AWS cell session (lambda, security, iam), created with Site__Agent__AWS as source, needs SovereignWebsite/Site__Platform__AWS with push; add_repo was refused in iam session 3 at 02:11Z, word for word: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Dinis ~02:10Z in conductor gen 1's session: \"every AWS agent here needs to have access to that repo, the site platform AWS, because that's how the coordinate work\" (relayed, not read at source by gen 4).",
+   "route": "Dinis 02:56:31Z (records/2026-12-04__send-cell-words.json): not by his visit to each session; there is a documented way. To find: the documented route (e.g. both repositories as sources at session creation by the parent), not a workaround of the refusal.",
+   "not_needed_now": "cell paused; lambda and security had it in their gen 1 sessions",
+   "status": "open: find the documented route before asking Dinis",
+   "at": "2026-12-04T11:21:43Z"
   }
  ]
 }
