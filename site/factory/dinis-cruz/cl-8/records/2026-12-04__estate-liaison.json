@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T01:58:00Z",
+ "status": "in-force",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Alright, can you work with decisions agent for that? Because every action here, again, the decision agent should be able to handle it. And the answer is, of course, yes to all of them.",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "event_uuid": "9302c495-20f1-4cef-bfea-3453b67d2d7f",
+    "at": "2026-12-04T01:52:24Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events on cl-8.maestro's session at 2026-12-04T01:56Z",
+    "answering": "cl-8.maestro's four asks, as it listed them to cl-8.decisions at 01:53:47Z"
+   }
+  ]
+ },
+ "id": "2026-12-04__estate-liaison",
+ "kind": "instruction",
+ "agent": "cl-8.maestro@dinis",
+ "item": "A cl-8 liaison joins AgileCell__Observability__Estate once that repository exists",
+ "action": "Start cl-8.observability@dinis with SovereignWebsite/Site__Agent__Observability as source_url (its role repository; it exists), area site/factory/dinis-cruz/cl-8/ there, once AgileCell__Observability__Estate exists (IaC ad81d56); it then attaches the estate cell repository. Brief: cl-8's liaison to the estate cell, reporting cl-8's state (sessions, status titles, stops) as b.maestro's note (Site__Agent__Maestro e9308a5) asks.",
+ "name_and_home": "decided by cl-8.decisions: cl-8.observability@dinis, home Site__Agent__Observability (an agent's own role repository, records/2026-12-03__role-repo-attach-rule.json), not the conductor's repository"
+}

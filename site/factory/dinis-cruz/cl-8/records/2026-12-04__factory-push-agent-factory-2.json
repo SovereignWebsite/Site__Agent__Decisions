@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T01:58:00Z",
+ "status": "in-force",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Alright, can you work with decisions agent for that? Because every action here, again, the decision agent should be able to handle it. And the answer is, of course, yes to all of them.",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "event_uuid": "9302c495-20f1-4cef-bfea-3453b67d2d7f",
+    "at": "2026-12-04T01:52:24Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events on cl-8.maestro's session at 2026-12-04T01:56Z",
+    "answering": "cl-8.maestro's four asks, as it listed them to cl-8.decisions at 01:53:47Z"
+   }
+  ]
+ },
+ "id": "2026-12-04__factory-push-agent-factory-2",
+ "kind": "instruction",
+ "agent": "cl-8.factory@dinis",
+ "agent_session": "session_015gaHddopy7Uj8n2ps4xuff",
+ "item": "cl-8.factory attaches Site__Agent__Factory with push (again, on Dinis's yes)",
+ "action": "Same as records/2026-12-03__factory-push-agent-factory.json. Known limit: that session's own permission check refused the attach after the earlier record. Route proposed: cl-8.maestro starts a successor cl-8.factory with Site__Agent__Factory as source_url (attach at creation, which worked for cl-8.aws.iam (3)); the current session hands over its nine commits (32a90d3 to 0fbf6c9) as format-patch text by send_message, and the successor applies and re-signs them with its own key. Or Dinis says a word in session_015gaHddopy7Uj8n2ps4xuff, or adds a permission rule for add_repo."
+}
