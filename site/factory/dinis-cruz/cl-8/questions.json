@@ -383,14 +383,15 @@
    "id": "factory-iac-attach",
    "from": "cl-8.factory gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY), started 12:03Z by cl-8.account.conductor gen 4",
    "what": "add_repo SovereignWebsite/SovereignWebsite__IaC with push was refused in gen 3's session at 12:05Z: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Dinis's 11:09Z line was typed in gen 2's session and does not carry over (as with gen 1, item 8). Not routed round; IaC is read only for gen 3. Item 11 (IaC keeper; gen 1 key entry in team/keys.json; policy session) now should name gen 3's session.",
-   "ask_dinis": "Typed in session_015gaHdbfLw6EnR8ZdHSyTsY: 'yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only'.",
-   "status": "answered",
+   "ask_dinis": "Type in cl-8.factory gen 5's session (https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK): \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\". The rule stands (records/2026-12-04__factory-iac-push-and-public-repos.json); the classifier needs his line in each new session.",
+   "status": "open again for cl-8.factory gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK): add_repo push refused, 'Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].' (as reported)",
    "at": "2026-12-04T12:05:41Z",
    "answer": {
     "event_uuid": "02f5c35e-daec-48c3-9207-2909f9be152d",
     "at": "2026-12-04T13:24:00Z",
     "record": "records/2026-12-04__factory-iac-push-and-public-repos.json"
-   }
+   },
+   "reopened_at": "2026-12-04T15:08:26Z"
   },
   {
    "id": "sovereignweb-ai-repo",
