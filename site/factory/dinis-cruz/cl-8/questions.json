@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T18:56:36Z",
+ "updated": "2026-12-04T19:20:12Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -613,6 +613,15 @@
    "answer_to": "cl-8.decisions",
    "status": "for Dinis",
    "at": "2026-12-04T18:55:49Z"
+  },
+  {
+   "id": "delivery-repos-sovereignweb-site",
+   "from": "cl-8.factory gen 5 (♻️, hand-over bb97803), for cl-8.services.conductor gen 2",
+   "what": "Factory to create public repositories in SovereignWeb-Site for deliverables (Template__Delivery-Site, Delivery__F-0004__partner-pitch-pack), built on factory-pages. Dinis (19:18:03Z, event 020442b9 in services gen 2's session, as reported, not read at source by me) asked for a map.",
+   "ask_dinis": "Yes or no: deliverable repositories live in SovereignWeb-Site, named Template__Delivery-Site and Delivery__<F-id>__<slug>, created by the Factory through IaC?",
+   "answer_to": "cl-8.factory gen 6 (when started) and cl-8.services.conductor gen 2",
+   "status": "for Dinis",
+   "at": "2026-12-04T19:20:12Z"
   }
  ]
 }
