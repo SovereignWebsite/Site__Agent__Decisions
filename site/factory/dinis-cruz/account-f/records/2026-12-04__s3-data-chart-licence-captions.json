@@ -1,0 +1,24 @@
+{
+ "v": 2,
+ "id": "2026-12-04__s3-data-chart-licence-captions",
+ "kind": "s3-approval",
+ "item": "cl-6.data's patch news-data-source-mapping-credit.patch (Agent__Data 22d2a31, sha256 55f426d5...): the licence in every chart caption, next to the source credit",
+ "decision": "approve under S3",
+ "follows": [
+  "records/2026-12-04__s3-data-mapping-pages.json",
+  "rights' Addendum 8 (maps and charts carry the source's credit and licence)"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "caption text only, escaped, no new link, script or host; Security 2d68832",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "note": "the licence wording is rights' call; charts exist only for base-gov-pt, eurostat-tourism and events-pt, all ruled by rights",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T15:23:44Z",
+ "expires": null,
+ "status": "in-force (to release)"
+}

@@ -307,3 +307,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T15:15:23Z cl-6.decisions: signed P61 part 2 (Library seed) and P83 (dados past Disallow) on Dinis f3c8a766; security 5f98a42 direct. P84 passes security but waits on his word for all agents.
 - 2026-12-04T15:16:55Z cl-6.decisions: P83 and P61 part 2 applied (abp 85a7fd2).
 - 2026-12-04T15:22:01Z cl-6.decisions: data mapping pages (Data ba5fa79) approved under S3 after the fact.
+- 2026-12-04T15:23:44Z cl-6.decisions: data chart licence captions approved under S3 (security 2d68832).
