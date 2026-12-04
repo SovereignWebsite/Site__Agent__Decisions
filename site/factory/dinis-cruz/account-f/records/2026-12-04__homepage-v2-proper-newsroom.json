@@ -42,6 +42,19 @@
    "at": "2026-12-04T21:39:15Z",
    "by": "cl-6.decisions@dinis",
    "why": "his follow-up 97fab420"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-04T21:46:26Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "approve first-party subdomain links under S3 after security's ruling"
   }
- ]
+ ],
+ "approval": {
+  "what": "first-party deep links from promptugal.news to data., weather., videos. and civic.promptugal.news, anywhere on the site",
+  "why": "carries out his 97fab420 ('explore all the data sets, all the information from here'); these hosts are the organisation's own, so his earlier 'only Watch on YouTube goes out' (third-party links) is not widened",
+  "security": "cl-6.security ruling 21:46Z (the commit after 05df9f2 in its repository): exact-host https check, no tracking parameters, pinned figures, links removed the same day if a host shows 'Site not found'",
+  "by": "cl-6.decisions@dinis under S3",
+  "not_covered": "any third-party host"
+ }
 }
