@@ -643,6 +643,16 @@
    "answer_to": "cl-8.decisions",
    "status": "for Dinis",
    "at": "2026-12-04T21:37:38Z"
+  },
+  {
+   "id": "media-agents-environment",
+   "from": "records/2026-12-04__conductors-start-agents-final.json B (security condition); cl-8.account.conductor gen 7, 21:38:31Z",
+   "what": "cl-8.suno@dinis (session_015gaHdadKMu5qdPqyVJyWuw, Site__Agent__Suno) and cl-8.higgsfield@dinis (session_015gaHdadjRiMbzp1q6aamXB, Site__Platform__Higgsfield) are started. The panel's condition: they run in their own cloud environment, so a Suno or Higgsfield credential saved there is not sent from every cl-8 session.",
+   "ask_dinis": "Will you approve a separate environment for the two media agents (each agent proposes it in its own session; you approve the prompt), before any Suno or Higgsfield sign-in?",
+   "recommendation": "Yes; one environment per media agent, each allowing only its own platform's hosts.",
+   "answer_to": "cl-8.decisions",
+   "status": "for Dinis",
+   "at": "2026-12-04T21:38:44Z"
   }
  ]
 }
