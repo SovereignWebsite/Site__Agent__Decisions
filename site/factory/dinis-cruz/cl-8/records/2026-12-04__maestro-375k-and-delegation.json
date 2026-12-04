@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-04__maestro-375k-and-delegation",
+ "kind": "rule",
+ "item": "cl-8.maestro recycles at 375k (not 250k), and delegates actions and context to its conductors, pointing Dinis to the right agent's session at the right altitude when he asks it for area work",
+ "detail": [
+  "(1) For cl-8.maestro only: the ♻️ and hand-over line in records/2026-12-04__no-auto-compaction.json becomes 375k. His words say 'do it a 375k' without naming 'it'; cl-8.maestro gen 8, in whose session he typed, reads it as its recycle line. Other agents keep 250k.",
+  "(2) cl-8.maestro keeps a close eye on delegating its actions and context to its conductors. When Dinis asks it for something that belongs to an area, it nudges him to have that conversation in the right agent's session (with the link), at the right altitude.",
+  "Typo kept as typed ('cab', 'conversion')."
+ ],
+ "amends": "records/2026-12-04__no-auto-compaction.json, for cl-8.maestro only",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "cab you do it a 375k and keep a close eye on how you can delegate your actions and context to your conductors\n\nto the point where if I ask you to do something, you always try to nudge me have that conversion at the correct agent (and at the correct altitude)",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "event_uuid": "36d03a53-bee8-4559-95de-c2843350e7bf",
+    "at": "2026-12-04T15:22:31Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T15:23:10Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:c42da1e9ab599704",
+ "session": "https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT",
+ "at": "2026-12-04T15:23:10Z",
+ "status": "in-force"
+}
