@@ -316,7 +316,7 @@
    "status": "for Dinis (route found; needs a person's settings step); only matters once the AWS pause is lifted",
    "at": "2026-12-04T11:21:43Z",
    "ask_dinis": "One line: add Site__Platform__AWS (push) to the cl-8 AWS environment's Repositories in settings, so the AWS conductor's new cell sessions start with both; or name another route.",
-   "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8 (replaces gen 3, session_015gaHdbQM39s4g7i2CPbd2U; joiner Site__Agent__AWS 1b3abcc, as reported)"
+   "answer_to": "cl-8.aws.iam gen 6, session_015gaHdbDbNq5RRXHXWdxpia (as reported by cl-8.aws.conductor gen 5)"
   },
   {
    "id": "send-domain",
@@ -407,7 +407,8 @@
    "what": "OAuth access to AWS from aws.platform.sovereignweb.site. Five facts only Dinis can give: (1) which template is live, v2.2 or v3.1; (2) whether the second Google account is his own or another person's (if another person's, not named here without their consent); (3) with two accounts, which one is Admin (v3.1's AdminIdentityIsSeparate keeps Admin apart from Daily and Change); (4) whether the Google sign-in client is still in Testing, so the second account must be a test user; (5) cl-8.aws.security's five team questions (its threat model, section 4). These replace cl-8.aws.iam's earlier six where they overlap. Not settled here: each is a fact about his setup.",
    "ask_dinis": "Five short answers, typed in cl-8.aws.iam's session (session_015gaHdaqMRPfJnq6f1ExsdB) or cl-8.maestro's: live template; second account yours or another person's; which is Admin; sign-in client in Testing or not; and the security team questions as listed in Site__Agent__AWS.",
    "status": "for Dinis",
-   "at": "2026-12-04T13:17:18Z"
+   "at": "2026-12-04T13:17:18Z",
+   "answer_to": "cl-8.aws.iam gen 6, session_015gaHdbDbNq5RRXHXWdxpia (as reported by cl-8.aws.conductor gen 5)"
   },
   {
    "id": "send-dns",
@@ -456,7 +457,8 @@
      "(D11) sovereignweb.ai and sgit.ai show no transfer lock at Network Solutions (as looked up publicly): turn the lock on and check two-step sign-in; no cost, no plan needed."
     ],
     "note": "(D12), which should serve send.sgit.ai, is already in send-dns."
-   }
+   },
+   "answer_to": "cl-8.aws.iam gen 6, session_015gaHdbDbNq5RRXHXWdxpia (as reported by cl-8.aws.conductor gen 5)"
   },
   {
    "id": "send-lambdas",
@@ -546,8 +548,9 @@
    "from": "cl-8.aws.iam gen 6 via cl-8.aws.conductor gen 4 (session_015gaHdcJPtHHKNwrCtitCpD)",
    "what": "permission-sets.md F1 (Site__Agent__AWS f0874d2, as reported), from cl-8.factory gen 4's one live AWS use (IaC DNS apply). G1 High: the role sovereignwebsite-factory-dns can UPSERT any name in sovereignweb.site, including the sign-in origin aws.platform.sovereignweb.site. G2 to G5 smaller. cl-8.aws.security reviewing.",
    "ask_dinis": "Yes or no to the fix for G1: add a deny on protected names (such as aws.platform.sovereignweb.site) to the role sovereignwebsite-factory-dns. G2 to G5 follow in permission-sets.md F1.",
-   "status": "for Dinis",
-   "at": "2026-12-04T13:55:26Z"
+   "status": "folded into aws-iam-designs (F1)",
+   "at": "2026-12-04T13:55:26Z",
+   "answer_to": "cl-8.aws.iam gen 6, session_015gaHdbDbNq5RRXHXWdxpia (as reported by cl-8.aws.conductor gen 5)"
   },
   {
    "id": "maestro-lineage-depth",
@@ -556,6 +559,15 @@
    "ask_dinis": "Start a fresh root cl-8.maestro session yourself (depth 0) when the current line nears the limit, or change parent-starts to allow another start path. Which?",
    "status": "for Dinis",
    "at": "2026-12-04T13:59:52Z"
+  },
+  {
+   "id": "aws-iam-designs",
+   "from": "cl-8.aws.iam gen 6 via cl-8.aws.conductor gen 5 (session_015gaHddaUYgr8jqKsQ7Qm1z)",
+   "what": "Two permission-set designs, passed by cl-8.aws.security gen 3's final review (Site__Agent__AWS 5581a94, S1f High taken in), as reported; designs only, nothing applied. F1: the IaC DNS apply role (G1 High: it can rewrite aws.platform.sovereignweb.site; fix by a deny on protected names). S1: Send's four Lambda roles on api.send.sgit.ai, with Admin option 1 (own Function URL, AWS_IAM).",
+   "ask_dinis": "Approve F1 and S1 as designs, yes or no. S1 also depends on answers already asked: account and region (send-lambdas), sgit.ai zone holder (send-dns, dns-org-ai D10), Way A or B (send-api-host-way), and the deploy workflow.",
+   "answer_to": "cl-8.aws.iam gen 6, session_015gaHdbDbNq5RRXHXWdxpia (as reported by cl-8.aws.conductor gen 5)",
+   "status": "for Dinis",
+   "at": "2026-12-04T14:03:22Z"
   }
  ]
 }
