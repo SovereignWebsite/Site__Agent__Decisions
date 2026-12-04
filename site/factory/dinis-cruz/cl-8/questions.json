@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T18:54:18Z",
+ "updated": "2026-12-04T18:55:49Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -604,6 +604,15 @@
    "answer_to": "cl-8.aws.iam gen 6, session_015gaHdbDbNq5RRXHXWdxpia",
    "status": "for Dinis",
    "at": "2026-12-04T15:53:04Z"
+  },
+  {
+   "id": "recycle-375k-scope",
+   "from": "cl-8.decisions gen 8, from records/2026-12-04__recycle-at-375k.json",
+   "what": "Dinis (18:53:40Z, cl-8.observability gen 3's session) said 'the other agent' may recycle at 375k, 'we're getting too close at 250'. Recorded for that agent only.",
+   "ask_dinis": "Does 375k apply to every cl-8 agent (decisions included), or only the one you named?",
+   "answer_to": "cl-8.decisions",
+   "status": "for Dinis",
+   "at": "2026-12-04T18:55:49Z"
   }
  ]
 }

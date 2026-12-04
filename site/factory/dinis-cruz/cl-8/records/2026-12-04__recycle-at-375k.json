@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-04__recycle-at-375k",
+ "kind": "rule-update",
+ "item": "Recycle at 375k, not 250k, for the agent Dinis named in cl-8.observability gen 3's session",
+ "detail": [
+  "Updates records/2026-12-04__no-auto-compaction.json for that agent: the recycle line moves from 250k to 375k.",
+  "Scope: his words say 'the other agent', the one cl-8.observability gen 3 was to tell, and give the reason 'we're getting too close at 250. It's too soon.' The reason reads as general, but the words name one agent. So this record covers that agent only; for all other cl-8 agents the 250k line stands until Dinis says it covers all (question recycle-375k-scope).",
+  "Unchanged: never reach automatic compaction; write the hand-over early."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "By the way, can you tell the other agent that I think it's fine to recycle at 375? I think we're getting too close at 250. It's too soon.",
+    "session": "https://claude.ai/code/session_015gaHde7kUx8dp29Y2KBW6z",
+    "event_uuid": "377c4389-e6ff-4be8-bc92-7120cba44467",
+    "at": "2026-12-04T18:53:40Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T18:55:32Z"
+   }
+  ]
+ },
+ "requested_by": "cl-8.maestro gen 8, relaying cl-8.observability.conductor gen 5, 18:55:17Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:97ab9eba98cde3d5",
+ "session": "https://claude.ai/code/session_015gaHdcFvZGPS1i6WRbZmhx",
+ "at": "2026-12-04T18:55:32Z",
+ "status": "in-force"
+}
