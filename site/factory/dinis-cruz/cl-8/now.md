@@ -125,3 +125,12 @@ Open, in order:
 6. AWS: 16 questions held while AWS is paused; cl-8.aws.iam session 3 kept, session 4 idle, neither archived.
 7. cl-8.observability: build the context-usage alert (no-auto-compaction record).
 Rules to keep: title first when Dinis speaks; no code blocks to Dinis; clone by default, attach only to push; never name a private person.
+
+## Handover addendum (03:06Z): seven messages arrived during handover, not yet acted on
+1. cl-8.maestro (03:01): Send cell. Dinis asked in maestro's session about 02:59 for a send.sgraph.ai tool cell ("send.tool.sovereignwebsites.ai for now"); maestro could not find the text at source (may sit with an image). Brief: Site__Agent__Maestro briefs/cl-8.tools.send.md (1485f45). Asks: record Send cell under cl-8.conductor.tools; repo request Site__Tool__Send to cl-8.factory; tools conductor may start cl-8.tools.send@dinis. Verify at source first.
+2. cl-8.conductor.tools (03:01): will not act on tools-cell-start (60b98fe) without five signed panel opinions or Dinis's word in this session. Send it (and the Send cell) to the panel as a block.
+3. cl-8.crm.keeper (03:01): 1a done (CRM PRs #1, #2 closed); 4a no change; holds 1b, 2, 3, 4b for Dinis.
+4. cl-8.conductor.crm (03:02): asks if the cell may start on the outside team's feature requests (crm/notes/for-angelo.md) and in what order. Decide or panel.
+5. cl-8.maestro (03:03): block-05 opinion agree with conditions (f522d67, Site__Agent__Maestro opinions/2026-12-04__block-05.json).
+6. cl-8.factory (03:04): site/agent/cell/gate templates already have cancel-in-progress false; redirect-template and five platform seeds are still true; seed/** is outside factory's paths. Dinis is now asking (03:06) whether true is better to save runs; answer given in the old session, recommending keep false; his reply decides. Factory told to hold.
+7. cl-8.counsel (03:04): joined; opinions on blocks 01 to 05 at Site__Agent__Counsel 98b80b5 (opinions/2026-12-04__block-0N.json). Block-05 may now have all five: read counsel's and close it.
