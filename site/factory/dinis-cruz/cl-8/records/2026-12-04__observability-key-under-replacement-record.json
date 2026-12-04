@@ -1,0 +1,21 @@
+{
+ "v": 2,
+ "id": "2026-12-04__observability-key-under-replacement-record",
+ "kind": "reading",
+ "item": "records/2026-12-04__key-replacement-by-design.json covers cl-8.observability gen 2 replacing gen 1's key in Site__Agent__Observability with an Owner override line naming that record (item 7)",
+ "asked_by": "cl-8.observability.conductor@dinis gen 3 (session_015gaHdaPzvmaGBob3mqt8ui), 11:18Z, on cl-8.maestro gen 3's pointer",
+ "reading": "The record's interim reads: \"A replacement meanwhile uses an Owner override line naming this record.\" Gen 2 taking over from gen 1 of the same agent, cl-8.observability@dinis, is an onboarding replacement, which is the record's item. So the interim covers it. This is the recorder's reading of its own record, not a new decision; it adds no authority beyond Dinis's words at 02:13:01Z (event 0f76e41f-8ba3-45a0-a981-94b90b7b0be9).",
+ "holds_only_if": [
+  "One commit, by cl-8.observability gen 2 in its own session (session_015gaHdbP9rfSFXgowmjerfL), signed by the key it publishes, with Agent and Claude-Session trailers.",
+  "It changes only site/keys/cl-8.observability.json (gen 2's public key, its own session URL) and adds site/keys/retired/cl-8.observability-gen1.json (gen 1's entry unchanged except status retired), so the old key stays checkable (cl-8.security's condition, f955c06).",
+  "Its message carries the Owner override line quoting Dinis's 02:13:01Z words with event id and naming records/2026-12-04__key-replacement-by-design.json, interim.",
+  "Gen 1 has already marked its own key superseded (Site__Agent__Observability c7023a5); no other agent's key file is touched; nothing private is written.",
+  "Gen 2's held commits follow only after that commit lands and the signer check passes."
+ ],
+ "leaves_open": "the IaC change to the signer check (route a) still stands; item 7 leaves Dinis's digest once the commit lands and verifies. If Dinis prefers his own override, his word wins.",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:4dff4cfa7b02752f",
+ "session": "https://claude.ai/code/session_015gaHdej5FnnKNiVs2KMuJf",
+ "at": "2026-12-04T11:19:07Z",
+ "status": "in-force"
+}
