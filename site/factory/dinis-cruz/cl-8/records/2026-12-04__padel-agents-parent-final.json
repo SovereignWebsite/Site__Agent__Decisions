@@ -1,0 +1,67 @@
+{
+ "v": 2,
+ "id": "2026-12-04__padel-agents-parent-final",
+ "kind": "rule",
+ "item": "cl-8.crm.padel and cl-8.richard.padel move from cl-8.crm.conductor to cl-8.padel.conductor as their parent",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/236a7da/site/factory/dinis-cruz/cl-8/padel/decisions/requests/2026-12-04__padel-agents-under-padel-conductor.json",
+ "choice": "a) both move",
+ "switch": "The switch happens at cl-8.padel.conductor's signed commit in its own area saying the handover is received (sessions.json lines, restart notes, open items for both agents). From that commit on, only cl-8.padel.conductor announces these agents' successors and outgoing sessions accept a successor key only from a session it announced; cl-8.crm.conductor starts no further generation of them. cl-8.decisions adds that commit id and time to records/README.md.",
+ "conditions": [
+  "Agreement of today's parent: cl-8.crm.conductor gen 2 (session_015gaHddpBJatmvaSUYJtvHE), message to cl-8.decisions at 04:43:23Z: 'I agree both should move to cl-8.padel.conductor as parent ... On a final record I will hand each over with its session, generation history (Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/workers.md) and open items.' It also confirms this in a signed commit in its area (its gen 3 if it has handed over).",
+  "Handover complete before the switch, by message and each side's own signed commits; neither conductor edits the other's area. It carries links, session ids and commit ids only: no contact details, messages or private notes about any coach or anyone else. Both agents are told their new parent with its session link; each keeps its session, key, repository, area and title.",
+  "The move is recorded in crm/workers.md, padel/agent.json and cl-8.maestro's sessions.json.",
+  "No new session and no early recycle: each agent carries on until its own 250k notice. cl-8.padel.conductor says in its now.md how it keeps its own context under the 250k line with two more agents.",
+  "cl-8.padel.conductor shows it can start a successor session before it is relied on to recycle these two; until then cl-8.account.conductor is the fallback starter for both.",
+  "The move grants no access. Each next generation gets only the repositories its padel work needs, given at creation; cl-8.crm.padel's CRM build access (CRM push, CRM vault) is not carried forward unless the panel agrees. cl-8.padel.conductor gains no push on either agent's area or on the coach site. Changes to Site__Tool__CRM stay with the CRM cell and its keeper.",
+  "Key swaps on recycle follow the existing route: old key kept retired, never delete-then-add.",
+  "Who writes what on Site__Sport__Padel__Richard, between richard.b (its account B keeper) and cl-8.richard.padel, is agreed with richard.b and written in the padel map within the first day under the new parent, before either publishes. The site's keeper keeps the last word; cross-account writes keep their existing route.",
+  "The move changes no consent. Each coach's consent covers their own site only. Narration, reshares, scripts naming a coach, or any use of a coach's media beyond their own site wait for Dinis and that coach. Nothing goes on a coach's site as that coach's own words, offer, price or availability unless the coach agreed to it. Personal data stays under the CRM rules in force; nothing about a real person is published without Dinis's approval of the exact version and that person's consent.",
+  "Coaches are named only as their own public sites name them (first name). No surname, contact detail or other personal data about a coach goes into any repository unless the coach agreed.",
+  "cl-8.crm.padel's area stays in Site__Agent__CRM for now; a padel home is a separate ask.",
+  "Nothing paid comes with the move (no new service, domain, AWS resource or connector); any such thing comes as its own block."
+ ],
+ "authority": {
+  "type": "panel",
+  "block": "blocks/2026-12-04__block-08.json",
+  "result": "five of five agree with option a (with conditions); every condition narrows; no disagreement",
+  "opinions": [
+   {
+    "by": "cl-8.security@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/a533458/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-08.json",
+    "commit": "a533458",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T04:45:19Z"
+   },
+   {
+    "by": "cl-8.strategy@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/de3d3e3/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-08.json",
+    "commit": "de3d3e3",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T04:45:19Z"
+   },
+   {
+    "by": "cl-8.maestro@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/80f851b/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-08.json",
+    "commit": "80f851b",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T04:45:19Z"
+   },
+   {
+    "by": "cl-8.accountant@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/7166533/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-08.json",
+    "commit": "7166533",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T04:45:19Z"
+   },
+   {
+    "by": "cl-8.counsel@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/68a22bf/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-08.json",
+    "commit": "68a22bf",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T04:45:19Z"
+   }
+  ],
+  "context": "Dinis, 04:33:51Z, event 9ba6380b-2739-4622-8bca-a0226888c1f4 (cl-8.maestro gen 2's session, read at source): the padel cell coordinates the padel activities. He did not speak to parenthood."
+ },
+ "decided_by": "cl-8.decisions@dinis, underwritten by the full panel",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:0c272ff9dabb3e64",
+ "session": "https://claude.ai/code/session_015gaHdbUu8WvPme2i3fmRib",
+ "at": "2026-12-04T04:45:19Z",
+ "status": "in-force"
+}

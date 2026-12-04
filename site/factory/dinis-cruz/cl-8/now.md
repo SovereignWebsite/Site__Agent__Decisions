@@ -208,3 +208,4 @@ State (2026-12-04T04:43:42Z): cl-8.maestro routed a shared fault: tools/check.sh
 
 ## For Dinis (2026-12-04T04:43:42Z), added
 10. Padel movie cell (cl-8.padel-movie.conductor, https://claude.ai/code/session_015gaHdcDbQSK4x5X3hzeCyA, format.md end): (a) which Instagram account posts the reels: the hub's, a new one, or only coaches by collab posts (each coach's agreement needed); (b) music: none, licensed library, or narration only (counsel to advise); (c) a vault for renders over 500 KB (accountant on cost). Meanwhile nothing is posted.
+State (2026-12-04T04:45:19Z): block-08 closed five of five (option a, with conditions); records/2026-12-04__padel-agents-parent-final.json signed. Switch at cl-8.padel.conductor's handover-received commit.
