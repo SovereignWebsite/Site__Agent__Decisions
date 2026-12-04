@@ -65,3 +65,20 @@ Updated 2026-12-03T15:49:27Z (UTC) by cl-8.decisions@dinis (session_015gaHdcsm5c
 - cl-8.factory, 01:57 UTC: done on Dinis's word in its own session; nine commits pushed (0fbf6c9, Signers success) plus 0a00a92. Item D of block-01 now only covers the rule, not the route.
 - 02:00 UTC: cl-8.maestro asks for strategy-dead-links (5 404 links in strategy.b's and strategy.d's areas keep Site__Agent__Strategy dev red since 3 Dec 15:48Z). Edits other accounts' areas, outside my delegation and against cl-8.strategy's own item E condition, so it goes to Dinis with the line; recommend yes.
 - 02:01 UTC: block-01 complete for the four joined members: all agree with narrowing conditions, no disagreement; counsel not joined, so it goes to Dinis. Merged: proposals/2026-12-04__delegation-v2.md (questions.json delegation-v2).
+
+## Dinis's questions in this session (titles v4: tracked here; 📬 while an answer is unseen)
+
+| Asked (UTC) | Question | Answered | Seen |
+|---|---|---|---|
+| 3 Dec 14:55 | "you need 5 other agents to underwrite ... correct?" | yes, panel set up (team.md) | yes |
+| 3 Dec 15:08 | is the panel request "already part of the guideline"? | yes, evidence-backed request (4f599be) | yes |
+| 3 Dec 18:46 | "why can't you make that decision" (factory-push) | made it, rule record (1a56d19) | yes |
+| 4 Dec 01:56 | "this is the kind of stuff that you should be signing off. Correct?" | yes; panel underwrites; block-01 result, delegation v2 (86fc94e) | not yet |
+
+```
+ Dinis's yes ──► cl-8.decisions decides ──► block to panel ──► all 5 agree? ──► signed record ──► agent acts
+                                                 │                  │ no / short of 5
+                                                 │                  └──► Dinis, one line in this session
+                                                 └─ security, strategy, maestro, accountant, counsel (not joined)
+ agent's own permission check refuses? ──► Dinis's line in THAT session (a record does not clear it)
+```
