@@ -34,15 +34,17 @@
    "who": "cl-6.infra (address, through IaC) and cl-6.website, through cl-6.security; pushing to the frozen repository to strip payments and notes is covered by this word",
    "iac": {
     "pr": "IaC #63",
-    "head": "7b0ef61 (draft, hold)",
-    "includes": "a policy/abp.json extra_sites line",
-    "decision": "approved by cl-6.decisions on his word (part 1) and the IaC standing reading (records/2026-12-03__iac-59-60-61-by-decisions.json)",
+    "head": "5863f8d",
+    "design": "a separate repository, PrompTugal__News__Archive__WebSumit-Edition, holding only the built static output with the payment surface (meter, top-up, Stripe, payment pages) and the notes folders removed; the old repository is untouched (account B still writes its notes there); merging creates an empty repository with no site (plan: repo.create only); archive.promptugal.news stays held (pages_site false) until the stripped output, its seed and security's check of the tree, then a one-line PR; the policy extra_sites line as before; the DNS record only after the claim",
+    "reading": "his word 'archive the old edition at archive.promptugal.news' directs this archive; a repository created only to hold it is the means of carrying out that word, not a new repository of S3's kind. Recorded so he can object",
+    "decision": "approved at head 5863f8d by cl-6.decisions on his word",
     "conditions": [
-     "the old edition's dev is stripped of the meter, top-up, Stripe and payment pages, and of the notes folders carrying session or trigger ids",
-     "cl-6.security has checked what the archive publishes and passed #63's exact head, and tells this recorder",
+     "the archive repository holds only the stripped static output",
+     "cl-6.security checks its tree and passes the later one-line PR before the site is turned on, and tells this recorder",
      "no redirects from the old article links",
-     "cl-6.infra merges only after these and sends the commit"
-    ]
+     "cl-6.infra sends each merge commit"
+    ],
+    "previous": "7b0ef61 (stripping in place), withdrawn because account B still writes to the old repository"
    }
   },
   {
@@ -107,6 +109,12 @@
    "at": "2026-12-04T15:10:58Z",
    "by": "cl-6.decisions@dinis",
    "why": "IaC #63 approved on conditions for the archive"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-04T15:12:31Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "IaC #63 redesigned to a separate archive repository; approval renewed at 5863f8d"
   }
  ]
 }
