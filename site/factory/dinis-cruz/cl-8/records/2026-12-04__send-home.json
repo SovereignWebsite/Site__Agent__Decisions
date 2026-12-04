@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-04__send-home",
+ "kind": "decision",
+ "item": "cl-8.factory creates SovereignWebsite/Site__Agent__Send as the Send cell agents' home; Dinis himself makes the recently created private repositories public",
+ "detail": [
+  "Answers send-home (questions.json): public, no secrets, dev branch, Pages, per the standing rule in records/2026-12-04__factory-iac-push-and-public-repos.json.",
+  "'I will make all repos that are private public (that have been created recently)': the visibility change is his own step, not delegated to any agent. This bears on factory-pages (SovereignWeb-Site/Site__Factory), which stays open until he has done it.",
+  "send-site-push is not covered."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "yes, go with Site__Agent__Send \n\nand I will make all repos that are private public (that have been created recently)",
+    "session": "https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY",
+    "event_uuid": "64820d4e-5d4f-4319-ac12-5c73b71bd724",
+    "at": "2026-12-04T13:41:54Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T13:44:32Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:e5422b92eb363b7b",
+ "session": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1",
+ "at": "2026-12-04T13:44:32Z",
+ "status": "in-force"
+}

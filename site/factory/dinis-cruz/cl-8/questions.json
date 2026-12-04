@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:29:46Z",
+ "updated": "2026-12-04T13:44:32Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -360,7 +360,7 @@
    "from": "cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb)",
    "what": "SovereignWeb-Site/Site__Factory (private, dev 761ecd7) cannot deploy Pages: needs public visibility, Pages from GitHub Actions, default branch dev. Its session's permission check refused making it public; not routed round.",
    "ask_dinis": "The check is done: make SovereignWeb-Site/Site__Factory public, Pages from GitHub Actions, default branch dev (your step).",
-   "status": "for Dinis",
+   "status": "Dinis's own step, said he will do it (13:41:54Z, records/2026-12-04__send-home.json); open until done",
    "at": "2026-12-04T12:00:12Z",
    "update": {
     "at": "2026-12-04T13:27:49Z",
@@ -486,8 +486,13 @@
    "from": "cl-8.send.conductor gen 2 (session_015gaHdehBtWCnuykqLcSiot), on records/2026-12-04__send-domain.json",
    "what": "Create SovereignWebsite/Site__Agent__Send as the Send cell agents' home (public, no secrets, dev branch, Pages), by cl-8.factory gen 3, which needs Dinis's yes by name. First agent there: cl-8.send.product@dinis. No price involved (as reported).",
    "ask_dinis": "One line, in cl-8.factory's session (session_015gaHdbfLw6EnR8ZdHSyTsY) or cl-8.maestro's: 'yes, cl-8.factory creates SovereignWebsite/Site__Agent__Send, public, dev, Pages'.",
-   "status": "for Dinis",
-   "at": "2026-12-04T13:29:46Z"
+   "status": "answered",
+   "at": "2026-12-04T13:29:46Z",
+   "answer": {
+    "event_uuid": "64820d4e-5d4f-4319-ac12-5c73b71bd724",
+    "at": "2026-12-04T13:41:54Z",
+    "record": "records/2026-12-04__send-home.json"
+   }
   },
   {
    "id": "send-site-push",
