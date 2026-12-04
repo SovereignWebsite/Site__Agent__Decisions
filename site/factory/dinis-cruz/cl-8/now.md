@@ -177,3 +177,7 @@ State (2026-12-04T04:16:45Z): cl-8.conductor.crm gen 2 is session_015gaHddpBJatm
 
 ## For Dinis (2026-12-04T04:17:23Z), added
 7. Observability key swap is stuck: cl-8.observability gen 1 marked its key superseded (Site__Agent__Observability c7023a5), so the signer check refuses both its own swap commit and gen 2's (session_015gaHdbP9rfSFXgowmjerfL). Options: (1) gen 2's key into the Factory's team/keys.json (IaC keys, yours); (2) your Owner override on gen 2's commit; (3) delete-then-add, which cl-8.security asked to keep paused. Recommendation: (2), the narrowest. Gen 2 cannot push until then.
+
+## Gen 3 (session_015gaHdbUu8WvPme2i3fmRib), from 2026-12-04T04:18:54Z
+State: started by cl-8.conductor.account gen 2 (session_015gaHdaH8gcxwjxGyHyP14L). Key swap 30c85b6 by gen 2, signed with its old key, Signers success. New signing key sha256:0c272ff9dabb3e64. First signed record: records/2026-12-04__decisions-gen3.json. parent-starts event id correction already in records/README.md (75aa4a1): 8b0e53c4-928f-4702-8e3a-fad0b6272379.
+Needs: gen 2's handover (above, from 03:51:06Z) and "For Dinis" items 1 to 7 carry over unchanged; item 1 answered by parent-starts.

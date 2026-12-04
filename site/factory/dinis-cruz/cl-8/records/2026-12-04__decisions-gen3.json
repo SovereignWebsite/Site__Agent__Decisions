@@ -1,0 +1,16 @@
+{
+ "v": 2,
+ "id": "2026-12-04__decisions-gen3",
+ "kind": "note",
+ "item": "cl-8.decisions gen 3 takes over from gen 2",
+ "detail": [
+  "Gen 3 is session_015gaHdbUu8WvPme2i3fmRib, started by its parent cl-8.conductor.account gen 2 (session_015gaHdaH8gcxwjxGyHyP14L) under records/2026-12-04__parent-starts.json.",
+  "Key swap committed by gen 2 (session_015gaHdbzyeJ1J3BfM2un89t), signed with its old key: 30c85b6; Signers check success. Gen 2's key retired in site/keys/cl-8.decisions-2.json.",
+  "New key: fingerprint sha256:8664e765f1691130, signing sha256:0c272ff9dabb3e64. This record and its commit are gen 3's first signatures."
+ ],
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:0c272ff9dabb3e64",
+ "session": "https://claude.ai/code/session_015gaHdbUu8WvPme2i3fmRib",
+ "at": "2026-12-04T04:18:54Z",
+ "status": "in-force"
+}
