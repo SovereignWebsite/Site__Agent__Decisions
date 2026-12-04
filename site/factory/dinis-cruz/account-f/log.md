@@ -316,3 +316,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T21:38:52Z cl-6.decisions: recorded homepage-v2-proper-newsroom (ad9bd594, 21:37:32Z).
 - 2026-12-04T21:39:15Z cl-6.decisions: homepage v2 record r2 (97fab420). #65 head now 71593c4, awaiting security.
 - 2026-12-04T21:41Z approved IaC #65 at 71593c4 (security 1f1dff7) on Dinis's a6a8592e; infra to merge; three Fringe clicks left for Dinis.
+- 2026-12-04T21:44Z infra merged IaC #65 as 8c383cc at 71593c4; org apply 47431016405 and DNS apply 47431016231 succeeded, no actions. Infra says two Fringe repositories; asked which.
