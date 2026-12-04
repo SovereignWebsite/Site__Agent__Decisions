@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:25:10Z",
+ "updated": "2026-12-04T13:25:56Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -405,7 +405,7 @@
    "from": "cl-8.aws.iam gen 5 (session_015gaHdaqMRPfJnq6f1ExsdB); Dinis ~13:16Z as relayed, not read at source by me",
    "source": "Site__Agent__AWS 7a58ee0, site/factory/dinis-cruz/cl-8/iam/dns-sovereignweb-org-ai.html, section 6",
    "what": "DNS for sovereignweb.org and sovereignweb.ai. (1) which registrar holds each, and are the name servers still the registrar's; (2) Route 53 zones as for sovereignweb.site, or the registrar's DNS, and if Route 53, which AWS account; (3) records through the platform site (route a, cl-8.aws.iam recommends) or as code in SovereignWebsite__IaC (route b); (4) which repositories serve the two sites, apex or www as main; (5) is email needed. A Route 53 zone is spend (a monthly fee per zone, no price assumed here): it needs his yes. Related: send-dns (sgit.ai), sovereignweb-ai-repo. Found: (1) answered in part, both at Network Solutions; sovereignweb.org already has a Route 53 zone in an unknown account; (8) transfer lock on for .org only, as shown publicly.",
-   "ask_dinis": "Answers to (1) to (8), plus yes or no to creating Route 53 zones for the two domains.",
+   "ask_dinis": "First, urgent: D10 (whose AWS account holds sovereignweb.org's zone) and D11 (transfer lock on for sovereignweb.ai and sgit.ai). Then answers to (1) to (8), plus yes or no to creating Route 53 zones.",
    "status": "for Dinis",
    "at": "2026-12-04T13:20:02Z",
    "security_asks": {
@@ -420,6 +420,15 @@
    "found": {
     "source": "cl-8.aws.iam public lookup, Site__Agent__AWS 6c23279; NS rechecked by me via dns.google at 2026-12-04T13:25:10Z",
     "facts": "Both at Network Solutions, not DNSSEC-signed (as reported). sovereignweb.org: transfer lock on (as reported), delegated to a Route 53 zone (ns-1343/1800/488/522) with no records, account unknown. sovereignweb.ai: no lock shown (as reported), on ns55/ns56.worldnic.com, A 208.91.197.27 (as reported)."
+   },
+   "urgent": {
+    "from": "cl-8.aws.security gen 2, review round 3, Site__Agent__AWS 47839e6",
+    "at": "2026-12-04T13:25:56Z",
+    "asks": [
+     "(D10) sovereignweb.org already answers from an empty Route 53 zone in an AWS account nobody here knows: is it in an account you control, and which?",
+     "(D11) sovereignweb.ai and sgit.ai show no transfer lock at Network Solutions (as looked up publicly): turn the lock on and check two-step sign-in; no cost, no plan needed."
+    ],
+    "note": "(D12), which should serve send.sgit.ai, is already in send-dns."
    }
   },
   {

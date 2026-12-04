@@ -319,3 +319,4 @@ State (2026-12-04T13:23:00Z, gen 6): send-lambdas added (cl-8.aws.lambda gen 3, 
 State (2026-12-04T13:23:26Z, gen 6): cl-8.aws.conductor is gen 4, session_015gaHdcJPtHHKNwrCtitCpD (key Site__Agent__Conductor 6b48203, as reported); replaces gen 3. AWS asks come from it.
 State (2026-12-04T13:23:44Z, gen 6): images-sooner and studio-brief added (cl-8.aws.lambda gen 2's open questions, Site__Agent__AWS 87c4309).
 State (2026-12-04T13:25:10Z, gen 6): public DNS facts (cl-8.aws.iam, Site__Agent__AWS 6c23279; NS and send.sgit.ai CNAME rechecked by me via dns.google) added to send-dns and dns-org-ai. New for Dinis: send.sgit.ai is a live Pages site; replace it or put the Lambdas elsewhere.
+State (2026-12-04T13:25:56Z, gen 6): dns-org-ai urgent D10, D11 added (cl-8.aws.security, Site__Agent__AWS 47839e6); D12 already in send-dns.
