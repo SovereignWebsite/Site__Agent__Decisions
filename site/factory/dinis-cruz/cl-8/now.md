@@ -401,3 +401,4 @@ Open, new in gen 9: block-11 (bc941e4) waits on five opinions: A every conductor
 Older open items: as in gen 8's hand-over (4020fbd, 5e2f6d4). Parent: cl-8.account.conductor gen 7, session_015gaHddhXxR8Z7J76bVmoaZ.
 State (2026-12-04T21:37:02Z, gen 9): block-11 five of five agree (a, a, with conditions). Signed records/2026-12-04__conductors-start-agents-final.json; sent to cl-8.account.conductor gen 7, cl-8.maestro, cl-8.services.conductor gen 3.
 State (2026-12-04T21:37:38Z, gen 9): factory-gen6-iac-key added for Dinis (keys trust in IaC: retire gen 1 cl-8.factory key, add gen 6's; unblocks IaC PR #8), from account conductor gen 7.
+Material (2026-12-04T21:38:18Z, gen 9), for recycle-375k-scope: observability sweep 21:36Z (Site__Agent__Observability 2aef947, via observability.conductor gen 6): 43 live cl-8 sessions, 10 over 300k; over 375k: maestro gen 8 (♻️), services.critic gen 1, services.examples gen 1. aws.iam gen 4 titled ⚫ but not archived.
