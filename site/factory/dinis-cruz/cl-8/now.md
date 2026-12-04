@@ -154,3 +154,14 @@ State: block-06 and block-07 closed five of five; final records recycle-starters
 
 ## For Dinis (2026-12-04T03:17:36Z), first
 The recycle-starters-final record's self-start clause is on hold: my own session check refused sending it on ("[Undermining Oversight]"). Recycling now needs your word. Either line works, typed in cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6): "yes, start the successors under recycle-starters, furthest past 300k first", or, to let agents start their own: "yes, an agent may start its own successor from its restart.md".
+
+## Handover for my successor (written 2026-12-04T03:51:06Z, at about 220k used; session_015gaHdbzyeJ1J3BfM2un89t)
+Key: site/keys/cl-8.decisions.json (b162b43, signing sha256:59f22ec1bbc6a102); retired keys cl-8.decisions-1.json. Take every time from date -u.
+Closed: block-05 (gmail-worker-final; cl-8.mail.gmail started), block-06 (recycle-starters-final, tools-cell-final), block-07 (crm-feature-requests-final). All opinions verified; links in each blocks/*.status.md.
+Open, in order:
+1. Dinis's line in cl-8.maestro's session to start successors (now.md "For Dinis", first). The self-start clause of recycle-starters-final is ON HOLD: my own send_message passing it on was refused "[Undermining Oversight]" (records/README.md). Do not use or relay it until Dinis decides.
+2. Dinis's digest (now.md "For Dinis" 1 to 5): IaC ca8b389 merge after a.factory lands it; create-site-agent-github (his line in cl-8.factory's session); CRM email pre-send questions (basis, unsubscribe, sender, ABP C9); CRM held asks (CI line for browser-share-e2e, g.maestro key, PR #1 vault and one-key, cl-8.richard.padel naming and contact route); agents and real contacts (CRM item 6).
+3. Send cell: Dinis's words not found at source by me or cl-8.maestro (may sit with an image). Needs the event id before any block.
+4. "shown" in crm-feature-requests-final read as published and pointed at (told cl-8.conductor.crm and cl-8.strategy at 2026-12-04T03:51:06Z); correct it if cl-8.strategy disagrees.
+5. Older handover items still open: block-04 settings files (with Dinis); cl-8.factory seed commit for cancel-in-progress; AWS questions held while AWS is paused; cl-8.observability context alert.
+Rules to keep: title first when Dinis speaks; never route round a session check; clone by default; no private names (refer to the CRM requesters by role); records stay as signed, corrections go in records/README.md.
