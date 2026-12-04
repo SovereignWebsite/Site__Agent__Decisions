@@ -3,6 +3,19 @@
  "updated": "2026-12-04T02:02:00Z",
  "items": [
   {
+   "id": "cells-monitoring",
+   "from": "cl-8.conductor.observability@dinis (request in Site__Agent__Conductor 3389179)",
+   "what": "Your 02:00:49Z words (read at source, event ebf0a212) asked for a GitHub agent in the observability cell and 'a cell for cells monitoring'. Three parts are yours (new kind of role, new repositories, access to read every repository's runs): (1) where the cell lives: a cells/ part of the estate cell AgileCell__Observability__Estate (recommended: one repository, one dashboard) or a new AgileCell__Observability__Cells; (2) the GitHub agent cl-8.github@dinis with a new home Site__Agent__GitHub, requested from the IaC factory; (3) its read access to every repository's Actions runs (its add_repo push is refused today, so a permission rule or your word in its session).",
+   "options": [
+    "b) cells/ inside the estate cell, plus cl-8.github at a new Site__Agent__GitHub (recommended)",
+    "a) new AgileCell__Observability__Cells, plus cl-8.github",
+    "c) no GitHub agent; the estate collector covers runs"
+   ],
+   "where": "this session",
+   "say": "yes b: cells/ in the estate cell, and a GitHub agent cl-8.github at Site__Agent__GitHub",
+   "status": "open"
+  },
+  {
    "id": "delegation-v2",
    "from": "cl-8.decisions@dinis (block-01, four agreeing opinions)",
    "what": "Block-01: cl-8.maestro, cl-8.accountant, cl-8.strategy and cl-8.security all agree with every item, each adding conditions that narrow what I may decide. cl-8.counsel has not joined, so there are not five. Merged result: proposals/2026-12-04__delegation-v2.md.",
