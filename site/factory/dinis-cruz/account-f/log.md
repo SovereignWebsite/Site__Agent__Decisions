@@ -295,3 +295,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T07:19:51Z cl-6.decisions: promptugal.news now serves the new site (security 49b1db4); #60 merge to align IaC.
 - 2026-12-04T07:24:06Z cl-6.decisions: IaC #60 merged 162e114; #62 (description length fix, bf52bf2) approved on security pass.
 - 2026-12-04T07:24:33Z cl-6.decisions: #62 passed by security (be66462); infra to merge.
+- 2026-12-04T07:27:20Z cl-6.decisions: IaC #62 merged bffd644; all four IaC PRs done; none open.

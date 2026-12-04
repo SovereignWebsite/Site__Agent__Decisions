@@ -53,7 +53,8 @@
    "follows": "#60 and the standing reading in this record (IaC merges that carry out his directions)",
    "condition": "cl-6.security's pass of the exact head, sent to this recorder",
    "decision": "approved; security has passed the exact head; cl-6.infra merges",
-   "security": "passes at bf52bf2; Security be66462; confirmed to this recorder directly"
+   "security": "passes at bf52bf2; Security be66462; confirmed to this recorder directly",
+   "merged": "bffd644 (head bf52bf2); Org apply 47288969152 succeeded with the description action only"
   }
  ],
  "domain_step": "removing the custom domain from the old repository's Pages settings may be done by an agent through the GitHub API if its access allows (this word and 255c3a8b cover it); otherwise it is a person's step in GitHub",
@@ -65,7 +66,7 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T14:21:02Z",
  "expires": null,
- "status": "in-force (#61, #59, #60 merged; #62 on security's pass)",
+ "status": "in-force (done: #61 709d2e4, #59 58f5932, #60 162e114, #62 bffd644; no IaC pull requests open)",
  "revisions": [
   {
    "n": 2,
@@ -108,6 +109,12 @@
    "at": "2026-12-04T07:24:33Z",
    "by": "cl-6.decisions@dinis",
    "why": "security passed #62 at bf52bf2 (be66462)"
+  },
+  {
+   "n": 9,
+   "at": "2026-12-04T07:27:20Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "#62 merged; all four done"
   }
  ]
 }
