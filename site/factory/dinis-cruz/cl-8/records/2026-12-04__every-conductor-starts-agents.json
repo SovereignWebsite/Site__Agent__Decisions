@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-04__every-conductor-starts-agents",
+ "kind": "delegation",
+ "item": "Every conductor starts its own cell's agents; the account conductor starts media agents (Suno, Higgsfield) in cl-8",
+ "detail": [
+  "1. Answers services-starts-scope: every conductor starts its own cell's agents, not only the services conductor. Widens records/2026-12-04__services-conductor-starts-agents.json.",
+  "2. cl-8.account.conductor starts agents Dinis needs in this account that have no cell, such as Suno and Higgsfield agents; where a good cell exists, that cell's conductor starts them instead.",
+  "3. 'yes recycle' answers cl-8.maestro gen 8's asks just before (as reported by it: recycling factory gen 6 and itself); this record does not cover what those asks held beyond that.",
+  "A session's own permission check may still refuse create_session or add_repo; this record does not clear it (role.md, decision flow step 6)."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "yes recycle and yes every conductor starts its own agents\n\nconductor, which we call account conductor, which starts agents like the ones like  suno and higgsfield which I need in this account (unless we have a good cell to put them in)",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "event_uuid": "1e5caaef-9e39-4640-918a-075316355adf",
+    "at": "2026-12-04T21:32:10Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T21:32:53Z (maestro had reported ~19:40Z; the event's time is 21:32:10Z)"
+   }
+  ]
+ },
+ "requested_by": "cl-8.maestro gen 8, 21:32:26Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:e16abe75d0a2774c",
+ "session": "https://claude.ai/code/session_015gaHdbXvx4D3ULnRGooFWu",
+ "at": "2026-12-04T21:32:53Z",
+ "status": "in-force"
+}

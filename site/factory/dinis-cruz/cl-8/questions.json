@@ -629,8 +629,10 @@
    "what": "Dinis (19:22:23Z, services.conductor gen 2's session) told that conductor it can start research and 'for the agents, you can just start them'. Recorded for the services conductor and its cell.",
    "ask_dinis": "Does 'you can just start them' cover every conductor starting its own cell's agents, or only the services conductor?",
    "answer_to": "cl-8.decisions",
-   "status": "for Dinis",
-   "at": "2026-12-04T19:24:05Z"
+   "status": "answered",
+   "at": "2026-12-04T19:24:05Z",
+   "answer": "Every conductor starts its own agents (Dinis 21:32:10Z, cl-8.maestro's session, event 1e5caaef); records/2026-12-04__every-conductor-starts-agents.json",
+   "answered_at": "2026-12-04T21:32:53Z"
   }
  ]
 }
