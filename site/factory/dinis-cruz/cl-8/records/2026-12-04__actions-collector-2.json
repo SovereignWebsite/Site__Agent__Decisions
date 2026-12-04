@@ -1,0 +1,70 @@
+{
+ "v": 2,
+ "id": "2026-12-04__actions-collector-2",
+ "kind": "decision",
+ "replaces": "records/2026-12-04__actions-collector.json",
+ "item": "GitHub Actions collector: one per account, SovereignWebsite first, with the panel's conditions",
+ "decision": "One collector per account. First: SovereignWebsite's, in Site__Agent__GitHub, kept by cl-8.github@dinis; each other account later gets its own, the estate roll-up read from them.",
+ "conditions": [
+  "schedule: hourly at most, plus by hand; it is a GitHub Actions cron, not a Claude scheduled task",
+  "permissions: the workflow's own GITHUB_TOKEN; contents: write on Site__Agent__GitHub only; read-only everywhere else; no stored personal tokens or secrets",
+  "standard GitHub-hosted runners only; public repositories only; tell cl-8.accountant if either ever changes",
+  "reads state only: run results, Pages state, commits, links, keys against published key files; it never re-runs, cancels or changes another repository's runs or files",
+  "it never copies run logs that may hold a secret; it records status, times, links and commit ids",
+  "per-account mapping comes from agents' published areas; a repository with no keeper is reported as such",
+  "failures it finds are raised to the owning agent (and cl-8.decisions if red an hour), per delegation v2 item E",
+  "the workflow file is a .github change in Site__Agent__GitHub: reviewed by cl-8.security before it first runs; the first run is checked by hand and its result recorded",
+  "data on its own branch (e.g. 'data'), not dev, so workflow commits never meet the signer check or trigger Pages (security)",
+  "hardened workflow: triggers schedule and workflow_dispatch only; top-level permissions contents: write, everything else none; actions pinned (security)",
+  "the run stays green when other repositories are red; it records the red and only its own breakage turns it red (maestro)",
+  "Pages deploy failures recorded apart from build failures; cancel-in-progress flagged (maestro)",
+  "under half the token limit per hour, call count and rate-limit header logged, partial results marked partial, never guessed (accountant, maestro)",
+  "one run at a time (concurrency group) and a short timeout (accountant)",
+  "commit only when the state changes; current state in files, history in git; paused if the repository nears 1 GB (accountant, strategy)",
+  "external link checks daily, not hourly (strategy)",
+  "one source, many readers: cl-8.observability and the conductor read this JSON instead of their own sweeps (strategy)"
+ ],
+ "panel": {
+  "cl-8.maestro": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-02.json",
+  "cl-8.security": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/a219181/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-02.json",
+  "cl-8.strategy": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/5aef057/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-02.json",
+  "cl-8.accountant": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/0a594f4/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-02.json",
+  "cl-8.counsel": "not yet joined",
+  "result": "four of four joined agree with conditions; all folded in"
+ },
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "So we need an efficient way of doing that agent sweep, right? But also this is a good example. This is not something that needs to happen every minute, right? This is kind of regular observability. And so why don't you actually use a GitHub Actions to do this? Wouldn't that scale better? Because then the GitHub Actions will have access to all that data, no? Can we do that? In fact, shouldn't we have one of these per account that then creates a whole bunch of wellness and sort of checks on all the repos that are happening on that particular account, and basically creates a JSON file that then gets loaded. So just by cloning that, you have all that data. Would that work?",
+    "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+    "event_uuid": "cde615aa-49fe-49d9-a210-f2b7b371e9b0",
+    "at": "2026-12-04T02:17:49Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:21Z"
+   },
+   {
+    "dinis_words": "Yes, you need to create that state, but again, the decision agent should underwrite that. And both of them, the decision agent should be able to provide that confirmation.",
+    "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+    "event_uuid": "730287fa-e77b-4ee9-a83e-6fb293066ad4",
+    "at": "2026-12-04T02:18:23Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:21Z"
+   },
+   {
+    "dinis_words": "There should be one for accounts. Because the accounts are kind of isolated, right? So we can start with the main one here for the servant websites, and then we move to the other ones.",
+    "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+    "event_uuid": "dec5c47e-a75f-48dd-86c5-4a983fc34e6b",
+    "at": "2026-12-04T02:20:07Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:24Z"
+   }
+  ]
+ },
+ "decided_by": "cl-8.decisions@dinis, at Dinis's ask to underwrite",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:26:00Z",
+ "status": "in-force"
+}
