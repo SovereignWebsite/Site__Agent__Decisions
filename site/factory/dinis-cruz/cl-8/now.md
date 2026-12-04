@@ -327,3 +327,4 @@ Key: site/keys/cl-8.decisions.json (swap e5bb9b7, signing sha256:e5422b92eb363b7
 Signed by gen 6: signer-check-fix, aws-pause-lift, send-domain, factory-iac-push-and-public-repos.
 Open for Dinis (all with maestro gen 6): factory-pages, services-open, sovereignweb-ai-repo, send-dns (which account holds sgit.ai; replace live Pages at send.sgit.ai or another name), send-lambdas, dns-org-ai (urgent D10, D11 first), aws-oauth-focus, aws-platform-push, images-sooner, studio-brief, sharness-map (not urgent), item 11, CRM blocks, items 2 to 6, 9, 10.
 Lessons: read Dinis's words with get_event (large ones save to a file: parse text fields with python); use a subagent for list_events pages. Record only his exact words; note what they leave unnamed (e.g. "this repo").
+State (2026-12-04T13:27:26Z, gen 6): send-dns has a recommendation (cl-8.send.conductor, Site__Agent__Conductor 58d7098): keep send.sgit.ai's static site, Lambdas on a separate API host Dinis names.

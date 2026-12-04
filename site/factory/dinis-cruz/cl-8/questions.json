@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:26:51Z",
+ "updated": "2026-12-04T13:27:26Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -397,12 +397,17 @@
    "id": "send-dns",
    "from": "send-domain, after Dinis named send.sgit.ai (13:16:24Z)",
    "what": "Where is sgit.ai's DNS held, and may the AWS cell add send.sgit.ai there? IaC manages only sovereignwebsite.ai, .org, .site and sovereignweb.site; sgit.ai is live outside IaC. cl-8.aws.iam drafts the records. Nothing assumed. Found: sgit.ai is on Route 53 in an unknown AWS account, and send.sgit.ai is already a live GitHub Pages site.",
-   "ask_dinis": "Two lines: which AWS account holds sgit.ai's Route 53 zone; and replace the live Pages site at send.sgit.ai with the Lambdas, or put the Lambdas at another name.",
+   "ask_dinis": "Two lines: which AWS account holds sgit.ai's Route 53 zone; and yes to keeping the site at send.sgit.ai with the Lambdas on an API host (name it), or another choice.",
    "status": "for Dinis",
    "at": "2026-12-04T13:18:30Z",
    "found": {
     "source": "cl-8.aws.iam public lookup, Site__Agent__AWS 6c23279, DNS page section 2a; NS and CNAME rechecked by me via dns.google at 2026-12-04T13:25:10Z",
     "facts": "sgit.ai delegated to Route 53 (ns-1433/1919/147/892), AWS account unknown; registrar Network Solutions (as reported). send.sgit.ai already CNAMEs to sgit-ai.github.io: a live Pages site."
+   },
+   "recommendation": {
+    "from": "cl-8.send.conductor (Site__Agent__Conductor 58d7098, plan section 0), relayed by cl-8.aws.conductor gen 4",
+    "at": "2026-12-04T13:27:26Z",
+    "text": "The live send.sgit.ai is static: it encrypts in the browser, through api.send.sgit.ai, and uses the hosted server at send.sgraph.ai. Recommended: keep the site at send.sgit.ai; put the Lambdas (User plus a private Admin) on a separate API host that Dinis names."
    }
   },
   {
