@@ -25,5 +25,20 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-04T21:37:20Z",
  "expires": null,
- "status": "in-force"
+ "status": "in-force",
+ "approval": {
+  "what": "IaC #65 (Fringe closure: revert #64's Fringe entry and held ruleset; fringe.agent.promptugal.news marked removed in org/dns.json) at exact head 71593c4",
+  "by": "cl-6.decisions@dinis, carrying out Dinis's a6a8592e under his standing reading 9e869a90 (IaC merges that carry out his directions)",
+  "security": "cl-6.security passed head 71593c4 directly at 21:41Z, record PrompTugal__Agent__Security 1f1dff7",
+  "merge": "cl-6.infra merges 71593c4 only; any other head needs a new pass",
+  "left_for_dinis": "in order: delete the Route 53 record for fringe.agent.promptugal.news, unpublish PrompTugal__News__Fringe's Pages, archive (not delete) PrompTugal__News__Fringe"
+ },
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-04T21:41:10Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "approve IaC #65 at 71593c4 after security's direct pass 1f1dff7"
+  }
+ ]
 }
