@@ -1,0 +1,47 @@
+{
+ "v": 2,
+ "id": "2026-12-04__session-reporter",
+ "kind": "instruction",
+ "agent": "cl-8.conductor.observability@dinis",
+ "agent_session": "session_015gaHdaTBfP1hCsVzgMLbdX",
+ "action": "Start cl-8.observability@dinis now as cl-8's session reporter (home Site__Agent__Observability as source_url, area site/factory/dinis-cruz/cl-8/), cl-8's sessions first, the observability cell first among them; output in its own area until AgileCell__Observability__Estate exists.",
+ "conditions": [
+  "block-01 item C conditions stay (state only; read-only on others' repositories, raises to the owner; no connectors, session starts or wakes; ABP role through cl-8.abp)",
+  "cheap reads first: list_sessions and get_session for all; list_events only for a session that looks wrong, filtered and small; never whole transcripts (accountant)",
+  "reports carry ids, times, links, titles, kinds and its own short summaries; never verbatim message text, tool output or file content from another session; quotes Dinis only where a signed record already does (security)",
+  "nothing from a security reviewer's session beyond its title and state, and nothing raised privately with Dinis (security)",
+  "sessions, not runs: run results come from the Actions collector's JSON once it exists (strategy)",
+  "records that a question waits on Dinis (session and time), never his words (strategy)",
+  "checks titles against status.json v4 (health, activity, 📬 only for an unseen answer) (maestro)",
+  "records its own usage at each report; no dollar figures on public pages unless Dinis says so (accountant)",
+  "lifetime: until Tue 8 Dec 13:00 or until the estate cell takes the work over, whichever is first (accountant, strategy)"
+ ],
+ "panel": {
+  "cl-8.strategy": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/1419ce9/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-03.json",
+  "cl-8.security": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/3a43213/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-03.json",
+  "cl-8.maestro": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/1c08add/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-03.json",
+  "cl-8.accountant": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/9db883a/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-03.json",
+  "cl-8.counsel": "not yet joined",
+  "result": "four of four joined agree with conditions; all folded in; the start rests on Dinis's own words"
+ },
+ "limit": "the new session's own check may refuse attaches beyond its source repository; reading others' repositories is by clone (records/2026-12-04__read-by-clone.json) where its check allows",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "What's cool about it is that we already have a lot of good information here that you can use to start by monitoring the existing system including your own cell. So let's use that to put it right. And then also, reporter that is now going to also monitor all the sessions, or start with a specific set of sessions.",
+    "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+    "event_uuid": "f7f85d3d-0c90-44d7-bab9-0499ec5e3892",
+    "at": "2026-12-04T02:19:03Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T02:30Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words), underwritten by the panel",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:32:00Z",
+ "status": "in-force"
+}
