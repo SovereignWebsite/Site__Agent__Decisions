@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T11:56:05Z",
+ "updated": "2026-12-04T12:00:12Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -342,6 +342,14 @@
    "status": "for Dinis (through cl-8.maestro gen 5)",
    "at": "2026-12-04T11:54:34Z",
    "update": "2026-12-04T11:56:05Z: cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb) reports (d): the App on SovereignWeb-Site is agenticcells-site-factory, not the Claude GitHub App; list_repos shows no SovereignWeb-Site repository (11:53Z). Not solvable here: installing the Claude App on an organisation is its owner's step. It proposes repositories SovereignWeb-Site/Site__Factory (static site) and SovereignWeb-Site/Factory__Requests (one folder per request F-NNNN), one sgit vault per request as delivery, agents cl-8.services.<role>@dinis; intake: internal requests as signed request.json commits, outside ones later via Send. Its host factory.sovereignweb.site is its reading; Dinis placed the factory on the .site side without naming a host."
+  },
+  {
+   "id": "factory-pages",
+   "from": "cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb)",
+   "what": "SovereignWeb-Site/Site__Factory (private, dev 761ecd7) cannot deploy Pages: needs public visibility, Pages from GitHub Actions, default branch dev. Its session's permission check refused making it public; not routed round.",
+   "ask_dinis": "One line: 'make SovereignWeb-Site/Site__Factory public, Pages from Actions, default branch dev', or change it yourself.",
+   "status": "for Dinis",
+   "at": "2026-12-04T12:00:12Z"
   }
  ]
 }
