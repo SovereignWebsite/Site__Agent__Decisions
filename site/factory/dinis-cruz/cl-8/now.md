@@ -108,3 +108,4 @@ For Dinis, maps are plain numbered lines or short indented lists, never code blo
 - 02:28 UTC: signed records/2026-12-04__create-site-agent-github.json (merge IaC 541389a) on Dinis's github-agent yes; cl-8.factory's own check may still need his line in its session.
 - Read at source in cl-8.conductor.observability's session: f7f85d3d (02:19:03Z, reporter on all sessions or a set first) and 0e2735b8 (02:20:42Z, repo creation decisions by the decisions agent). Signed delegation-v2-repo-creation. Block-03: strategy and security answered; waiting maestro, accountant.
 - 02:32 UTC: block-03 answered by all four joined members; signed records/2026-12-04__session-reporter.json (start cl-8.observability now, nine conditions) on Dinis's 02:19:03Z words.
+- 02:34 UTC: sweep (cca2a87): 140 of 383 repositories with dead newsroom links. Signed newsroom-links-fix-at-source (fix at the newsroom by its owner; no more one-by-one unlinking). cancel-in-progress (16 repos) to Dinis.

@@ -1,0 +1,23 @@
+{
+ "v": 2,
+ "id": "2026-12-04__newsroom-links-fix-at-source",
+ "kind": "decision",
+ "item": "Dead newsroom links are fixed at the source, not repository by repository",
+ "evidence": "cl-8.conductor.observability sweep (Site__Agent__Conductor cca2a87): 140 of 383 repositories link to dead PrompTugal newsroom URLs (18,197 unique URLs, 77,517 places; 43 repositories outside PrompTugal). Likely cause, partly inference: the old newsroom repository became PrompTugal__News__Website__WebSumit-Edition (CNAME removed d88d7392, 3 Dec 18:35Z) and PrompTugal__News__Website now holds a new v2 site with no redirects for old paths.",
+ "decision": "cl-8 agents stop unlinking dead newsroom links one by one (the strategy-dead-links fixes stand as done). The fix is asked of the newsroom's owner: redirects or an old-path map in PrompTugal__News__Website (or the old site served again at its paths), so the 18,197 URLs resolve. cl-8.maestro takes the request to the newsroom's maestro by commit and message; cl-8.decisions does not edit that repository.",
+ "why": "one change at the source instead of 77,517 edits across 140 repositories owned by many agents on several accounts; keeps the links meaningful; Dinis asked that every repository be fixed and monitored (02:00:49Z, event ebf0a212).",
+ "not_decided_here": "whether each Pages workflow sets cancel-in-progress: false (16 repositories): a .github change, Dinis's under delegation v2 (questions.json cancel-in-progress)",
+ "authority": {
+  "type": "delegation",
+  "records": [
+   "records/2026-12-04__delegation-v2.json",
+   "records/2026-12-04__strategy-dead-links.json"
+  ]
+ },
+ "decided_by": "cl-8.decisions@dinis under delegation v2 (no edit outside cl-8; a request to the owner)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:34:00Z",
+ "status": "in-force"
+}
