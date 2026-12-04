@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-04__services-conductor-starts-agents",
+ "kind": "delegation",
+ "item": "The services conductor starts the research agent and the agents of its own cell",
+ "detail": [
+  "Dinis's words were typed in services.conductor gen 2's session, to that conductor: 'You're a conductor. You can start this, and ... for the agents, you can just start them. You can just basically ask for the repo'.",
+  "Scope as recorded: cl-8.services.conductor (gen 2 and its successors, gen 3 now) may start the research agent and the agents of the services cell, asking for each agent's repository as it starts them. Research gen 2 was started by cl-8.maestro gen 8 (session_015gaHddGc1aVRRb23PMKzNn), as reported.",
+  "Not covered: agents outside the services cell, and other conductors. The words say 'You're a conductor', which may read as every conductor; until Dinis says so, that wider reading is his question (services-starts-scope).",
+  "A session's own permission check may still refuse create_session or add_repo; this record does not clear it (role.md, decision flow step 6)."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yeah, can you start the research? You're a conductor. You can start this, and you can also, for the agents, you can just start them. You can just basically ask for the repo, and then we can go for it.",
+    "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
+    "event_uuid": "c49eb437-0b93-4c60-9822-949224e832ef",
+    "at": "2026-12-04T19:22:23Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T19:24:05Z"
+   }
+  ]
+ },
+ "requested_by": "cl-8.maestro gen 8, 19:23:04Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:e16abe75d0a2774c",
+ "session": "https://claude.ai/code/session_015gaHdbXvx4D3ULnRGooFWu",
+ "at": "2026-12-04T19:24:05Z",
+ "status": "in-force"
+}

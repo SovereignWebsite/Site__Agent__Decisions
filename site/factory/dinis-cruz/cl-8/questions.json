@@ -622,6 +622,15 @@
    "answer_to": "cl-8.factory gen 6 (when started) and cl-8.services.conductor gen 2",
    "status": "for Dinis",
    "at": "2026-12-04T19:20:12Z"
+  },
+  {
+   "id": "services-starts-scope",
+   "from": "cl-8.decisions gen 9, from records/2026-12-04__services-conductor-starts-agents.json",
+   "what": "Dinis (19:22:23Z, services.conductor gen 2's session) told that conductor it can start research and 'for the agents, you can just start them'. Recorded for the services conductor and its cell.",
+   "ask_dinis": "Does 'you can just start them' cover every conductor starting its own cell's agents, or only the services conductor?",
+   "answer_to": "cl-8.decisions",
+   "status": "for Dinis",
+   "at": "2026-12-04T19:24:05Z"
   }
  ]
 }
