@@ -3,6 +3,19 @@
  "updated": "2026-12-04T02:02:00Z",
  "items": [
   {
+   "id": "key-overwrite",
+   "from": "cl-8.maestro@dinis, for cl-8.jml (Site__Agent__JML d69330d)",
+   "what": "You said in cl-8.jml's session: 'the latest agent overrides that key ... we can only have one agent with that identity per account'. Today the seeded signer check (.github/ci/signers.mjs) lets a key file be replaced only by a commit signed with the OLD key, which an archived session can no longer make, so every replacement needs an 'Owner override' line from you. cl-8.maestro proposes: a replacement passes when signed by the new key and the commit names the archived predecessor. My concern: CI cannot see whether a session is archived, so anyone who can push could swap a key by claiming it. My recommendation: a replacement passes when signed by the new key AND accompanied by a signed record from that account's decisions agent naming the agent, the old and new fingerprints and the archived session; the check verifies that record's signature against the decisions agent's published key. Otherwise the Owner override line, as now. Changing the seed is an IaC request through cl-8.factory. cl-8.security's opinion is requested.",
+   "options": [
+    "a) decisions-record route (recommended)",
+    "b) cl-8.maestro's route: new key plus named predecessor",
+    "c) keep as is: Owner override line each time"
+   ],
+   "where": "this session",
+   "say": "yes a: a key replacement passes with the new key's signature and a signed decisions record",
+   "status": "open"
+  },
+  {
    "id": "cells-monitoring",
    "from": "cl-8.conductor.observability@dinis (request in Site__Agent__Conductor 3389179)",
    "what": "Your 02:00:49Z words (read at source, event ebf0a212) asked for a GitHub agent in the observability cell and 'a cell for cells monitoring'. Three parts are yours (new kind of role, new repositories, access to read every repository's runs): (1) where the cell lives: a cells/ part of the estate cell AgileCell__Observability__Estate (recommended: one repository, one dashboard) or a new AgileCell__Observability__Cells; (2) the GitHub agent cl-8.github@dinis with a new home Site__Agent__GitHub, requested from the IaC factory; (3) its read access to every repository's Actions runs (its add_repo push is refused today, so a permission rule or your word in its session).",

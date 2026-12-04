@@ -93,3 +93,4 @@ For Dinis, maps are plain numbered lines or short indented lists, never code blo
 | 4 Dec ~02:07 | wide ASCII map cut off on iPhone | redrawn narrow (30 chars) | yes |
 | 4 Dec ~02:08 | code blocks themselves do not work on the iPhone, even maximised | maps as plain numbered lines, no code blocks | not yet |
 - 02:07 UTC: cl-8.conductor.observability request cells-monitoring-cell (Site__Agent__Conductor 3389179). New kind of role and new repositories, so Dinis's: questions.json cells-monitoring, recommended b.
+- 02:10 UTC: key-overwrite (cl-8.jml via cl-8.maestro): trust in keys, so Dinis's. Recommended a) new key plus signed decisions record verified in CI; asked cl-8.security for an opinion.
