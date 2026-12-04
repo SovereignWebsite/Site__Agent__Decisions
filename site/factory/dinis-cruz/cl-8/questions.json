@@ -12,8 +12,25 @@
     "c) keep as is: Owner override line each time"
    ],
    "where": "this session",
-   "say": "yes a: a key replacement passes with the new key's signature and a signed decisions record",
-   "status": "open"
+   "say": "yes a, with cl-8.security's conditions: a key replacement passes with the new key's signature and a signed decisions record",
+   "status": "open",
+   "panel": {
+    "cl-8.security": {
+     "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/ff85020/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__key-overwrite.json",
+     "a": "agree with conditions",
+     "b": "disagree",
+     "c": "interim only",
+     "conditions_for_a": [
+      "the check fetches the decisions agent's key from a source the changed repository cannot alter (Factory team/keys.json or Site__Agent__Decisions at a pinned commit)",
+      "the decisions agent's own key and team/keys.json keys are never replaced this way",
+      "the record names repository, agent, old and new fingerprints, new and archived sessions, and is single-use",
+      "the decisions agent reads the predecessor with get_session and records it archived before signing",
+      "the commit changes only that key file and keeps the old key as retired",
+      "the seed change goes through IaC with tests for the bad cases"
+     ],
+     "also": "security has raised a separate point on the current check with Dinis directly (live system; not described here)"
+    }
+   }
   },
   {
    "id": "cells-monitoring",
