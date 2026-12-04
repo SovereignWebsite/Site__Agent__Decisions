@@ -20,5 +20,5 @@ Most are AWS design or access, Dinis's list; brought to him as one digest when A
 2. Two .github changes: browser share test in Site__Tool__CRM CI; cancel-in-progress false.
 3. Keys and vaults: g.maestro's key merge; one key per repository or one across; the first vault for g.maestro's team; the WebSummit vault (a person makes it).
 4. Richard's padel site: naming cl-8.richard.padel in its ABP; a contact route for Richard.
-5. Newsroom redirects (cl-6.website).
-6. Read-only clone rule (b1).
+5. Newsroom redirects: no (Dinis 03:00:59Z).
+6. Read-only clone: yes, clone is the default (Dinis 03:00:59Z).

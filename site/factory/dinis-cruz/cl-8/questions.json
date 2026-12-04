@@ -12,7 +12,7 @@
    ],
    "where": "this session, or the newsroom maestro's",
    "say": "yes: the newsroom adds redirects for its old paths (and point cl-6.website at the outbox request)",
-   "status": "open",
+   "status": "answered no (03:00:59Z, event cb440b48): records/2026-12-04__no-newsroom-redirects.json",
    "progress": "cl-8.maestro wrote the request to the newsroom's keeper cl-6.website (account cl-6) by commit: Site__Agent__Maestro ade224b, site/factory/dinis-cruz/cl-8/outbox/2026-12-04__to-cl-6-website__newsroom-old-links.md (a 404.html or old-path map for /board/ paths, a frozen board/ folder, or a no). send_message to its session failed (another account), so it reaches cl-6 only through the repositories or through Dinis."
   },
   {
@@ -25,7 +25,7 @@
    ],
    "where": "this session",
    "say": "yes: cancel-in-progress false in the seed and each keeper fixes theirs",
-   "status": "open"
+   "status": "Dinis asked what it means (03:00:59Z); explained in session; open"
   },
   {
    "id": "fresh-session-attaches",
@@ -39,7 +39,7 @@
    "recommendation": "b, scoped to the organisations' repositories, with cl-8.security asked for an opinion first",
    "where": "this session; the rule itself is set by you in settings",
    "say": "b1: allow read-only clone of our public repositories; push only to the repository given at creation",
-   "status": "open",
+   "status": "answered: b1 yes, clone is the default (03:00:59Z): records/2026-12-04__clone-by-default.json",
    "panel": {
     "cl-8.security": {
      "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/03fb4cb/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__fresh-session-attaches.json",

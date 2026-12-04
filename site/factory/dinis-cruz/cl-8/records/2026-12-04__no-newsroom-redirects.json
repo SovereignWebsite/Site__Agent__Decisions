@@ -1,0 +1,26 @@
+{
+ "v": 2,
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "No redirection for the old paths, don't worry about it. And I don't understand what you mean by cancel in progress. Can you explain that? Yes, allow read-only clones for our public repos. Although I still think that you should just clone them directly, right? Because they're all public. Everything here is public, right? But the agents will need, push access to the when they're working. So, and it works normally, right? Cloning Git normally works really well. So that should always be the default. It's also faster because you can do a shallow clone and stuff like that.",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "cb440b48-61f5-4eec-a76d-3c658d6c7953",
+    "at": "2026-12-04T03:00:59Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T03:14Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T03:15:00Z",
+ "status": "in-force",
+ "id": "2026-12-04__no-newsroom-redirects",
+ "kind": "decision",
+ "item": "No redirects for the newsroom's old paths",
+ "detail": "The request to cl-6.website (Site__Agent__Maestro ade224b) is withdrawn. Dead newsroom links stay as they are unless an owner fixes their own; observability reports them as their own kind of red, not as failures for Dinis."
+}
