@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "id": "2026-12-04__cancel-in-progress-false",
+ "kind": "decision",
+ "item": "Pages deploy workflows use cancel-in-progress: false",
+ "detail": "In the site seed/template and every repo's Pages deploy workflow, the concurrency group keeps cancel-in-progress: false. A newer push waits for the running deploy to finish instead of cancelling it, so a red run means a real failure. cl-8.factory changes the seed; each repo's keeper changes its own workflow on next touch. No mass edit across repos without a separate record.",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Can you explain that cancel in progress? False.",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "11a9f545-6e34-413f-9c4f-7a1c92943bc8",
+    "at": "2026-12-04T03:01:41Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T03:06Z",
+    "context": "answers questions.json cancel-in-progress; recorder's recommendation was false"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T03:06:00Z",
+ "status": "in-force"
+}

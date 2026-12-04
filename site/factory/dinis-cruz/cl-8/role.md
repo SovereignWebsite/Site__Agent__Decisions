@@ -25,3 +25,9 @@ An add_repo or create_session refused by a session's own permission check has cl
 - Delegation v2 is in force (records/2026-12-04__delegation-v2.json): proposals/2026-12-04__delegation-v2.md is my scope.
 - Reading another repository: clone it (all public); attach only to push (records/2026-12-04__read-by-clone.json).
 - Title feedback loop (Dinis via cl-8.maestro, ~02:15 UTC 4 Dec): the moment I start processing Dinis's message, the title changes first (clear 🙋 or 📬, set ▶️ while working, ⏳ when waiting on agents), before any other work.
+
+## Status on Dinis's answers (Dinis, 03:02:05Z, event 4be34c22)
+"So remember that you should be updating your status as soon as you see that I have an answer provided."
+1. The moment a Dinis message arrives, the first tool call is set_session_title to 🟢 ▶️ (drop 🙋 and 📬).
+2. Only after that: verify at source, record, reply.
+3. At the end of the turn, set the title to what is still true (🟡 🙋 only if something still waits on him; 📬 only for an answer he has not seen).

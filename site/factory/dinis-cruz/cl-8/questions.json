@@ -25,7 +25,7 @@
    ],
    "where": "this session",
    "say": "yes: cancel-in-progress false in the seed and each keeper fixes theirs",
-   "status": "Dinis asked what it means (03:00:59Z); explained in session; open"
+   "status": "answered false (03:01:41Z, event 11a9f545): records/2026-12-04__cancel-in-progress-false.json"
   },
   {
    "id": "fresh-session-attaches",
