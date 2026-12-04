@@ -1,0 +1,46 @@
+{
+ "v": 2,
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Okay, so there's two focus that I would like us to have today here, and in addition to the stuff we're doing, I think I've already talked about it, but hopefully you have already a cell here, which is one for the send, which is the file sharing capability. And I feel like now is worth doing another push, because I think now we have a very valid use case, and also we have a valid monetization angle, which is the one we introduced in the newspaper, which is the whole pay per use. And I think we now have a much better tech stack and a much better workflow on how to do this. And we just need to now implement it in ways that before we kind of got stuck, and I think now we can follow it up. So the idea is to create that solution to share files between agents. So the logic is that we now have a really nice encrypted way to share the files and secrets between agents, and I think we should sort of double down with PKI. I think yes, there's a little bit of a share the QR code on the other side and the link, but I feel that the workflow that we have now is much better. So basically we need a website, which is going to be, I'm thinking it's going to be send.sgit, because it's part of the sgit family, and I think that's the brand we should go for. And basically let's now build a cell so we can position it, we can sell it, we can go to market, and basically it's the next generation of send, but let's do it in a way that is now fully easy to deploy. It has the whole setup. It runs a multi-cloud. Let's kind of really go to town on doing it properly, and then also start hitting the market and marketing it, and of course get the selling element of it, right? Because it's actually a really powerful service. In fact, we're using it, right? So, for example, that was the way that I was using to share files. For example, to go around Anthropic's, Claude, a limitation of 30 megabytes upload, right? Which was interesting because I was able to give you 200 megabyte files from here, right? So it's a great way to share files, a great way to share information, a great way to collaborate, even I think within agents, right? A great way to, for example, send information out of the agent is working. When you don't need the full-blown vault, you can use just file sharing for this, right? So that's one, and then the other one is the sort of the AWS compute that we were talking about, which is the sort of the ability to have, with S-harness. It's very important that we do this within the S-harness brand, because that's fundamentally what it holds, and it's just our ability to run now secure compute, which is fundamentally what we're doing here, right? Like we basically are doing this, and it's the whole idea of running this on an AWS. Now, one of the things that's important here is to basically leverage our current AWS setup while we're building this, so we don't actually have to, we can do this in parallel. So we can basically almost use our existing AWS setup as sort of a stepping stone into this, and then we'll move completely. So in a way, I think that's the best way to do it. So we can already have all the bits in place, and then because we already have 90%, I think, of the infrastructure that we need, and then we'll do the workflow, right? From the so we move then into the more native S-harness, and then that is, we can also label that has to do secure compute for the agents to run, and also we do that for secure file access to the vaults, right? And even scalable access to the vaults, because I think that can actually help us a lot with some of the little blind spots or some of the little lack of like usability issues with vaults, right? Especially sharing keys and scaling it, and of course that together with this we need to just really fine tune the deployment of SGSend, the refactoring, and actually do a proper multi-cloud, multi-region, proper CI pipeline, all integrated, all the way from dev to prod and testing and all that jazz, because now we can, and also leveraging the visibility, which is also why the observability that we're doing here is so important, right? So cool. And of course, together with this, we now also get the CRM to have and get the team to start to send that and send the email. So that's kind of the focus where we are today.",
+    "session": "https://claude.ai/code/session_015gaHdc5WjbPFDfv3Y5PQNZ",
+    "event_uuid": "8e1470d5-0d37-4998-abac-3578253ecd56",
+    "at": "2026-12-04T11:23:55Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events and get_event at 2026-12-04T11:31:20Z"
+   },
+   {
+    "dinis_words": "Oh yeah, there was one more I forgot to mention that I want us to have a cell for. And again, this is all like if you don't have a cell already existed, is the focus on services and the focus on delivering self-contained services on top of what we do, which could be a website review, could be a document review, could be an analysis, could be a visualization, could be a video, could be security assessments, etc., which is basically the next level of websites, and which is basically where we actually deliver a self-contained either zip or vault to the user, and that's basically the next sort of simplification of delivering, which is using the machine that we have to deliver highly focused services that actually be able to send to people and then sell at a particular price. Because I think we now have all the pieces of the puzzle to do this. For example, we can do Higgs field variations, we can do videos, we can do all that stuff. And I think what happens now is I think we are in a position to bring a lot of this to market, because I think a lot of people, like basically when I show the stuff that I do, clearly we are at the forefront. So let's now sell the output of what we can create. So fundamentally, let's create a factory for services, which is kind of what we've been arriving to, and I think this is probably a very logical step of what we're doing. So can we maybe I should actually have a session where I can just have a couple rounds of defining this. So can you find an agent that I can have a conversation about this, around this sort of factory of services, and map the first ones and the go-to-market strategy, and then we can build the cells around it.",
+    "session": "https://claude.ai/code/session_015gaHdc5WjbPFDfv3Y5PQNZ",
+    "event_uuid": "20eca204-e869-4a80-927e-adf8cfc9f162",
+    "at": "2026-12-04T11:27:10Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events and get_event at 2026-12-04T11:31:20Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:8a41d2fac7515aab",
+ "session": "https://claude.ai/code/session_015gaHdaT2Ek6JgpXAEReWPF",
+ "at": "2026-12-04T11:31:20Z",
+ "status": "in-force",
+ "id": "2026-12-04__dinis-focus-today",
+ "kind": "direction",
+ "item": "Dinis's focuses for today (4 Dec), in addition to the work under way",
+ "detail": [
+  "Send: a cell for the file-sharing service between agents, the next generation of send, on PKI; a website he is thinking will be 'send.sgit', as part of the sgit family; easy to deploy, multi-cloud; position, market and sell it, with the pay-per-use angle 'we introduced in the newspaper'.",
+  "S-harness secure compute, in the S-harness brand: secure compute for agents, secure and scalable access to vaults (sharing keys, scaling); use the current AWS setup as a stepping stone while it is built, then move to native S-harness.",
+  "With it: fine-tune the SG/Send deployment and refactoring, and a proper multi-cloud, multi-region CI pipeline from dev to prod with testing, using the visibility (observability) work.",
+  "CRM: get the team to start sending email.",
+  "Services (11:27:10Z): a cell, if none exists, for a factory of services: self-contained services (website review, document review, analysis, visualisation, video, security assessments and the like) delivered as a zip or vault and sold at a price. He asks for an agent he can have a couple of rounds with to define it, map the first services and the go-to-market, before cells are built."
+ ],
+ "leaves_open": [
+  "The exact domain: his words are 'I'm thinking it's going to be send.sgit'. Not a decision on a name; IaC manages no sgit zone (build/dns-plan.mjs: sovereignwebsite.ai, .org, .site and sovereignweb.site only); sgit.ai is live (pki.sgit.ai, newsroom.sgit.ai) but its DNS is not in IaC. For Dinis.",
+  "Prices: none in his words. 'The newspaper' read as the newsroom (newsroom.sgit.ai), article 'Liquid content needs water' (Dinis, 7 Oct 2026), which says 'pay per use'; that reading is the recorder's. Any price for Send comes from Dinis.",
+  "The AWS pause (~02:12Z): these words set S-harness work on the current AWS setup as a focus but do not say the pause is lifted; not read as a lift here. For Dinis, one line.",
+  "Who starts the cells and the services agent is the maestro's and conductors' (records/2026-12-04__parent-starts.json), not this record's."
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T11:21:43Z",
+ "updated": "2026-12-04T11:31:52Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -311,10 +311,27 @@
    "id": "aws-platform-push",
    "from": "cl-8.aws.conductor@dinis gen 3 (session_015gaHdeQDC5PR1nZiS9cSMY)",
    "what": "Every cl-8 AWS cell session (lambda, security, iam), created with Site__Agent__AWS as source, needs SovereignWebsite/Site__Platform__AWS with push; add_repo was refused in iam session 3 at 02:11Z, word for word: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Dinis ~02:10Z in conductor gen 1's session: \"every AWS agent here needs to have access to that repo, the site platform AWS, because that's how the coordinate work\" (relayed, not read at source by gen 4).",
-   "route": "Dinis 02:56:31Z (records/2026-12-04__send-cell-words.json): not by his visit to each session; there is a documented way. To find: the documented route (e.g. both repositories as sources at session creation by the parent), not a workaround of the refusal.",
+   "route": "Dinis 02:56:31Z (records/2026-12-04__send-cell-words.json): not by his visit to each session; there is a documented way. To find: the documented route (e.g. both repositories as sources at session creation by the parent), not a workaround of the refusal. Found (2026-12-04T11:31:52Z, gen 5, read_documentation github.access): 'A session's repositories are chosen when it starts'; a person adds a repository under Repositories in the environment's settings and starts a session with it selected. create_session takes one source_url, so a parent cannot give both. So the documented route is a person's step.",
    "not_needed_now": "cell paused; lambda and security had it in their gen 1 sessions",
-   "status": "open: find the documented route before asking Dinis",
-   "at": "2026-12-04T11:21:43Z"
+   "status": "for Dinis (route found; needs a person's settings step); only matters once the AWS pause is lifted",
+   "at": "2026-12-04T11:21:43Z",
+   "ask_dinis": "One line: add Site__Platform__AWS (push) to the cl-8 AWS environment's Repositories in settings, so the AWS conductor's new cell sessions start with both; or name another route."
+  },
+  {
+   "id": "send-domain",
+   "from": "cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug), on records/2026-12-04__dinis-focus-today.json",
+   "what": "Dinis 11:23:55Z: \"I'm thinking it's going to be send.sgit\". Which exact name (for example send.sgit.ai), and who holds its DNS? IaC manages only sovereignwebsite.ai, .org, .site and sovereignweb.site (build/dns-plan.mjs); sgit.ai is live (pki.sgit.ai, newsroom.sgit.ai) outside IaC. Nothing to buy is assumed.",
+   "ask_dinis": "One line: the name, and whether sgit.ai's DNS (or another zone) is where it goes.",
+   "status": "for Dinis",
+   "at": "2026-12-04T11:31:52Z"
+  },
+  {
+   "id": "aws-pause-lift",
+   "from": "cl-8.aws.conductor gen 3 (session_015gaHdeQDC5PR1nZiS9cSMY)",
+   "what": "AWS cell paused ~02:12Z while Dinis clarified the strategy. At 11:23:55Z he made S-harness secure compute on the current AWS setup a focus, but did not say resume. The conductor acts only on a signed record (to recycle cl-8.aws.lambda and brief the cell on plan-2026-12-04-sharness.md, Site__Agent__Conductor 11ff19d).",
+   "ask_dinis": "One line: 'AWS pause lifted for S-harness on the current setup: yes' or no.",
+   "status": "for Dinis",
+   "at": "2026-12-04T11:31:52Z"
   }
  ]
 }
