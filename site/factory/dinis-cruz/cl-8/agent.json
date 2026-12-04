@@ -20,7 +20,7 @@
  ],
  "now_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
  "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/restart.md",
- "updated": "2026-12-04T04:30:52Z",
+ "updated": "2026-12-04T04:34:19Z",
  "panel": {
   "cl-8.security@dinis": "session_015gaHdaJQLBk1oWMS6ra58S",
   "cl-8.strategy@dinis": "session_015gaHdaR9tLprcnyqQgdPvZ",
@@ -33,9 +33,9 @@
  },
  "team": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md",
  "account_conductor": {
-  "cl-8.conductor.account@dinis": "session_015gaHdaH8gcxwjxGyHyP14L"
+  "cl-8.account.conductor@dinis": "session_015gaHde9KEfvqqTuoLKHH9q"
  },
  "predecessor": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t (gen 2, recycled 4 Dec past 300k; key retired in site/keys/cl-8.decisions-2.json); gen 1 https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B (key in site/keys/cl-8.decisions-1.json)",
  "generation": 3,
- "parent": "cl-8.conductor.account@dinis (starts and archives this agent, records/2026-12-04__parent-starts.json)"
+ "parent": "cl-8.account.conductor@dinis gen 3 (session_015gaHde9KEfvqqTuoLKHH9q; starts and archives this agent, records/2026-12-04__parent-starts.json); gen 2 session_015gaHdaH8gcxwjxGyHyP14L started gen 3 of this agent"
 }
