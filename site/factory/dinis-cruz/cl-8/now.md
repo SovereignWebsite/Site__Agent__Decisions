@@ -317,3 +317,4 @@ State (2026-12-04T13:20:02Z, gen 6): dns-org-ai added (cl-8.aws.iam gen 5, Site_
 State (2026-12-04T13:21:43Z, gen 6): cl-8.aws.security gen 2's three DNS asks (Site__Agent__AWS 9181d15) added to dns-org-ai as (6) to (8); no record answers them. Its OAuth questions 2 to 5 sit in aws-oauth-focus item (5).
 State (2026-12-04T13:23:00Z, gen 6): send-lambdas added (cl-8.aws.lambda gen 3, Site__Agent__AWS 9c0e726): account, region, shape for send.sgit.ai's Lambdas; no deploy or spend before his answer. Its gen 2 items (images sooner CL8-M-001, studio brief) are its own asks, not in questions.json yet: asked it for their links.
 State (2026-12-04T13:23:26Z, gen 6): cl-8.aws.conductor is gen 4, session_015gaHdcJPtHHKNwrCtitCpD (key Site__Agent__Conductor 6b48203, as reported); replaces gen 3. AWS asks come from it.
+State (2026-12-04T13:23:44Z, gen 6): images-sooner and studio-brief added (cl-8.aws.lambda gen 2's open questions, Site__Agent__AWS 87c4309).

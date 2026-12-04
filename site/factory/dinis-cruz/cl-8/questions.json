@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:23:00Z",
+ "updated": "2026-12-04T13:23:44Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -422,6 +422,24 @@
    "ask_dinis": "Three short answers: which account; eu-west-2 yes or another; the plan's shape yes or no.",
    "status": "for Dinis",
    "at": "2026-12-04T13:23:00Z"
+  },
+  {
+   "id": "images-sooner",
+   "from": "cl-8.aws.lambda gen 3 (session_015gaHdbQM39s4g7i2CPbd2U), from its gen 2",
+   "source": "Site__Agent__AWS 87c4309, site/factory/dinis-cruz/cl-8/lambda/now.md, 'HAND-OVER from generation 2', 'Open questions to Dinis'",
+   "what": "CL8-M-001 (1 hero plate, 3 plane textures for the ephemeral compute pages) is queued with cl-8.maestro for higgsfield.b on account B, waiting for B's weekly reset on Mon 7 Dec unless Dinis says sooner.",
+   "ask_dinis": "One line: sooner (and how), or wait for Mon 7 Dec.",
+   "status": "for Dinis",
+   "at": "2026-12-04T13:23:44Z"
+  },
+  {
+   "id": "studio-brief",
+   "from": "cl-8.aws.lambda gen 3 (session_015gaHdbQM39s4g7i2CPbd2U), from its gen 2",
+   "source": "Site__Agent__AWS 87c4309, site/factory/dinis-cruz/cl-8/lambda/now.md, 'HAND-OVER from generation 2', 'Open questions to Dinis'",
+   "what": "May cl-8.aws.lambda send a brief, through cl-8.maestro, to cl-1.conductor.studio (AgileCell__Studio__Production-Office) for a fuller film of the flows? The studio's rule needs Dinis's yes first.",
+   "ask_dinis": "One line: yes or no to the studio brief.",
+   "status": "for Dinis",
+   "at": "2026-12-04T13:23:44Z"
   }
  ]
 }
