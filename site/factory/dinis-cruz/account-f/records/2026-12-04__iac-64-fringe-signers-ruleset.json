@@ -1,0 +1,22 @@
+{
+ "v": 2,
+ "id": "2026-12-04__iac-64-fringe-signers-ruleset",
+ "kind": "decision",
+ "item": "IaC #64 (head 7aac8f6): a held dev-signers ruleset for PrompTugal__News__Fringe (security finding S-2026-12-04-d)",
+ "decision": "approve",
+ "why": "it only narrows who can push to Fringe's dev, and plans no action now (rulesets_held); it carries out his directions on signed commits; IaC merges in his directions come to cl-6.decisions after security's pass (records/2026-12-03__iac-59-60-61-by-decisions.json)",
+ "security": {
+  "by": "cl-6.security",
+  "pass": "7aac8f6 passes; check name 'signers', GitHub Actions app id 15368; Security 243c6de",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "later": "the one-line PR that makes the ruleset live, after Fringe has the seed and a green signers run on dev, comes to this recorder the same way",
+ "open_for_dinis": "an organisation admin checks who has write on Fringe, including the organisation's base permission (S-2026-12-04-d)",
+ "decided_by": "cl-6.decisions@dinis (narrows access; IaC in his directions)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T20:51:47Z",
+ "expires": null,
+ "status": "in-force (to merge)"
+}
