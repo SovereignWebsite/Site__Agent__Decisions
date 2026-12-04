@@ -22,13 +22,15 @@
   "repo": "PrompTugal/PrompTugal__Agent__ABP",
   "commit": "fdb2b24287fdb822b6fb2979dd3b270ca2278b93",
   "version": "1.7.207",
-  "collector": "cl-6.data e02d74b"
+  "collector": "cl-6.data e02d74b",
+  "also_at": "d399b50341bea0aa7edfd8ea385f71feff6562ce (v1.7.208): P83 text unchanged from fdb2b24, as cl-6.abp reports; only P69 and P61 notes changed"
  },
  "conditions_from_rights": "Addenda 8 (7d54b59) and 9: /api/ and /s/resources/ only (no search, login or admin paths); one request at a time; API 2 s apart, files 10 s apart; honour Retry-After; first 429 stops the day; identifying user agent; open licences only with credit and read date; stop on any change of robots.txt, on a group naming Claude or Anthropic, on 403, 429, a challenge or a redirect, or if the operator asks",
  "security": {
   "by": "cl-6.security",
   "pass": "P83 text and the collector patch pass; Security 5f98a42",
-  "confirmed_to_recorder": "directly by message"
+  "confirmed_to_recorder": "directly by message",
+  "detail": "security read the live robots.txt at 15:14Z (526 bytes, prefix 9e4680b71d436288, no Claude group); collector patch e02d74b (a66cbb70)"
  },
  "rights": {
   "by": "cl-6.rights",
@@ -40,5 +42,13 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-04T15:15:23Z",
  "expires": null,
- "status": "in-force (to apply)"
+ "status": "in-force (to apply)",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-04T15:15:42Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "also bound to d399b50, where P83's text is unchanged"
+  }
+ ]
 }
