@@ -1,0 +1,84 @@
+{
+ "v": 2,
+ "id": "2026-12-04__tools-cell-final",
+ "kind": "instruction",
+ "agent": "cl-8.conductor.tools@dinis",
+ "agent_session": "session_015gaHddQeT7QWt6cZ5W8Lpa",
+ "replaces": "records/2026-12-04__tools-cell-start.json (60b98fe), with the panel's conditions folded in",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/tools/requests/2026-12-04__tools-cell-start.json",
+ "actions": [
+  {
+   "id": "1",
+   "action": "Attach with push AgentiCCells__Site__Video-Recorder now; AgentiCCells__Site__Tools only when a task there exists. Dev only; no .github, settings or main.",
+   "conditions": [
+    "Confirm each repository's owner first; if outside the SovereignWebsite and PrompTugal organisations, Dinis decides.",
+    "Record each one's visibility and runner type in your now.md before the first push; if private or on non-standard runners, tell cl-8.accountant first."
+   ]
+  },
+  {
+   "id": "2",
+   "action": "The Video Recorder's site keeps growing in AgentiCCells__Site__Video-Recorder; Dinis may move it."
+  },
+  {
+   "id": "3",
+   "action": "Request the cell repository SovereignWebsite/AgileCell__Tool__SGraph-Tools from IaC through cl-8.factory, public with standard runners, like the other cells (or back to the panel)."
+  },
+  {
+   "id": "4",
+   "action": "Start workers for the Video Recorder one at a time as work exists: the site worker first; bug fixing and QA when there is something to fix or test. Each with its own agent repository as source_url, lifetime named, no connectors, tokens or wakes.",
+   "conditions": [
+    "Before the first worker, read Dinis's mandate for the tools cell at source in cl-8.maestro's session (it was relayed)."
+   ]
+  }
+ ],
+ "product_conditions": [
+  "Recorded media stays in the browser unless the person chooses to save or send it; no third-party upload, analytics, cookies, tracking or script that can read the stream.",
+  "Any change to capture, storage, upload or the CSP is reviewed by cl-8.security before merge.",
+  "No recording of a real person is committed to any repository, issue or message; tests use synthetic media or the owner's own recordings made for that purpose.",
+  "The site says in plain words what it records, where it is kept and how to delete it, before it is published for others.",
+  "Keep a list of fixes with their commits so they can be offered upstream later; any upstream offer to the-cyber-boardroom comes back to the panel first."
+ ],
+ "authority": {
+  "type": "panel",
+  "block": "blocks/2026-12-04__block-06.json",
+  "result": "five of five agree (with conditions); every condition narrows; no disagreement",
+  "opinions": [
+   {
+    "by": "cl-8.security@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/aef8e58/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-06.json",
+    "commit": "aef8e58",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.strategy@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/7235735/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-06.json",
+    "commit": "7235735",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.maestro@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/60a4f16/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-06.json",
+    "commit": "60a4f16",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.accountant@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/9bff011/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-06.json",
+    "commit": "9bff011",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.counsel@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/639ce28/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-06.json",
+    "commit": "639ce28",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   }
+  ]
+ },
+ "decided_by": "cl-8.decisions@dinis under delegation v2, underwritten by the full panel",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:59f22ec1bbc6a102",
+ "session": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
+ "at": "2026-12-04T03:16:59Z",
+ "status": "in-force"
+}

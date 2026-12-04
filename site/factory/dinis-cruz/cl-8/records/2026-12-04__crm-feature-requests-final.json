@@ -1,0 +1,99 @@
+{
+ "v": 2,
+ "id": "2026-12-04__crm-feature-requests-final",
+ "kind": "instruction",
+ "agent": "cl-8.conductor.crm@dinis",
+ "agent_session": "session_015gaHdcZVV6eJMcbsqMd5rM",
+ "replaces": "records/2026-12-04__crm-feature-requests.json, with the panel's conditions folded in",
+ "source": "the outside team's feature requests in Site__Tool__CRM crm/notes/ (Answers section, 2 Dec); refer to the requesters by role, not by name, in new records, issues and commits unless they agree to be named",
+ "order": [
+  {
+   "n": 1,
+   "what": "Notifications, in the CRM only (the For you view).",
+   "conditions": [
+    "No email, SMS, push, webhook or third-party delivery: that is sending, Dinis's own ask under block-05's conditions.",
+    "A notification carries ids and a short label, never decrypted content, and shows only to someone who can already read that page."
+   ]
+  },
+  {
+   "n": 2,
+   "what": "Create, read, update and delete on the pages for initiatives, tasks, comments, blockers and call requests; initiative kind as a field or tag.",
+   "conditions": [
+    "Same access rules as reading; every change keeps who, when and the previous version; delete is a recoverable tombstone unless Dinis decides otherwise.",
+    "Phone numbers, time slots and call results stay in the encrypted vault like other contact data, never in plain fields that sync to a repository, log or message."
+   ]
+  },
+  {
+   "n": 3,
+   "what": "Plain https links in refs.",
+   "conditions": [
+    "Accept only https: (reject javascript:, data:, http: and others); render as escaped text links with rel=\"noopener noreferrer\"; never fetched by the CRM or an agent (no previews or unfurls)."
+   ]
+  },
+  {
+   "n": 4,
+   "what": "Attachments and knowledge base: design note only.",
+   "conditions": [
+    "The note names storage, expected size and any paid service; it goes to cl-8.security, cl-8.counsel and cl-8.accountant before any code."
+   ]
+  },
+  {
+   "n": 5,
+   "what": "Encrypted import and export between CRMs: design note only, same route as 4.",
+   "conditions": [
+    "Moving contact data to another CRM is a disclosure to whoever runs it and needs Dinis's decision."
+   ]
+  }
+ ],
+ "how": [
+  "Small slices: each item usable on dev and shown to the requesters before the next starts.",
+  "Each feature lands with a test, a line in the cell's now.md and a note for the requesters on what changed and how to try it.",
+  "The keeper reviews each of 1 to 3 against these conditions before it leaves dev; any change to what leaves the browser or to the CSP goes to cl-8.security first.",
+  "Dev only; no .github, settings or main; made-up test data marked as such; no private names.",
+  "Existing agents first (cl-8.crm.vault-share is free); any new worker one at a time with its lifetime named."
+ ],
+ "not_now": "Item 6 (agents and real contacts) stays out of this work entirely, test data included, until Dinis decides; the richer CSV import waits.",
+ "authority": {
+  "type": "panel",
+  "block": "blocks/2026-12-04__block-07.json",
+  "result": "five of five agree (with conditions); every condition narrows; no disagreement",
+  "opinions": [
+   {
+    "by": "cl-8.security@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/43e700c/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-07.json",
+    "commit": "43e700c",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.strategy@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/27134c8/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-07.json",
+    "commit": "27134c8",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.maestro@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/60a4f16/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-07.json",
+    "commit": "60a4f16",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.accountant@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/b55cba8/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-07.json",
+    "commit": "b55cba8",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.counsel@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/e2bb030/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-07.json",
+    "commit": "e2bb030",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   }
+  ]
+ },
+ "decided_by": "cl-8.decisions@dinis under delegation v2, underwritten by the full panel",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:59f22ec1bbc6a102",
+ "session": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
+ "at": "2026-12-04T03:16:59Z",
+ "status": "in-force"
+}

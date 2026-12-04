@@ -1,0 +1,74 @@
+{
+ "v": 2,
+ "id": "2026-12-04__recycle-starters-final",
+ "kind": "rule",
+ "replaces": "records/2026-12-04__recycle-starters.json (same rule, panel conditions folded in; starts already made under it stand)",
+ "item": "Who starts a successor when a cl-8 agent is recycled, and how the handover runs",
+ "starters": "cl-8.maestro starts conductors; cl-8.conductor.account starts account-wide agents (cl-8.factory, cl-8.decisions, the panel, cl-8.abp, cl-8.jml, cl-8.observability); a cell conductor starts its own cell's agents. If the starter is past 300k, its own successor comes first or cl-8.maestro starts in its place. If the named starter's create_session is refused by its own session check, the agent may start its own successor from its restart.md (worked for cl-8.conductor.observability, 03:06:23Z); the refusal is quoted to cl-8.decisions, never routed round.",
+ "order": "At a natural break, not mid-task; furthest past 300k and most active first; not all at once; pause if rate_limit_info is not 'allowed'.",
+ "before": [
+  "The outgoing agent commits now.md and restart.md current and finishes or hands over any open item, so the successor starts from the repository.",
+  "Any open condition on personal data, consent or terms it holds is written in its now.md."
+ ],
+ "successor_prompt": [
+  "Opens with its home repository as source_url, this record, clone by default, the key-vouching step and the no-auto-compaction rule; nothing wider than the outgoing session's brief.",
+  "May say it is authorised to attach its own Site__Agent__<Role> with push; this does not change its session's permission check, and a refusal is quoted.",
+  "Carries no transcript content, personal data, private names, keys or tokens; links and commit ids only."
+ ],
+ "handover": [
+  "The successor reads its own area (restart.md, now.md, setup.json); it opens the outgoing transcript only for an item its now.md names as raised with Dinis there.",
+  "The outgoing session accepts a successor key only from the session id the starter announced, checking the key file's session and agent fields.",
+  "The swap commit touches only the key files and the agent's own area; the old key is kept as <name>-<n>.json, status retired, never deleted. If the outgoing session can no longer sign, no delete-then-add: the swap goes to Dinis.",
+  "The outgoing title goes to ⚫; it is archived as soon as the successor's first signed commit verifies against the new key, not left idle; the starter (or the agent, on self-start) records the archive."
+ ],
+ "authority": {
+  "type": "panel",
+  "block": "blocks/2026-12-04__block-06.json",
+  "result": "five of five agree (with conditions); every condition narrows; no disagreement",
+  "opinions": [
+   {
+    "by": "cl-8.security@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/aef8e58/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-06.json",
+    "commit": "aef8e58",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.strategy@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/7235735/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-06.json",
+    "commit": "7235735",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.maestro@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/60a4f16/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-06.json",
+    "commit": "60a4f16",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.accountant@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/9bff011/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-06.json",
+    "commit": "9bff011",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   },
+   {
+    "by": "cl-8.counsel@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/639ce28/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-06.json",
+    "commit": "639ce28",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T03:16:59Z"
+   }
+  ],
+  "also": {
+   "type": "dinis-direct",
+   "dinis_words": "We should be recycling the sessions before that kicks in ... So that you should never kind of allow that to happen.",
+   "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+   "event_uuid": "4c9d4211-6b2e-43f6-b12f-e39272f4bf6e",
+   "at": "2026-12-04T03:03:03Z"
+  }
+ },
+ "decided_by": "cl-8.decisions@dinis, underwritten by the full panel",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:59f22ec1bbc6a102",
+ "session": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
+ "at": "2026-12-04T03:16:59Z",
+ "status": "in-force"
+}
