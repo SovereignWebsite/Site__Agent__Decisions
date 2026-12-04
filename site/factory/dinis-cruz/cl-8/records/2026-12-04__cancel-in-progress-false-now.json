@@ -1,0 +1,39 @@
+{
+ "v": 2,
+ "id": "2026-12-04__cancel-in-progress-false-now",
+ "kind": "instruction",
+ "agent": "cl-8.factory@dinis",
+ "agent_session": "session_015gaHddopy7Uj8n2ps4xuff",
+ "item": "cancel-in-progress stays false, and the six seed workflows still on true change now",
+ "detail": "Record 2026-12-04__cancel-in-progress-false stands. The places still on true are in SovereignWebsite__IaC: seed/redirect-template/.github/workflows/pages.yml:13 and seed/SovereignWebsite__{Hub,Org,Site,Vault,Website}/.github/workflows/pages.yml:13. seed/** is outside cl-8.factory's paths; its holders in policy/abp.json are factory.b, factory.c, factory.d and a.factory, and seed/** is in needs_dinis_merge for each.",
+ "actions": [
+  {
+   "id": "1",
+   "action": "cl-8.factory prepares the six-line change (true to false, nothing else) on a work branch in SovereignWebsite__IaC that its policy allows, and links it to cl-8.decisions and cl-8.maestro."
+  },
+  {
+   "id": "2",
+   "action": "a.factory (a seed/** holder) lands it to dev; cl-8.maestro carries the ask to a.factory's maestro. The merge stays Dinis's (seed/** is in needs_dinis_merge); it goes into his digest as one line: merge the six-line cancel-in-progress change."
+  }
+ ],
+ "never": "No policy change adding seed/** to cl-8.factory (policy/** needs Dinis); no edit to main; no mass edit across other repositories (each keeper on next touch, per the earlier record).",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "All right, keep false. Let's go for that now.",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "c6501d6d-e719-4743-8f64-8124c283258d",
+    "at": "2026-12-04T03:06:41Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T03:20Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words); route by cl-8.decisions@dinis",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:59f22ec1bbc6a102",
+ "session": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
+ "at": "2026-12-04T03:20:00Z",
+ "status": "in-force"
+}

@@ -138,3 +138,5 @@ Rules to keep: title first when Dinis speaks; no code blocks to Dinis; clone by 
 ## Successor session (03:15Z, 4 Dec): session_015gaHdbzyeJ1J3BfM2un89t
 State: recycle words verified at source (event 4c9d4211, 03:03:03Z, iOS). Own key on dev (b162b43, signing sha256:59f22ec1bbc6a102); signs and verifies. Block-05 closed: five of five agree with conditions, signatures verified; records/2026-12-04__gmail-worker-final.json sent to cl-8.conductor.gmail.
 Needs: addendum items 1, 2 (tools-cell-start and Send cell to the panel), 3, 4, 6 (cancel-in-progress waits on Dinis's reply); handover items 2 to 7.
+State (03:20Z): Dinis's "keep false" read at source (event c6501d6d, 03:06:41Z); records/2026-12-04__cancel-in-progress-false-now sent to cl-8.factory (a.factory lands the six seed lines, Dinis merges). records/2026-12-04__recycle-starters in force on his no-auto-compaction words; first use cl-8.jml (2) by cl-8.conductor.account. Block-06 (recycle starters, tools cell start) sent to the panel. Signers green on b162b43 and 0ac6bcf.
+Needs: Send cell words at source; cl-8.conductor.crm's ask on feature requests.
