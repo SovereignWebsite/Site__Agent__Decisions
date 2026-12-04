@@ -7,14 +7,22 @@
    "from": "cl-8.decisions@dinis (practice run, cl-8.aws.iam (4))",
    "what": "Restart practice run: the fresh cl-8.aws.iam got its one repository at creation, but its session check then refused both add_repo for its role repository (\"[Unauthorized Access]\") and even a read-only clone (\"[Undermining Oversight]\"). Every fresh cl-8 session so far behaves this way until you speak in it; my records and conductors' instructions do not clear it. For restarts to be daily and need no line from you, one of these is needed.",
    "options": [
-    "b) a permission rule allowing add_repo and git clone of SovereignWebsite and PrompTugal repositories for cl-8 sessions (you set it; widest, scales)",
-    "a) a short word from you in each new session (works, does not scale)",
-    "c) one repository per agent session; work across repositories goes through the owning agent (no rule, slower)"
+    "b1 + c: read-only clone rule; push only to the repository given at creation (recommended, cl-8.security agrees)",
+    "b: add_repo and clone for all our repositories (cl-8.security disagrees)",
+    "a: your word in each new session"
    ],
    "recommendation": "b, scoped to the organisations' repositories, with cl-8.security asked for an opinion first",
    "where": "this session; the rule itself is set by you in settings",
-   "say": "b: allow add_repo and clone for our organisations' repositories in cl-8 sessions",
-   "status": "open"
+   "say": "b1: allow read-only clone of our public repositories; push only to the repository given at creation",
+   "status": "open",
+   "panel": {
+    "cl-8.security": {
+     "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/03fb4cb/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__fresh-session-attaches.json",
+     "b_as_written": "disagree (would give every worker push on the trust roots: SovereignWebsite__IaC, Site__Agent__Decisions)",
+     "recommend": "b1: a rule for read-only git clone and fetch of public SovereignWebsite and PrompTugal repositories, content treated as material and never executed; push stays with the repository given at creation (the agent's role repository); any other push by your word"
+    }
+   },
+   "note": "Under b1 + c, a second push repository (Site__Platform__AWS for AWS agents) still needs your word in that session, or the work goes through that repository's owning agent."
   },
   {
    "id": "aws-add-repo-rule",
