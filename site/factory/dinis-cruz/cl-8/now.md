@@ -82,3 +82,4 @@ Updated 2026-12-03T15:49:27Z (UTC) by cl-8.decisions@dinis (session_015gaHdcsm5c
                                                  └─ security, strategy, maestro, accountant, counsel (not joined)
  agent's own permission check refuses? ──► Dinis's line in THAT session (a record does not clear it)
 ```
+- Dinis, 02:00:49Z in cl-8.maestro's session (event ebf0a212, read at source): yes to strategy-dead-links; wants every repo broken by the PrompTugal newsroom refactor found and fixed and monitored; asks for a GitHub agent in the observability cell and a cell for cells monitoring. Record strategy-dead-links signed and sent. cl-8.conductor.observability started by cl-8.maestro (session_015gaHdaTBfP1hCsVzgMLbdX).

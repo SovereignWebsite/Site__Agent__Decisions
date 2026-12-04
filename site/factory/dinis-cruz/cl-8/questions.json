@@ -25,7 +25,7 @@
    ],
    "where": "this session (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B); cl-8.strategy may also need the same line in its own session if its check refuses the write",
    "say": "yes: cl-8.strategy unlinks the 5 dead PrompTugal links in strategy.b's and strategy.d's pages in Site__Agent__Strategy",
-   "status": "open"
+   "status": "answered by Dinis in cl-8.maestro's session, 02:00:49Z (event ebf0a212, read at source): record 2026-12-04__strategy-dead-links"
   },
   {
    "id": "factory-push",

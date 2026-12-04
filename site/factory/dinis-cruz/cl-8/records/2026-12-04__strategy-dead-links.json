@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-04__strategy-dead-links",
+ "kind": "instruction",
+ "agent": "cl-8.strategy@dinis",
+ "agent_session": "session_015gaHdegf9H28BaMyWdBy8s",
+ "action": "In SovereignWebsite/Site__Agent__Strategy (dev): unlink the 5 anchors to PrompTugal/PrompTugal__News__Website paths that answer 404 (accounts/b/market, accounts/b/use-cases/twin-backups, accounts/d/briefs/deciding-in-your-area, accounts/d/index.html twice), keep their labels, note the 404, change nothing else. Tell strategy.b's and strategy.d's owners by the commit body. Check the Pages run after the push.",
+ "why": "Every Pages run on Site__Agent__Strategy dev red since 3 Dec 15:48Z; cause: the PrompTugal newsroom refactor (Dinis).",
+ "also": "Dinis wants every repository with links broken by the newsroom refactor found and fixed, and monitoring for it: cl-8.maestro started cl-8.conductor.observability (session_015gaHdaTBfP1hCsVzgMLbdX) for a cells-monitoring cell.",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yes, that fix is because we refactored the main, newsroom website, which basically means that prompt to go, right? Which is fine, but it has a side effect of everything. So we should have picked up and make sure that every single repo is fixed, because we should monitor that. In fact, do we have a GitHub agent, which I think we should add to that observability and that sort of status agent, because I think we need that cell now. It's big enough for observability that cell needs to keep track of it. In fact, we need a cell for cells monitoring, right?",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "event_uuid": "ebf0a212-b217-4c48-b001-e686c695be4b",
+    "at": "2026-12-04T02:00:49Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T02:05Z",
+    "answering": "questions.json strategy-dead-links (commit 4899426), as relayed to him by cl-8.maestro"
+   }
+  ]
+ },
+ "if_refused": "if your session's own check refuses the write, quote it to me and cl-8.maestro; Dinis's line in your session clears it",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:05:00Z",
+ "status": "in-force"
+}
