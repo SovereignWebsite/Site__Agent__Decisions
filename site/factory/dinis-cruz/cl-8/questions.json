@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T11:31:52Z",
+ "updated": "2026-12-04T11:54:34Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -332,6 +332,15 @@
    "ask_dinis": "One line: 'AWS pause lifted for S-harness on the current setup: yes' or no.",
    "status": "for Dinis",
    "at": "2026-12-04T11:31:52Z"
+  },
+  {
+   "id": "services-open",
+   "from": "cl-8.maestro gen 5 (session_015gaHdajt19RHTLMM7xYs4X), from cl-8.strategy's map (Site__Agent__Strategy 8458d8e)",
+   "what": "Not in Dinis's words (records/2026-12-04__services-factory.json): (a) who signs off a delivery before it goes out; (b) whether outside private people may request in the beta (rules hold: no private person named without consent, static site, no cookies or tracking); (c) the intake: a static form cannot take requests without a server, so requests arrive by vault (his words: 'the request should be tracked in a vault') or another route; (d) which App is on SovereignWeb-Site, and SovereignWeb-AI and SovereignWeb-Org.",
+   "recommendation": "(a) Dinis signs off in the beta; (b) internal requesters only in the beta, as his words put internal use first; (c) vault intake; (d) cl-8.services.conductor checks by API what it can reach and reports, before anyone asks him.",
+   "ask_dinis": "One line on (a) to (c), or 'as recommended'.",
+   "status": "for Dinis (through cl-8.maestro), after (d) is checked",
+   "at": "2026-12-04T11:54:34Z"
   }
  ]
 }

@@ -1,0 +1,82 @@
+{
+ "v": 2,
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "All right, cool. So let's have a thread about this. So I think that we should name this around sovereign web, and we could sell this as part of the sovereign web world. I'm not sure we need a new domain for this. So this could be services, right? Around sovereign web, and is the packaging of very specific services. Like, I think we should start with things like security review. We start with a website review, infographic generation, video generation, and website creation, right? If you think about it, the website creation is a service because it's a beginning, middle, and ending, right? And then what we need to do is just map the workflow. I'm not sure we should name the price for now. I think we should say it's beta. Let's just get demand first. I think we always do the price and then we haven't sold much. So, and then what I'll do is I'll use this, but also I think what we're also going to do is we're going to use this internally. So what we do is we basically give a budget, or basically give the ability for any of them, our agents here to ask for that, or even I ask for that, and then we'll do. And then we'll publish all of that because everything is public, right? So if you think about it, we're already doing this. We just need to do it in a more public way. So we get to define the service. So we need to map out the requirement, the service, the workflow, and the creation of all that stuff. Because in a way, when I do a website or do something for free right now, telematics is a service. So what do you think?",
+    "session": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9",
+    "event_uuid": "d87824bc-0c05-45d0-8516-e15e5aaaeeab",
+    "at": "2026-12-04T11:32:50Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events (subagent of this session, verbatim) at 2026-12-04T11:54:17Z; c38346d1 also read by me with get_event"
+   },
+   {
+    "dinis_words": "Actually, a company review. It's also a good thing. And this is fundamentally is just wiring up Claude and then ChatGPT In fact, ChatGPT would be great for this because I have an account there and I can just, it's still not maximizing it. So we could leverage that to create a lot of this stuff. And then we basically have our agentic factory producing this, right? I think we should call it a factory. I think I like that because that's what we're building. So maybe we have factory.services. Unless you can think of a domain or a better name for this. But I feel like you can zoom in within the current domains we have. Do you think we should call it factory.sk.ai? And let's not worry about budgets for now. Now, so the request should be tracked in a vault. That's the way to do it. But that's our delivery mechanism, right? And that's, because remember that what we do is, this is where it's connected to sovereign. I think that's very important. That we don't just deliver the result, we deliver the prompt. We deliver everything we created from it. And in most cases, we also deliver a way to continue and replicate it. So, for example, when we deliver an infographic, we just don't deliver the infographic. We deliver like a mini vault, a mini website, and we deliver the flow of it in terms of what got created. Kind of like when we talk about agent behavior policies, right? In fact, we should also sell an agent behavior policy, of course. That's also something we sell. In fact, we already have a full-blown e-commerce website that we're going to be building, right? You know, there's a conversation about that, so we can then put that there.",
+    "session": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9",
+    "event_uuid": "d3063fb3-e7c2-42ee-bc07-f67341c7019d",
+    "at": "2026-12-04T11:36:17Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events (subagent of this session, verbatim) at 2026-12-04T11:54:17Z; c38346d1 also read by me with get_event"
+   },
+   {
+    "dinis_words": "So don't worry about the budget, right? We have plenty of sessions. In fact, part of what we will do eventually is to track and map an accountant, how much it takes us. I think what's interesting about this is that we already have a lot of need for this. This is just productizing that need. For example, I want to do security reviews to what we're doing. We're building websites almost every day now. We're creating infographics, we create videos. So we already do all this stuff, right? So what we need to do is just start to, again, productizing this and doing like end-to-end. And this becomes almost our official way of asking this stuff. So what it means that instead of just me going to an agent and going, hey, can you do this video, right? And do this, we now start to create this. Even the production studio comes through this, right? And then we'll see, right? Then we try to price it and we just figure out how much it costs and what's our unit of cost, right? To deliver this, which fundamentally is all the tokens used to create that particular service. Okay, so I think here we have 3 domains that we're going to use, which basically connect the dots, right? We're going to use sovereignweb.org for the defining of the principles, defining the ideas, basically allowing people to replicate this, because people should be replicating this internally. And again, remember that we will sell customizations of that. So we sell customizations of the .org situation. So the org has all the logic, all the setup, all the configurations, all the materials, etc. We have the sovereignweb.ai, which is the one that is going to sell this. And we have the sovereign.web.sites for examples. So the site is when we actually create public websites of this. So that's when we actually can publish stuff, right? Which we use already. So we just connect to that, right? If you think about it, that's already happening. And yes, but then the factory makes sense to be on that site because that's the one that is creating it, the sites, right? And in fact, the first one that you have is already the setup of this, right? So if you think about it, your first example, end-to-end, is actually what we're doing here to explain this and to create the first versions of these websites. So if you think about it, the first version of these websites needs to be set up here, which basically means we need to have a new infrastructure for this, which basically manages this all, right? So this needs to be completely independent from what we're doing. With the other stuff. In terms of the other agents, right? This needs to be a self-contained environment.",
+    "session": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9",
+    "event_uuid": "f57dc19e-64ee-42dc-b303-4af77108792f",
+    "at": "2026-12-04T11:41:04Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events (subagent of this session, verbatim) at 2026-12-04T11:54:17Z; c38346d1 also read by me with get_event"
+   },
+   {
+    "dinis_words": "so annoyingly SovereignWeb and Sovereign-Web Github organisations is taken, but SovereignWeb-AI and SovereignWeb-Org and\nSovereignWeb-Site\n\nwhich match the ones I have\n\nwhich ones should I create (all 3?)",
+    "session": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9",
+    "event_uuid": "caa7553c-6024-4a6e-b058-d992fb165067",
+    "at": "2026-12-04T11:45:18Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events (subagent of this session, verbatim) at 2026-12-04T11:54:17Z; c38346d1 also read by me with get_event; text block only, screenshots not reproduced"
+   },
+   {
+    "dinis_words": "ok, created all three, App installed on SovereignWeb-Site",
+    "session": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9",
+    "event_uuid": "4d75f76a-fbaa-457a-9097-0aa1cad9fab0",
+    "at": "2026-12-04T11:49:49Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events (subagent of this session, verbatim) at 2026-12-04T11:54:17Z; c38346d1 also read by me with get_event; text block only, screenshots not reproduced"
+   },
+   {
+    "dinis_words": "so you can now ask the maestro to create the cell right?",
+    "session": "https://claude.ai/code/session_015gaHdcDJJKCov5a4S1bRT9",
+    "event_uuid": "c38346d1-2da6-44fe-862d-3bbcaef6a26d",
+    "at": "2026-12-04T11:50:01Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events (subagent of this session, verbatim) at 2026-12-04T11:54:17Z; c38346d1 also read by me with get_event"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:8a41d2fac7515aab",
+ "session": "https://claude.ai/code/session_015gaHdaT2Ek6JgpXAEReWPF",
+ "at": "2026-12-04T11:54:17Z",
+ "status": "in-force",
+ "id": "2026-12-04__services-factory",
+ "kind": "direction",
+ "item": "The factory of services (focus 3 of records/2026-12-04__dinis-focus-today.json), as Dinis shaped it with cl-8.strategy gen 3",
+ "detail": [
+  "Named around Sovereign Web and sold as part of it; 'I think we should call it a factory'.",
+  "First services: security review, website review, infographic generation, video generation, website creation; also company review and agent behaviour policies.",
+  "Beta, no price for now: 'Let's just get demand first.' Unit of cost later: the tokens used to create the service. 'Don't worry about the budget.'",
+  "Used internally first: agents, and Dinis, ask for services through it; the official way of asking, the production studio included; published, since everything is public.",
+  "Requests are tracked in a vault; delivery is a vault: the result, the prompt, everything created, and a way to continue and replicate it (for an infographic, a mini vault and mini website with the flow).",
+  "Three domains: sovereignweb.org for principles and replication (customisations sold), sovereignweb.ai to sell, the .site domain for published examples; the factory sits on the site side.",
+  "A new, self-contained environment, independent of the other agents' work.",
+  "GitHub organisations SovereignWeb-AI, SovereignWeb-Org and SovereignWeb-Site created by Dinis; the App installed on SovereignWeb-Site (11:49:49Z).",
+  "He asks that the maestro create the cell (11:50:01Z); cl-8.maestro gen 5 reports starting cl-8.services.conductor@dinis gen 1, session_015gaHda2gXZVF5MnamQUQdb (not checked by me)."
+ ],
+ "supersedes_in_part": "records/2026-12-04__dinis-focus-today.json, focus 3's 'sold at a particular price': for now beta, no price (11:32:50Z).",
+ "leaves_open": [
+  "Which App 'App installed' means (the Claude GitHub App or agenticcells-site-factory) and whether SovereignWeb-AI and SovereignWeb-Org have it: from his words alone, not known.",
+  "The exact host name for the factory: he mused 'factory.services' and 'factory.sk.ai', then placed the factory on the .site side; no host decided.",
+  "Who signs off deliveries; outside private requesters; a static intake (from cl-8.strategy's map, Site__Agent__Strategy 8458d8e, not read by me)."
+ ]
+}
