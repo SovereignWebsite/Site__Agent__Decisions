@@ -2,13 +2,13 @@
  "agent": "cl-8.decisions@dinis",
  "account": "cl-8 (Claude account 8)",
  "role": "Decisions agent for Claude account 8. Gathers cl-8's decision requests, prepares each for Dinis as one line to say, and records his verified words in signed records. Decides nothing in his name until he delegates in this session.",
- "session": "https://claude.ai/code/session_015gaHdej5FnnKNiVs2KMuJf",
- "started_by": "cl-8.account.conductor@dinis gen 3 (session_015gaHde9KEfvqqTuoLKHH9q), records/2026-12-04__parent-starts.json",
+ "session": "https://claude.ai/code/session_015gaHdaT2Ek6JgpXAEReWPF",
+ "started_by": "cl-8.account.conductor@dinis gen 4 (session_015gaHdcLuCbFVF89fH5VnSP), records/2026-12-04__parent-starts.json",
  "reports_to": "cl-8.maestro@dinis (gen 3, session_015gaHdc5WjbPFDfv3Y5PQNZ)",
  "keys": "https://decisions.agents.sovereignweb.site/keys/cl-8.decisions.json",
- "fingerprint": "sha256:cb23c15eaed47749",
- "signing_key": "sha256:4dff4cfa7b02752f",
- "key_commit": "0e9b907",
+ "fingerprint": "sha256:8d3d1ca05143658f",
+ "signing_key": "sha256:8a41d2fac7515aab",
+ "key_commit": "0eb18be",
  "status": "active; onboarding; no delegation",
  "delegation": null,
  "area": "https://decisions.agents.sovereignweb.site/factory/dinis-cruz/cl-8/",
@@ -20,7 +20,7 @@
  ],
  "now_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
  "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/restart.md",
- "updated": "2026-12-04T05:17:13Z",
+ "updated": "2026-12-04T11:25:00Z",
  "panel": {
   "cl-8.security@dinis": "session_015gaHda9ej7JdDUENo5DZCf",
   "cl-8.strategy@dinis": "session_015gaHdcDJJKCov5a4S1bRT9",
@@ -36,6 +36,6 @@
   "cl-8.account.conductor@dinis": "session_015gaHde9KEfvqqTuoLKHH9q"
  },
  "predecessor": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t (gen 2, recycled 4 Dec past 300k; key retired in site/keys/cl-8.decisions-2.json); gen 1 https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B (key in site/keys/cl-8.decisions-1.json)",
- "generation": 4,
+ "generation": 5,
  "parent": "cl-8.account.conductor@dinis gen 3 (session_015gaHde9KEfvqqTuoLKHH9q; starts and archives this agent, records/2026-12-04__parent-starts.json); gen 2 session_015gaHdaH8gcxwjxGyHyP14L started gen 3 of this agent"
 }
