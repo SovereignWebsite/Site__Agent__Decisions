@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-03T14:02:50Z",
+ "updated": "2026-12-04T08:51:29Z",
  "items": [
   {
    "id": "delegation",
@@ -10,9 +10,9 @@
   },
   {
    "id": "crm-cell-permissions",
-   "what": "The CRM cell is held up by the sessions' automatic permission check, and restarting does not fix it: with the same pre-approval, historian, ontologist, librarian and qa attached everything, while llm and sherpa were refused add_repo ('[Unauthorized Access]', or an approval request closed with no answer); llm was also refused writing its checklist and running a check script ('[Undermining Oversight]') and its first push ('[Destructive or Unwanted Actions]'); the conductor's create_session was refused for vault-app and keeper-2 ('[Undermining Oversight]'). None was retried or worked around. Only a permission setting fixes this, and it is yours.",
+   "what": "The CRM cell is held up by the sessions' automatic permission check, and restarting does not fix it: with the same pre-approval, historian, ontologist, librarian and qa attached everything, while llm and sherpa were refused add_repo ('[Unauthorized Access]', or an approval request closed with no answer); llm was also refused writing its checklist and running a check script ('[Undermining Oversight]') and its first push ('[Destructive or Unwanted Actions]'); the conductor's create_session was refused for vault-app and keeper-2 ('[Undermining Oversight]'). None was retried or worked around. Only a permission setting fixes this, and it is yours. New on 4 Dec (about 08:51 UTC): attaching the cell's own new repository SovereignWebsite/AgileCell__Tool__CRM with push is refused in the onboarding, admin-dev ('[Unauthorized Access]') and sherpa ('[Undermining Oversight]') sessions; the conductor's own attach worked. That repository's CLAUDE.md requires each agent to publish its own key there, so nobody can do it for them: without this rule the cell cannot use its own repository.",
    "where": "the permission settings for those sessions; or answer each refusal in its own session",
-   "say": "(a settings change) a permission rule for the CRM cell's sessions allowing: add_repo with push for SovereignWebsite repositories; running node scripts in their repositories; and create_session in cl-4.conductor.crm's session (session_015gaHdbCdadytR9EjE8f6TB)"
+   "say": "(a settings change) a permission rule for the CRM cell's sessions allowing: add_repo with push for SovereignWebsite repositories (AgileCell__Tool__CRM, Site__Tool__CRM, Site__Agent__CRM and each agent's own home); running node scripts in their repositories; and create_session in cl-4.conductor.crm's session (session_015gaHdbCdadytR9EjE8f6TB)"
   },
   {
    "id": "crm-import-vault",
