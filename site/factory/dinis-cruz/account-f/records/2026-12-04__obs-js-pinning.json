@@ -1,0 +1,22 @@
+{
+ "v": 2,
+ "id": "2026-12-04__obs-js-pinning",
+ "kind": "decision",
+ "item": "cl-6.data's obs.js pinning patch (Agent__Data 1c47ba4, sha256 349b8638...): the existing page-view script on data.promptugal.news sends nothing unless the endpoint and recipient key match pins; a dead footer link to /account/ fixed",
+ "decision": "approve",
+ "why": "it only narrows what an existing script may send (this role may decide what narrows access); it neither keeps nor removes obs.js, which rests on Dinis's 18 Nov word (not read at source here)",
+ "security": {
+  "by": "cl-6.security",
+  "finding": "S-2026-12-04-c",
+  "pass": "Security 5e2db27; closes on post-review of the release",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "open_for_dinis": "whether obs.js stays on data.promptugal.news at all, and who drains its events (visitors' data sealed to account B's conductor key): 'keep obs.js on data.promptugal.news, drained by <role>' or 'drop obs.js from data.promptugal.news'",
+ "decided_by": "cl-6.decisions@dinis (narrows access)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T15:45:50Z",
+ "expires": null,
+ "status": "in-force (to release)"
+}
