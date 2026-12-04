@@ -292,3 +292,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-03T18:34:05Z cl-6.decisions: iOS record r2: Dinis added GitHub App access to PrompTugal__App__iOS (35981b83, 18:33:26Z; relayed as 17:20Z).
 - 2026-12-03T20:50:18Z cl-6.decisions: #60: Dinis deleted CNAME in WebSumit-Edition 18:35:22Z (d88d739, per security); Verified and merge pending.
 - 2026-12-04T07:18:51Z cl-6.decisions: rights Addendum 7 (4b79feb): dados.gov.pt robots.txt now disallows /api/ and /s/ for all agents; new reads on HOLD; data read on 3 Dec stays frozen. Put to Dinis (overriding a robots disallow is his, as for Wikimedia; not S3).
+- 2026-12-04T07:19:51Z cl-6.decisions: promptugal.news now serves the new site (security 49b1db4); #60 merge to align IaC.

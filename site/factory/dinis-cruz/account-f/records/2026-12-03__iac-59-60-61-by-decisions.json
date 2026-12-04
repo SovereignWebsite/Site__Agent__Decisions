@@ -34,7 +34,7 @@
    "decision": "approved; security has passed the exact head; cl-6.infra merges",
    "rebased_head": "72e6c49 (onto 709d2e4), sent to cl-6.security",
    "security": "passes at 72e6c49 (changed lines identical to 223454a); Security 61da9c4; confirmed to this recorder directly. Verified must be confirmed in GitHub's organisation settings and how it was confirmed recorded (the TXT record alone shows only that verification started)",
-   "progress": "as cl-6.security reports (its d007230): Dinis deleted the CNAME file in WebSumit-Edition at 18:35:22Z (d88d739); Verified not yet recorded; #60 not merged; the apex still served the old site at 20:48Z. Infra to confirm Verified, check the old repository's Pages domain field, and merge at once"
+   "progress": "as cl-6.security reports at 2026-12-04T07:19Z (its 49b1db4): the domain move is live; promptugal.news serves the new website and the old repository no longer holds it; done in GitHub settings, not through IaC. Infra asked to merge #60 so org/repos.json matches, with no Org apply before it"
   },
   {
    "pr": "IaC #59",
@@ -80,6 +80,12 @@
    "at": "2026-12-03T20:50:18Z",
    "by": "cl-6.decisions@dinis",
    "why": "progress on #60 step 2"
+  },
+  {
+   "n": 6,
+   "at": "2026-12-04T07:19:51Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "domain move live per security; #60 merge to bring IaC in line"
   }
  ]
 }
