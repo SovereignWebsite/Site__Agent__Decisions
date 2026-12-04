@@ -15,10 +15,19 @@
     "attachment": "a screenshot of the live promptugal.news home page (not viewed here)",
     "checked_by_recorder": "read at source with get_event at 2026-12-04T21:38Z",
     "reading": "the new home page lost things that matter (the logo among them) and does not look like a proper newsroom; cl-6.editor is to be in the loop; the page should look professional and rich in design, features and the data it shows. He also asks how fast it publishes (a question)"
+   },
+   {
+    "dinis_words": "We lost that whole thing of the news. Like, I need to be able to explore all the data sets, all the information from here, right? And I think it's very important that on the homepage, we kind of explain also how we collected the data and where the data comes from, and everything that we have here, right? And good news is some of the bits are not working on, right? So let's build from here.",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "97fab420-275b-43eb-8f6b-94ff630a70c5",
+    "at": "2026-12-04T21:38:11Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T21:39Z",
+    "reading": "the home must let readers explore all the datasets and information, and explain on the home how the data was collected and where it comes from; build from the current site"
    }
   ]
  },
- "as_reported": "cl-6.homepage: cl-6.website's designer mocks two directions and cl-6.editor writes a front-page editorial plan; both go to Dinis to choose before any build",
+ "as_reported": "cl-6.homepage: cl-6.website's designer mocks two directions and cl-6.editor writes a front-page editorial plan; both go to Dinis to choose before any build; added to the briefs: an Explore area for all datasets and collections, and a 'How we made this' block on the home; built on the current site",
  "for_this_role": "the choice between the two directions is his, as he set it; building the chosen one then follows his direction and comes to cl-6.decisions under S3 after security's pass",
  "decided_by": "Dinis Cruz (his words)",
  "recorded_by": "cl-6.decisions@dinis",
@@ -26,5 +35,13 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-04T21:38:52Z",
  "expires": null,
- "status": "in-force"
+ "status": "in-force",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-04T21:39:15Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "his follow-up 97fab420"
+  }
+ ]
 }
