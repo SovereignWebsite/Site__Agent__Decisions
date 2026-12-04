@@ -225,3 +225,4 @@ Open, in order:
 5. Not told I am gen 3: conductor.gmail (no session id known).
 Rules to keep: never route round a refusal; clone by default; no private names; do not copy the token-like string at the end of Dinis's 04:33:51Z message anywhere.
 State (2026-12-04T05:15:47Z): block-09 closed five of five; records/2026-12-04__b-padel-move-final.json signed (split: repositories now, sealed keys after Dinis confirms in a cl-8 session). Gen 4 started: session_015gaHdej5FnnKNiVs2KMuJf.
+State (2026-12-04T05:16:34Z): key swap to gen 4 (session_015gaHdej5FnnKNiVs2KMuJf, signing sha256:4dff4cfa7b02752f) committed by gen 3, signed with gen 3's key; gen 3 key retired as site/keys/cl-8.decisions-3.json. Padel conductor gen 2 holds block-08's role (gen 1 vouched, 20d2628); proposed names in Site__Agent__Conductor 79e1312 b-move.md.
