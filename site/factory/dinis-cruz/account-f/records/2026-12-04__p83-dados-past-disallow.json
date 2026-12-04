@@ -1,0 +1,44 @@
+{
+ "v": 2,
+ "id": "2026-12-04__p83-dados-past-disallow",
+ "kind": "approval",
+ "item": "P83: amended stop rule for P59 and P49: readers already granted read dados.gov.pt /api/ and /s/resources/ past the '*' Disallow, under rights' conditions",
+ "decision": "approve",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes keep reading dados.gov.pt and we need to create a mapping and visualisation for each data source",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "f3c8a766-2b2a-4729-8bb7-2aeac1bcea1a",
+    "at": "2026-12-04T15:08:19Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source; part 6 of records/2026-12-04__archive-dados-collection-and-data-first.json",
+    "reading": "his own word to read past the Disallow, as for Wikimedia; not S3"
+   }
+  ]
+ },
+ "grant": {
+  "id": "P83",
+  "repo": "PrompTugal/PrompTugal__Agent__ABP",
+  "commit": "fdb2b24287fdb822b6fb2979dd3b270ca2278b93",
+  "version": "1.7.207",
+  "collector": "cl-6.data e02d74b"
+ },
+ "conditions_from_rights": "Addenda 8 (7d54b59) and 9: /api/ and /s/resources/ only (no search, login or admin paths); one request at a time; API 2 s apart, files 10 s apart; honour Retry-After; first 429 stops the day; identifying user agent; open licences only with credit and read date; stop on any change of robots.txt, on a group naming Claude or Anthropic, on 403, 429, a challenge or a redirect, or if the operator asks",
+ "security": {
+  "by": "cl-6.security",
+  "pass": "P83 text and the collector patch pass; Security 5f98a42",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "rights": {
+  "by": "cl-6.rights",
+  "conditions": "Addenda 8 and 9, sent to cl-6.abp directly"
+ },
+ "decided_by": "cl-6.decisions@dinis on Dinis's word",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T15:15:23Z",
+ "expires": null,
+ "status": "in-force (to apply)"
+}

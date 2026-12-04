@@ -1,0 +1,41 @@
+{
+ "v": 2,
+ "id": "2026-12-04__p61-part2-library-seed",
+ "kind": "approval",
+ "item": "P61 part 2: the Library cell's seed commit c234f7d in PrompTugal__News__Library (the six P51 paths byte for byte from Infrastructure da975be, plus signers-pin.json naming cl-6.library only), on top of its key commit 5552225",
+ "decision": "approve",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes Library , keep going",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "f3c8a766-2b2a-4729-8bb7-2aeac1bcea1a",
+    "at": "2026-12-04T15:08:19Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source; full message in records/2026-12-04__archive-dados-collection-and-data-first.json part 7",
+    "reading": "answers the maestro's 'P61 part 2 and two branches': his word for the Library seed; not for deleting branches"
+   }
+  ]
+ },
+ "also_under": "S3, 'setup commits for cells I have named' (the Library, named in his 3 Dec words to start the new Library, record 2026-12-03__new-library-refactor)",
+ "grant": {
+  "id": "P61 part 2",
+  "repo": "PrompTugal/PrompTugal__Agent__ABP",
+  "commit": "d399b50341bea0aa7edfd8ea385f71feff6562ce",
+  "version": "1.7.208",
+  "note": "text equal to 393e7cb for P61"
+ },
+ "security": {
+  "by": "cl-6.security",
+  "pass": "c234f7d passes against P61 part 2, recomputed from da975be; Security 5f98a42",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "not_covered": "deleting any branch stays his",
+ "decided_by": "cl-6.decisions@dinis on Dinis's word",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T15:15:23Z",
+ "expires": null,
+ "status": "in-force (to apply)"
+}
