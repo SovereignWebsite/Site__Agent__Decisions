@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T12:00:12Z",
+ "updated": "2026-12-04T12:05:41Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -350,6 +350,14 @@
    "ask_dinis": "One line: 'make SovereignWeb-Site/Site__Factory public, Pages from Actions, default branch dev', or change it yourself.",
    "status": "for Dinis",
    "at": "2026-12-04T12:00:12Z"
+  },
+  {
+   "id": "factory-iac-attach",
+   "from": "cl-8.factory gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY), started 12:03Z by cl-8.account.conductor gen 4",
+   "what": "add_repo SovereignWebsite/SovereignWebsite__IaC with push was refused in gen 3's session at 12:05Z: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Dinis's 11:09Z line was typed in gen 2's session and does not carry over (as with gen 1, item 8). Not routed round; IaC is read only for gen 3. Item 11 (IaC keeper; gen 1 key entry in team/keys.json; policy session) now should name gen 3's session.",
+   "ask_dinis": "Typed in session_015gaHdbfLw6EnR8ZdHSyTsY: 'yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only'.",
+   "status": "for Dinis",
+   "at": "2026-12-04T12:05:41Z"
   }
  ]
 }
