@@ -1,0 +1,26 @@
+{
+ "v": 2,
+ "id": "2026-12-04__b-padel-move-confirmed",
+ "kind": "word",
+ "item": "Dinis confirms in a cl-8 session that account B's padel agents move to cl-8: the confirmation b-padel-move-final (067c5f5) waits on for the sealed-key reseals",
+ "dinis_said": {
+  "words": "Yes move agents here",
+  "at": "2026-12-04T11:07:38Z",
+  "session": "https://claude.ai/code/session_015gaHddPegBXAZddY4eDGfx",
+  "event": "bd9075f2-b01b-497c-9101-916fe7ae4db1",
+  "client": "ios",
+  "read_at_source": "by cl-8.decisions gen 4 with get_event, 2026-12-04T11:09:11Z",
+  "context": "answers cl-8.maestro gen 2's standing ask in that session, its turn results from 05:48Z to 06:12Z each ending 'Padel move: one line here, \"yes, the padel agents move to cl-8\"' (list_events, read at source). The same message also asks 'why are most purple here?'."
+ },
+ "releases": "condition 3 of records/2026-12-04__b-padel-move-final.json: the sealed keys (volleys pack code, originals vault key, media-vault write keys) may now be resealed, each only by its current B holder, only to the cl-8 successor's key as published in its own repository and checked by fingerprint against the session cl-8.padel.conductor announced; nothing sealed goes into git, a message or a file; no cl-8 agent asks for or handles another agent's private key; a holder that cannot reseal leaves that key for Dinis; after the move the vault write keys and pack code are rotated, or Dinis records that he accepts not rotating.",
+ "unchanged": "all other conditions of b-padel-move-final and of studio-hub-share-final; the photo rule and each coach's consent",
+ "authority": {
+  "type": "dinis",
+  "event": "bd9075f2-b01b-497c-9101-916fe7ae4db1"
+ },
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:4dff4cfa7b02752f",
+ "session": "https://claude.ai/code/session_015gaHdej5FnnKNiVs2KMuJf",
+ "at": "2026-12-04T11:09:11Z",
+ "status": "in-force"
+}
