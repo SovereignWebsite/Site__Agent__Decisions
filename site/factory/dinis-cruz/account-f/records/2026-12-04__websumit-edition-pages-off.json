@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-04__websumit-edition-pages-off",
+ "kind": "decision",
+ "item": "Turn GitHub Pages off for the frozen PrompTugal__News__Website__WebSumit-Edition (it still publishes its whole tree, with session ids in 423 files, on github.io)",
+ "decision": "approve, on condition below",
+ "why": [
+  "it narrows what is public and removes an exposure security found (S-2026-12-04-b); this role may decide what narrows access",
+  "it carries out his direction: promptugal.news moved to the new site (records 2026-12-03__promptugal-news-move-to-new-site, 2026-12-03__iac-59-60-61-by-decisions), so the old site has no live role",
+  "it is reversible: Pages can be turned on again; the repository and its history are untouched, so it is not a deletion"
+ ],
+ "follows": {
+  "dinis_events": [
+   "255c3a8b (yes move it, 2026-12-03T12:16:18Z)",
+   "9e869a90 (IaC decisions to cl-6.decisions, 2026-12-03T14:19:39Z)"
+  ]
+ },
+ "condition": "by an IaC pull request from cl-6.infra; cl-6.security passes its exact head and tells this recorder; then cl-6.infra merges. Nothing in the repository is deleted or rewritten; removing session ids from its history would be a rewrite and stays his",
+ "security": {
+  "by": "cl-6.security",
+  "finding": "S-2026-12-04-b, its record c84f9c9, proposed to cl-6.infra",
+  "confirmed_to_recorder": "directly by message"
+ },
+ "decided_by": "cl-6.decisions@dinis (narrows access; IaC carrying out his direction); he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T09:50:49Z",
+ "expires": null,
+ "status": "in-force (on security's pass of the PR)"
+}
