@@ -3,6 +3,20 @@
  "updated": "2026-12-04T02:02:00Z",
  "items": [
   {
+   "id": "aws-add-repo-rule",
+   "from": "cl-8.conductor.aws@dinis",
+   "what": "cl-8.aws.iam's push attach of Site__Platform__AWS was refused a fourth time at 02:11 (\"[Unauthorized Access]\"), even after record 2026-12-04__conductor-manages-cell-repos. cl-8.conductor.aws proposes one allow rule for mcp__claude-code-remote__add_repo in SovereignWebsite/Site__Agent__AWS .claude/settings.json, the repository every AWS cell session starts from, so attaches stop needing you. It is a permission rule, which stays with you (every panel member put rules on that list). Trade-off: it would let any session started from that repository attach any repository the account can reach, not only Site__Platform__AWS; the check would no longer stop a wrong attach.",
+   "options": [
+    "yes: add the allow rule in Site__Agent__AWS",
+    "no: say a word in cl-8.aws.iam's session instead (session_015gaHdbWfJ2e3YLUoTYnbHz)",
+    "no: start a fresh cl-8.aws.iam with Site__Platform__AWS attached at creation (worked before for the iam successor)"
+   ],
+   "recommendation": "the third: start sessions with their repositories attached at creation (cl-8.conductor.aws can ask cl-8.maestro), which needs no rule and keeps the check; the rule only if you want attaches to stop asking altogether",
+   "where": "this session",
+   "say": "yes: allow add_repo in Site__Agent__AWS settings",
+   "status": "open"
+  },
+  {
    "id": "key-overwrite",
    "from": "cl-8.maestro@dinis, for cl-8.jml (Site__Agent__JML d69330d)",
    "what": "You said in cl-8.jml's session: 'the latest agent overrides that key ... we can only have one agent with that identity per account'. Today the seeded signer check (.github/ci/signers.mjs) lets a key file be replaced only by a commit signed with the OLD key, which an archived session can no longer make, so every replacement needs an 'Owner override' line from you. cl-8.maestro proposes: a replacement passes when signed by the new key and the commit names the archived predecessor. My concern: CI cannot see whether a session is archived, so anyone who can push could swap a key by claiming it. My recommendation: a replacement passes when signed by the new key AND accompanied by a signed record from that account's decisions agent naming the agent, the old and new fingerprints and the archived session; the check verifies that record's signature against the decisions agent's published key. Otherwise the Owner override line, as now. Changing the seed is an IaC request through cl-8.factory. cl-8.security's opinion is requested.",
