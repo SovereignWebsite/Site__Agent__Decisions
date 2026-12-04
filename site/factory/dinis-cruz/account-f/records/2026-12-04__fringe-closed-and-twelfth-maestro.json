@@ -31,7 +31,8 @@
   "by": "cl-6.decisions@dinis, carrying out Dinis's a6a8592e under his standing reading 9e869a90 (IaC merges that carry out his directions)",
   "security": "cl-6.security passed head 71593c4 directly at 21:41Z, record PrompTugal__Agent__Security 1f1dff7",
   "merge": "cl-6.infra merges 71593c4 only; any other head needs a new pass",
-  "left_for_dinis": "in order: delete the Route 53 record for fringe.agent.promptugal.news, unpublish PrompTugal__News__Fringe's Pages, archive (not delete) PrompTugal__News__Fringe"
+  "left_for_dinis": "in order: (1) delete the Route 53 CNAME fringe.agent.promptugal.news; (2) on PrompTugal/PrompTugal__News__Fringe and PrompTugal/PrompTugal__Agent__Fringe, clear the custom domain where there is one and unpublish Pages; (3) archive (not delete) both repositories",
+  "merged": "8c383cc (cl-6.infra), org apply 47431016405 and DNS apply 47431016231 succeeded with no actions"
  },
  "revisions": [
   {
@@ -39,6 +40,12 @@
    "at": "2026-12-04T21:41:10Z",
    "by": "cl-6.decisions@dinis",
    "why": "approve IaC #65 at 71593c4 after security's direct pass 1f1dff7"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-04T21:45:30Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "merge recorded; 'close all that stuff' also covers PrompTugal/PrompTugal__Agent__Fringe (home of the fringe agent, serving fringe.agent.promptugal.news), named by infra"
   }
  ]
 }
