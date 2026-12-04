@@ -1,7 +1,13 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-04T08:51:29Z",
+ "updated": "2026-12-04T08:52:50Z",
  "items": [
+  {
+   "id": "crm-one-keeper",
+   "what": "C12: two CRM cells now work on Site__Tool__CRM dev. Since 3 Dec 18:56 UTC an account 8 cell (cl-8.crm.keeper and keeper-2, vault-share, email) has landed 36 commits (Gmail sending rules, notifications, create/edit/delete/restore, plain links, cl-8.security follow-ups; signer check green; last e7f62ca 04:54 UTC). The ABP allows one keeper merging into dev; cl-4.crm.keeper has landed nothing since 0c2eac1 and is holding. Options: A) cl-8.crm.keeper-2 is the CRM's keeper, cl-4.crm.keeper stands down and cl-4 roles send their work to it; B) cl-4.crm.keeper stays keeper and cl-8 roles send work to it; C) split by area with an ABP change. Not C: two keepers on one dev branch is what the ABP rules out. My recommendation: A, since account 8's cell is the one landing work; cl-4's roles keep working on work/ branches for it, and C4 then goes to cl-8's keeper. It crosses accounts and moves the CRM's centre to account 8, so it is yours, not mine.",
+   "where": "this session, or cl-4.conductor.crm's (https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB)",
+   "say": "A: cl-8.crm.keeper-2 keeps the CRM; cl-4 roles send their work to it (or B, or name another)"
+  },
   {
    "id": "delegation",
    "what": "Let cl-4.decisions decide account 4's routine asks when its panel agrees, as cl-6.decisions does for account 6 (record account-f/records/2026-12-03__decisions-6-decides). Until you say it, I only gather asks and record your words. Meanwhile, Dinis's words of 13:04:56Z route the CRM cell's decisions to me (record 2026-12-03__crm-decisions-via-cl-4-decisions); I read them as covering routine, reversible CRM decisions with security's review. This line would cover the rest of account 4 (AWS, Gmail) the same way, and confirm or correct that reading.",

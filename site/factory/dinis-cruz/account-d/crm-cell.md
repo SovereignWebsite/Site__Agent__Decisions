@@ -20,3 +20,4 @@ Kept for Dinis from the conductor's list, unchanged: whether sha256:db7f79fdd87e
 
 C1 update (2026-12-03T13:55Z): pre-approval does not carry reliably (llm and sherpa refused); restarts will not fix it. Folded with C7 into questions.json crm-cell-permissions. C8 final: Historian names cl-1 as keeper; Ontologist, Librarian, QA name cl-1 only in 'about'; Sherpa none.
 | C11 | Walk 20 needs an access token in a browser | Tokens are Dinis's; recommended: he makes one walk vault (made-up data), shares by QR. questions.json crm-walk-vault. | with Dinis |
+| C12 | Two keepers on Site__Tool__CRM dev (cl-8 cell active, cl-4 keeper holding) | Crosses accounts: to Dinis. Recommended A (cl-8.crm.keeper-2 keeps; cl-4 roles feed it). questions.json crm-one-keeper. | with Dinis |
