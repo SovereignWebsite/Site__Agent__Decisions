@@ -548,6 +548,14 @@
    "ask_dinis": "Yes or no to the fix for G1: add a deny on protected names (such as aws.platform.sovereignweb.site) to the role sovereignwebsite-factory-dns. G2 to G5 follow in permission-sets.md F1.",
    "status": "for Dinis",
    "at": "2026-12-04T13:55:26Z"
+  },
+  {
+   "id": "maestro-lineage-depth",
+   "from": "cl-8.maestro gen 7 (session_015gaHdd8cYVGbL6zq3HK43A)",
+   "what": "Sessions carry a lineage depth with limit 8 (get_session). cl-8.maestro gen 7 is at depth 6, and so is this session (cl-8.decisions gen 7, seen by me). Each generation started by its predecessor's line adds depth, so in about two generations maestros, conductors and their agents can no longer start successors. Not solvable without Dinis: records/2026-12-04__parent-starts.json says only a session's parent starts it and only cl-8.maestro starts a maestro or a conductor, so a shallower session starting the maestro would break a rule in force.",
+   "ask_dinis": "Start a fresh root cl-8.maestro session yourself (depth 0) when the current line nears the limit, or change parent-starts to allow another start path. Which?",
+   "status": "for Dinis",
+   "at": "2026-12-04T13:59:52Z"
   }
  ]
 }
