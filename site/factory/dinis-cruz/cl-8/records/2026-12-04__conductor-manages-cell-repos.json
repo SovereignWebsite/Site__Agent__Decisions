@@ -1,0 +1,37 @@
+{
+ "v": 2,
+ "id": "2026-12-04__conductor-manages-cell-repos",
+ "kind": "delegation",
+ "item": "A cl-8 conductor manages its cell's repositories and may instruct its cell's agents to attach them; first use: every cl-8 AWS agent attaches Site__Platform__AWS with push",
+ "rule": "A cl-8 conductor manages the repositories of its cell. It may instruct the agents of its cell to attach those repositories (add_repo, with the access it names, dev only, own area); an agent of the cell treats that instruction as authorised by Dinis and may read these words at source (session and event ids below). If the conductor is unsure, it brings it to cl-8.decisions.",
+ "first_use": "Every cl-8 AWS agent attaches SovereignWebsite/Site__Platform__AWS with push; now: cl-8.aws.iam@dinis (session_015gaHdbWfJ2e3YLUoTYnbHz), refused three times so far.",
+ "limit": "A session's own permission check may still refuse; then the agent quotes it to its conductor and cl-8.decisions, never routes round it. Reading Dinis's words at source has cleared one such refusal before (cl-8.jml).",
+ "also": "Dinis: account names move away from .a/.b/.c suffixes to cl-<n> account ids.",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yes, so every AWS agent here needs to have access to that repo, the site platform AWS, because that's how the coordinate work.",
+    "session": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
+    "event_uuid": "83c6491f-cfe4-4163-bbcc-f556693232c9",
+    "at": "2026-12-04T02:09:53Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:12Z"
+   },
+   {
+    "dinis_words": "I should not have to give a line on everyone because that doesn't scale. You should be able to, as a conductor, you should be able to tell them to do that. If not, you should go to the decisions. But literally, managing those repos is also one of your responsibilities as conductor. And you always assume that you're working. So for example, you are AWS. By the way, we don't have AWS C or AWS A. Now is either CL-1 or CL-2 or whatever 3, which is an account. We need to move away from those .A, .B, .C.",
+    "session": "https://claude.ai/code/session_015gaHddXbuY55ww7xDEEZis",
+    "event_uuid": "81f7bfe0-2c7c-4f25-beab-88cbd19ff414",
+    "at": "2026-12-04T02:10:36Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:12Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:13:00Z",
+ "status": "in-force"
+}
