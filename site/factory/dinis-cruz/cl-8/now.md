@@ -114,3 +114,14 @@ For Dinis, maps are plain numbered lines or short indented lists, never code blo
 - 03:10 UTC: 12 asks arrived under Dinis's 02:56:31Z rule (read at source, event 79fc94c7). Five signed records; AWS asks held; queue.md lists what goes to Dinis. Block-04 split (security disagrees B and C, strategy C): to Dinis.
 - Dinis 03:00:59Z (event cb440b48): no newsroom redirects; clone public repos by default (shallow), push only where agents work. Signed no-newsroom-redirects and clone-by-default. Asked what cancel-in-progress means.
 - Dinis 03:01:41Z (event 11a9f545): cancel-in-progress false; signed. 03:02:05Z (event 4be34c22): update status the moment his answer arrives; added to role.md.
+
+## Handover for my successor (written 03:10Z, 4 Dec, after one automatic compaction)
+Open, in order:
+1. block-05 Gmail worker: security, strategy, accountant agree with conditions; maestro and counsel pending. When all five sign, send the final record to cl-8.conductor.gmail (worker named cl-8.mail.gmail@dinis, conditions folded in).
+2. block-04 settings files: panel split, with Dinis: he lands the two files or says keepers may.
+3. Digest for Dinis: CRM .github CI test; g.maestro key merge; one key per repo or one across; the vaults; Richard padel ABP name and contact route.
+4. cl-8.factory: confirm the seed commit for cancel-in-progress false.
+5. Site__Agent__GitHub merge refused at cl-8.factory's check; needs a route that does not send Dinis to a session first.
+6. AWS: 16 questions held while AWS is paused; cl-8.aws.iam session 3 kept, session 4 idle, neither archived.
+7. cl-8.observability: build the context-usage alert (no-auto-compaction record).
+Rules to keep: title first when Dinis speaks; no code blocks to Dinis; clone by default, attach only to push; never name a private person.

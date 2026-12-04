@@ -1,0 +1,26 @@
+{
+ "v": 2,
+ "id": "2026-12-04__no-auto-compaction",
+ "kind": "rule",
+ "item": "No session may reach automatic compaction; recycle first, and alert before it",
+ "detail": "1. Every cl-8 agent reads its own context use (get_session, external_metadata.context_usage.used_tokens) at the start of each turn. 2. At 250k used tokens: the title gets ♻️ and the agent writes its handover (restart.md, now.md) and tells cl-8.maestro. 3. By 300k: the agent is recycled (successor session started from restart.md, key swap committed by the outgoing session, outgoing archived once the successor confirms). 300k stays well under the roughly 400k where compaction now kicks in. 4. cl-8.observability's session reporter checks every cl-8 session's context_usage on each run and alerts cl-8.maestro at 250k and cl-8.decisions at 300k; an automatic compaction event (a synthetic 'continued from a previous conversation' turn) is an incident, reported to Dinis in the digest. 5. The rule goes into the JML joiner checklist and every start prompt.",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Also, I just noticed that we triggered the automatic compactation. We actually need to add an alert for this because that by now should not really be happening. We should be recycling the sessions before that kicks in, especially now that Claude is being aggressive. They compacted at every 400 because remember that compacting means that we don't control the compactation, so we lose a lot of stuff. So that you should never kind of allow that to happen.",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "at": "2026-12-04T03:04Z",
+    "client": "ios",
+    "checked_by_recorder": "typed in this session, read in the session transcript; server event id to be added in records/README.md"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T03:10:00Z",
+ "status": "in-force",
+ "incident": "cl-8.decisions itself compacted at about 03:02Z (725k used, threshold 784k); recycling now"
+}
