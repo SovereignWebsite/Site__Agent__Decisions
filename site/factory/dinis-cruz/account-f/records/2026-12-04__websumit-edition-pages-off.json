@@ -27,7 +27,7 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-04T09:50:49Z",
  "expires": null,
- "status": "returned to Dinis",
+ "status": "superseded: Dinis chose to archive the old edition at archive.promptugal.news (f3c8a766); see 2026-12-04__archive-dados-collection-and-data-first.json",
  "returned_because": [
   "IaC cannot do it: the agents' policy always refuses pages.delete; the routes are his hand in GitHub (Settings, Pages, Unpublish) or a policy change by him adding a pages.disable action for named repositories (cl-6.infra)",
   "account B's maestro still writes there (board/team/maestros/from-b.md), so the repository is not wholly frozen; a cross-account effect is his",
@@ -40,6 +40,12 @@
    "at": "2026-12-04T09:51:21Z",
    "by": "cl-6.decisions@dinis",
    "why": "cl-6.infra: IaC cannot unpublish (policy refuses pages.delete); account B still writes there; returned to Dinis"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-04T15:10:58Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "replaced by his archive decision"
   }
  ]
 }

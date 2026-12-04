@@ -31,7 +31,19 @@
    "item": "old Web Summit edition",
    "decision": "archive at archive.promptugal.news; no need to maintain the old links",
    "reading": "a new public address, his; the old edition is served frozen there with payments (meter, top-up, Stripe) and the notes folders removed; this settles the github.io question (records 2026-12-04__websumit-edition-pages-off and 2026-12-04__old-websumit-article-urls): archive, not plain unpublish. 'No need to maintain the links': no redirects from the old /articles/ URLs to the archive are required; the notice pages (option C) are not required either",
-   "who": "cl-6.infra (address, through IaC) and cl-6.website, through cl-6.security; pushing to the frozen repository to strip payments and notes is covered by this word"
+   "who": "cl-6.infra (address, through IaC) and cl-6.website, through cl-6.security; pushing to the frozen repository to strip payments and notes is covered by this word",
+   "iac": {
+    "pr": "IaC #63",
+    "head": "7b0ef61 (draft, hold)",
+    "includes": "a policy/abp.json extra_sites line",
+    "decision": "approved by cl-6.decisions on his word (part 1) and the IaC standing reading (records/2026-12-03__iac-59-60-61-by-decisions.json)",
+    "conditions": [
+     "the old edition's dev is stripped of the meter, top-up, Stripe and payment pages, and of the notes folders carrying session or trigger ids",
+     "cl-6.security has checked what the archive publishes and passed #63's exact head, and tells this recorder",
+     "no redirects from the old article links",
+     "cl-6.infra merges only after these and sends the commit"
+    ]
+   }
   },
   {
    "n": 2,
@@ -88,5 +100,13 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-04T15:10:11Z",
  "expires": null,
- "status": "in-force"
+ "status": "in-force",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-04T15:10:58Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "IaC #63 approved on conditions for the archive"
+  }
+ ]
 }
