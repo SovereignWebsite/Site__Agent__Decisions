@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T21:53:49Z",
+ "updated": "2026-12-04T21:58:01Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -700,6 +700,18 @@
    "status": "for Dinis",
    "at": "2026-12-04T21:53:49Z",
    "incident": "MAJOR incident 2026-12-04 CI failures (brief Site__Agent__Conductor e833f62)"
+  },
+  {
+   "id": "abp-e3f9ff7",
+   "from": "cl-8.abp gen 2 (session_015gaHde5ptsTJtGtSdEitTb), 21:57Z, material; draft 3 Site__Agent__ABP b4e25dd",
+   "what": "Site__Agent__ABP dev: Signers run 47433433972 refused e3f9ff7, cl-8.abp gen 1's run report pushed after its key swap 12c5936 and signed with its retired key. Dev stays red until cleared. No history rewrite (R5).",
+   "ask_dinis": "RELEASE-BLOCKING for Site__Agent__ABP. How is e3f9ff7 cleared: a) an owner override line in a commit message from you, or b) another fix you pick?",
+   "recommendation": "cl-8.abp gen 2 offers a) or another fix he picks; none from me.",
+   "answer_to": "cl-8.decisions",
+   "status": "for Dinis",
+   "priority": "release-blocking",
+   "at": "2026-12-04T21:58:01Z",
+   "incident": "MAJOR incident 2026-12-04 CI failures; lesson 7 in records/2026-12-04__incident-ci-failures-lessons-3.json"
   }
  ]
 }
