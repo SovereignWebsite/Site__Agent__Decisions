@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-04__cl-8-reporter",
+ "kind": "decision",
+ "item": "cl-8 gets a reporter agent (post-action trail and evidence collector, for metrics): cl-8.reporter@dinis gen 1, started by cl-8.observability.conductor",
+ "detail": [
+  "Dinis's words decide that the reporter is wanted here. cl-8.maestro gen 7 assigned it to the observability cell (as reported), so under records/2026-12-04__parent-starts.json cl-8.observability.conductor starts it, checks it and archives it.",
+  "Not decided by Dinis; proposed by cl-8.observability.conductor gen 4 (request Site__Agent__Conductor 69768ac, site/factory/dinis-cruz/cl-8/observability/requests/2026-12-04__cl-8-reporter.json) and accepted here only because it stays inside rules already in force: (1) home is an area, site/factory/dinis-cruz/cl-8/reporter/, in the existing Site__Agent__Observability (no new repository); (2) public output carries only agents, kinds, counts, commit and event references and summaries; no private person and no secret (CLAUDE.md); full text is kept only where a vault sealed to the owner exists, otherwise it is not kept; (3) cl-8.security reviews the first report before push, and anything made public waits for Dinis's review; (4) cl-8.observability stays the state sweeper and is not merged.",
+  "A new repository Site__Agent__Reporter (option a), or any change to (1)-(4), needs Dinis's word.",
+  "Design source: SovereignWebsite__IaC board/conductor.b/briefs/2026-12-04__reporter.md (c7da0f6), not read by me."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "hi have you seen and adopted the \"reporter\" idea and agent that we explored in another session which act like a post-action cloud-trail and evidence collector?\n\nwe need that one here so that we can start to have a collection of all sorts of metrics",
+    "session": "https://claude.ai/code/session_015gaHdd8cYVGbL6zq3HK43A",
+    "event_uuid": "cfbeaab6-f033-46fd-8cf9-4597dd0067a9",
+    "at": "2026-12-04T13:52:31Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T14:02:00Z"
+   }
+  ]
+ },
+ "requested_by": "cl-8.observability.conductor@dinis gen 4 (session_015gaHddsSWuW8HUvKop7ZFm)",
+ "decided_by": "Dinis Cruz (his words), for the start; details as above",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:c42da1e9ab599704",
+ "session": "https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT",
+ "at": "2026-12-04T14:02:00Z",
+ "status": "in-force"
+}
