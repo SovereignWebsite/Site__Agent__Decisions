@@ -308,3 +308,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T15:16:55Z cl-6.decisions: P83 and P61 part 2 applied (abp 85a7fd2).
 - 2026-12-04T15:22:01Z cl-6.decisions: data mapping pages (Data ba5fa79) approved under S3 after the fact.
 - 2026-12-04T15:23:44Z cl-6.decisions: data chart licence captions approved under S3 (security 2d68832).
+- 2026-12-04T15:41:22Z cl-6.decisions: security on cl-6.dev archive patch ddcdc07 (1a2e433): good, but drop its CNAME=promptugal.news (would claim the live domain); narrow gate exemption for board/team/maestros/ agreed (not deployed). Freeze lift by Dinis still needed before push.
