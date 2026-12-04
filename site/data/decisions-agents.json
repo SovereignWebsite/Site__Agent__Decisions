@@ -47,7 +47,7 @@
    "account": "cl-8",
    "blocks": null,
    "presentations": null,
-   "note": "started 3 Dec by cl-8.maestro; key sha256:2bba4b9c19446bcb (keys/cl-8.decisions.json); no delegation; its area is factory/dinis-cruz/cl-8/ on this site"
+   "note": "started 3 Dec by cl-8.maestro; recycled 4 Dec 03:08Z to session_015gaHdbzyeJ1J3BfM2un89t, key sha256:59f22ec1bbc6a102 (keys/cl-8.decisions.json; first key retired in keys/cl-8.decisions-1.json); delegation v2; its area is factory/dinis-cruz/cl-8/ on this site"
   }
  ]
 }
