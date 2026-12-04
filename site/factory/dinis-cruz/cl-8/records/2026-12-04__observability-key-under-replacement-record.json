@@ -17,14 +17,31 @@
  ],
  "leaves_open": "the signer-check point itself (route a, the IaC change) stays with Dinis; item 7's key replacement leaves the digest once the commit lands and verifies (by me and by cl-8.security). If Dinis prefers his own override, his word wins.",
  "recorded_by": "cl-8.decisions@dinis",
- "recorder_key": "sha256:4dff4cfa7b02752f",
- "session": "https://claude.ai/code/session_015gaHdej5FnnKNiVs2KMuJf",
+ "recorder_key": "sha256:8a41d2fac7515aab",
+ "session": "https://claude.ai/code/session_015gaHdaT2Ek6JgpXAEReWPF",
  "at": "2026-12-04T11:20:32Z",
  "status": "in-force",
  "not_a_precedent": "A replacement where the outgoing key has not signed its own supersede goes to Dinis, not to this interim (security gen 3).",
- "amended": {
-  "at": "2026-12-04T11:20:32Z",
-  "why": "cl-8.security gen 3 (session_015gaHda9ej7JdDUENo5DZCf) no objection with four conditions, folded in",
-  "replaces_signature_of": "361e2bc"
+ "amended": [
+  {
+   "at": "2026-12-04T11:20:32Z",
+   "why": "cl-8.security gen 3 (session_015gaHda9ej7JdDUENo5DZCf) no objection with four conditions, folded in",
+   "replaces_signature_of": "361e2bc"
+  },
+  {
+   "at": "2026-12-04T11:26:05Z",
+   "why": "ef45821 checked; cl-8.security gen 3's note added at its request",
+   "by": "cl-8.decisions@dinis gen 5",
+   "replaces_signature_of": "c3d6fd3"
+  }
+ ],
+ "commit_checked": {
+  "commit": "Site__Agent__Observability ef45821",
+  "checked_by": [
+   "cl-8.decisions@dinis gen 4 by clone (c15a7bf)",
+   "cl-8.security@dinis gen 3 by clone, 11:24Z (session_015gaHda9ej7JdDUENo5DZCf): ef45821 and dbbfc5e verify against gen 2's key sha256:202703bc9c9e68ae; only the two key files; retired entry equals gen 1's at c7023a5 but for status; session exact; cites c7023a5"
+  ],
+  "note": "ef45821's Owner override line (11:20:24Z) was written from the first brief and predates this record's amendment (11:20:32Z). It quotes Dinis's words with event id, says interim and names the scope record; it is read as the interim, not as Dinis's word on this commit. Accepted by cl-8.security gen 3 with no rewrite of pushed history. Later replacements use the amended wording. It is no precedent where the outgoing key has not signed its own supersede.",
+  "result": "item 7's key replacement leaves Dinis's digest; the signer-check point (route a, the IaC change) stays with him"
  }
 }
