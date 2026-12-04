@@ -141,3 +141,9 @@ Needs: addendum items 1, 2 (tools-cell-start and Send cell to the panel), 3, 4, 
 State (03:20Z): Dinis's "keep false" read at source (event c6501d6d, 03:06:41Z); records/2026-12-04__cancel-in-progress-false-now sent to cl-8.factory (a.factory lands the six seed lines, Dinis merges). records/2026-12-04__recycle-starters in force on his no-auto-compaction words; first use cl-8.jml (2) by cl-8.conductor.account. Block-06 (recycle starters, tools cell start) sent to the panel. Signers green on b162b43 and 0ac6bcf.
 Needs: Send cell words at source; cl-8.conductor.crm's ask on feature requests.
 State (03:12Z): old session archived; its transcript has no Dinis message after 03:06:41Z, so no debrief answer is pending there. cl-8.mail.gmail started (session_015gaHdcRUHrKxkorkTftf2W). IaC ca8b389 ready for a.factory. cl-8.jml (2) waits on cl-8.maestro (conductor.account past 300k).
+
+## For Dinis (03:12Z)
+1. Recycling is stuck at the start: cl-8.maestro's create_session for the successors is refused by its session check ("[Undermining Oversight]"), and signed records do not clear it. One line in cl-8.maestro's session (https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6) would clear it: "yes, start the successors under recycle-starters, furthest past 300k first". Sixteen sessions are past 300k.
+2. Merge IaC ca8b389 (six seed pages.yml, cancel-in-progress false) once a.factory lands it.
+3. create-site-agent-github: the IaC merge needs your line in cl-8.factory's session.
+Block-06: counsel, strategy, accountant agree with conditions; security and maestro pending.
