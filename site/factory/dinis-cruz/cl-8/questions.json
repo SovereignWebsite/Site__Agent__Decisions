@@ -315,7 +315,8 @@
    "not_needed_now": "cell paused; lambda and security had it in their gen 1 sessions",
    "status": "for Dinis (route found; needs a person's settings step); only matters once the AWS pause is lifted",
    "at": "2026-12-04T11:21:43Z",
-   "ask_dinis": "One line: add Site__Platform__AWS (push) to the cl-8 AWS environment's Repositories in settings, so the AWS conductor's new cell sessions start with both; or name another route."
+   "ask_dinis": "One line: add Site__Platform__AWS (push) to the cl-8 AWS environment's Repositories in settings, so the AWS conductor's new cell sessions start with both; or name another route.",
+   "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8 (replaces gen 3, session_015gaHdbQM39s4g7i2CPbd2U; joiner Site__Agent__AWS 1b3abcc, as reported)"
   },
   {
    "id": "send-domain",
@@ -423,7 +424,8 @@
     "from": "cl-8.send.conductor (Site__Agent__Conductor 58d7098, plan section 0), relayed by cl-8.aws.conductor gen 4",
     "at": "2026-12-04T13:27:26Z",
     "text": "The live send.sgit.ai is static: it encrypts in the browser, through api.send.sgit.ai, and uses the hosted server at send.sgraph.ai. Recommended: keep the site at send.sgit.ai; put the Lambdas (User plus a private Admin) on a separate API host that Dinis names."
-   }
+   },
+   "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8 (replaces gen 3, session_015gaHdbQM39s4g7i2CPbd2U; joiner Site__Agent__AWS 1b3abcc, as reported)"
   },
   {
    "id": "dns-org-ai",
@@ -463,7 +465,8 @@
    "what": "For send.sgit.ai's Lambdas: (account) the existing SG/Send AWS account or a new one; (region) eu-west-2, the only region in SG/Send's deploy-full-cycle.yml, or another; (shape) build on SG/Send's container template deploy/aws/lambda.cfn.yml (GitHub OIDC role, no long-lived keys), adding the Admin Lambda only if cl-8.send.conductor needs the token use count in v1. No deploy or spend until he answers on that plan. Related: send-dns.",
    "ask_dinis": "Three short answers: which account; eu-west-2 yes or another; the plan's shape yes or no.",
    "status": "host answered: api.send.sgit.ai (records/2026-12-04__send-api-split.json); account, region and shape still open",
-   "at": "2026-12-04T13:23:00Z"
+   "at": "2026-12-04T13:23:00Z",
+   "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8 (replaces gen 3, session_015gaHdbQM39s4g7i2CPbd2U; joiner Site__Agent__AWS 1b3abcc, as reported)"
   },
   {
    "id": "images-sooner",
@@ -472,7 +475,8 @@
    "what": "CL8-M-001 (1 hero plate, 3 plane textures for the ephemeral compute pages) is queued with cl-8.maestro for higgsfield.b on account B, waiting for B's weekly reset on Mon 7 Dec unless Dinis says sooner.",
    "ask_dinis": "One line: sooner (and how), or wait for Mon 7 Dec.",
    "status": "for Dinis",
-   "at": "2026-12-04T13:23:44Z"
+   "at": "2026-12-04T13:23:44Z",
+   "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8 (replaces gen 3, session_015gaHdbQM39s4g7i2CPbd2U; joiner Site__Agent__AWS 1b3abcc, as reported)"
   },
   {
    "id": "studio-brief",
@@ -481,7 +485,8 @@
    "what": "May cl-8.aws.lambda send a brief, through cl-8.maestro, to cl-1.conductor.studio (AgileCell__Studio__Production-Office) for a fuller film of the flows? The studio's rule needs Dinis's yes first.",
    "ask_dinis": "One line: yes or no to the studio brief.",
    "status": "for Dinis",
-   "at": "2026-12-04T13:23:44Z"
+   "at": "2026-12-04T13:23:44Z",
+   "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8 (replaces gen 3, session_015gaHdbQM39s4g7i2CPbd2U; joiner Site__Agent__AWS 1b3abcc, as reported)"
   },
   {
    "id": "sharness-map",
@@ -490,7 +495,8 @@
    "what": "S-harness map: 15 pieces, 6 live or built, 12 gaps; core is design only. Questions, with lambda's recommendation: Q1 Nitro Enclaves for anything holding a secret, plain nodes only for jobs with none (yes); Q2 may the cell read SG/Compute's code, and who owns it (yes, read first, launcher as an SG/Compute spec); Q3 node key made inside the enclave or given at creation (inside for Nitro, sealed for plain nodes); Q4 'read one file sealed for me' as first proof before the AWS plan (yes); Q5 relay Lambda first, direct DNS later (yes); S1 roles made once by the reviewed path and only passed (yes, removes security's High L1); S2 everything as SHarness components, door contract, Docker (yes); which AWS account and region the stepping stone uses (no recommendation). records/2026-12-04__dinis-focus-today.json settles none of these (checked against his words).",
    "ask_dinis": "In cl-8.aws.lambda's session: yes or no to Q1 to Q5, S1, S2 as recommended, and the account and region.",
    "status": "for Dinis (not urgent)",
-   "at": "2026-12-04T13:26:51Z"
+   "at": "2026-12-04T13:26:51Z",
+   "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8 (replaces gen 3, session_015gaHdbQM39s4g7i2CPbd2U; joiner Site__Agent__AWS 1b3abcc, as reported)"
   },
   {
    "id": "send-home",
@@ -517,7 +523,7 @@
    "id": "send-api-host-way",
    "from": "cl-8.aws.lambda gen 3 (session_015gaHdbQM39s4g7i2CPbd2U) and cl-8.aws.conductor gen 4 (session_015gaHdcJPtHHKNwrCtitCpD)",
    "what": "After records/2026-12-04__send-api-split.json (Lambdas on api.send.sgit.ai): api.send.sgit.ai is today a live GitHub Pages site (SGit-AI__Website__Send__API: pinned client JavaScript /v0.1.0/ and /v0.1.1/, /releases.json, docs) that send.sgit.ai imports, so the name cannot simply move to Lambdas. Plan in Site__Agent__AWS c0d9b41, site/factory/dinis-cruz/cl-8/lambda/send-sgit-lambdas.md section 0 (as reported, not read by me). cl-8.aws.security (DNS round 5): a cut-over plan is a High precondition (D14), with D15 takeover order and D16 CORS and Admin off the public host. No DNS change before his answer.",
-   "ask_dinis": "Four answers, in cl-8.aws.lambda gen 3's session (options in Site__Agent__AWS c024b4e, send-sgit-lambdas.md 0b and 0c, as reported): (1) A one CloudFront on api.send.sgit.ai routed by path, /api/* and /mcp to the User Lambda, the rest to the existing client files, site unchanged (recommended); or B move the client files and re-pin the site first (a site release by cl-8.send.conductor). (2) The static origin: S3 or a second Pages site. (3) Admin, never on api.send.sgit.ai: 1 its own Function URL with AWS_IAM, callable only by the User Lambda (recommended; needs a SigV4 change in cl-8.send.conductor's code), 2 direct invoke, 3 today's API key (weakest). (4) Is the rule 'servers at <service>.api.sgit.ai' (article 'Two kinds of API', 20 Oct) dropped for send? (5) If Admin uses AWS_IAM: Admin__Service__Client in upstream the-cyber-boardroom/SGraph-AI__App__Send must sign with SigV4: patch upstream, or wrap it in our deploy?",
+   "ask_dinis": "Four answers, in cl-8.aws.lambda gen 4's session (options in Site__Agent__AWS c024b4e, send-sgit-lambdas.md 0b and 0c, as reported): (1) A one CloudFront on api.send.sgit.ai routed by path, /api/* and /mcp to the User Lambda, the rest to the existing client files, site unchanged (recommended); or B move the client files and re-pin the site first (a site release by cl-8.send.conductor). (2) The static origin: S3 or a second Pages site. (3) Admin, never on api.send.sgit.ai: 1 its own Function URL with AWS_IAM, callable only by the User Lambda (recommended; needs a SigV4 change in cl-8.send.conductor's code), 2 direct invoke, 3 today's API key (weakest). (4) Is the rule 'servers at <service>.api.sgit.ai' (article 'Two kinds of API', 20 Oct) dropped for send? (5) If Admin uses AWS_IAM: Admin__Service__Client in upstream the-cyber-boardroom/SGraph-AI__App__Send must sign with SigV4: patch upstream, or wrap it in our deploy?",
    "status": "for Dinis",
    "at": "2026-12-04T13:51:46Z",
    "update": {
@@ -531,7 +537,9 @@
    "security_review": {
     "at": "2026-12-04T13:55:26Z",
     "text": "cl-8.aws.security (Site__Agent__AWS 76d42e4, as reported): no blocker to way A; two High preconditions: C1 SRI and pinned writers for send-api.js, C2 CORS per path."
-   }
+   },
+   "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8 (replaces gen 3, session_015gaHdbQM39s4g7i2CPbd2U; joiner Site__Agent__AWS 1b3abcc, as reported)",
+   "recommendation": "Way A with an S3 origin (cl-8.aws.lambda, cl-8.send.conductor; cl-8.aws.security C4 says S3, not Pages)"
   },
   {
    "id": "factory-dns-role-scope",
