@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-04__send-api-split",
+ "kind": "decision",
+ "item": "send.sgit.ai: the web code and the API are split; the static site stays at send.sgit.ai and the Lambdas go on api.send.sgit.ai",
+ "detail": [
+  "Answers the second half of send-dns (keep the site at send.sgit.ai, Lambdas on an API host he names) and the host part of send-lambdas. The AWS account holding sgit.ai's zone, the account, the region and the deploy shape stay open.",
+  "Reported, not checked by me: cl-8.send.conductor says api.send.sgit.ai is live today as the client-side API. cl-8.aws.conductor gen 4 has flagged this to Dinis. Nothing replaces or repoints it before he answers that.",
+  "His question 'where did the sending part of sending.sgit.ai come from' is open: no record here names sending.sgit.ai; records/2026-12-04__send-domain.json names send.sgit.ai.",
+  "The last line (work with cl-8.factory, 'pic1', on requirements, use-case pages and custom permission sets) is his instruction to cl-8.aws.conductor, not a decision; it is routed to cl-8.aws.iam gen 6 with cl-8.aws.security reviewing, as reported. The image was not read by me."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "humm where did the sending part of sending.sgit.ai come from\n\nand yes we should split the web code from the api\nat the site; Lambdas on api.send.sgit.ai\n\nalso FYI can you work with the factory agent (pic1) on the requirements and the specific use cases pages and custom permissions sets that we need do have in order to make the required changes",
+    "session": "https://claude.ai/code/session_015gaHdcJPtHHKNwrCtitCpD",
+    "event_uuid": "299e4c0f-7933-41f9-ada7-c1457df93d10",
+    "at": "2026-12-04T13:48:50Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T13:53:00Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:c42da1e9ab599704",
+ "session": "https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT",
+ "at": "2026-12-04T13:53:00Z",
+ "status": "in-force"
+}

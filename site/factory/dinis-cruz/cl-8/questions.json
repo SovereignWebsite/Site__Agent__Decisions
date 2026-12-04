@@ -413,7 +413,7 @@
    "from": "send-domain, after Dinis named send.sgit.ai (13:16:24Z)",
    "what": "Where is sgit.ai's DNS held, and may the AWS cell add send.sgit.ai there? IaC manages only sovereignwebsite.ai, .org, .site and sovereignweb.site; sgit.ai is live outside IaC. cl-8.aws.iam drafts the records. Nothing assumed. Found: sgit.ai is on Route 53 in an unknown AWS account, and send.sgit.ai is already a live GitHub Pages site.",
    "ask_dinis": "Two lines: which AWS account holds sgit.ai's Route 53 zone; and yes to keeping the site at send.sgit.ai with the Lambdas on an API host (name it), or another choice.",
-   "status": "for Dinis",
+   "status": "host answered (records/2026-12-04__send-api-split.json): site stays at send.sgit.ai, Lambdas on api.send.sgit.ai; which AWS account holds sgit.ai's zone still open; api.send.sgit.ai reported live today as the client-side API, flagged to Dinis",
    "at": "2026-12-04T13:18:30Z",
    "found": {
     "source": "cl-8.aws.iam public lookup, Site__Agent__AWS 6c23279, DNS page section 2a; NS and CNAME rechecked by me via dns.google at 2026-12-04T13:25:10Z",
@@ -462,7 +462,7 @@
    "source": "Site__Agent__AWS 9c0e726, site/factory/dinis-cruz/cl-8/lambda/send-sgit-lambdas.md, section 4",
    "what": "For send.sgit.ai's Lambdas: (account) the existing SG/Send AWS account or a new one; (region) eu-west-2, the only region in SG/Send's deploy-full-cycle.yml, or another; (shape) build on SG/Send's container template deploy/aws/lambda.cfn.yml (GitHub OIDC role, no long-lived keys), adding the Admin Lambda only if cl-8.send.conductor needs the token use count in v1. No deploy or spend until he answers on that plan. Related: send-dns.",
    "ask_dinis": "Three short answers: which account; eu-west-2 yes or another; the plan's shape yes or no.",
-   "status": "for Dinis",
+   "status": "host answered: api.send.sgit.ai (records/2026-12-04__send-api-split.json); account, region and shape still open",
    "at": "2026-12-04T13:23:00Z"
   },
   {
