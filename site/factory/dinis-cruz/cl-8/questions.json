@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:20:02Z",
+ "updated": "2026-12-04T13:21:43Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -401,9 +401,18 @@
    "from": "cl-8.aws.iam gen 5 (session_015gaHdaqMRPfJnq6f1ExsdB); Dinis ~13:16Z as relayed, not read at source by me",
    "source": "Site__Agent__AWS 7a58ee0, site/factory/dinis-cruz/cl-8/iam/dns-sovereignweb-org-ai.html, section 6",
    "what": "DNS for sovereignweb.org and sovereignweb.ai. (1) which registrar holds each, and are the name servers still the registrar's; (2) Route 53 zones as for sovereignweb.site, or the registrar's DNS, and if Route 53, which AWS account; (3) records through the platform site (route a, cl-8.aws.iam recommends) or as code in SovereignWebsite__IaC (route b); (4) which repositories serve the two sites, apex or www as main; (5) is email needed. A Route 53 zone is spend (a monthly fee per zone, no price assumed here): it needs his yes. Related: send-dns (sgit.ai), sovereignweb-ai-repo.",
-   "ask_dinis": "Five short answers, plus yes or no to creating Route 53 zones for the two domains.",
+   "ask_dinis": "Answers to (1) to (8), plus yes or no to creating Route 53 zones for the two domains.",
    "status": "for Dinis",
-   "at": "2026-12-04T13:20:02Z"
+   "at": "2026-12-04T13:20:02Z",
+   "security_asks": {
+    "from": "cl-8.aws.security gen 2 (session_015gaHdeZ8xfepASeTCKrrg9), review Site__Agent__AWS 9181d15, security/reviews/2026-12-04__dns-org-ai-review.md",
+    "asks": [
+     "(6) if neither domain sends email, may null MX, SPF and DMARC records be added so nobody can send as them?",
+     "(7) is sovereignweb.site's Route 53 zone in the same AWS account as the platform (so the platform change role can already edit it)?",
+     "(8) are the registrar transfer lock and two-step sign-in on for both domains?"
+    ],
+    "checked": "no record here answers them (searched cl-8 and account-d records, 2026-12-04T13:21:43Z)"
+   }
   }
  ]
 }
