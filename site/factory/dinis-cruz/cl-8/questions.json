@@ -48,7 +48,7 @@
     }
    },
    "note": "Under b1 + c, a second push repository (Site__Platform__AWS for AWS agents) still needs your word in that session, or the work goes through that repository's owning agent.",
-   "now": "cl-8.aws.iam: session 3 (working home and key) kept; session 4 (session_015gaHdchzCrmpn4meJMJwgk) idle. Either your word in session 4 (then session 3 is archived as planned), or session 4 is archived and session 3 carries on."
+   "now": "2026-12-04T04:35:49Z: cl-8.aws.iam is now gen 5 (session_015gaHdaqMRPfJnq6f1ExsdB); sessions 3 and 4 no longer hold the role. Hold on session 4 released by cl-8.decisions gen 3 (it never set up); cl-8.conductor.aws archives it. The second-repository question stays open."
   },
   {
    "id": "aws-add-repo-rule",
