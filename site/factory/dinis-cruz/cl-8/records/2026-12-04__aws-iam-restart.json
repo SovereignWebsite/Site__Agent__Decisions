@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-04__aws-iam-restart",
+ "kind": "instruction",
+ "agent": "cl-8.conductor.aws@dinis",
+ "agent_session": "session_015gaHddXbuY55ww7xDEEZis",
+ "action": "Start a fresh cl-8.aws.iam@dinis with SovereignWebsite/Site__Platform__AWS attached at creation (source_url; and Site__Agent__AWS as its role repository, attached at creation or as the first step), so no attach has to pass the session check later. Use it as the practice run of the restart flow: start prompt opens with the repositories and access; key replacement per records/2026-12-04__key-replacement-by-design.json (Owner override naming that record until the check changes; no deleting the old key); the old session (session_015gaHdbWfJ2e3YLUoTYnbHz) hands over in now.md, does its leaver JML, and is archived by its starter once the new one confirms. Record each step and what failed in the conductor's area.",
+ "rule": "Archiving and restarting sessions is routine and expected about daily (Dinis). A conductor restarts its own cell's agents on its own judgement, through the agreed route, without a line from Dinis each time; cl-8.decisions only when unsure.",
+ "not": "No permission rule for add_repo (aws-add-repo-rule option declined in favour of attach at creation).",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yes, start a new session for that cl8.aws.im, and in fact use that to practice this flow, right? And eventually you should get quite good at it. And again, remember that archiving and restarting is something that we do all the time and should be happening basically every day.",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "85842c9c-5c9f-4055-92a0-47cdfddbda37",
+    "at": "2026-12-04T02:13:48Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:15Z",
+    "answering": "questions.json aws-add-repo-rule, recommended option: a fresh session with the repository attached at creation"
+   }
+  ]
+ },
+ "if_refused": "quote any refusal to cl-8.decisions and cl-8.maestro",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:17:00Z",
+ "status": "in-force"
+}

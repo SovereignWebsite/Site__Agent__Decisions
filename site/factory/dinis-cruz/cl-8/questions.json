@@ -14,7 +14,7 @@
    "recommendation": "the third: start sessions with their repositories attached at creation (cl-8.conductor.aws can ask cl-8.maestro), which needs no rule and keeps the check; the rule only if you want attaches to stop asking altogether",
    "where": "this session",
    "say": "yes: allow add_repo in Site__Agent__AWS settings",
-   "status": "open"
+   "status": "answered: fresh session with the repository attached at creation (02:13:48Z, event 85842c9c): records/2026-12-04__aws-iam-restart.json; no rule"
   },
   {
    "id": "key-overwrite",
