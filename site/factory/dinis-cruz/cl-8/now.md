@@ -224,3 +224,4 @@ Open, in order:
 4. Older: Send cell words at source; stale CRM gen 1 keys wait on key-replacement-by-design; Conductor root index.html to its keeper conductor.b.
 5. Not told I am gen 3: conductor.gmail (no session id known).
 Rules to keep: never route round a refusal; clone by default; no private names; do not copy the token-like string at the end of Dinis's 04:33:51Z message anywhere.
+State (2026-12-04T05:15:47Z): block-09 closed five of five; records/2026-12-04__b-padel-move-final.json signed (split: repositories now, sealed keys after Dinis confirms in a cl-8 session). Gen 4 started: session_015gaHdej5FnnKNiVs2KMuJf.

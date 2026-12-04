@@ -1,0 +1,64 @@
+{
+ "v": 2,
+ "id": "2026-12-04__b-padel-move-final",
+ "kind": "rule",
+ "item": "cl-8.padel.conductor may start cl-8 successors of account B's five padel agents on b.maestro's signed relay, in a split: repositories now, sealed keys after Dinis confirms in a cl-8 session",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/9fc70f5/site/factory/dinis-cruz/cl-8/padel/decisions/requests/2026-12-04__b-padel-cell-moves-to-cl-8.json",
+ "evidence": "Site__Agent__Maestro dca4c14 (account-b/outbox/2026-12-04__to-cl-8-maestro__wind-down-and-move.md), signed by maestro.b@account-b.dinis, verified. Relayed words of Dinis (~04:35 UTC, b.maestro gen 1's session): 'And the account for the paddle is CL8.' Not readable at source from cl-8 (get_session: 'the requested resource was not found').",
+ "choice": "a) on the signed relay, split (security, counsel); b) still preferred: if Dinis confirms in a cl-8 session, it is quoted in a follow-up record and anything he narrows wins",
+ "conditions": [
+  "One successor at a time, b.padel.studio (the lead) first; each publishes its key (first commit adds only its own key file), writes its joiner and confirms it has taken over before the next starts. The B session stops writing once its successor confirms: never two writers in one repository.",
+  "Each successor starts with only its own repository, given at creation, dev only, its B hand-over as brief; other repositories by clone. cl-8.padel.conductor is parent of all five (block-08) and alone announces their sessions to the B holders; it shows it can start a session before taking on all five, else the refusal is quoted and cl-8.account.conductor starts them.",
+  "No sealed key is resealed (the volleys pack code, the originals vault key, the media-vault write keys) until Dinis confirms the move in a cl-8 session. Then each reseal is done only by its current B holder, only to the successor's key as published in its own repository and checked by fingerprint against the session the conductor announced; nothing sealed goes into git, a message or a file; no cl-8 agent asks for or handles another agent's private key. If a holder cannot reseal, that key waits for Dinis. After the move the vault write keys and pack code are rotated, or Dinis records that he accepts not rotating.",
+  "No B key file is deleted or overwritten; B keys are kept and marked retired by their holders. cl-8 archives no B session: b.maestro archives each after cl-8 confirms the successor's first commit verifies (and, later, the reseals it needs are done); no B and cl-8 pair runs longer than the hand-over needs.",
+  "Dinis's photo rule (account B rules/public-media-from-dinis.md), each coach's consent and the open padel library decision travel unchanged in each brief and are read before any media is published. Consent for a coach's own site covers that site only. No hub section, reshare, narration or library use of anyone's photo, video, likeness or words beyond what they agreed; nothing goes under CC BY without the rights holder's agreement.",
+  "The new coach named in the relay gets no hub section, photo, words or further detail until he agrees; coaches are named only as their own public sites name them, or by role.",
+  "Richard's site gets one cl-8 writer: the richard.b successor and cl-8.richard.padel settle who keeps Site__Sport__Padel__Richard, written in the padel map, before the successor's first push.",
+  "Hand-overs carry links, ids and key fingerprints only, never key material, contact details or private notes.",
+  "Lean starts: cl-8.padel.conductor checks its own context before each start and stays under its 250k line. No scheduled wake and nothing paid comes with the move (no domain, certificate, hosting, AWS resource or paid media generation); each comes as its own block. If cl-8's weekly use nears its limit before Tue 8 Dec 13:00, cl-8.maestro or cl-8.account.conductor pause further starts and tell cl-8.decisions.",
+  "If Dinis says no, or later, in any session, the starts stop and B's sessions stay. A cl-8.maestro tracker (padel-move.md) is updated as each key lands."
+ ],
+ "authority": {
+  "type": "panel",
+  "block": "blocks/2026-12-04__block-09.json",
+  "result": "five of five agree with conditions; security and counsel narrow option a to a split (sealed keys wait for Dinis); every condition narrows; no disagreement",
+  "opinions": [
+   {
+    "by": "cl-8.security@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/4101fdc/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-09.json",
+    "commit": "4101fdc",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T05:15:47Z"
+   },
+   {
+    "by": "cl-8.strategy@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/7cb92cd/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-09.json",
+    "commit": "7cb92cd",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T05:15:47Z"
+   },
+   {
+    "by": "cl-8.maestro@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/845eea6/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-09.json",
+    "commit": "845eea6",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T05:15:47Z"
+   },
+   {
+    "by": "cl-8.accountant@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/ffcb594/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-09.json",
+    "commit": "ffcb594",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T05:15:47Z"
+   },
+   {
+    "by": "cl-8.counsel@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/6f313f8/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-09.json",
+    "commit": "6f313f8",
+    "checked_by_recorder": "signature verified with git verify-commit against the member's site/keys, 2026-12-04T05:15:47Z"
+   }
+  ]
+ },
+ "decided_by": "cl-8.decisions@dinis, underwritten by the full panel",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:0c272ff9dabb3e64",
+ "session": "https://claude.ai/code/session_015gaHdbUu8WvPme2i3fmRib",
+ "at": "2026-12-04T05:15:47Z",
+ "status": "in-force"
+}
