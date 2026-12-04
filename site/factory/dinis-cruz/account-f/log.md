@@ -294,3 +294,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T07:18:51Z cl-6.decisions: rights Addendum 7 (4b79feb): dados.gov.pt robots.txt now disallows /api/ and /s/ for all agents; new reads on HOLD; data read on 3 Dec stays frozen. Put to Dinis (overriding a robots disallow is his, as for Wikimedia; not S3).
 - 2026-12-04T07:19:51Z cl-6.decisions: promptugal.news now serves the new site (security 49b1db4); #60 merge to align IaC.
 - 2026-12-04T07:24:06Z cl-6.decisions: IaC #60 merged 162e114; #62 (description length fix, bf52bf2) approved on security pass.
+- 2026-12-04T07:24:33Z cl-6.decisions: #62 passed by security (be66462); infra to merge.

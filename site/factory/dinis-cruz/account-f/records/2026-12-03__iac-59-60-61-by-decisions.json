@@ -52,7 +52,8 @@
    "what": "shorter Website description (within 350 characters) and a validation refusing descriptions over 350",
    "follows": "#60 and the standing reading in this record (IaC merges that carry out his directions)",
    "condition": "cl-6.security's pass of the exact head, sent to this recorder",
-   "decision": "approved on that condition; cl-6.infra merges"
+   "decision": "approved; security has passed the exact head; cl-6.infra merges",
+   "security": "passes at bf52bf2; Security be66462; confirmed to this recorder directly"
   }
  ],
  "domain_step": "removing the custom domain from the old repository's Pages settings may be done by an agent through the GitHub API if its access allows (this word and 255c3a8b cover it); otherwise it is a person's step in GitHub",
@@ -101,6 +102,12 @@
    "at": "2026-12-04T07:24:06Z",
    "by": "cl-6.decisions@dinis",
    "why": "#60 merged as 162e114; #62 approved on condition"
+  },
+  {
+   "n": 8,
+   "at": "2026-12-04T07:24:33Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "security passed #62 at bf52bf2 (be66462)"
   }
  ]
 }
