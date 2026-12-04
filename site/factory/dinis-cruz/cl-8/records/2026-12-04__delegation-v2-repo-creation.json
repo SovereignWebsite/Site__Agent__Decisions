@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "id": "2026-12-04__delegation-v2-repo-creation",
+ "kind": "delegation",
+ "amends": "records/2026-12-04__delegation-v2.json",
+ "item": "Creating repositories moves from Dinis's list to cl-8.decisions (with the panel)",
+ "detail": "cl-8.decisions decides requests to create repositories through the IaC factory (agent role repositories, cell repositories), each with the panel's opinions. Still Dinis's: archiving or deleting repositories, visibility (public or private), settings, branch protection, .github workflows and required checks, and anything touching SovereignWebsite__IaC keys or policy.",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "My comment was that about those decisions of creating the repos should be provided by the decision agents.",
+    "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+    "event_uuid": "0e2735b8-4e60-4a06-adce-672186d67553",
+    "at": "2026-12-04T02:20:42Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T02:30Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:30:00Z",
+ "status": "in-force"
+}

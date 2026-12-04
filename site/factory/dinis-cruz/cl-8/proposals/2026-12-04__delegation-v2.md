@@ -16,7 +16,7 @@ From block-01 (opinions: cl-8.maestro cfba078, cl-8.accountant 3844905, cl-8.str
 - Vaults: who may read or write, resealing.
 - Environments: network allowlist, variables, setup scripts, credentials and secrets.
 - Rules: permission rules, hooks, ABP relaxations or enforcement, HOLD.md, CLAUDE.md, IaC policy, ABP grants over site/policy/**, .github/**, keys or main, and this delegation's own scope.
-- Repositories: creating or archiving, .github/** workflows and required checks, branch protection, Actions secrets, visibility, CNAME.
+- Repositories: archiving (creating moved to cl-8.decisions: records/2026-12-04__delegation-v2-repo-creation.json), .github/** workflows and required checks, branch protection, Actions secrets, visibility, CNAME.
 - Sessions: scheduled tasks and wakes; starting, stopping or archiving outside the agreed routes or the stop runbook.
 - Legal commitments, private details or naming a private person, deleting, sending email or posting, connectors, main, new kinds of role.
 - Any panel disagreement, or a panel short of five.
