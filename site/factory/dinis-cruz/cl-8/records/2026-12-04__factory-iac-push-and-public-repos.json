@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-04__factory-iac-push-and-public-repos",
+ "kind": "decision",
+ "item": "cl-8.factory gen 3 attaches SovereignWebsite__IaC with push, dev only; every repository cl-8.factory creates is public and never holds secrets in its code",
+ "detail": [
+  "Answers factory-iac-attach (questions.json); the attach worked (as cl-8.factory reports: IaC dev 39b1279).",
+  "Standing rule for repositories created in cl-8.factory's session: public, and never secrets in the code.",
+  "'this repo was created by mistake as private': the repository is not named in his words (an image came with the message, not read here). He asks cl-8.factory to ask its creator whether making it public raises any issue; not read here as an instruction to make any named repository public."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\n\nalso I noticed that this repo was created by mistake as private , can you ask the agent that created it, if there are any issue in making this public (it shouldn't but is important to double check)\n\nalso note that every repo that you create here should be public and they can never hold any secrets (in the code)",
+    "session": "https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY",
+    "event_uuid": "02f5c35e-daec-48c3-9207-2909f9be152d",
+    "at": "2026-12-04T13:24:00Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T13:26:51Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:e5422b92eb363b7b",
+ "session": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1",
+ "at": "2026-12-04T13:26:51Z",
+ "status": "in-force"
+}

@@ -39,3 +39,4 @@ Switch (2026-12-04T04:49:43Z): records/2026-12-04__padel-agents-parent-final too
 | 2026-12-04__signer-check-fix | cl-8.security, cl-8.factory (IaC) | recorded 2026-12-04T13:13:55Z; (1) routed to cl-8.factory gen 3 for the IaC change, waiting on factory-iac-attach |
 | 2026-12-04__aws-pause-lift | cl-8.aws.conductor | recorded 2026-12-04T13:15:51Z; aws-platform-push stays open |
 | 2026-12-04__send-domain | cl-8.aws.conductor, cl-8.send.conductor | recorded 2026-12-04T13:18:30Z; DNS holder open as send-dns |
+| 2026-12-04__factory-iac-push-and-public-repos | cl-8.factory | recorded 2026-12-04T13:26:51Z; attach worked (IaC dev 39b1279, as reported) |
