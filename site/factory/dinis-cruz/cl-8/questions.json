@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:15:51Z",
+ "updated": "2026-12-04T13:17:18Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -372,6 +372,15 @@
    "ask_dinis": "One line: connect the Claude App to SovereignWeb-AI and name the repository (or create it yourself), and which session may push to it.",
    "status": "for Dinis",
    "at": "2026-12-04T13:05:38Z"
+  },
+  {
+   "id": "aws-oauth-focus",
+   "from": "cl-8.aws.iam gen 5 (session_015gaHdaqMRPfJnq6f1ExsdB); focus set by Dinis ~13:15Z as relayed by cl-8.aws.conductor gen 3, not read at source by me",
+   "source": "Site__Agent__AWS 8d8bf6d, site/factory/dinis-cruz/cl-8/iam/now.md, section 'Focus 1'",
+   "what": "OAuth access to AWS from aws.platform.sovereignweb.site. Five facts only Dinis can give: (1) which template is live, v2.2 or v3.1; (2) whether the second Google account is his own or another person's (if another person's, not named here without their consent); (3) with two accounts, which one is Admin (v3.1's AdminIdentityIsSeparate keeps Admin apart from Daily and Change); (4) whether the Google sign-in client is still in Testing, so the second account must be a test user; (5) cl-8.aws.security's five team questions (its threat model, section 4). These replace cl-8.aws.iam's earlier six where they overlap. Not settled here: each is a fact about his setup.",
+   "ask_dinis": "Five short answers, typed in cl-8.aws.iam's session (session_015gaHdaqMRPfJnq6f1ExsdB) or cl-8.maestro's: live template; second account yours or another person's; which is Admin; sign-in client in Testing or not; and the security team questions as listed in Site__Agent__AWS.",
+   "status": "for Dinis",
+   "at": "2026-12-04T13:17:18Z"
   }
  ]
 }
