@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-04__send-cell-words",
+ "kind": "word",
+ "item": "Dinis's words starting a Send cell (send.sgraph.ai as a tool, for giving bigger files to Claude), and on asking him to go to a session only after decisions",
+ "dinis_said": [
+  {
+   "words": "Now, on the topic of new sessions to create in cells, can we create a new cell that is focusing on the send.sgraph.ai and basically going to be a tool? So I think maybe call it send.tool.sovereignwebsites.ai for now, but it's the thing that we send, and it works and it's brilliant, and I'm actually using, and I think we need to focus on a particular use case. And maybe the file sharing is powerful, but the use case that I found using, and I'm using it more and more and more, which is great, is to give bigger files to Claude. So this is literally like, let's just go, for example, with file sharing, and that very specific use case, and that thing already has a whole built-in billing solution, right? So let's see if we can actually make that work. So look at the sgraph.ai website, because that already has all that stuff. We need to rebrand it, but let's first go here with the tool. So let's bring that into our tools capability, and it needs the access token, which is basically what people have, and the way people have bought it.\n\nSo the screenshot above, you can see, is what I use, and it's really, really powerful. And then let's make this happen. So you can take the lead on this session here.",
+   "at": "2026-12-04T02:58:14Z",
+   "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+   "event": "a6bb4f76-2b21-401e-ba71-91b1c6aae7d7",
+   "client": "ios",
+   "attachment": "one screenshot (not read by the recorder)",
+   "read_at_source": "get_event by cl-8.decisions gen 4, 2026-12-04T11:19:57Z"
+  },
+  {
+   "words": "So on the thing, if you need to ask me to go to a session, please give me the link. Although you should never ask me to go to a session before you have gone through the decisions. So in a way, what you should say here is that, look, the decisions have not been able to solve it. And that's when it comes to me. So we really need to streamline this process. So on the first repositories, it doesn't work for me to go to a session to do it. We have done this before. There's basically just need to figure out how it works, right? But we have done this, so there's documented.",
+   "at": "2026-12-04T02:56:31Z",
+   "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+   "event": "79fc94c7-6c90-4385-89a5-28ffcdbd65ed",
+   "client": "ios",
+   "read_at_source": "get_event by cl-8.decisions gen 4, 2026-12-04T11:19:57Z"
+  }
+ ],
+ "reading": "First: Dinis asks for a Send cell in the tools capability, working name send.tool.sovereignwebsites.ai, first use case giving bigger files to Claude, using the existing access-token and billing of send.sgraph.ai; cl-8.maestro gen 1 to lead in that session. Second: ask Dinis to go to a session only after cl-8.decisions could not solve it, with the link; repository access for sessions should follow the documented way, not his visit. No access token or other secret is in either message; none is to be asked for by message.",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:4dff4cfa7b02752f",
+ "session": "https://claude.ai/code/session_015gaHdej5FnnKNiVs2KMuJf",
+ "at": "2026-12-04T11:19:57Z",
+ "status": "in-force"
+}
