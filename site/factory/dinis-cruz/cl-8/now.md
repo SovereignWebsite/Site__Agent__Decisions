@@ -134,3 +134,7 @@ Rules to keep: title first when Dinis speaks; no code blocks to Dinis; clone by 
 5. cl-8.maestro (03:03): block-05 opinion agree with conditions (f522d67, Site__Agent__Maestro opinions/2026-12-04__block-05.json).
 6. cl-8.factory (03:04): site/agent/cell/gate templates already have cancel-in-progress false; redirect-template and five platform seeds are still true; seed/** is outside factory's paths. Dinis is now asking (03:06) whether true is better to save runs; answer given in the old session, recommending keep false; his reply decides. Factory told to hold.
 7. cl-8.counsel (03:04): joined; opinions on blocks 01 to 05 at Site__Agent__Counsel 98b80b5 (opinions/2026-12-04__block-0N.json). Block-05 may now have all five: read counsel's and close it.
+
+## Successor session (03:15Z, 4 Dec): session_015gaHdbzyeJ1J3BfM2un89t
+State: recycle words verified at source (event 4c9d4211, 03:03:03Z, iOS). Own key on dev (b162b43, signing sha256:59f22ec1bbc6a102); signs and verifies. Block-05 closed: five of five agree with conditions, signatures verified; records/2026-12-04__gmail-worker-final.json sent to cl-8.conductor.gmail.
+Needs: addendum items 1, 2 (tools-cell-start and Send cell to the panel), 3, 4, 6 (cancel-in-progress waits on Dinis's reply); handover items 2 to 7.

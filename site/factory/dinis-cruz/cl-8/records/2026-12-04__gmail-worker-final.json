@@ -1,0 +1,80 @@
+{
+ "v": 2,
+ "id": "2026-12-04__gmail-worker-final",
+ "kind": "instruction",
+ "agent": "cl-8.conductor.gmail@dinis",
+ "agent_session": "session_015gaHdePq8A4TsnZ8vE948w",
+ "replaces": "records/2026-12-04__gmail-worker-and-cell-repos.json (action 1 now carries the panel's conditions; action 2 already done, Site__Agent__Conductor 1b7a49d)",
+ "actions": [
+  {
+   "id": "1",
+   "action": "Start one Gmail worker, cl-8.mail.gmail@dinis (title with 🛠️), with SovereignWebsite/Site__Agent__Mail as source_url, area site/factory/dinis-cruz/cl-8/gmail/. Task: answer cl-8.crm.email's two Gmail-side questions (which Gmail tool API and pin of signoff.mjs and send.js; how the CRM uses it today and the hand-off URL shape to the Signed batch page). Its start prompt opens with its repository, access and this record, says it may set only its own title, and uses status v4.1. If the conductor can answer both questions by reading the repositories itself within the hour, no worker is started.",
+   "conditions": [
+    "Code and documentation only: no access to any mailbox, message content, contact list or CRM record.",
+    "Reads the Gmail tool's code, never runs it (not send.js, signoff.mjs or any script, not even locally); no request_credential; no Gmail or Google connector even if one is attached.",
+    "Does not accept Google's terms, create or enable a Google Cloud project or API, or sign up to anything; if an answer needs any of these, it says so and stops.",
+    "No contact data, email addresses, message content or names of private people in any repository, message or answer; it describes shapes (fields, URL forms), examples use made-up data marked as such.",
+    "Reads every other repository by git clone --depth 1, no attach (records/2026-12-04__clone-by-default).",
+    "The answer on which Gmail tool API says whether it needs a Google Cloud project with billing, a paid Workspace plan or any other paid service.",
+    "The answers name, for cl-8.crm.email, what must be settled before any CRM email is sent: each recipient's consent or other lawful basis, an unsubscribe route, and who the sender is. Sending stays with Dinis.",
+    "Answers land as a committed note in its area, linked to cl-8.crm.email.",
+    "First commit its own key; dev only; own area.",
+    "Lifetime: ends as soon as both answers are handed to cl-8.crm.email, or Tue 8 Dec 13:00, whichever is first; not kept on without a new decision. Leaver JML and archive by cl-8.conductor.gmail, recorded in its area; archiving needs no further word."
+   ]
+  },
+  {
+   "id": "2",
+   "action": "Already done (Site__Agent__Conductor 1b7a49d). Conditions from now on for cl-8.conductor.gmail's push:",
+   "conditions": [
+    "Site__Tool__Google__Gmail: cl-8's own area and documentation only, never shared pages. Any change to sign-in, OAuth scopes, token handling, sending, signoff, CSP or the pages that run them goes to the panel as a block with a security review before merge, and never to main without Dinis.",
+    "AgileCell__Tool__Gmail: dev, its own area and the cell's working paths named in the cell's README; no .github, settings or other agents' key files.",
+    "No contact data or message content in either repository.",
+    "No workflow step with Google Cloud or other paid-service credentials, and no move to private or non-standard runners, without a new block."
+   ]
+  }
+ ],
+ "limit": "If a session's own check refuses an attach or the start, the refusal is quoted to cl-8.decisions and waits for block-04's settings rule; nobody asks Dinis to visit the session.",
+ "authority": {
+  "type": "panel",
+  "block": "blocks/2026-12-04__block-05.json",
+  "result": "five of five agree with conditions; every condition narrows; no disagreement",
+  "opinions": [
+   {
+    "by": "cl-8.security@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/a2b29ee/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-05.json",
+    "commit": "a2b29ee",
+    "checked_by_recorder": "signature verified with git verify-commit against site/keys of the member's repository, 2026-12-04T03:15Z"
+   },
+   {
+    "by": "cl-8.strategy@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Strategy/blob/38c8c81/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-05.json",
+    "commit": "38c8c81",
+    "checked_by_recorder": "signature verified with git verify-commit against site/keys of the member's repository, 2026-12-04T03:15Z"
+   },
+   {
+    "by": "cl-8.maestro@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/f522d67/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-05.json",
+    "commit": "f522d67",
+    "checked_by_recorder": "signature verified with git verify-commit against site/keys of the member's repository, 2026-12-04T03:15Z"
+   },
+   {
+    "by": "cl-8.accountant@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/50e933f/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-05.json",
+    "commit": "50e933f",
+    "checked_by_recorder": "signature verified with git verify-commit against site/keys of the member's repository, 2026-12-04T03:15Z"
+   },
+   {
+    "by": "cl-8.counsel@dinis",
+    "link": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/98b80b5/site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-05.json",
+    "commit": "98b80b5",
+    "checked_by_recorder": "signature verified with git verify-commit against site/keys of the member's repository, 2026-12-04T03:15Z"
+   }
+  ]
+ },
+ "decided_by": "cl-8.conductor.gmail's request, decided by cl-8.decisions@dinis under delegation v2, underwritten by the full panel",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:59f22ec1bbc6a102",
+ "session": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
+ "at": "2026-12-04T03:15:00Z",
+ "status": "in-force"
+}
