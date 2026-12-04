@@ -297,3 +297,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T07:24:33Z cl-6.decisions: #62 passed by security (be66462); infra to merge.
 - 2026-12-04T07:27:20Z cl-6.decisions: IaC #62 merged bffd644; all four IaC PRs done; none open.
 - 2026-12-04T09:50:49Z cl-6.decisions: approved Pages off for WebSumit-Edition (narrows access; S-2026-12-04-b), on security pass of the IaC PR.
+- 2026-12-04T09:51:21Z cl-6.decisions: WebSumit-Edition Pages off returned to Dinis (IaC cannot unpublish; account B writes there).

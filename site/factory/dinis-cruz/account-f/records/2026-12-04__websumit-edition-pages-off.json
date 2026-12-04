@@ -3,7 +3,7 @@
  "id": "2026-12-04__websumit-edition-pages-off",
  "kind": "decision",
  "item": "Turn GitHub Pages off for the frozen PrompTugal__News__Website__WebSumit-Edition (it still publishes its whole tree, with session ids in 423 files, on github.io)",
- "decision": "approve, on condition below",
+ "decision": "no objection from cl-6.decisions; the act is his",
  "why": [
   "it narrows what is public and removes an exposure security found (S-2026-12-04-b); this role may decide what narrows access",
   "it carries out his direction: promptugal.news moved to the new site (records 2026-12-03__promptugal-news-move-to-new-site, 2026-12-03__iac-59-60-61-by-decisions), so the old site has no live role",
@@ -27,5 +27,19 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-04T09:50:49Z",
  "expires": null,
- "status": "in-force (on security's pass of the PR)"
+ "status": "returned to Dinis",
+ "returned_because": [
+  "IaC cannot do it: the agents' policy always refuses pages.delete; the routes are his hand in GitHub (Settings, Pages, Unpublish) or a policy change by him adding a pages.disable action for named repositories (cl-6.infra)",
+  "account B's maestro still writes there (board/team/maestros/from-b.md), so the repository is not wholly frozen; a cross-account effect is his",
+  "unpublishing breaks old links to that github.io address (old promptugal.news /articles/ links are being redirected on the new site by cl-6.website and are not affected)"
+ ],
+ "line_for_him": "by hand in GitHub: PrompTugal__News__Website__WebSumit-Edition, Settings, Pages, Unpublish; or tell cl-6.infra in its session: 'add pages.disable for WebSumit-Edition to the IaC policy and turn its Pages off'",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-04T09:51:21Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "cl-6.infra: IaC cannot unpublish (policy refuses pages.delete); account B still writes there; returned to Dinis"
+  }
+ ]
 }
