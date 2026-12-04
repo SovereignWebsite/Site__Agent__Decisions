@@ -329,3 +329,4 @@ Open for Dinis (all with maestro gen 6): factory-pages, services-open, sovereign
 Lessons: read Dinis's words with get_event (large ones save to a file: parse text fields with python); use a subagent for list_events pages. Record only his exact words; note what they leave unnamed (e.g. "this repo").
 State (2026-12-04T13:27:26Z, gen 6): send-dns has a recommendation (cl-8.send.conductor, Site__Agent__Conductor 58d7098): keep send.sgit.ai's static site, Lambdas on a separate API host Dinis names.
 State (2026-12-04T13:27:49Z, gen 6): factory-pages: the repository Dinis meant is Site__Factory (as cl-8.factory reports from his screenshot); creator's check found no issue with making it public. Still his step.
+State (2026-12-04T13:29:46Z, gen 6): send-home and send-site-push added (cl-8.send.conductor gen 2, session_015gaHdehBtWCnuykqLcSiot, replaces gen 1).
