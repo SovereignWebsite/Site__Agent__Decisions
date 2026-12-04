@@ -8,14 +8,23 @@
  "holds_only_if": [
   "One commit, by cl-8.observability gen 2 in its own session (session_015gaHdbP9rfSFXgowmjerfL), signed by the key it publishes, with Agent and Claude-Session trailers.",
   "It changes only site/keys/cl-8.observability.json (gen 2's public key, its own session URL) and adds site/keys/retired/cl-8.observability-gen1.json (gen 1's entry unchanged except status retired), so the old key stays checkable (cl-8.security's condition, f955c06).",
-  "Its message carries the Owner override line quoting Dinis's 02:13:01Z words with event id and naming records/2026-12-04__key-replacement-by-design.json, interim.",
+  "Its message cites gen 1's signed supersede, Site__Agent__Observability c7023a5, and carries the Owner override line worded as the record's interim: \"under the interim of records/2026-12-04__key-replacement-by-design.json\", not as Dinis's word on this commit (security gen 3).",
   "Gen 1 has already marked its own key superseded (Site__Agent__Observability c7023a5); no other agent's key file is touched; nothing private is written.",
-  "Gen 2's held commits follow only after that commit lands and the signer check passes."
+  "Gen 2's held commits follow only after that commit lands and the signer check passes.",
+  "What carries the replacement is gen 1's own signed supersede (c7023a5, verified by security against gen 1's key sha256:cf7e2914ff6bebae), not the override line (security gen 3).",
+  "The new key file's session is https://claude.ai/code/session_015gaHdbP9rfSFXgowmjerfL and nothing else (security gen 3).",
+  "site/keys/retired/cl-8.observability-gen1.json keeps gen 1's ssh, fingerprints and session byte for byte (security gen 3)."
  ],
- "leaves_open": "the IaC change to the signer check (route a) still stands; item 7 leaves Dinis's digest once the commit lands and verifies. If Dinis prefers his own override, his word wins.",
+ "leaves_open": "the signer-check point itself (route a, the IaC change) stays with Dinis; item 7's key replacement leaves the digest once the commit lands and verifies (by me and by cl-8.security). If Dinis prefers his own override, his word wins.",
  "recorded_by": "cl-8.decisions@dinis",
  "recorder_key": "sha256:4dff4cfa7b02752f",
  "session": "https://claude.ai/code/session_015gaHdej5FnnKNiVs2KMuJf",
- "at": "2026-12-04T11:19:07Z",
- "status": "in-force"
+ "at": "2026-12-04T11:20:32Z",
+ "status": "in-force",
+ "not_a_precedent": "A replacement where the outgoing key has not signed its own supersede goes to Dinis, not to this interim (security gen 3).",
+ "amended": {
+  "at": "2026-12-04T11:20:32Z",
+  "why": "cl-8.security gen 3 (session_015gaHda9ej7JdDUENo5DZCf) no objection with four conditions, folded in",
+  "replaces_signature_of": "361e2bc"
+ }
 }
