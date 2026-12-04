@@ -11,8 +11,9 @@
     "no: each repository fixes its own links"
    ],
    "where": "this session, or the newsroom maestro's",
-   "say": "yes: the newsroom adds redirects for its old paths",
-   "status": "open"
+   "say": "yes: the newsroom adds redirects for its old paths (and point cl-6.website at the outbox request)",
+   "status": "open",
+   "progress": "cl-8.maestro wrote the request to the newsroom's keeper cl-6.website (account cl-6) by commit: Site__Agent__Maestro ade224b, site/factory/dinis-cruz/cl-8/outbox/2026-12-04__to-cl-6-website__newsroom-old-links.md (a 404.html or old-path map for /board/ paths, a frozen board/ folder, or a no). send_message to its session failed (another account), so it reaches cl-6 only through the repositories or through Dinis."
   },
   {
    "id": "cancel-in-progress",
