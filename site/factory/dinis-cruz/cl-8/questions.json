@@ -633,6 +633,16 @@
    "at": "2026-12-04T19:24:05Z",
    "answer": "Every conductor starts its own agents (Dinis 21:32:10Z, cl-8.maestro's session, event 1e5caaef); records/2026-12-04__every-conductor-starts-agents.json",
    "answered_at": "2026-12-04T21:32:53Z"
+  },
+  {
+   "id": "factory-gen6-iac-key",
+   "from": "cl-8.account.conductor gen 7, 21:36:48Z (material); cl-8.factory gen 6 swap 3f6e19d and first commit d0baa1e verified by it",
+   "what": "SovereignWebsite__IaC team/keys.json: retire gen 1's cl-8.factory key (signing sha256:cfaa6ea8d3f33f62), add gen 6's (Site__Agent__Factory dev 3f6e19d, site/keys/cl-8.factory.json, signing sha256:b04be7140eb28dc1), set the cl-8.factory policy session to session_015gaHdd2HndnXQN854PZtmJ. Unblocks IaC PR #8's signatures check.",
+   "ask_dinis": "Key trust in IaC is yours. Shall a.factory@SovereignWebsite.dinis or conductor.d@SovereignWebsite.dinis (keepers of IaC) commit this change, or will you do it or merge it yourself?",
+   "recommendation": "Yes, by the IaC keeper (a.factory), after it checks the key file at 3f6e19d itself; it is a successor key, not a new trust.",
+   "answer_to": "cl-8.decisions",
+   "status": "for Dinis",
+   "at": "2026-12-04T21:37:38Z"
   }
  ]
 }
