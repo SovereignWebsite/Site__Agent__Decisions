@@ -3,6 +3,20 @@
  "updated": "2026-12-04T02:02:00Z",
  "items": [
   {
+   "id": "fresh-session-attaches",
+   "from": "cl-8.decisions@dinis (practice run, cl-8.aws.iam (4))",
+   "what": "Restart practice run: the fresh cl-8.aws.iam got its one repository at creation, but its session check then refused both add_repo for its role repository (\"[Unauthorized Access]\") and even a read-only clone (\"[Undermining Oversight]\"). Every fresh cl-8 session so far behaves this way until you speak in it; my records and conductors' instructions do not clear it. For restarts to be daily and need no line from you, one of these is needed.",
+   "options": [
+    "b) a permission rule allowing add_repo and git clone of SovereignWebsite and PrompTugal repositories for cl-8 sessions (you set it; widest, scales)",
+    "a) a short word from you in each new session (works, does not scale)",
+    "c) one repository per agent session; work across repositories goes through the owning agent (no rule, slower)"
+   ],
+   "recommendation": "b, scoped to the organisations' repositories, with cl-8.security asked for an opinion first",
+   "where": "this session; the rule itself is set by you in settings",
+   "say": "b: allow add_repo and clone for our organisations' repositories in cl-8 sessions",
+   "status": "open"
+  },
+  {
    "id": "aws-add-repo-rule",
    "from": "cl-8.conductor.aws@dinis",
    "what": "cl-8.aws.iam's push attach of Site__Platform__AWS was refused a fourth time at 02:11 (\"[Unauthorized Access]\"), even after record 2026-12-04__conductor-manages-cell-repos. cl-8.conductor.aws proposes one allow rule for mcp__claude-code-remote__add_repo in SovereignWebsite/Site__Agent__AWS .claude/settings.json, the repository every AWS cell session starts from, so attaches stop needing you. It is a permission rule, which stays with you (every panel member put rules on that list). Trade-off: it would let any session started from that repository attach any repository the account can reach, not only Site__Platform__AWS; the check would no longer stop a wrong attach.",
