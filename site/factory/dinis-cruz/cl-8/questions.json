@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:18:30Z",
+ "updated": "2026-12-04T13:20:02Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -395,6 +395,15 @@
    "ask_dinis": "One line: where sgit.ai's DNS is held and who adds send.sgit.ai.",
    "status": "for Dinis",
    "at": "2026-12-04T13:18:30Z"
+  },
+  {
+   "id": "dns-org-ai",
+   "from": "cl-8.aws.iam gen 5 (session_015gaHdaqMRPfJnq6f1ExsdB); Dinis ~13:16Z as relayed, not read at source by me",
+   "source": "Site__Agent__AWS 7a58ee0, site/factory/dinis-cruz/cl-8/iam/dns-sovereignweb-org-ai.html, section 6",
+   "what": "DNS for sovereignweb.org and sovereignweb.ai. (1) which registrar holds each, and are the name servers still the registrar's; (2) Route 53 zones as for sovereignweb.site, or the registrar's DNS, and if Route 53, which AWS account; (3) records through the platform site (route a, cl-8.aws.iam recommends) or as code in SovereignWebsite__IaC (route b); (4) which repositories serve the two sites, apex or www as main; (5) is email needed. A Route 53 zone is spend (a monthly fee per zone, no price assumed here): it needs his yes. Related: send-dns (sgit.ai), sovereignweb-ai-repo.",
+   "ask_dinis": "Five short answers, plus yes or no to creating Route 53 zones for the two domains.",
+   "status": "for Dinis",
+   "at": "2026-12-04T13:20:02Z"
   }
  ]
 }
