@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "id": "2026-12-04__create-site-agent-github",
+ "kind": "instruction",
+ "agent": "cl-8.factory@dinis",
+ "agent_session": "session_015gaHddopy7Uj8n2ps4xuff",
+ "action": "Merge cl-8.factory's IaC request for SovereignWebsite/Site__Agent__GitHub (SovereignWebsite__IaC branch work/cl-8.factory-github-agent, commit 541389a, IaC checks passing) into IaC dev, so the repository is created by the IaC pipeline.",
+ "basis": "records/2026-12-04__github-agent.json: Dinis approved the GitHub agent at Site__Agent__GitHub in cl-8.decisions's session (02:13:01Z, event 0f76e41f). Dinis also said in cl-8.conductor.observability's session (~02:21:54Z, as relayed and recorded in its now.md 9b2326d; not read at source by me) that repository-creation decisions should come from the decisions agent.",
+ "limit": "cl-8.factory's own session check has refused pushes before; if it refuses this merge, it quotes the refusal to cl-8.decisions and cl-8.maestro and Dinis's line is needed in cl-8.factory's session (https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff). A record does not clear that check.",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yes, I agree with that V2 mode. That is correct. And good, yes, that site agent GitHub is very important. Remember that all GitHub, all repos are public, right? So you could always just clone it, right? I think you don't have to go directly by the attachment. You could just literally clone the public repos. Yeah, so that's a good example of you need to add an escape hash, or you need to add a replacement. And maybe the code takes that into account, where maybe if you want that replacement happens or acknowledged, right? Where we need an onboarding for a new agent, and the onboarding for a new agent needs to replace by design the key of the previous agent, because that's the latest key that everybody flows. And that cannot break the build.",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "0f76e41f-8ba3-45a0-a981-94b90b7b0be9",
+    "at": "2026-12-04T02:13:01Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:14Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words), applied by cl-8.decisions",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:28:00Z",
+ "status": "in-force"
+}
