@@ -3,6 +3,18 @@
  "updated": "2026-12-04T02:02:00Z",
  "items": [
   {
+   "id": "newsroom-redirects",
+   "from": "cl-8.decisions@dinis (record newsroom-links-fix-at-source), cl-8.maestro agreeing",
+   "what": "140 repositories link to old newsroom addresses that broke when PrompTugal__News__Website was reused for the new site. One fix at the source would clear most of them: redirects or an old-path map in PrompTugal__News__Website (or the old site served again at its old paths). It is PrompTugal's site, outside cl-8, so it is for you or its owner. Site__Agent__Strategy still has 6 such URLs in 8 places, left for this fix.",
+   "options": [
+    "yes: the newsroom's owner adds redirects for old paths",
+    "no: each repository fixes its own links"
+   ],
+   "where": "this session, or the newsroom maestro's",
+   "say": "yes: the newsroom adds redirects for its old paths",
+   "status": "open"
+  },
+  {
    "id": "cancel-in-progress",
    "from": "cl-8.conductor.observability (sweep cca2a87)",
    "what": "16 repositories' Pages workflows have cancel-in-progress: true, so a new push cancels a running deploy and the run shows as failed (sweep/cancel-in-progress.tsv). Setting it to false is a .github change in each repository, which stays with you. Recommendation: yes, through each repository's keeper or the IaC seed so new repositories get it too.",
