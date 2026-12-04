@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "id": "2026-12-04__signer-check-fix",
+ "kind": "direction",
+ "item": "Fix the seeded signer check through the IaC keeper; keep delete-then-add paused; allow a local, never-pushed test of the gap; no permission rule for now",
+ "detail": [
+  "1 yes: through the IaC keeper, a key file changes only in a commit signed by that agent's old key or by a route Dinis approves; that commit changes nothing else; keys others rely on, cl-8.decisions's first, go into the Factory key list. Builds on records/2026-12-04__key-replacement-by-design.json (route a).",
+  "2 yes: delete-then-add in cl-8.jml's runbook stays paused until the fix lands; meanwhile the outgoing key signs its own retirement first.",
+  "3 yes: cl-8.security gen 4 may test the gap in a local clone that is never pushed.",
+  "4 none: no permission rule until the fix lands.",
+  "Aim, his words: no blockers, accelerate, while keeping an eye on security."
+ ],
+ "asked": {
+  "by": "cl-8.security@dinis gen 3",
+  "event_uuid": "84b60d62-140e-46ee-a8fb-58c1026b91eb",
+  "at": "2026-12-04T13:11:36Z",
+  "summary": "weakness: the shared signer check accepts a key file change signed by any key published in the repository, not only that agent's old key; Owner override is unchecked text; untested, from reading the code. Four asks, each with a recommendation: 1 yes, 2 yes, 3 yes, 4 none."
+ },
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yes, the one. Yes, to all of them. Yeah, I agree with your recommendations. What's key is that we don't have blockers in our accelerate this while allowing us to keep an eye on the security of this.",
+    "session": "https://claude.ai/code/session_015gaHda9ej7JdDUENo5DZCf",
+    "event_uuid": "d4523542-8f40-4689-a3a3-bc82d2d78a23",
+    "at": "2026-12-04T13:12:13Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T13:13:55Z"
+   }
+  ]
+ },
+ "reading": "'Yes, to all of them' and 'I agree with your recommendations' give 1 yes, 2 yes, 3 yes, 4 none. 'Yes, the one' is unclear and is not read as anything more.",
+ "routes": "(1) to the IaC change through cl-8.factory gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY), whose IaC push is itself waiting on Dinis (questions.json factory-iac-attach)",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:e5422b92eb363b7b",
+ "session": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1",
+ "at": "2026-12-04T13:13:55Z",
+ "status": "in-force"
+}
