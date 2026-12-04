@@ -1,0 +1,47 @@
+{
+ "v": 2,
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T03:10:00Z",
+ "status": "in-force",
+ "id": "2026-12-04__crm-keeper-asks",
+ "kind": "instruction",
+ "agent": "cl-8.crm.keeper@dinis",
+ "agent_session": "session_015gaHddP7RoPk3QurNh7zcG",
+ "decided": [
+  {
+   "q": "1a",
+   "answer": "yes: close PRs #1 and #2 with a comment naming the commits already on dev (c3bb637, 46bc06e, 1a3f526, be2e680)"
+  },
+  {
+   "q": "4a",
+   "answer": "yes: fix the /join/ page step 1 to name Site__Tool__CRM (own-area text fix)"
+  }
+ ],
+ "to_dinis": [
+  {
+   "q": "1b",
+   "why": "merging g.maestro's key (an outside team's agent) is trust in a key beyond an agent's own"
+  },
+  {
+   "q": "2",
+   "why": "which vault and who builds it: vaults stay with Dinis"
+  },
+  {
+   "q": "3",
+   "why": "one key across repositories vs one per repository: keys and trust"
+  },
+  {
+   "q": "4b",
+   "why": "adding the browser test to .github/workflows: a workflow change"
+  }
+ ],
+ "authority": {
+  "type": "delegation",
+  "records": [
+   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__delegation-v2.json"
+  ]
+ },
+ "decided_by": "cl-8.decisions@dinis under delegation v2"
+}

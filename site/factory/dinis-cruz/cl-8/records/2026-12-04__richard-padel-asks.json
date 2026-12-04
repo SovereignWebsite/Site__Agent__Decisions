@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T03:10:00Z",
+ "status": "in-force",
+ "id": "2026-12-04__richard-padel-asks",
+ "kind": "answer",
+ "agent": "cl-8.richard.padel@dinis",
+ "agent_session": "session_015gaHdaNsTJTu8i8SdLaA4H",
+ "decided": [
+  {
+   "q": "2",
+   "answer": "first: work that needs no one's yes: pages, languages and the next design round on your work/ branches for richard.b to merge; content and bookings wait on a contact route agreed with Richard, which goes through Dinis (a private person's details)"
+  }
+ ],
+ "to_dinis": [
+  {
+   "q": "1",
+   "why": "naming you in the site's ABP is a rule change in another keeper's repository, and the ABP itself says the owner's yes in the keeper's session"
+  },
+  {
+   "q": "contact",
+   "why": "a contact route for Richard: a private person's details"
+  }
+ ],
+ "authority": {
+  "type": "delegation",
+  "records": [
+   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__delegation-v2.json"
+  ]
+ },
+ "decided_by": "cl-8.decisions@dinis under delegation v2"
+}

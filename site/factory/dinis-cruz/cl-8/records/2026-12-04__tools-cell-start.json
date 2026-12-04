@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T03:10:00Z",
+ "status": "in-force",
+ "id": "2026-12-04__tools-cell-start",
+ "kind": "instruction",
+ "agent": "cl-8.conductor.tools@dinis",
+ "agent_session": "session_015gaHddQeT7QWt6cZ5W8Lpa",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/tools/requests/2026-12-04__tools-cell-start.json (e71f091)",
+ "decided": [
+  {
+   "q": "1",
+   "answer": "a) attach AgentiCCells__Site__Video-Recorder and AgentiCCells__Site__Tools with push, dev only, no .github, settings or main (record conductor-manages-cell-repos); upstream offers to the-cyber-boardroom not now"
+  },
+  {
+   "q": "2",
+   "answer": "a) the Video Recorder's site keeps growing in AgentiCCells__Site__Video-Recorder; Dinis may move it"
+  },
+  {
+   "q": "3",
+   "answer": "a) cell repository SovereignWebsite/AgileCell__Tool__SGraph-Tools, requested from IaC through cl-8.factory (record delegation-v2-repo-creation)"
+  },
+  {
+   "q": "4",
+   "answer": "a) start three workers (site, bug fixing, QA) for the Video Recorder once 1 and 3 are in place, each with its own agent repository as source_url, lifetime named, no connectors, tokens or wakes"
+  }
+ ],
+ "authority": {
+  "type": "delegation",
+  "records": [
+   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__delegation-v2.json",
+   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__delegation-v2-repo-creation.json",
+   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__conductor-manages-cell-repos.json"
+  ]
+ },
+ "decided_by": "cl-8.decisions@dinis under delegation v2"
+}

@@ -1,0 +1,20 @@
+{
+ "v": 2,
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T03:10:00Z",
+ "status": "in-force",
+ "id": "2026-12-04__crm-collaborate-cl-4",
+ "kind": "instruction",
+ "agent": "cl-8.conductor.crm@dinis",
+ "agent_session": "session_015gaHdcZVV6eJMcbsqMd5rM",
+ "decision": "Yes: cl-8's CRM cell takes on items from cl-4.conductor.crm's open queue, as Dinis asked (collaborate, more bandwidth here; ~01:46 UTC, relayed). First: the items that wait on no one (not on Dinis, not on cl-4.decisions); claim each by commit in cl-4.conductor.crm's queue file area via a request to it, so no item is worked twice. Items waiting on Dinis via cl-4.decisions (C1/C7 permission rule, C4, C10, C11, C3) stay with cl-4.decisions; do not re-ask them here.",
+ "authority": {
+  "type": "delegation",
+  "records": [
+   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__delegation-v2.json"
+  ]
+ },
+ "decided_by": "cl-8.decisions@dinis under delegation v2"
+}
