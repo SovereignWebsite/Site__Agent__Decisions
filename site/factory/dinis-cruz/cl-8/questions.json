@@ -638,12 +638,14 @@
    "id": "factory-gen6-iac-key",
    "from": "cl-8.account.conductor gen 7, 21:36:48Z (material); cl-8.factory gen 6 swap 3f6e19d and first commit d0baa1e verified by it",
    "what": "SovereignWebsite__IaC team/keys.json: retire gen 1's cl-8.factory key (signing sha256:cfaa6ea8d3f33f62), add gen 6's (Site__Agent__Factory dev 3f6e19d, site/keys/cl-8.factory.json, signing sha256:b04be7140eb28dc1), set the cl-8.factory policy session to session_015gaHdd2HndnXQN854PZtmJ. Unblocks IaC PR #8's signatures check.",
-   "ask_dinis": "Key trust in IaC is yours. Shall a.factory@SovereignWebsite.dinis or conductor.d@SovereignWebsite.dinis (keepers of IaC) commit this change, or will you do it or merge it yourself?",
+   "ask_dinis": "RELEASE-BLOCKING. Merge the IaC PR from work/cl-8.factory-key-gen6 (retire cl-8.factory gen 1 key, add gen 6's), and name the keeper who sets the policy session.",
    "recommendation": "cl-8.factory gen 6 proposes it on an IaC branch or PR; Dinis merges (his words make the factory agent the IaC writer; the key trust stays his).",
    "answer_to": "cl-8.decisions",
    "status": "for Dinis",
    "at": "2026-12-04T21:37:38Z",
-   "context": "Dinis, 21:35:27Z in account conductor gen 7's session (event 66dcc5d4, read at source 2026-12-04T21:39:55Z): \"You shouldn't push the IAC, right? You ask that to the factory agent. That's the only one who does that.\" So the IaC writer is the factory agent; but this change adds the factory agent's own key, and a self-signed change to its own key entry may be refused by the Signers check (restart.md step 2). Still for Dinis: cl-8.factory gen 6 commits it, or another keeper."
+   "context": "Dinis, 21:35:27Z in account conductor gen 7's session (event 66dcc5d4, read at source 2026-12-04T21:39:55Z): \"You shouldn't push the IAC, right? You ask that to the factory agent. That's the only one who does that.\" So the IaC writer is the factory agent; but this change adds the factory agent's own key, and a self-signed change to its own key entry may be refused by the Signers check (restart.md step 2). Still for Dinis: cl-8.factory gen 6 commits it, or another keeper.",
+   "priority": "release-blocking",
+   "incident": "MAJOR incident declared by Dinis ~21:50Z (as reported by account conductor gen 7; brief Site__Agent__Conductor e833f62 account/incident-2026-12-04__ci-failures.md). Factory Signers has failed on every commit since gen 1 because IaC team/keys.json still holds gen 1's key. Fix: IaC branch work/cl-8.factory-key-gen6 -> PR -> Dinis's merge; a keeper sets the cl-8.factory policy session. Marked 2026-12-04T21:50:16Z."
   },
   {
    "id": "media-agents-environment",
