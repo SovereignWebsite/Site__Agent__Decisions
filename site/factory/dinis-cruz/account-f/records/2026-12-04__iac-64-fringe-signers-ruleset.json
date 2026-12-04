@@ -18,7 +18,7 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-04T20:51:47Z",
  "expires": null,
- "status": "in-force (merged, held)",
+ "status": "superseded: Dinis does not want the Fringe feature (a6a8592e); see 2026-12-04__fringe-closed-and-twelfth-maestro",
  "merged": "1bdf8e3 (head 7aac8f6); Org apply 47422923057 succeeded, 0 actions, as expected for a held ruleset",
  "revisions": [
   {
@@ -26,6 +26,12 @@
    "at": "2026-12-04T20:55:11Z",
    "by": "cl-6.decisions@dinis",
    "why": "merged as 1bdf8e3"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-04T21:37:20Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "superseded by his word to close Fringe"
   }
  ]
 }

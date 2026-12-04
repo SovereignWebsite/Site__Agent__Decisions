@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "id": "2026-12-04__fringe-closed-and-twelfth-maestro",
+ "kind": "decision-words",
+ "item": "No Fringe feature: close all of it; the maestro recycles to a twelfth session",
+ "decision": "yes",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "No, we don't want the fringe feature. Can you close all that stuff? And what's the access permission that you need? Also, you are getting close. You should be recycling your Maestro, right? Because you were at 500. You're at 50%, 500K.",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "a6a8592e-d3f0-4f15-b2cb-47c2be0e500f",
+    "at": "2026-12-04T21:36:23Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T21:37Z",
+    "reading": "(1) the Fringe feature is not wanted: close everything for it: the IaC entry and held ruleset from #64 are reverted, PrompTugal__News__Fringe is archived (not deleted) and its Pages unpublished; deleting the repository is not in these words; (2) he asks what access the maestro needs (a question to it); (3) the maestro recycles: the twelfth maestro session_016CrbJNbUBdrASP1X3mRwgr (Opus), started by the eleventh at 21:36:46Z (checked in the eleventh's transcript)"
+   }
+  ]
+ },
+ "relayed_by": "cl-6.maestro (eleventh), as about 20:55Z; at source 21:36:23Z",
+ "supersedes": "records/2026-12-04__iac-64-fringe-signers-ruleset.json (the ruleset is no longer wanted)",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T21:37:20Z",
+ "expires": null,
+ "status": "in-force"
+}
