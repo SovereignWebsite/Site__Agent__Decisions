@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:27:26Z",
+ "updated": "2026-12-04T13:27:49Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -359,9 +359,13 @@
    "id": "factory-pages",
    "from": "cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb)",
    "what": "SovereignWeb-Site/Site__Factory (private, dev 761ecd7) cannot deploy Pages: needs public visibility, Pages from GitHub Actions, default branch dev. Its session's permission check refused making it public; not routed round.",
-   "ask_dinis": "One line: 'make SovereignWeb-Site/Site__Factory public, Pages from Actions, default branch dev', or change it yourself.",
+   "ask_dinis": "The check is done: make SovereignWeb-Site/Site__Factory public, Pages from GitHub Actions, default branch dev (your step).",
    "status": "for Dinis",
-   "at": "2026-12-04T12:00:12Z"
+   "at": "2026-12-04T12:00:12Z",
+   "update": {
+    "at": "2026-12-04T13:27:49Z",
+    "text": "Dinis's 13:24:00Z message (event 02f5c35e, records/2026-12-04__factory-iac-push-and-public-repos.json) says a repository 'was created by mistake as private' and asks for a check before making it public. cl-8.factory gen 3 reports its screenshot shows SovereignWeb-Site/Site__Factory (image not seen by me). The creator, cl-8.services.conductor gen 1, reports at 13:27Z: full history scanned, no secrets, public keys only, no private person or client material; no issue with making it public (its own check, not verified here). Relayed to Dinis by cl-8.factory at 13:28Z (Site__Agent__Factory 7e4c3cb)."
+   }
   },
   {
    "id": "factory-iac-attach",
