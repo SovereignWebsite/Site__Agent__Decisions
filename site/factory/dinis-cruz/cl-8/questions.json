@@ -527,7 +527,19 @@
    "aliases": {
     "send-api-layout": "items (1) and (2), as cl-8.send.conductor gen 2 names it",
     "send-admin-auth": "items (3) and (5), as cl-8.send.conductor gen 2 names it"
+   },
+   "security_review": {
+    "at": "2026-12-04T14:04:00Z",
+    "text": "cl-8.aws.security (Site__Agent__AWS 76d42e4, as reported): no blocker to way A; two High preconditions: C1 SRI and pinned writers for send-api.js, C2 CORS per path."
    }
+  },
+  {
+   "id": "factory-dns-role-scope",
+   "from": "cl-8.aws.iam gen 6 via cl-8.aws.conductor gen 4 (session_015gaHdcJPtHHKNwrCtitCpD)",
+   "what": "permission-sets.md F1 (Site__Agent__AWS f0874d2, as reported), from cl-8.factory gen 4's one live AWS use (IaC DNS apply). G1 High: the role sovereignwebsite-factory-dns can UPSERT any name in sovereignweb.site, including the sign-in origin aws.platform.sovereignweb.site. G2 to G5 smaller. cl-8.aws.security reviewing.",
+   "ask_dinis": "Yes or no to the fix for G1: add a deny on protected names (such as aws.platform.sovereignweb.site) to the role sovereignwebsite-factory-dns. G2 to G5 follow in permission-sets.md F1.",
+   "status": "for Dinis",
+   "at": "2026-12-04T14:04:00Z"
   }
  ]
 }
