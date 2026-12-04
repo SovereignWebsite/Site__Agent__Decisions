@@ -306,3 +306,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T15:13:54Z cl-6.decisions: #63 settled in place at 7b0ef61 (5863f8d unused); waits on Dinis lifting freeze in cl-6.dev. Collection force-push waits on his line in its session.
 - 2026-12-04T15:15:23Z cl-6.decisions: signed P61 part 2 (Library seed) and P83 (dados past Disallow) on Dinis f3c8a766; security 5f98a42 direct. P84 passes security but waits on his word for all agents.
 - 2026-12-04T15:16:55Z cl-6.decisions: P83 and P61 part 2 applied (abp 85a7fd2).
+- 2026-12-04T15:22:01Z cl-6.decisions: data mapping pages (Data ba5fa79) approved under S3 after the fact.

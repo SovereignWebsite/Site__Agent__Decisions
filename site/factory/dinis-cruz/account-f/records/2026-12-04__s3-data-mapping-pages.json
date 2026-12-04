@@ -1,0 +1,23 @@
+{
+ "v": 2,
+ "id": "2026-12-04__s3-data-mapping-pages",
+ "kind": "s3-approval",
+ "item": "Mapping and visualisation pages for the data sources: a Mapping section on every source page, charts for base-gov-pt, eurostat-tourism and events-pt, and /sources/map/ (PrompTugal__News__Data dev ba5fa79)",
+ "decision": "approved under S3, after the fact",
+ "follows": [
+  "records/2026-12-04__archive-dados-collection-and-data-first.json part 6 ('we need to create a mapping and visualisation for each data source', f3c8a766) and part 9 (d4d50c1a)",
+  "records/2026-12-04__debrief-decks-and-maestro-nudges.json ('I really want to start seeing that data mapping', 30f7fceb)"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "15:17Z, patch b75f8770, as cl-6.data reports; not confirmed to this recorder directly"
+ },
+ "note": "cl-6.data released ba5fa79 before this record. It publishes pages in its own existing site, follows his direct words and carries security's pass, so it is approved; next time the record comes before the release. Rights' Addendum 8 applies: maps and charts carry the source's credit and licence, and a source without a listed open licence gets no map until rights rules",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T15:22:01Z",
+ "expires": null,
+ "status": "in-force (released)"
+}
