@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:21:43Z",
+ "updated": "2026-12-04T13:23:00Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -413,6 +413,15 @@
     ],
     "checked": "no record here answers them (searched cl-8 and account-d records, 2026-12-04T13:21:43Z)"
    }
+  },
+  {
+   "id": "send-lambdas",
+   "from": "cl-8.aws.lambda gen 3 (session_015gaHdbQM39s4g7i2CPbd2U), on records/2026-12-04__send-domain.json",
+   "source": "Site__Agent__AWS 9c0e726, site/factory/dinis-cruz/cl-8/lambda/send-sgit-lambdas.md, section 4",
+   "what": "For send.sgit.ai's Lambdas: (account) the existing SG/Send AWS account or a new one; (region) eu-west-2, the only region in SG/Send's deploy-full-cycle.yml, or another; (shape) build on SG/Send's container template deploy/aws/lambda.cfn.yml (GitHub OIDC role, no long-lived keys), adding the Admin Lambda only if cl-8.send.conductor needs the token use count in v1. No deploy or spend until he answers on that plan. Related: send-dns.",
+   "ask_dinis": "Three short answers: which account; eu-west-2 yes or another; the plan's shape yes or no.",
+   "status": "for Dinis",
+   "at": "2026-12-04T13:23:00Z"
   }
  ]
 }
