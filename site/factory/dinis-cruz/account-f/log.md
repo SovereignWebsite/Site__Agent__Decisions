@@ -319,3 +319,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T21:44Z infra merged IaC #65 as 8c383cc at 71593c4; org apply 47431016405 and DNS apply 47431016231 succeeded, no actions. Infra says two Fringe repositories; asked which.
 - 2026-12-04T21:45:54Z recorded Dinis 29ea31af (lock *.promptugal.news); verification-TXT IaC PR approvable after security's pass; london.live dangling in scope.
 - 2026-12-04T21:46:26Z approved first-party subdomain links on the home (S3, Dinis 97fab420, security 21:46Z).
+- 2026-12-04T21:46:47Z domain lock r1: TXT values need Dinis (owner-only); london.live claimed.

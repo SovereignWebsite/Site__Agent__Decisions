@@ -21,7 +21,8 @@
  "approval": {
   "what": "an IaC PR adding GitHub Pages verification TXT records for agent., live., places. and place.agent.promptugal.news, and fixing london.live.promptugal.news as security advises",
   "condition": "cl-6.security passes the exact head and tells cl-6.decisions directly; infra merges only that head",
-  "left_for_dinis": "in the PrompTugal organisation's Settings, Pages, verify each domain once its TXT record is live"
+  "left_for_dinis": "(1) in the PrompTugal organisation, Settings, Pages, Add a domain for each of agent.promptugal.news, live.promptugal.news, places.promptugal.news and place.agent.promptugal.news, and send cl-6.infra the four TXT name and value pairs GitHub shows (public DNS values, not secrets); (2) once DNS apply has created them, click Verify on each; (3) check the apex promptugal.news still shows Verified",
+  "london_live": "cl-6.infra: the domain is held by its repository (not unclaimed); Pages has never deployed since 2 Dec; cl-6.london asked to push one signed commit so it deploys. No DNS change needed."
  },
  "decided_by": "Dinis Cruz (his words); IaC approval by cl-6.decisions under S3 and 9e869a90",
  "recorded_by": "cl-6.decisions@dinis",
@@ -30,5 +31,12 @@
  "at": "2026-12-04T21:45:54Z",
  "expires": null,
  "status": "in-force",
- "revisions": []
+ "revisions": [
+  {
+   "n": 1,
+   "at": "2026-12-04T21:46:47Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "GitHub shows the TXT values only to an organisation owner, so the PR waits for Dinis's four pairs; london.live is claimed, not dangling"
+  }
+ ]
 }
