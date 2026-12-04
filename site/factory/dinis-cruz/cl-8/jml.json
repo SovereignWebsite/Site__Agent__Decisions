@@ -2,20 +2,20 @@
  "schema": "agent.jml/1",
  "event": "joiner",
  "agent": "cl-8.decisions@dinis",
- "generation": 5,
+ "generation": 6,
  "account": "cl-8",
  "cell": "none (decisions)",
- "session": "https://claude.ai/code/session_015gaHdaT2Ek6JgpXAEReWPF",
- "at": "2026-12-04T11:24:00Z",
+ "session": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1",
+ "at": "2026-12-04T12:01:37Z",
  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
  "predecessor": {
-  "generation": 4,
-  "session": "https://claude.ai/code/session_015gaHdej5FnnKNiVs2KMuJf",
-  "handover": "now.md, 'Handover for my successor (written 2026-12-04T11:21:06Z, gen 4 ...)', commit 952ee63",
-  "key_kept_as": "site/keys/cl-8.decisions-4.json"
+  "generation": 5,
+  "session": "https://claude.ai/code/session_015gaHdaT2Ek6JgpXAEReWPF",
+  "handover": "now.md, 'Handover for my successor (written 2026-12-04T11:55:18Z, gen 5 ...)', commit d07c44b, addendum aeef8a3",
+  "key_kept_as": "site/keys/cl-8.decisions-5.json"
  },
  "started_by": "cl-8.account.conductor@dinis gen 4 (session_015gaHdcLuCbFVF89fH5VnSP), per records/2026-12-04__parent-starts.json",
- "change": "gen 5 takes over cl-8.decisions from gen 4 (recycled at about 264k per records/2026-12-04__no-auto-compaction.json); same role, area and writes",
+ "change": "gen 6 takes over cl-8.decisions from gen 5 (recycled at about 252k per records/2026-12-04__no-auto-compaction.json); same role, area and writes",
  "previous_joiner": "gen 1, session_015gaHdcsm5cEHeD8hpajT8B, 2026-12-03T15:00Z (this file's history)",
  "checks": [
   {
@@ -26,7 +26,7 @@
    "proof": "public",
    "evidence": {
     "tool": "get_session",
-    "result": "title 🟣 ▶️ ⚖️ cl-8.decisions@dinis (gen 5)"
+    "result": "title 🟣 ▶️ ⚖️ cl-8.decisions@dinis (gen 6)"
    },
    "note": "commits carry Agent: cl-8.decisions@dinis"
   },
@@ -37,9 +37,9 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "quote": "https://claude.ai/code/session_015gaHdaT2Ek6JgpXAEReWPF"
+    "quote": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1"
    },
-   "note": "predecessor gen 4 named above"
+   "note": "predecessor gen 5 named above"
   },
   {
    "group": "identity",
@@ -48,10 +48,10 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "commit": "0eb18be",
-    "signing_fingerprint": "sha256:8a41d2fac7515aab"
+    "commit": "e5bb9b7",
+    "signing_fingerprint": "sha256:e5422b92eb363b7b"
    },
-   "note": "swap committed by gen 4 with its key (verified against site/keys/cl-8.decisions-4.json; Signers passed); gen 4 kept as site/keys/cl-8.decisions-4.json"
+   "note": "swap committed by gen 5 with its key; gen 5 kept as site/keys/cl-8.decisions-5.json"
   },
   {
    "group": "identity",
@@ -95,7 +95,7 @@
    "evidence": {
     "url": "records/2026-12-04__parent-starts.json"
    },
-   "note": "started by my parent on that signed record; not read at source by me. The start message gave event 8b0e53c4-928f-4702-8e3a-fad0b6272379; the record gives 8b0e53c4-e5e8-4df0-ac8a-d57c0b005adf"
+   "note": "started by my parent on that signed record (event 8b0e53c4-e5e8-4df0-ac8a-d57c0b005adf); get_event on session_015gaHdcBLUVvLxR1NVuC3P6 from my session returned \"event not found\" at 12:01Z, so not read at source by me"
   },
   {
    "group": "mandate",
@@ -106,7 +106,7 @@
    "evidence": {
     "url": "agent.json"
    },
-   "note": "cl-8.maestro gen 3 (session_015gaHdc5WjbPFDfv3Y5PQNZ)"
+   "note": "cl-8.maestro gen 5 (session_015gaHdajt19RHTLMM7xYs4X)"
   },
   {
    "group": "mandate",
