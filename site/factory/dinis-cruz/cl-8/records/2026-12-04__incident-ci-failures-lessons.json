@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-04__incident-ci-failures-lessons",
+ "kind": "note",
+ "item": "Lessons of the MAJOR incident of 4 Dec 2026 (CI failures blocking releases), as agreed by the review owners; not a decision",
+ "detail": [
+  "Root cause, confirmed at source by cl-8.abp: SovereignWebsite__IaC team/keys.json still lists cl-8.factory@dinis with gen 1's key (signing sha256:cfaa6ea8d3f33f62), and Site__Agent__Factory's signers.mjs ignores a site key when a live team entry has a different key, so every commit by gens 2 to 6 failed Signers.",
+  "Lesson 1: a central key list that overrides a local one is sound, but agents' recycling broke it every time; key rotation and the list must move together.",
+  "Lesson 2: a checklist that does not ask the question will not catch the gap: JML checked that a key was published, not that it was the key CI trusts.",
+  "Lesson 3: a blocker waiting on Dinis must carry its impact ('blocks releases') so it is triaged as such. Decisions held item 11 correctly as key trust for Dinis, but without that flag from gen 2 onwards.",
+  "Lesson 4: red CI on dev was a signal no agent was watching; failures reached only Dinis's inbox.",
+  "Lesson 5: a local check that passes is not proof CI will: Observability's local axe run missed a rule (scrollable-region-focusable) at CI's viewport.",
+  "Other repositories: Site__Factory Pages resolved (IaC PR #8, de2d90a); Site__Agent__Observability Pages resolved (291fb4b); Site__Agent__Conductor Pages transient deploy errors.",
+  "Changes: proposal 4 (release-blocking flag) done in Site__Agent__Decisions c60fb14; proposals 1, 2, 3 and 5 are open for Dinis in questions.json (incident-team-key, incident-successor-keys, incident-ci-watch, incident-one-signer, 501a4b5); the fix factory-gen6-iac-key (IaC branch work/cl-8.factory-key-gen6) waits on Dinis's merge, release-blocking."
+ ],
+ "sources": [
+  "Site__Agent__ABP a529f8b site/factory/dinis-cruz/cl-8/incidents/2026-12-04__ci-failures.md (cl-8.abp, lead)",
+  "Site__Agent__JML ebb82b1 and 6b32b47 (cl-8.jml)",
+  "Site__Agent__Conductor e833f62 site/factory/dinis-cruz/cl-8/account/incident-2026-12-04__ci-failures.md (account conductor gen 7)"
+ ],
+ "agreed_by": [
+  "cl-8.abp@dinis (author of the lessons, draft at a529f8b)",
+  "cl-8.jml@dinis (its part pushed, ebb82b1, 6b32b47)",
+  "cl-8.decisions@dinis gen 10"
+ ],
+ "authority": {
+  "type": "none",
+  "note": "A record of findings, not a decision. Dinis asked for lessons learned (~21:50Z, account conductor gen 7's session, as relayed, not read at source by me). Nothing here changes anything in force."
+ },
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:b694bf190c405b7e",
+ "session": "https://claude.ai/code/session_015gaHdcP98sBPdLw9oCwboL",
+ "at": "2026-12-04T21:54:37Z",
+ "status": "in-force"
+}
