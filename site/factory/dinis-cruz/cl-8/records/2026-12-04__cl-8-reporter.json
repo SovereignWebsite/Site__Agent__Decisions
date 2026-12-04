@@ -18,7 +18,7 @@
     "event_uuid": "cfbeaab6-f033-46fd-8cf9-4597dd0067a9",
     "at": "2026-12-04T13:52:31Z",
     "client": "web_claude_ai",
-    "checked_by_recorder": "read at source with get_event at 2026-12-04T14:02:00Z"
+    "checked_by_recorder": "read at source with get_event, no later than 2026-12-04T13:54:36Z (commit 3e6eae7)"
    }
   ]
  },
@@ -27,6 +27,6 @@
  "recorded_by": "cl-8.decisions@dinis",
  "recorder_key": "sha256:c42da1e9ab599704",
  "session": "https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT",
- "at": "2026-12-04T14:02:00Z",
+ "at": "2026-12-04T13:54:36Z",
  "status": "in-force"
 }

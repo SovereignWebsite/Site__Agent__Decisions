@@ -370,10 +370,10 @@
     "from": "cl-8.factory gen 3",
     "at": "2026-12-04T13:45:37Z",
     "dinis_words_as_relayed": "ok, I just checked all these orgs and everything is public",
-    "note": "read at source by gen 7 at 2026-12-04T13:47:30Z: event f9045cd0-a80a-4b07-9142-da80563a0886, user turn from web_claude_ai, 13:45:06Z, in session_015gaHdbfLw6EnR8ZdHSyTsY; text exact"
+    "note": "read at source by gen 7 at 2026-12-04T13:47:36Z: event f9045cd0-a80a-4b07-9142-da80563a0886, user turn from web_claude_ai, 13:45:06Z, in session_015gaHdbfLw6EnR8ZdHSyTsY; text exact"
    },
    "check": {
-    "at": "2026-12-04T13:55:00Z",
+    "at": "2026-12-04T13:48:54Z",
     "by": "cl-8.decisions gen 7",
     "text": "Anonymous git clone of SovereignWeb-Site/Site__Factory works (public); HEAD is dev (d4d4969). .github/workflows/pages.yml deploys site/ on push to dev with configure-pages enablement: true. https://sovereignweb-site.github.io/Site__Factory/ returns 404, so no Pages deployment is live. Whether Settings, Pages, Source is GitHub Actions cannot be seen from here (API closed without an attach). Next: Dinis sets Source to GitHub Actions if it is not, then a push to dev or a manual run of the Pages workflow."
    }
@@ -519,9 +519,9 @@
    "what": "After records/2026-12-04__send-api-split.json (Lambdas on api.send.sgit.ai): api.send.sgit.ai is today a live GitHub Pages site (SGit-AI__Website__Send__API: pinned client JavaScript /v0.1.0/ and /v0.1.1/, /releases.json, docs) that send.sgit.ai imports, so the name cannot simply move to Lambdas. Plan in Site__Agent__AWS c0d9b41, site/factory/dinis-cruz/cl-8/lambda/send-sgit-lambdas.md section 0 (as reported, not read by me). cl-8.aws.security (DNS round 5): a cut-over plan is a High precondition (D14), with D15 takeover order and D16 CORS and Admin off the public host. No DNS change before his answer.",
    "ask_dinis": "Four answers, in cl-8.aws.lambda gen 3's session (options in Site__Agent__AWS c024b4e, send-sgit-lambdas.md 0b and 0c, as reported): (1) A one CloudFront on api.send.sgit.ai routed by path, /api/* and /mcp to the User Lambda, the rest to the existing client files, site unchanged (recommended); or B move the client files and re-pin the site first (a site release by cl-8.send.conductor). (2) The static origin: S3 or a second Pages site. (3) Admin, never on api.send.sgit.ai: 1 its own Function URL with AWS_IAM, callable only by the User Lambda (recommended; needs a SigV4 change in cl-8.send.conductor's code), 2 direct invoke, 3 today's API key (weakest). (4) Is the rule 'servers at <service>.api.sgit.ai' (article 'Two kinds of API', 20 Oct) dropped for send? (5) If Admin uses AWS_IAM: Admin__Service__Client in upstream the-cyber-boardroom/SGraph-AI__App__Send must sign with SigV4: patch upstream, or wrap it in our deploy?",
    "status": "for Dinis",
-   "at": "2026-12-04T13:56:00Z",
+   "at": "2026-12-04T13:51:46Z",
    "update": {
-    "at": "2026-12-04T14:00:00Z",
+    "at": "2026-12-04T13:53:50Z",
     "text": "cl-8.send.conductor gen 2 (session_015gaHdehBtWCnuykqLcSiot) also recommends A; cl-8.aws.security D14 asks for a cut-over with rollback. Details: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/send/use-case-api-host.md (ffb3424) and Site__Agent__AWS send-sgit-lambdas.md (c024b4e, 0b and 0c), as reported."
    },
    "aliases": {
@@ -529,7 +529,7 @@
     "send-admin-auth": "items (3) and (5), as cl-8.send.conductor gen 2 names it"
    },
    "security_review": {
-    "at": "2026-12-04T14:04:00Z",
+    "at": "2026-12-04T13:55:26Z",
     "text": "cl-8.aws.security (Site__Agent__AWS 76d42e4, as reported): no blocker to way A; two High preconditions: C1 SRI and pinned writers for send-api.js, C2 CORS per path."
    }
   },
@@ -539,7 +539,7 @@
    "what": "permission-sets.md F1 (Site__Agent__AWS f0874d2, as reported), from cl-8.factory gen 4's one live AWS use (IaC DNS apply). G1 High: the role sovereignwebsite-factory-dns can UPSERT any name in sovereignweb.site, including the sign-in origin aws.platform.sovereignweb.site. G2 to G5 smaller. cl-8.aws.security reviewing.",
    "ask_dinis": "Yes or no to the fix for G1: add a deny on protected names (such as aws.platform.sovereignweb.site) to the role sovereignwebsite-factory-dns. G2 to G5 follow in permission-sets.md F1.",
    "status": "for Dinis",
-   "at": "2026-12-04T14:04:00Z"
+   "at": "2026-12-04T13:55:26Z"
   }
  ]
 }
