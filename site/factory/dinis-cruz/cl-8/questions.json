@@ -574,7 +574,7 @@
    "from": "cl-8.security gen 4 (session_015gaHddtDeh6DyGY2xuXJ6p), opinion Site__Agent__Security b96c885",
    "what": "records/2026-12-04__cl-8-reporter.json condition (3) says anything made public waits for Dinis's review. cl-8.reporter reads it as 'anything public beyond this area'. Settled here by the record's text: the repositories are public (records/2026-12-04__factory-iac-push-and-public-repos.json), so a push to the reporter's own area is also making it public and waits for his review. Narrowing that needs his word.",
    "ask_dinis": "May cl-8.reporter push its reports to its own area in Site__Agent__Observability after cl-8.security's review, without your review of each one? Yes, or no (each waits for you).",
-   "status": "for Dinis",
+   "status": "answered: records/2026-12-04__reporter-push-after-security.json",
    "at": "2026-12-04T14:06:58Z"
   },
   {
@@ -582,7 +582,7 @@
    "from": "cl-8.security gen 4 (session_015gaHddtDeh6DyGY2xuXJ6p)",
    "what": "First names of the padel keepers, private persons, appear in public files (Site__Agent__Security cl-8 now.md and reports, and elsewhere), as reported. No record here gives consent for that: the padel records (b-padel-move-final, b-padel-move-confirmed, padel-agents-parent-final) say each coach's consent covers their own site only, and nothing about a real person is published without Dinis's approval and that person's consent. CLAUDE.md: never name a private person without their consent.",
    "ask_dinis": "Is there consent for these names in agent files? If not, the agents replace them with roles (for example 'keeper 1') in the files they own. Yes, there is consent, or no, replace them.",
-   "status": "for Dinis",
+   "status": "answered for coaches: records/2026-12-04__padel-coaches-named-consent.json; others named, if any, still open",
    "at": "2026-12-04T14:06:58Z"
   }
  ]

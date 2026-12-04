@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "yes, reporter can push after security's review and the padel coaches we name have authorised this use",
+    "session": "https://claude.ai/code/session_015gaHdd8cYVGbL6zq3HK43A",
+    "event_uuid": "0826d866-2a2d-40ad-8b51-f5246b8a2878",
+    "at": "2026-12-04T14:22:47Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T14:23:31Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:c42da1e9ab599704",
+ "session": "https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT",
+ "at": "2026-12-04T14:23:31Z",
+ "status": "in-force",
+ "id": "2026-12-04__padel-coaches-named-consent",
+ "kind": "decision",
+ "item": "The padel coaches named in the agents' files have authorised this use of their names (Dinis's word)",
+ "detail": [
+  "Answers padel-names-consent for coaches only. His words say 'the padel coaches we name'; anyone named who is not one of those coaches (for example a keeper who is not a coach) is not covered, and needs his word or is replaced by a role.",
+  "'This use' is read as their names in the agents' public working files and reports. Media, narration, reshares and anything beyond a coach's own site stay under the padel records in force (b-padel-move-final, b-padel-move-confirmed, padel-agents-parent-final) and Dinis's photo rule."
+ ]
+}
