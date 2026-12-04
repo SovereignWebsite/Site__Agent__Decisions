@@ -34,17 +34,17 @@
    "who": "cl-6.infra (address, through IaC) and cl-6.website, through cl-6.security; pushing to the frozen repository to strip payments and notes is covered by this word",
    "iac": {
     "pr": "IaC #63",
-    "head": "5863f8d",
-    "design": "a separate repository, PrompTugal__News__Archive__WebSumit-Edition, holding only the built static output with the payment surface (meter, top-up, Stripe, payment pages) and the notes folders removed; the old repository is untouched (account B still writes its notes there); merging creates an empty repository with no site (plan: repo.create only); archive.promptugal.news stays held (pages_site false) until the stripped output, its seed and security's check of the tree, then a one-line PR; the policy extra_sites line as before; the DNS record only after the claim",
-    "reading": "his word 'archive the old edition at archive.promptugal.news' directs this archive; a repository created only to hold it is the means of carrying out that word, not a new repository of S3's kind. Recorded so he can object",
-    "decision": "approved at head 5863f8d by cl-6.decisions on his word",
+    "head": "7b0ef61 (final; 5863f8d unused)",
+    "route": "in place: archive.promptugal.news served from the old PrompTugal__News__Website__WebSumit-Edition; cl-6.dev removes the payment surface from the build with a check against its return; its Pages workflow publishes the built output only, so the notes folders stay in the repository (account B writes there) but are never published",
+    "decision": "approved at 7b0ef61 by cl-6.decisions on his word",
     "conditions": [
-     "the archive repository holds only the stripped static output",
-     "cl-6.security checks its tree and passes the later one-line PR before the site is turned on, and tells this recorder",
+     "Dinis lifts his 3 Dec freeze of that repository in cl-6.dev's session (his own word, as the maestro asks)",
+     "the strip is on that repository's dev",
+     "cl-6.security checks what it publishes (payment text, ids, outbound scripts; cl-6.website reviews too) and passes 7b0ef61, and tells this recorder",
      "no redirects from the old article links",
-     "cl-6.infra sends each merge commit"
+     "cl-6.infra merges only after all of these and sends the commit"
     ],
-    "previous": "7b0ef61 (stripping in place), withdrawn because account B still writes to the old repository"
+    "history": "7b0ef61 first; 5863f8d (a separate archive repository) briefly proposed and approved, then withdrawn by the maestro at 15:13Z; no new repository"
    }
   },
   {
@@ -115,6 +115,12 @@
    "at": "2026-12-04T15:12:31Z",
    "by": "cl-6.decisions@dinis",
    "why": "IaC #63 redesigned to a separate archive repository; approval renewed at 5863f8d"
+  },
+  {
+   "n": 4,
+   "at": "2026-12-04T15:13:54Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "route settled in place at 7b0ef61; 5863f8d approval unused"
   }
  ]
 }
