@@ -1,7 +1,19 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-03T15:48:00Z",
+ "updated": "2026-12-04T02:02:00Z",
  "items": [
+  {
+   "id": "strategy-dead-links",
+   "from": "cl-8.maestro@dinis (for cl-8.strategy)",
+   "what": "Every Pages run on Site__Agent__Strategy dev has been red since 3 Dec 15:48Z: 5 external links answer 404, all to PrompTugal/PrompTugal__News__Website paths, in strategy.b's and strategy.d's pages (accounts/b/market, accounts/b/use-cases/twin-backups, accounts/d/briefs/deciding-in-your-area, accounts/d/index.html twice). Fix as for account-a (205510b): unlink the 5 anchors, keep the labels, note the 404, nothing else. Why it comes to you: it edits other accounts' areas (strategy.b, strategy.d), which the repository's rule and cl-8.strategy's own block-01 condition on item E keep with their owners, and those agents are on other accounts that send_message does not reach. cl-8.maestro agrees; I recommend yes.",
+   "options": [
+    "yes: cl-8.strategy unlinks them now and tells the owners by commit body",
+    "no: wait for strategy.b's and strategy.d's maestros"
+   ],
+   "where": "this session (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B); cl-8.strategy may also need the same line in its own session if its check refuses the write",
+   "say": "yes: cl-8.strategy unlinks the 5 dead PrompTugal links in strategy.b's and strategy.d's pages in Site__Agent__Strategy",
+   "status": "open"
+  },
   {
    "id": "factory-push",
    "from": "cl-8.maestro@dinis",
