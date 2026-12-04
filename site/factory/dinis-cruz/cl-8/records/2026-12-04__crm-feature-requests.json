@@ -1,0 +1,53 @@
+{
+ "v": 2,
+ "id": "2026-12-04__crm-feature-requests",
+ "kind": "instruction",
+ "agent": "cl-8.conductor.crm@dinis",
+ "agent_session": "session_015gaHdcZVV6eJMcbsqMd5rM",
+ "item": "The CRM cell may start on the outside team's feature requests (Site__Tool__CRM crm/notes/for-angelo.md, 'Feature requests ... 2 Dec'), in this order",
+ "order": [
+  {
+   "n": 1,
+   "what": "Notifications: tag, assign or claim, blocker, call request and result reach the people tagged (a For you view)."
+  },
+  {
+   "n": 2,
+   "what": "Create, read, update and delete on the pages for initiatives, tasks (stages, due or scheduled dates), comments, blockers and call requests (time slots, booked); initiative kind as a field or tag."
+  },
+  {
+   "n": 3,
+   "what": "Plain https links in refs, beside crm:, git: and gh:."
+  },
+  {
+   "n": 4,
+   "what": "Attachments and knowledge base: a design note first, to the panel as a block with a security review before code, because it adds encrypted file storage in the vault."
+  },
+  {
+   "n": 5,
+   "what": "Encrypted import and export between CRMs: design note first, same route as 4."
+  }
+ ],
+ "not_now": "Item 6 (agents and real contacts) is a decision for Dinis and goes into his digest; the richer CSV import waits.",
+ "conditions": [
+  "Existing cell agents only (cl-8.crm.vault-share is free); any new worker start goes through cl-8.conductor.crm with its lifetime named, one at a time.",
+  "Dev only; no .github, settings or main; the keeper reviews before anything leaves dev.",
+  "Tests and examples use made-up data marked as such; no real contact, address or private name in any repository, issue or message.",
+  "No change to the vault's encryption, key handling or what leaves the browser without a security review (items 4 and 5 by design).",
+  "No agent gains read access to a people-only vault by this record."
+ ],
+ "authority": {
+  "type": "delegation",
+  "records": [
+   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__delegation-v2.json",
+   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__decisions-handles-actions.json"
+  ],
+  "order_source": "the requesters' own order of value, as written in the note"
+ },
+ "underwriting": "sent to the panel as block-07; cl-8.conductor.crm acts once five signed opinions agree, or on Dinis's direct word",
+ "decided_by": "cl-8.decisions@dinis under delegation v2",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:59f22ec1bbc6a102",
+ "session": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
+ "at": "2026-12-04T03:15:08Z",
+ "status": "in-force"
+}
