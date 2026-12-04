@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:17:18Z",
+ "updated": "2026-12-04T13:18:30Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -322,8 +322,14 @@
    "from": "cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug), on records/2026-12-04__dinis-focus-today.json",
    "what": "Dinis 11:23:55Z: \"I'm thinking it's going to be send.sgit\". Which exact name (for example send.sgit.ai), and who holds its DNS? IaC manages only sovereignwebsite.ai, .org, .site and sovereignweb.site (build/dns-plan.mjs); sgit.ai is live (pki.sgit.ai, newsroom.sgit.ai) outside IaC. Nothing to buy is assumed.",
    "ask_dinis": "One line: the name, and whether sgit.ai's DNS (or another zone) is where it goes.",
-   "status": "for Dinis",
-   "at": "2026-12-04T11:31:52Z"
+   "status": "answered (name); DNS holder open as send-dns",
+   "at": "2026-12-04T11:31:52Z",
+   "answer": {
+    "dinis_words": "and the send.sgit.ai and the respective lambdas we need to deploy for it",
+    "event_uuid": "b6e73e0a-ca00-47b5-888e-35e824c0e16b",
+    "at": "2026-12-04T13:16:24Z",
+    "record": "records/2026-12-04__send-domain.json"
+   }
   },
   {
    "id": "aws-pause-lift",
@@ -381,6 +387,14 @@
    "ask_dinis": "Five short answers, typed in cl-8.aws.iam's session (session_015gaHdaqMRPfJnq6f1ExsdB) or cl-8.maestro's: live template; second account yours or another person's; which is Admin; sign-in client in Testing or not; and the security team questions as listed in Site__Agent__AWS.",
    "status": "for Dinis",
    "at": "2026-12-04T13:17:18Z"
+  },
+  {
+   "id": "send-dns",
+   "from": "send-domain, after Dinis named send.sgit.ai (13:16:24Z)",
+   "what": "Where is sgit.ai's DNS held, and may the AWS cell add send.sgit.ai there? IaC manages only sovereignwebsite.ai, .org, .site and sovereignweb.site; sgit.ai is live outside IaC. cl-8.aws.iam drafts the records. Nothing assumed.",
+   "ask_dinis": "One line: where sgit.ai's DNS is held and who adds send.sgit.ai.",
+   "status": "for Dinis",
+   "at": "2026-12-04T13:18:30Z"
   }
  ]
 }

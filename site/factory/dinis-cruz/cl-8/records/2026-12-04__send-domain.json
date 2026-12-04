@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-04__send-domain",
+ "kind": "decision",
+ "item": "The send service's name is send.sgit.ai; the AWS cell deploys it and the lambdas it needs",
+ "detail": [
+  "Answers the name part of send-domain (questions.json), which asked for the exact name after his 11:23:55Z 'I'm thinking it's going to be send.sgit'.",
+  "Typed in cl-8.aws.conductor gen 3's session; the words begin with 'and', so they add to what he asked that conductor just before (not read by me and not read into this record).",
+  "Still open: where sgit.ai's DNS is held and whether the AWS cell may add send.sgit.ai there (cl-8.aws.iam drafts the records). Nothing to buy is assumed."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "and the send.sgit.ai and the respective lambdas we need to deploy for it",
+    "session": "https://claude.ai/code/session_015gaHdeQDC5PR1nZiS9cSMY",
+    "event_uuid": "b6e73e0a-ca00-47b5-888e-35e824c0e16b",
+    "at": "2026-12-04T13:16:24Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T13:18:30Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:e5422b92eb363b7b",
+ "session": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1",
+ "at": "2026-12-04T13:18:30Z",
+ "status": "in-force"
+}
