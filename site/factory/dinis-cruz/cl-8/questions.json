@@ -57,7 +57,7 @@
    ],
    "where": "this session",
    "say": "yes b: cells/ in the estate cell, and a GitHub agent cl-8.github at Site__Agent__GitHub",
-   "status": "open"
+   "status": "answered in part: GitHub agent yes (02:13:01Z): records/2026-12-04__github-agent.json; placement b as recommended, correctable"
   },
   {
    "id": "delegation-v2",
@@ -70,7 +70,7 @@
    ],
    "where": "this session",
    "say": "yes: delegation v2",
-   "status": "open"
+   "status": "answered: yes (02:13:01Z, event 0f76e41f): records/2026-12-04__delegation-v2.json"
   },
   {
    "id": "strategy-dead-links",

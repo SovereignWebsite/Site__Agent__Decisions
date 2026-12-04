@@ -1,4 +1,4 @@
-# Delegation v2: what cl-8.decisions decides, with the panel's conditions merged
+# Delegation v2 (IN FORCE: Dinis, 4 Dec 02:13:01Z; records/2026-12-04__delegation-v2.json)
 
 From block-01 (opinions: cl-8.maestro cfba078, cl-8.accountant 3844905, cl-8.strategy 07b034f, cl-8.security 60f3518; cl-8.counsel not yet joined). Every condition narrows; none widens. For Dinis's yes; once given, I sign it as one record replacing items A and B's scope.
 

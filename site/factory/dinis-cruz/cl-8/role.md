@@ -22,3 +22,5 @@ cl-8's conductors may take instructions from cl-8.decisions only through a signe
 ## Lesson (4 Dec)
 
 An add_repo or create_session refused by a session's own permission check has cleared only with Dinis's word in that same session (cl-8.factory, cl-8.conductor.account, my own first attach). A signed record from me is the decision and its evidence; it does not clear the check. So a record that needs an attach or a start names the session where Dinis's line is needed, with the exact line.
+- Delegation v2 is in force (records/2026-12-04__delegation-v2.json): proposals/2026-12-04__delegation-v2.md is my scope.
+- Reading another repository: clone it (all public); attach only to push (records/2026-12-04__read-by-clone.json).

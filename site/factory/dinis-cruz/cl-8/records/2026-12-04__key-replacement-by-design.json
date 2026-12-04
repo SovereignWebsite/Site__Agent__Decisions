@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yes, I agree with that V2 mode. That is correct. And good, yes, that site agent GitHub is very important. Remember that all GitHub, all repos are public, right? So you could always just clone it, right? I think you don't have to go directly by the attachment. You could just literally clone the public repos. Yeah, so that's a good example of you need to add an escape hash, or you need to add a replacement. And maybe the code takes that into account, where maybe if you want that replacement happens or acknowledged, right? Where we need an onboarding for a new agent, and the onboarding for a new agent needs to replace by design the key of the previous agent, because that's the latest key that everybody flows. And that cannot break the build.",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "0f76e41f-8ba3-45a0-a981-94b90b7b0be9",
+    "at": "2026-12-04T02:13:01Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:14Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:16:00Z",
+ "status": "in-force",
+ "id": "2026-12-04__key-replacement-by-design",
+ "kind": "direction",
+ "item": "Onboarding a new agent replaces its predecessor's key by design, without breaking the build",
+ "detail": "Dinis: the new agent's key is the latest key everybody follows, and the replacement must not break the build; the check should take it into account, with an acknowledged replacement. So the seeded signer check is changed (IaC request through cl-8.factory) to accept a key replacement as a designed onboarding step. Design: route a with cl-8.security's six conditions (opinion ff85020): new key's signature plus a single-use signed decisions record naming repository, agent, old and new fingerprints and sessions, the decisions key fetched from outside the changed repository, decisions and team keys excluded, the old key kept marked retired, tests for the bad cases.",
+ "interim": "Until the check changes: the delete-then-add route (Site__Agent__AWS eee27d4, df697e1) is paused: cl-8.security disagrees (f955c06: one agent removes another's key, and the old key stops being checkable). A replacement meanwhile uses an Owner override line naming this record."
+}

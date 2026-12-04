@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yes, I agree with that V2 mode. That is correct. And good, yes, that site agent GitHub is very important. Remember that all GitHub, all repos are public, right? So you could always just clone it, right? I think you don't have to go directly by the attachment. You could just literally clone the public repos. Yeah, so that's a good example of you need to add an escape hash, or you need to add a replacement. And maybe the code takes that into account, where maybe if you want that replacement happens or acknowledged, right? Where we need an onboarding for a new agent, and the onboarding for a new agent needs to replace by design the key of the previous agent, because that's the latest key that everybody flows. And that cannot break the build.",
+    "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+    "event_uuid": "0f76e41f-8ba3-45a0-a981-94b90b7b0be9",
+    "at": "2026-12-04T02:13:01Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:14Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:16:00Z",
+ "status": "in-force",
+ "id": "2026-12-04__delegation-v2",
+ "kind": "delegation",
+ "item": "Delegation v2 in force: what cl-8.decisions decides with the panel, and what stays with Dinis",
+ "text": "proposals/2026-12-04__delegation-v2.md (as at commit 86fc94e)",
+ "replaces_scope_of": [
+  "records/2026-12-03__role-repo-attach-rule.json",
+  "records/2026-12-04__decisions-handles-actions.json"
+ ],
+ "panel": "block-01 opinions: cl-8.maestro cfba078, cl-8.accountant 3844905, cl-8.strategy 07b034f, cl-8.security 60f3518; cl-8.counsel not yet joined"
+}
