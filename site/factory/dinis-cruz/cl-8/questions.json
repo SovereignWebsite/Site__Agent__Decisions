@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T12:05:41Z",
+ "updated": "2026-12-04T13:05:38Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -358,6 +358,14 @@
    "ask_dinis": "Typed in session_015gaHdbfLw6EnR8ZdHSyTsY: 'yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only'.",
    "status": "for Dinis",
    "at": "2026-12-04T12:05:41Z"
+  },
+  {
+   "id": "sovereignweb-ai-repo",
+   "from": "cl-8.services.conductor, through cl-8.maestro gen 5 (13:05Z); maestro's question 10 (Site__Agent__Maestro questions.md)",
+   "what": "sovereignweb.ai needs a repository in the SovereignWeb-AI organisation, which is not linked to the Claude App; the services conductor's repository creation there was refused by its session check (refusal words not yet seen by me). Dinis asked for sovereignweb.ai 'sooner rather than later' as relayed by cl-8.strategy (Site__Agent__Strategy 3189935, 0f.7), not read at source by me. Not solvable here: linking the App and creating the repository are the owner's steps.",
+   "ask_dinis": "One line: connect the Claude App to SovereignWeb-AI and name the repository (or create it yourself), and which session may push to it.",
+   "status": "for Dinis",
+   "at": "2026-12-04T13:05:38Z"
   }
  ]
 }
