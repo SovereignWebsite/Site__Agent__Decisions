@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T19:20:12Z",
+ "updated": "2026-12-04T21:53:49Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -656,6 +656,50 @@
    "answer_to": "cl-8.decisions",
    "status": "for Dinis",
    "at": "2026-12-04T21:38:44Z"
+  },
+  {
+   "id": "incident-team-key",
+   "from": "cl-8.abp incident review draft 2, Site__Agent__ABP e2b2963, incidents/2026-12-04__ci-failures.md section 5 (material)",
+   "what": "Key at recycle: agent.jml/1 gets an identity check team-key for joiner and mover (an IaC team/keys.json entry must name this session's signing key, else partial and release-blocked); the leaver's keys-retired also retires or hands over the team entry.",
+   "ask_dinis": "Agree that agent.jml/1 adds the team-key check (cl-4.abp keeps the standard; wording drafted by cl-8.jml, Site__Agent__JML 6b32b47 standard-proposals.md proposal 5)?",
+   "recommendation": "cl-8.abp proposes yes; cl-8.jml already applies it in its own playbook (ebb82b1).",
+   "answer_to": "cl-8.decisions",
+   "status": "for Dinis",
+   "at": "2026-12-04T21:53:49Z",
+   "incident": "MAJOR incident 2026-12-04 CI failures (brief Site__Agent__Conductor e833f62)"
+  },
+  {
+   "id": "incident-successor-keys",
+   "from": "cl-8.abp incident review draft 2, Site__Agent__ABP e2b2963, incidents/2026-12-04__ci-failures.md section 5 (material)",
+   "what": "Successor keys: a) accept a successor's key when its first commit is signed by the predecessor's live key (signed handover), or b) give recycling agents no team/keys.json entry and rely on site keys. cl-8.jml asks the same as: should session-key agents have team/keys.json entries at all?",
+   "ask_dinis": "a or b? Dinis and cl-8.security choose.",
+   "recommendation": "cl-8.abp notes a keeps the protection; no recommendation from me.",
+   "answer_to": "cl-8.decisions",
+   "status": "for Dinis",
+   "at": "2026-12-04T21:53:49Z",
+   "incident": "MAJOR incident 2026-12-04 CI failures (brief Site__Agent__Conductor e833f62)"
+  },
+  {
+   "id": "incident-ci-watch",
+   "from": "cl-8.abp incident review draft 2, Site__Agent__ABP e2b2963, incidents/2026-12-04__ci-failures.md section 5 (material)",
+   "what": "CI watch on dev: at every wake each agent reads the last CI runs of its home repository's dev (public API, read only), records red runs in now.md and its title (🔴 if Signers fails twice); the maestro's status page shows red CI.",
+   "ask_dinis": "Agree?",
+   "recommendation": "cl-8.abp proposes yes; cl-8.observability's Actions collector covers it once factory-gen6-iac-key is merged.",
+   "answer_to": "cl-8.decisions",
+   "status": "for Dinis",
+   "at": "2026-12-04T21:53:49Z",
+   "incident": "MAJOR incident 2026-12-04 CI failures (brief Site__Agent__Conductor e833f62)"
+  },
+  {
+   "id": "incident-one-signer",
+   "from": "cl-8.abp incident review draft 2, Site__Agent__ABP e2b2963, incidents/2026-12-04__ci-failures.md section 5 (material)",
+   "what": "Signer set by one script: every clone that commits is set up by tools/setup-signing.sh (the machine /root/.gitconfig points gpg.ssh.program elsewhere); JML signing-verified stays the proof.",
+   "ask_dinis": "Agree?",
+   "recommendation": "cl-8.abp proposes yes; already START.md step 1.",
+   "answer_to": "cl-8.decisions",
+   "status": "for Dinis",
+   "at": "2026-12-04T21:53:49Z",
+   "incident": "MAJOR incident 2026-12-04 CI failures (brief Site__Agent__Conductor e833f62)"
   }
  ]
 }
