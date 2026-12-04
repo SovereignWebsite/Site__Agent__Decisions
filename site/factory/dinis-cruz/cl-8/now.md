@@ -73,14 +73,36 @@ Updated 2026-12-03T15:49:27Z (UTC) by cl-8.decisions@dinis (session_015gaHdcsm5c
 | 3 Dec 14:55 | "you need 5 other agents to underwrite ... correct?" | yes, panel set up (team.md) | yes |
 | 3 Dec 15:08 | is the panel request "already part of the guideline"? | yes, evidence-backed request (4f599be) | yes |
 | 3 Dec 18:46 | "why can't you make that decision" (factory-push) | made it, rule record (1a56d19) | yes |
-| 4 Dec 01:56 | "this is the kind of stuff that you should be signing off. Correct?" | yes; panel underwrites; block-01 result, delegation v2 (86fc94e) | not yet |
+| 4 Dec 01:56 | "this is the kind of stuff that you should be signing off. Correct?" | yes; panel underwrites; block-01 result, delegation v2 (86fc94e) | yes (02:07, screenshot) |
 
 ```
- Dinis's yes ──► cl-8.decisions decides ──► block to panel ──► all 5 agree? ──► signed record ──► agent acts
-                                                 │                  │ no / short of 5
-                                                 │                  └──► Dinis, one line in this session
-                                                 └─ security, strategy, maestro, accountant, counsel (not joined)
- agent's own permission check refuses? ──► Dinis's line in THAT session (a record does not clear it)
+Dinis's yes
+   |
+   v
+cl-8.decisions decides
+   |
+   v
+block to the panel
+   |
+   v
+all 5 agree?
+   |yes          |no, or
+   v             |short of 5
+signed record    v
+   |          Dinis: one
+   v          line here
+agent acts
+
+session check refuses?
+   |
+   v
+Dinis's line in THAT
+session (a record
+does not clear it)
 ```
+
+ASCII maps here are at most 30 characters wide and run top to bottom, so they read on a phone (Dinis, 4 Dec ~02:07 UTC, iPhone screenshot: the wide map was cut off).
 - Dinis, 02:00:49Z in cl-8.maestro's session (event ebf0a212, read at source): yes to strategy-dead-links; wants every repo broken by the PrompTugal newsroom refactor found and fixed and monitored; asks for a GitHub agent in the observability cell and a cell for cells monitoring. Record strategy-dead-links signed and sent. cl-8.conductor.observability started by cl-8.maestro (session_015gaHdaTBfP1hCsVzgMLbdX).
 - cl-8.strategy, 02:04 UTC: bec06dd done; the checker reports only the first page per dead URL, so five more anchors to the same strategy.d URL remain. Extended: records/2026-12-04__strategy-dead-links-2.json (all remaining PrompTugal 404 anchors in one pass). Note for the observability cell: quality.mjs hides repeats of a dead URL (a request to the factory, not ours to change).
+
+| 4 Dec ~02:07 | wide ASCII map cut off on iPhone | redrawn narrow (30 chars), rule added | not yet |
