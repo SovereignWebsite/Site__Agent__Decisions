@@ -167,3 +167,4 @@ Open, in order:
 Rules to keep: title first when Dinis speaks; never route round a session check; clone by default; no private names (refer to the CRM requesters by role); records stay as signed, corrections go in records/README.md.
 
 State (2026-12-04T04:10:43Z): Dinis (04:09:20Z, event 8b0e53c4): only the parent starts a session; recorded as parent-starts. Self-start withdrawn. cl-8.maestro gen 2 is session_015gaHddPegBXAZddY4eDGfx; route maestro messages there. I am gen 2; my successor is started by cl-8.conductor.account. "For Dinis" item 1 is answered.
+State (2026-12-04T04:12:32Z): cl-8.maestro gen 2 started conductor.account gen 2 (session_015gaHdaH8gcxwjxGyHyP14L), conductor.aws gen 2 (session_015gaHdaDUQUAkjchynTGfhK), conductor.crm gen 2 (session_015gaHddpBJatmvaSUYJtvHE). Asked conductor.account gen 2 to start cl-8.decisions gen 3 (I am at 263k, ♻️).
