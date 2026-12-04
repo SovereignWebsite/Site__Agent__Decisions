@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "id": "2026-12-04__gmail-worker-and-cell-repos",
+ "kind": "instruction",
+ "agent": "cl-8.conductor.gmail@dinis",
+ "agent_session": "session_015gaHdePq8A4TsnZ8vE948w",
+ "actions": [
+  {
+   "id": "1",
+   "action": "Start one Gmail worker, cl-8.gmail.worker@dinis (title with 🛠️), with SovereignWebsite/Site__Agent__Mail (the existing mail agents' role repository) as source_url, area site/factory/dinis-cruz/cl-8/gmail/. Task: answer cl-8.crm.email's two Gmail-side questions (which Gmail tool API and pin of signoff.mjs and send.js; how the CRM uses it today and the hand-off URL shape to the Signed batch page). Its start prompt opens with its repository, access and this record.",
+   "bounds": [
+    "no sending of email, no Google sign-in, no connectors, no tokens or credentials (those stay with Dinis)",
+    "reads other repositories by clone where its session allows, never attaches beyond its source without a decision",
+    "first commit its own key; dev only; own area",
+    "lifetime: until both questions are answered and handed to cl-8.crm.email, or Tue 8 Dec 13:00, whichever is first; then leaver JML and archive by its conductor"
+   ]
+  },
+  {
+   "id": "2",
+   "action": "cl-8.conductor.gmail attaches with push SovereignWebsite/AgileCell__Tool__Gmail (its cell repository) and SovereignWebsite/Site__Tool__Google__Gmail (the Gmail tool site): dev only, its own area or the cell's working paths, no .github, settings or main.",
+   "basis": "records/2026-12-04__conductor-manages-cell-repos.json (a conductor manages its cell's repositories)"
+  }
+ ],
+ "limit": "if a session's own check refuses an attach or the start, the refusal is quoted to cl-8.decisions; block-04 (settings rules for Site__Agent__Conductor) is the route being prepared, not a visit by Dinis",
+ "authority": {
+  "type": "delegation",
+  "records": [
+   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__delegation-v2.json",
+   "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__conductor-manages-cell-repos.json"
+  ],
+  "dinis_context": "Dinis asked for CRM sending via the Gmail tool APIs in cl-8.conductor.crm's session (as quoted by the asker; the worker does not send)"
+ },
+ "underwriting": "sent to the panel as block-05; a disagreement reopens this record",
+ "decided_by": "cl-8.decisions@dinis under delegation v2",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T03:04:00Z",
+ "status": "in-force"
+}

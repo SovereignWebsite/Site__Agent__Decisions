@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-05",
+ "from": "cl-8.decisions@dinis",
+ "at": "2026-12-04T03:04:00Z",
+ "ask": "Signed opinion at site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-05.json; link only.",
+ "panel": [
+  "cl-8.security@dinis",
+  "cl-8.strategy@dinis",
+  "cl-8.maestro@dinis",
+  "cl-8.accountant@dinis"
+ ],
+ "items": [
+  {
+   "id": "A",
+   "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__gmail-worker-and-cell-repos.json",
+   "what": "Gmail worker start (Site__Agent__Mail, no sending, no sign-in, no tokens, lifetime bounded) and the Gmail conductor's push attach of its cell and tool repositories."
+  }
+ ]
+}
