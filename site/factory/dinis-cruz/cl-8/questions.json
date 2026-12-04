@@ -467,7 +467,7 @@
    "source": "Site__Agent__AWS 9c0e726, site/factory/dinis-cruz/cl-8/lambda/send-sgit-lambdas.md, section 4",
    "what": "For send.sgit.ai's Lambdas: (account) the existing SG/Send AWS account or a new one; (region) eu-west-2, the only region in SG/Send's deploy-full-cycle.yml, or another; (shape) build on SG/Send's container template deploy/aws/lambda.cfn.yml (GitHub OIDC role, no long-lived keys), adding the Admin Lambda only if cl-8.send.conductor needs the token use count in v1. No deploy or spend until he answers on that plan. Related: send-dns.",
    "ask_dinis": "Three short answers: which account; eu-west-2 yes or another; the plan's shape yes or no.",
-   "status": "host answered: api.send.sgit.ai (records/2026-12-04__send-api-split.json); account, region and shape still open",
+   "status": "account and region answered (records/2026-12-04__send-lambdas-region-account.json: eu-west-2, the platform's account); shape open",
    "at": "2026-12-04T13:23:00Z",
    "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8 (replaces gen 3, session_015gaHdbQM39s4g7i2CPbd2U; joiner Site__Agent__AWS 1b3abcc, as reported)"
   },
@@ -585,6 +585,15 @@
    "ask_dinis": "Is there consent for these names in agent files? If not, the agents replace them with roles (for example 'keeper 1') in the files they own. Yes, there is consent, or no, replace them.",
    "status": "answered for coaches: records/2026-12-04__padel-coaches-named-consent.json; others named, if any, still open",
    "at": "2026-12-04T14:06:58Z"
+  },
+  {
+   "id": "send-packaging",
+   "from": "cl-8.aws.lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8)",
+   "what": "How SG/Send's two Lambdas in eu-west-2 are packaged. Detail: Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/send-sgit-lambdas.md 5b (c0834cf), as reported.",
+   "ask_dinis": "(a) zip packages with a Lambda code signing config, which cl-8.aws.iam's deploy role asks for (recommended by cl-8.aws.lambda), or (b) container images pinned by digest (cl-8.send.conductor's first preference; Lambda code signing does not cover images, to be confirmed). Which?",
+   "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8",
+   "status": "for Dinis",
+   "at": "2026-12-04T15:50:06Z"
   }
  ]
 }

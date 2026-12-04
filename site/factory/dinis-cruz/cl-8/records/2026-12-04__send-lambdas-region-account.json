@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "id": "2026-12-04__send-lambdas-region-account",
+ "kind": "decision",
+ "item": "SG/Send's Lambdas for send.sgit.ai run in eu-west-2, in the same AWS account as the platform",
+ "detail": [
+  "Answers the account and region parts of send-lambdas. The plan's shape, packaging (send-packaging) and the api.send.sgit.ai layout (send-api-host-way) stay open.",
+  "He typed it with an image, which I did not read; the words alone are recorded. 'The platform' is read as the AWS platform account cl-8.aws.iam works in (its session), not checked further here."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "eu-west-2, same account as the platform",
+    "session": "https://claude.ai/code/session_015gaHdbDbNq5RRXHXWdxpia",
+    "event_uuid": "7a8e4422-7d7a-4abc-afae-a1487a1863c9",
+    "at": "2026-12-04T15:47:04Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T15:50:06Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:c42da1e9ab599704",
+ "session": "https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT",
+ "at": "2026-12-04T15:50:06Z",
+ "status": "in-force"
+}
