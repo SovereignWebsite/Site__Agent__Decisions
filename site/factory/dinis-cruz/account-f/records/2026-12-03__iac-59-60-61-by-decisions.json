@@ -34,7 +34,8 @@
    "decision": "approved; security has passed the exact head; cl-6.infra merges",
    "rebased_head": "72e6c49 (onto 709d2e4), sent to cl-6.security",
    "security": "passes at 72e6c49 (changed lines identical to 223454a); Security 61da9c4; confirmed to this recorder directly. Verified must be confirmed in GitHub's organisation settings and how it was confirmed recorded (the TXT record alone shows only that verification started)",
-   "progress": "as cl-6.security reports at 2026-12-04T07:19Z (its 49b1db4): the domain move is live; promptugal.news serves the new website and the old repository no longer holds it; done in GitHub settings, not through IaC. Infra asked to merge #60 so org/repos.json matches, with no Org apply before it"
+   "progress": "as cl-6.security reports at 2026-12-04T07:19Z (its 49b1db4): the domain move is live; promptugal.news serves the new website and the old repository no longer holds it; done in GitHub settings, not through IaC. Infra asked to merge #60 so org/repos.json matches, with no Org apply before it",
+   "merged": "162e114 (head 72e6c49); the domain changed in GitHub by Dinis himself; live per Security 49b1db4 and infra's check (new site 301 to https://promptugal.news/, apex serves it). Org apply 47288387118 failed one action (Website description, 358 characters, GitHub allows 350); fix is IaC #62"
   },
   {
    "pr": "IaC #59",
@@ -44,6 +45,14 @@
    "rebased_head": "b1b83c7 (onto 709d2e4), sent to cl-6.security",
    "security": "passes at b1b83c7 (diff byte-identical to 984174f); condition: the agent area stays out of site/; Security 61da9c4; confirmed to this recorder directly",
    "merged": "58f5932 (head b1b83c7); Org apply 47126347383 succeeded; Sources Pages on, environment dev-only; DNS apply 47126906350 queued, as cl-6.infra reports"
+  },
+  {
+   "pr": "IaC #62",
+   "head": "bf52bf2",
+   "what": "shorter Website description (within 350 characters) and a validation refusing descriptions over 350",
+   "follows": "#60 and the standing reading in this record (IaC merges that carry out his directions)",
+   "condition": "cl-6.security's pass of the exact head, sent to this recorder",
+   "decision": "approved on that condition; cl-6.infra merges"
   }
  ],
  "domain_step": "removing the custom domain from the old repository's Pages settings may be done by an agent through the GitHub API if its access allows (this word and 255c3a8b cover it); otherwise it is a person's step in GitHub",
@@ -55,7 +64,7 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-03T14:21:02Z",
  "expires": null,
- "status": "in-force (#61 and #59 merged; #60 waits on Dinis's two steps)",
+ "status": "in-force (#61, #59, #60 merged; #62 on security's pass)",
  "revisions": [
   {
    "n": 2,
@@ -86,6 +95,12 @@
    "at": "2026-12-04T07:19:51Z",
    "by": "cl-6.decisions@dinis",
    "why": "domain move live per security; #60 merge to bring IaC in line"
+  },
+  {
+   "n": 7,
+   "at": "2026-12-04T07:24:06Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "#60 merged as 162e114; #62 approved on condition"
   }
  ]
 }
