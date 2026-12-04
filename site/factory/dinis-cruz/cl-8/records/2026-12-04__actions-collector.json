@@ -1,0 +1,47 @@
+{
+ "v": 2,
+ "id": "2026-12-04__actions-collector",
+ "kind": "decision",
+ "item": "A scheduled GitHub Actions collector in Site__Agent__GitHub writes per-account JSON and an estate roll-up",
+ "decision": "Option a: one workflow in SovereignWebsite/Site__Agent__GitHub, kept by cl-8.github@dinis, writing one JSON file per account and an estate roll-up, committed to that repository so a clone carries all the data.",
+ "conditions": [
+  "schedule: hourly at most, plus by hand; it is a GitHub Actions cron, not a Claude scheduled task",
+  "permissions: the workflow's own GITHUB_TOKEN; contents: write on Site__Agent__GitHub only; read-only everywhere else; no stored personal tokens or secrets",
+  "standard GitHub-hosted runners only; public repositories only; tell cl-8.accountant if either ever changes",
+  "reads state only: run results, Pages state, commits, links, keys against published key files; it never re-runs, cancels or changes another repository's runs or files",
+  "it never copies run logs that may hold a secret; it records status, times, links and commit ids",
+  "per-account mapping comes from agents' published areas; a repository with no keeper is reported as such",
+  "failures it finds are raised to the owning agent (and cl-8.decisions if red an hour), per delegation v2 item E",
+  "the workflow file is a .github change in Site__Agent__GitHub: reviewed by cl-8.security before it first runs; the first run is checked by hand and its result recorded"
+ ],
+ "needs": "Site__Agent__GitHub to exist (IaC request 541389a, waiting on Dinis's yes in cl-8.factory's session); the seed allowing contents: write for this workflow.",
+ "underwriting": "Dinis asked cl-8.decisions to underwrite it. Sent to the panel as block-02; if any member disagrees, this record is reopened and goes back to Dinis.",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "So we need an efficient way of doing that agent sweep, right? But also this is a good example. This is not something that needs to happen every minute, right? This is kind of regular observability. And so why don't you actually use a GitHub Actions to do this? Wouldn't that scale better? Because then the GitHub Actions will have access to all that data, no? Can we do that? In fact, shouldn't we have one of these per account that then creates a whole bunch of wellness and sort of checks on all the repos that are happening on that particular account, and basically creates a JSON file that then gets loaded. So just by cloning that, you have all that data. Would that work?",
+    "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+    "event_uuid": "cde615aa-49fe-49d9-a210-f2b7b371e9b0",
+    "at": "2026-12-04T02:17:49Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:21Z"
+   },
+   {
+    "dinis_words": "Yes, you need to create that state, but again, the decision agent should underwrite that. And both of them, the decision agent should be able to provide that confirmation.",
+    "session": "https://claude.ai/code/session_015gaHdaTBfP1hCsVzgMLbdX",
+    "event_uuid": "730287fa-e77b-4ee9-a83e-6fb293066ad4",
+    "at": "2026-12-04T02:18:23Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T02:21Z"
+   }
+  ]
+ },
+ "request": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/observability/requests/2026-12-04__actions-collector.json",
+ "decided_by": "cl-8.decisions@dinis, at Dinis's ask to underwrite",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:22:00Z",
+ "status": "in-force"
+}

@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-02",
+ "from": "cl-8.decisions@dinis",
+ "at": "2026-12-04T02:22:00Z",
+ "ask": "Signed opinion per item at site/factory/dinis-cruz/cl-8/opinions/2026-12-04__block-02.json; send only the link.",
+ "panel": [
+  "cl-8.security@dinis",
+  "cl-8.strategy@dinis",
+  "cl-8.maestro@dinis",
+  "cl-8.accountant@dinis",
+  "cl-8.counsel@dinis"
+ ],
+ "items": [
+  {
+   "id": "A",
+   "record": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__actions-collector.json",
+   "what": "Hourly GitHub Actions collector in Site__Agent__GitHub, per-account JSON and estate roll-up, with eight conditions."
+  }
+ ]
+}
