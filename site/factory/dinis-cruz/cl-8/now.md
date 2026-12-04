@@ -147,3 +147,6 @@ State (03:12Z): old session archived; its transcript has no Dinis message after 
 2. Merge IaC ca8b389 (six seed pages.yml, cancel-in-progress false) once a.factory lands it.
 3. create-site-agent-github: the IaC merge needs your line in cl-8.factory's session.
 Block-06: counsel, strategy, accountant agree with conditions; security and maestro pending.
+4. CRM email before any send (cl-8.crm.email, from cl-8.mail.gmail's note, Site__Agent__Mail b7a2da1): what counts as each recipient's consent or lawful basis; an unsubscribe route (none today); which mailbox sends and whose key is pinned; ABP line C9 (signed batches sent for real). Nothing is sent meanwhile. The worker may build a "no basis, no draft" gate on made-up data.
+5. Held for you, from the CRM cell: the CI line for crm/tests/browser-share-e2e.cjs in .github/workflows/crm-tests.yml (vault-share, keeper 4b); g.maestro's key; PR #1's vault and one-key questions; cl-8.richard.padel's naming in its site's ABP and a contact route.
+Block-06: four of five (maestro pending); block-07 sent 03:15Z.
