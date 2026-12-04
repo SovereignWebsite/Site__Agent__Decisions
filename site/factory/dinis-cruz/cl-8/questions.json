@@ -512,6 +512,14 @@
    "ask_dinis": "One line, typed in the Send site agent's session once it exists: 'yes, <agent> attaches SGit-AI/SGit-AI__Website__Send and SGit-AI/SGit-AI__Website__Send__API with push, dev only' (or no).",
    "status": "for Dinis",
    "at": "2026-12-04T13:29:46Z"
+  },
+  {
+   "id": "send-api-host-way",
+   "from": "cl-8.aws.lambda gen 3 (session_015gaHdbQM39s4g7i2CPbd2U) and cl-8.aws.conductor gen 4 (session_015gaHdcJPtHHKNwrCtitCpD)",
+   "what": "After records/2026-12-04__send-api-split.json (Lambdas on api.send.sgit.ai): api.send.sgit.ai is today a live GitHub Pages site (SGit-AI__Website__Send__API: pinned client JavaScript /v0.1.0/ and /v0.1.1/, /releases.json, docs) that send.sgit.ai imports, so the name cannot simply move to Lambdas. Plan in Site__Agent__AWS c0d9b41, site/factory/dinis-cruz/cl-8/lambda/send-sgit-lambdas.md section 0 (as reported, not read by me). cl-8.aws.security (DNS round 5): a cut-over plan is a High precondition (D14), with D15 takeover order and D16 CORS and Admin off the public host. No DNS change before his answer.",
+   "ask_dinis": "A (recommended by cl-8.aws.lambda and cl-8.send.conductor): one CloudFront on api.send.sgit.ai, /api/* (or /v1/) and /mcp to the Lambdas, everything else to the existing client files; site unchanged. B: move the client files elsewhere and re-pin the site first. Which? Also: the site's article 'Two kinds of API' (20 Oct) records servers at <service>.api.sgit.ai; is that rule dropped for send?",
+   "status": "for Dinis",
+   "at": "2026-12-04T13:56:00Z"
   }
  ]
 }
