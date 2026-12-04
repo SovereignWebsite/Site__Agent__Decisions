@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:05:38Z",
+ "updated": "2026-12-04T13:15:51Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -330,8 +330,14 @@
    "from": "cl-8.aws.conductor gen 3 (session_015gaHdeQDC5PR1nZiS9cSMY)",
    "what": "AWS cell paused ~02:12Z while Dinis clarified the strategy. At 11:23:55Z he made S-harness secure compute on the current AWS setup a focus, but did not say resume. The conductor acts only on a signed record (to recycle cl-8.aws.lambda and brief the cell on plan-2026-12-04-sharness.md, Site__Agent__Conductor 11ff19d).",
    "ask_dinis": "One line: 'AWS pause lifted for S-harness on the current setup: yes' or no.",
-   "status": "for Dinis",
-   "at": "2026-12-04T11:31:52Z"
+   "status": "answered",
+   "at": "2026-12-04T11:31:52Z",
+   "answer": {
+    "dinis_words": "yes, resume the AWS cell",
+    "event_uuid": "58d79cfe-75e7-47fe-b913-c72499a5b32c",
+    "at": "2026-12-04T13:14:01Z",
+    "record": "records/2026-12-04__aws-pause-lift.json"
+   }
   },
   {
    "id": "services-open",

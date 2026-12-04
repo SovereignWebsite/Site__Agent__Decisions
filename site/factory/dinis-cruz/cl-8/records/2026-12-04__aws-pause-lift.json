@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-04__aws-pause-lift",
+ "kind": "decision",
+ "item": "The AWS cell's pause is lifted: the cell resumes",
+ "detail": [
+  "Answers aws-pause-lift (questions.json), put to Dinis by cl-8.maestro gen 6 as question 2 at 13:06:31Z (event 915c2440-2543-46d0-81fa-3864928e334f): 'AWS pause: does making S-harness today's focus lift the AWS cell's pause? A \"yes, resume\" is enough.'",
+  "cl-8.aws.conductor gen 3 (session_015gaHdeQDC5PR1nZiS9cSMY) may act on this record, within its brief (Site__Agent__Conductor 11ff19d).",
+  "Not covered: aws-platform-push stays open."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "yes, resume the AWS cell",
+    "session": "https://claude.ai/code/session_015gaHdd9iXPgri233uMHsqM",
+    "event_uuid": "58d79cfe-75e7-47fe-b913-c72499a5b32c",
+    "at": "2026-12-04T13:14:01Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T13:15:51Z"
+   }
+  ]
+ },
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:e5422b92eb363b7b",
+ "session": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1",
+ "at": "2026-12-04T13:15:51Z",
+ "status": "in-force"
+}
