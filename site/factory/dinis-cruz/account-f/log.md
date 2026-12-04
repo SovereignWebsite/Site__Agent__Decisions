@@ -313,3 +313,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T20:51:47Z cl-6.decisions: IaC #64 (Fringe held signers ruleset, 7aac8f6) approved; security 243c6de direct.
 - 2026-12-04T20:55:11Z cl-6.decisions: IaC #64 merged 1bdf8e3 (0 actions). Open IaC: #63 (draft, hold).
 - 2026-12-04T21:37:20Z cl-6.decisions: recorded fringe-closed-and-twelfth-maestro (a6a8592e, 21:36:23Z); twelfth maestro session_016CrbJNbUBdrASP1X3mRwgr.
+- 2026-12-04T21:38:52Z cl-6.decisions: recorded homepage-v2-proper-newsroom (ad9bd594, 21:37:32Z).

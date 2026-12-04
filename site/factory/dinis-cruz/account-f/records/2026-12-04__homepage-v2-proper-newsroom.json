@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-04__homepage-v2-proper-newsroom",
+ "kind": "direction-words",
+ "item": "promptugal.news home page v2: a proper newsroom, professional and rich, with the logo back, an editor in the loop, and more of the data shown",
+ "decision": "direction",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "ok the homepage now. And by the way, how fast does he push? But we lost tons of stuff here. Like we lost the logo. This literally doesn't look like a proper newsroom now. Do you have an editor? We really need to now loop on an editor here to take this to the next level. need to look very professional and very rich, right? In terms of its design, in terms of what you can do, in terms of, the data that it provides here, right?",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "ad9bd594-68f6-4168-b776-52e4bee9461a",
+    "at": "2026-12-04T21:37:32Z",
+    "client": "web_claude_ai",
+    "attachment": "a screenshot of the live promptugal.news home page (not viewed here)",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T21:38Z",
+    "reading": "the new home page lost things that matter (the logo among them) and does not look like a proper newsroom; cl-6.editor is to be in the loop; the page should look professional and rich in design, features and the data it shows. He also asks how fast it publishes (a question)"
+   }
+  ]
+ },
+ "as_reported": "cl-6.homepage: cl-6.website's designer mocks two directions and cl-6.editor writes a front-page editorial plan; both go to Dinis to choose before any build",
+ "for_this_role": "the choice between the two directions is his, as he set it; building the chosen one then follows his direction and comes to cl-6.decisions under S3 after security's pass",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T21:38:52Z",
+ "expires": null,
+ "status": "in-force"
+}
