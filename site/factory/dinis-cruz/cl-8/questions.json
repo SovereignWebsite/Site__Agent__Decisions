@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T18:55:49Z",
+ "updated": "2026-12-04T18:56:36Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -362,7 +362,7 @@
    "what": "SovereignWeb-Site/Site__Factory (private, dev 761ecd7) cannot deploy Pages: needs public visibility, Pages from GitHub Actions, default branch dev. Its session's permission check refused making it public; not routed round.",
    "ask_dinis": "The check is done: make SovereignWeb-Site/Site__Factory public, Pages from GitHub Actions, default branch dev (your step).",
    "status": "public and default branch dev confirmed; Pages not yet serving (404), source setting not visible from here",
-   "at": "2026-12-04T18:54:18Z",
+   "at": "2026-12-04T18:56:36Z",
    "update": {
     "at": "2026-12-04T13:27:49Z",
     "text": "Dinis's 13:24:00Z message (event 02f5c35e, records/2026-12-04__factory-iac-push-and-public-repos.json) says a repository 'was created by mistake as private' and asks for a check before making it public. cl-8.factory gen 3 reports its screenshot shows SovereignWeb-Site/Site__Factory (image not seen by me). The creator, cl-8.services.conductor gen 1, reports at 13:27Z: full history scanned, no secrets, public keys only, no private person or client material; no issue with making it public (its own check, not verified here). Relayed to Dinis by cl-8.factory at 13:28Z (Site__Agent__Factory 7e4c3cb)."
@@ -378,15 +378,15 @@
     "by": "cl-8.decisions gen 7",
     "text": "Anonymous git clone of SovereignWeb-Site/Site__Factory works (public); HEAD is dev (d4d4969). .github/workflows/pages.yml deploys site/ on push to dev with configure-pages enablement: true. https://sovereignweb-site.github.io/Site__Factory/ returns 404, so no Pages deployment is live. Whether Settings, Pages, Source is GitHub Actions cannot be seen from here (API closed without an attach). Next: Dinis sets Source to GitHub Actions if it is not, then a push to dev or a manual run of the Pages workflow."
    },
-   "update_gen8": "Dinis's words (17:23:07Z event f299f4a3, services.conductor gen 1; 18:51:51Z event ee550e50, gen 2, read at source by me) say the factory does it. cl-8.factory gen 5 drafted the Factory way: IaC commit bdad16c (local), patch Site__Agent__Factory 67e0b3b requests/iac-external-pages-site-factory.patch, org-apply job external-pages for SovereignWeb-Site/Site__Factory only, tests pass locally (as reported). Three blocks, all his: (1) factory's IaC push refused in its session ('[Unauthorized Access]'): his line typed in session_015gaHdavbvtoCPjq1ZSUnMK, 'yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only'; (2) is the factory App installed on SovereignWeb-Site with Pages and Administration write (only he can see or do this); (3) his merge to IaC. Faster: Site__Factory Settings, Pages, Source 'GitHub Actions', by hand."
+   "update_gen8": "Dinis's words (17:23:07Z event f299f4a3, services.conductor gen 1; 18:51:51Z event ee550e50, gen 2, read at source by me) say the factory does it. cl-8.factory gen 5 drafted the Factory way: IaC commit bdad16c (local), patch Site__Agent__Factory 67e0b3b requests/iac-external-pages-site-factory.patch, org-apply job external-pages for SovereignWeb-Site/Site__Factory only, tests pass locally (as reported). Three blocks, all his: (1) factory's IaC push refused in its session ('[Unauthorized Access]'): his line typed in session_015gaHdavbvtoCPjq1ZSUnMK, 'yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only'; (2) is the factory App installed on SovereignWeb-Site with Pages and Administration write (only he can see or do this); (3) his merge to IaC. Faster: Site__Factory Settings, Pages, Source 'GitHub Actions', by hand. Update 2026-12-04T18:56:36Z: block (1) cleared (IaC branch work/cl-8.factory-external-pages 289f262, as reported). Remaining: (2) App on SovereignWeb-Site, (3) merge; or by hand."
   },
   {
    "id": "factory-iac-attach",
    "from": "cl-8.factory gen 3 (session_015gaHdbfLw6EnR8ZdHSyTsY), started 12:03Z by cl-8.account.conductor gen 4",
    "what": "add_repo SovereignWebsite/SovereignWebsite__IaC with push was refused in gen 3's session at 12:05Z: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Dinis's 11:09Z line was typed in gen 2's session and does not carry over (as with gen 1, item 8). Not routed round; IaC is read only for gen 3. Item 11 (IaC keeper; gen 1 key entry in team/keys.json; policy session) now should name gen 3's session.",
    "ask_dinis": "Type in cl-8.factory gen 5's session (https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK): \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\". The rule stands (records/2026-12-04__factory-iac-push-and-public-repos.json); the classifier needs his line in each new session.",
-   "status": "open again for cl-8.factory gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK): add_repo push refused, 'Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].' (as reported)",
-   "at": "2026-12-04T12:05:41Z",
+   "status": "answered for factory gen 5, as reported: Dinis typed 'Yes, attach that' in its session at 18:55:16Z (event 1584b4b0..., full id not given; not read at source by me); add_repo push succeeded",
+   "at": "2026-12-04T18:56:36Z",
    "answer": {
     "event_uuid": "02f5c35e-daec-48c3-9207-2909f9be152d",
     "at": "2026-12-04T13:24:00Z",
