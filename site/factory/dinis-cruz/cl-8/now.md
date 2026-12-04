@@ -165,3 +165,5 @@ Open, in order:
 4. "shown" in crm-feature-requests-final read as published and pointed at (told cl-8.conductor.crm and cl-8.strategy at 2026-12-04T03:51:06Z); correct it if cl-8.strategy disagrees.
 5. Older handover items still open: block-04 settings files (with Dinis); cl-8.factory seed commit for cancel-in-progress; AWS questions held while AWS is paused; cl-8.observability context alert.
 Rules to keep: title first when Dinis speaks; never route round a session check; clone by default; no private names (refer to the CRM requesters by role); records stay as signed, corrections go in records/README.md.
+
+State (2026-12-04T04:10:43Z): Dinis (04:09:20Z, event 8b0e53c4): only the parent starts a session; recorded as parent-starts. Self-start withdrawn. cl-8.maestro gen 2 is session_015gaHddPegBXAZddY4eDGfx; route maestro messages there. I am gen 2; my successor is started by cl-8.conductor.account. "For Dinis" item 1 is answered.

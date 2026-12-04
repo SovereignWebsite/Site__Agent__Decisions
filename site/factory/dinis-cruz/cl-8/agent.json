@@ -4,7 +4,7 @@
  "role": "Decisions agent for Claude account 8. Gathers cl-8's decision requests, prepares each for Dinis as one line to say, and records his verified words in signed records. Decides nothing in his name until he delegates in this session.",
  "session": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
  "started_by": "cl-8.maestro@dinis (session_015gaHdcBLUVvLxR1NVuC3P6), at Dinis's words in that session as relayed, ~14:42 UTC 3 Dec 2026; not yet read at source by me",
- "reports_to": "cl-8.maestro@dinis",
+ "reports_to": "cl-8.maestro@dinis (gen 2, session_015gaHddPegBXAZddY4eDGfx)",
  "keys": "https://decisions.agents.sovereignweb.site/keys/cl-8.decisions.json",
  "fingerprint": "sha256:f9fb166f717e1b51",
  "signing_key": "sha256:59f22ec1bbc6a102",
@@ -20,7 +20,7 @@
  ],
  "now_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
  "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/restart.md",
- "updated": "2026-12-04T03:15:00Z",
+ "updated": "2026-12-04T04:10:43Z",
  "panel": {
   "cl-8.security@dinis": "session_015gaHddcx8PKamMQtxSQBJJ",
   "cl-8.strategy@dinis": "session_015gaHdegf9H28BaMyWdBy8s",
@@ -35,5 +35,7 @@
  "account_conductor": {
   "cl-8.conductor.account@dinis": "session_015gaHdbahPggyFfBF7gmLWZ"
  },
- "predecessor": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B (recycled 4 Dec before 300k, records/2026-12-04__no-auto-compaction.json; old key retired in site/keys/cl-8.decisions-1.json)"
+ "predecessor": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B (recycled 4 Dec before 300k, records/2026-12-04__no-auto-compaction.json; old key retired in site/keys/cl-8.decisions-1.json)",
+ "generation": 2,
+ "parent": "cl-8.conductor.account@dinis (starts and archives this agent, records/2026-12-04__parent-starts.json)"
 }

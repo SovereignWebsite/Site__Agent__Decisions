@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-04__parent-starts",
+ "kind": "rule",
+ "item": "Only the parent starts a session; the maestro starts maestros and conductors; conductors start, check and archive their agents; generations are numbered",
+ "detail": [
+  "Only a session's parent starts it. cl-8.maestro is the only one that starts another maestro (its own successor) or a conductor.",
+  "A conductor starts its agents, including their successors when recycled; it checks the recycle went well (key swap signed and verified), does the final checks, and archives the outgoing session.",
+  "Every session carries its generation number (gen 1, gen 2, ...) in its title and in its agent.json.",
+  "No agent starts its own successor. This settles the self-start clause in recycle-starters-final: it is withdrawn, not just on hold. Account-wide agents (cl-8.factory, cl-8.decisions, the panel, cl-8.abp, cl-8.jml, cl-8.observability) are started and archived by their conductor, cl-8.conductor.account."
+ ],
+ "supersedes": "the 'starters' text and self-start clause of records/2026-12-04__recycle-starters-final.json; its order, before, successor_prompt and handover conditions stand",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "So, the way it works here is that only the conductor, only the parent can start a session, right? So that, and the only exception is the maestro. The maestro is the only one that can start another maestro or another conductor. And then you go down, right? But the conductor is the one that should start the agents, because again, as part of their conducting roles, right? I think that makes a lot more sense. And also the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session. And I like when you actually keep a number of how many generations we had of those issues, so of those sessions.",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "event_uuid": "8b0e53c4-e5e8-4df0-ac8a-d57c0b005adf",
+    "at": "2026-12-04T04:09:20Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T04:10:43Z"
+   }
+  ]
+ },
+ "first_use": "cl-8.maestro gen 2 started by gen 1 (session_015gaHddPegBXAZddY4eDGfx, 04:09:53Z, Site__Agent__Maestro 88648dd)",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:59f22ec1bbc6a102",
+ "session": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
+ "at": "2026-12-04T04:10:43Z",
+ "status": "in-force"
+}
