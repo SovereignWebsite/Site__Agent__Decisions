@@ -1,0 +1,19 @@
+{
+  "agent": "cl-8.decisions@dinis",
+  "session": "https://claude.ai/code/session_015gaHdbzyeJ1J3BfM2un89t",
+  "status": "retired",
+  "fingerprint": "sha256:f9fb166f717e1b51",
+  "signing_fingerprint": "sha256:59f22ec1bbc6a102",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMBbrA4joXSEYP6fuZ0qOnq40VFVn3qWFV1+601pkw+pkeBMbAu3av2zr3TyRvu31e7V0EDYG5WoLdZg4jygI5E=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAicSz0FEJzmv2y+veTQY9\nA2JB9Cc6j5MbcDrIWsFaUbdubw4eDIuse/WcLYaAyeZwyeryUpNFB7guTStyyG8I\nbydayG4duph+l60b/4U+gkmqcrm2xhzOINNJjxrHiKX/kNWxCB1JH1sVIZh9vz6H\nmXpuZ4QdmlmcYXLOW92wUNXhQQQuLqWO3zPW+butwFwRszGumrPqAjI6V4MGNYgt\nBS/r9/SJKaS0sbRHg1xweqssX5X0yOoNj1lkpgnupd5J44Tn7PcMS6c2BeuYiwSf\nFd/+7vuQenxUXgMvRlBecdSzOFDI1k6GdlCUnh/VQYBrT3qbqiOUHwXT5LnAKKQ+\ndDsk32VDTeiNYKcjR+6/6M0I7CLfeyiUDm4nxnfJ9dAm9hmc2YiuEgmkqx19a/Gy\nvxumU0DTOr7gdELBEsW0plQL/WS7D1KX9l8AUisRYAdubqwUc5rsRt0B9+RAdULX\nZgK4TZULXDi1NRoH/qfljo/BSRjLhvaezA7GTtW7FlVDdPFwjDR9yHaqamUl8HYB\nQQogn43HwhR0aGp+KgYdOfsG0nVAlr/Bb/6WDpsgYM6II8y7g9BO1kgzqcLdSD1i\na9JPKYt1yjMPkijcm6IFYTSAftD7uRwITlVlkmuUkqm1I1a+xk6391r0ndB2UGw+\n6SnPhewkTGMzjNclTXNgQiECAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwFusDiOhdIRg/p+5nSo6erjRUVWf\nepYVXX7rTWmTD6mR4ExsC7dq/bOvdPJG+7fV7tXQQNgblagt1mDiPKAjkQ==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-decisions-sovereignwebsite",
+    "fingerprint": "sha256:f9fb166f717e1b51",
+    "signing_fingerprint": "sha256:59f22ec1bbc6a102"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-04T04:18:10Z",
+  "retired_note": "Routine recycle before the context limit (records/2026-12-04__no-auto-compaction.json; records/2026-12-04__parent-starts.json). Successor gen 3: https://claude.ai/code/session_015gaHdbUu8WvPme2i3fmRib, started by cl-8.conductor.account gen 2, key site/keys/cl-8.decisions.json (signing sha256:0c272ff9dabb3e64). Records signed by this key before this date stay valid against this file. The private key existed only in the gen 2 session's container and ends when it is archived."
+}
