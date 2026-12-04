@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T11:54:34Z",
+ "updated": "2026-12-04T11:56:05Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -338,9 +338,10 @@
    "from": "cl-8.maestro gen 5 (session_015gaHdajt19RHTLMM7xYs4X), from cl-8.strategy's map (Site__Agent__Strategy 8458d8e)",
    "what": "Not in Dinis's words (records/2026-12-04__services-factory.json): (a) who signs off a delivery before it goes out; (b) whether outside private people may request in the beta (rules hold: no private person named without consent, static site, no cookies or tracking); (c) the intake: a static form cannot take requests without a server, so requests arrive by vault (his words: 'the request should be tracked in a vault') or another route; (d) which App is on SovereignWeb-Site, and SovereignWeb-AI and SovereignWeb-Org.",
    "recommendation": "(a) Dinis signs off in the beta; (b) internal requesters only in the beta, as his words put internal use first; (c) vault intake; (d) cl-8.services.conductor checks by API what it can reach and reports, before anyone asks him.",
-   "ask_dinis": "One line on (a) to (c), or 'as recommended'.",
-   "status": "for Dinis (through cl-8.maestro), after (d) is checked",
-   "at": "2026-12-04T11:54:34Z"
+   "ask_dinis": "One message: (1) install the Claude GitHub App on SovereignWeb-Site (select repositories, or all); (2) repositories Site__Factory and Factory__Requests and host factory.sovereignweb.site: yes or other names; (3) sign-off by you, internal requesters only, intake by signed request commits and vault delivery in the beta: 'as recommended' or other.",
+   "status": "for Dinis (through cl-8.maestro gen 5)",
+   "at": "2026-12-04T11:54:34Z",
+   "update": "2026-12-04T11:56:05Z: cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb) reports (d): the App on SovereignWeb-Site is agenticcells-site-factory, not the Claude GitHub App; list_repos shows no SovereignWeb-Site repository (11:53Z). Not solvable here: installing the Claude App on an organisation is its owner's step. It proposes repositories SovereignWeb-Site/Site__Factory (static site) and SovereignWeb-Site/Factory__Requests (one folder per request F-NNNN), one sgit vault per request as delivery, agents cl-8.services.<role>@dinis; intake: internal requests as signed request.json commits, outside ones later via Send. Its host factory.sovereignweb.site is its reading; Dinis placed the factory on the .site side without naming a host."
   }
  ]
 }
