@@ -2,20 +2,20 @@
  "schema": "agent.jml/1",
  "event": "joiner",
  "agent": "cl-8.decisions@dinis",
- "generation": 6,
+ "generation": 7,
  "account": "cl-8",
  "cell": "none (decisions)",
- "session": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1",
- "at": "2026-12-04T12:01:37Z",
+ "session": "https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT",
+ "at": "2026-12-04T13:48:00Z",
  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
  "predecessor": {
-  "generation": 5,
-  "session": "https://claude.ai/code/session_015gaHdaT2Ek6JgpXAEReWPF",
-  "handover": "now.md, 'Handover for my successor (written 2026-12-04T11:55:18Z, gen 5 ...)', commit d07c44b, addendum aeef8a3",
-  "key_kept_as": "site/keys/cl-8.decisions-5.json"
+  "generation": 6,
+  "session": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1",
+  "handover": "now.md, handover written 2026-12-04T13:26:51Z (9f8b876), addenda dd0c453 and 2c71fa3",
+  "key_kept_as": "site/keys/cl-8.decisions-6.json"
  },
- "started_by": "cl-8.account.conductor@dinis gen 4 (session_015gaHdcLuCbFVF89fH5VnSP), per records/2026-12-04__parent-starts.json",
- "change": "gen 6 takes over cl-8.decisions from gen 5 (recycled at about 252k per records/2026-12-04__no-auto-compaction.json); same role, area and writes",
+ "started_by": "cl-8.account.conductor@dinis gen 5 (session_015gaHdc2LVRxQFYUF97v8ap), per records/2026-12-04__parent-starts.json",
+ "change": "gen 7 takes over cl-8.decisions from gen 6 (recycled at about 240k per records/2026-12-04__no-auto-compaction.json); same role, area and writes",
  "previous_joiner": "gen 1, session_015gaHdcsm5cEHeD8hpajT8B, 2026-12-03T15:00Z (this file's history)",
  "checks": [
   {
@@ -26,7 +26,7 @@
    "proof": "public",
    "evidence": {
     "tool": "get_session",
-    "result": "title 🟣 ▶️ ⚖️ cl-8.decisions@dinis (gen 6)"
+    "result": "title 🟣 ▶️ ⚖️ cl-8.decisions@dinis (gen 7)"
    },
    "note": "commits carry Agent: cl-8.decisions@dinis"
   },
@@ -37,9 +37,9 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "quote": "https://claude.ai/code/session_015gaHdbRDPCrjwaUKz5MBt1"
+    "quote": "https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT"
    },
-   "note": "predecessor gen 5 named above"
+   "note": "predecessor gen 6 named above"
   },
   {
    "group": "identity",
@@ -48,21 +48,21 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "commit": "e5bb9b7",
-    "signing_fingerprint": "sha256:e5422b92eb363b7b"
+    "commit": "1c0c923",
+    "signing_fingerprint": "sha256:c42da1e9ab599704"
    },
-   "note": "swap committed by gen 5 with its key; gen 5 kept as site/keys/cl-8.decisions-5.json"
+   "note": "swap committed by gen 6 with its key (good signature, checked by gen 7; file sha256 94ce6fdb...52ed as sent); gen 6 kept as site/keys/cl-8.decisions-6.json"
   },
   {
    "group": "identity",
    "id": "signing-verified",
    "label": "My commits verify against my key",
-   "status": "partial",
+   "status": "done",
    "proof": "public",
    "evidence": {
-    "commit": "this file's commit"
+    "check": "git verify-commit on this joiner commit against site/keys/cl-8.decisions.json"
    },
-   "note": "this file's commit is my first own signed commit"
+   "note": "checked after commit"
   },
   {
    "group": "identity",
