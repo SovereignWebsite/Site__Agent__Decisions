@@ -1,0 +1,92 @@
+{
+ "v": 2,
+ "id": "2026-12-04__archive-dados-collection-and-data-first",
+ "kind": "decision-words",
+ "item": "Old edition to archive.promptugal.news; Sources pushes; P62 list-4; Collection handed to decisions; dados.gov.pt reads continue; Library continues; data-first direction",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "[image] archive the old edition at archive.promptugal.news , no need to maintain the links\n\nyes that claudeapp is installed on that repo \n\nyes push d9760b9 and abcfc52\n\nyes, run the P62 Wikidata list-4 read\n\ncan you authorize that Collection for me?\n\nyes keep reading dados.gov.pt and we need to create a mapping and visualisation for each data source\n\nyes Library , keep going\n\ncan you also see the new emoji use for all masters",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "f3c8a766-2b2a-4729-8bb7-2aeac1bcea1a",
+    "at": "2026-12-04T15:08:19Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T15:10Z, to the end of the transcript then (15:09:25Z)",
+    "attachment": "a screenshot of the PrompTugal organisation's Claude app settings (not viewed here)"
+   },
+   {
+    "dinis_words": "One of the things I want you to think about is that I want more and more for us to just focus on raw material and native content that we can actually create. So I think I would like us here to start to be first and a source of news where we basically should now be having very specific data feeds from the data sources, probably better than everybody else. And then we create articles on top of that. So for Prompt2Gal, it becomes this massive intelligence data source for all sorts of materials and companies and data. But first, let's focus on all the important government data sources that we can get and how up to date they can be.",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "d4d50c1a-6bff-4f81-bc0c-01bb99075ff1",
+    "at": "2026-12-04T15:09:07Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T15:10Z, to the end of the transcript then (15:09:25Z)"
+   }
+  ]
+ },
+ "relayed_by": "cl-6.maestro, who gave the time as about 15:05Z (and to some agents 12:40Z); at source 15:08:19Z and 15:09:07Z",
+ "parts": [
+  {
+   "n": 1,
+   "item": "old Web Summit edition",
+   "decision": "archive at archive.promptugal.news; no need to maintain the old links",
+   "reading": "a new public address, his; the old edition is served frozen there with payments (meter, top-up, Stripe) and the notes folders removed; this settles the github.io question (records 2026-12-04__websumit-edition-pages-off and 2026-12-04__old-websumit-article-urls): archive, not plain unpublish. 'No need to maintain the links': no redirects from the old /articles/ URLs to the archive are required; the notice pages (option C) are not required either",
+   "who": "cl-6.infra (address, through IaC) and cl-6.website, through cl-6.security; pushing to the frozen repository to strip payments and notes is covered by this word"
+  },
+  {
+   "n": 2,
+   "item": "the Claude app",
+   "decision": "statement",
+   "reading": "he confirms the Claude GitHub app is installed on that repository (context of the screenshot)"
+  },
+  {
+   "n": 3,
+   "item": "Sources dev push of d9760b9 and abcfc52",
+   "decision": "yes",
+   "reading": "cl-6.sources.dev pushes them; the session's own permission check may still need his words there"
+  },
+  {
+   "n": 4,
+   "item": "P62 Wikidata list-4 read",
+   "decision": "yes",
+   "reading": "cl-6.reader runs the list-4 read under P62"
+  },
+  {
+   "n": 5,
+   "item": "Collection: reset dev to fc392b5, then f378f26 and 5022928",
+   "decision": "handed to cl-6.decisions",
+   "reading": "'can you authorize that Collection for me?': he hands the Collection fix to this role; this recorder authorises it on cl-6.security's confirmation of the exact steps, in a separate record. Collection's own permission check may still need his words in its session"
+  },
+  {
+   "n": 6,
+   "item": "dados.gov.pt",
+   "decision": "yes, keep reading",
+   "reading": "answers rights' Addendum 7 question: the agents keep reading the dados.gov.pt API and resource files at a polite rate, identified, under their open licences, although robots.txt disallows /api/ and /s/ for all agents (as for Wikimedia). New task: a mapping and a visualisation for each data source"
+  },
+  {
+   "n": 7,
+   "item": "the Library successor",
+   "decision": "yes, keep going",
+   "reading": "cl-6.library's successor continues its current work (P61 part 2 and its branches as put to him by the maestro)"
+  },
+  {
+   "n": 8,
+   "item": "emoji for all maestros",
+   "decision": "a question to the maestro",
+   "reading": "not a decision"
+  },
+  {
+   "n": 9,
+   "item": "direction",
+   "decision": "direction",
+   "reading": "focus on raw material and native content we create; be first and a source of news, with very specific data feeds from the data sources, better than anyone else, and articles on top; PrompTugal becomes a large intelligence data source on materials, companies and data. First: all the important government data sources we can get, and how up to date they can be"
+  }
+ ],
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T15:10:11Z",
+ "expires": null,
+ "status": "in-force"
+}
