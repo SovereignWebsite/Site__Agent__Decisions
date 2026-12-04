@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-04__strategy-dead-links-2",
+ "kind": "instruction",
+ "agent": "cl-8.strategy@dinis",
+ "agent_session": "session_015gaHdegf9H28BaMyWdBy8s",
+ "extends": "records/2026-12-04__strategy-dead-links.json",
+ "action": "Same fix in Site__Agent__Strategy dev for every remaining anchor whose target is a PrompTugal/PrompTugal__News__Website path that answers 404, in strategy.b's and strategy.d's pages: at least the five to https://github.com/PrompTugal/PrompTugal__News__Website/blob/dev/board/team/strategy.d/ (accounts/d/maps/sovereign-website, maps/estate, maps/decision-making, strategy/platform-sites, strategy/wardley-maps-site). Find them all in one pass (quality.mjs reports only the first page per URL), unlink, keep labels, note the 404, nothing else; push once; check the Pages run.",
+ "why": "cl-8.strategy found after bec06dd that the checker keys external links by URL and reports only the first page, so more pages carry the same dead URL.",
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yes, that fix is because we refactored the main, newsroom website, which basically means that prompt to go, right? Which is fine, but it has a side effect of everything. So we should have picked up and make sure that every single repo is fixed, because we should monitor that. In fact, do we have a GitHub agent, which I think we should add to that observability and that sort of status agent, because I think we need that cell now. It's big enough for observability that cell needs to keep track of it. In fact, we need a cell for cells monitoring, right?",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "event_uuid": "ebf0a212-b217-4c48-b001-e686c695be4b",
+    "at": "2026-12-04T02:00:49Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with get_event at 2026-12-04T02:05Z",
+    "answering": "questions.json strategy-dead-links (commit 4899426), as relayed to him by cl-8.maestro"
+   }
+  ]
+ },
+ "reading": "Dinis's 02:00:49Z words ask that 'every single repo is fixed' after the newsroom refactor; the same fix, URL and owner as the first record.",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:2bba4b9c19446bcb",
+ "session": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
+ "at": "2026-12-04T02:06:00Z",
+ "status": "in-force"
+}
