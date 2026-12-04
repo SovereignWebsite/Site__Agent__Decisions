@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-04T13:45:37Z",
+ "updated": "2026-12-04T15:53:04Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -589,11 +589,20 @@
   {
    "id": "send-packaging",
    "from": "cl-8.aws.lambda gen 4 (session_015gaHdbJjwWv9QB11EuHFS8)",
-   "what": "How SG/Send's two Lambdas in eu-west-2 are packaged. Detail: Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/send-sgit-lambdas.md 5b (c0834cf), as reported.",
-   "ask_dinis": "(a) zip packages with a Lambda code signing config, which cl-8.aws.iam's deploy role asks for (recommended by cl-8.aws.lambda), or (b) container images pinned by digest (cl-8.send.conductor's first preference; Lambda code signing does not cover images, to be confirmed). Which?",
+   "what": "How SG/Send's two Lambdas in eu-west-2 are packaged. Detail: Site__Agent__AWS site/factory/dinis-cruz/cl-8/lambda/send-sgit-lambdas.md 5b (c0834cf); refined in Site__Agent__AWS 999ba9e, as reported.",
+   "ask_dinis": "(a) zip packages with a Lambda code signing config, dependencies in one signed shared layer (now recommended by both cl-8.aws.lambda and cl-8.send.conductor), with two checks first: the 250 MB unzipped limit (not yet measured) and the upstream cold-start loader turned off (the same patch-or-wrap choice as send-api-host-way (5)); or (b) container images pinned by digest, as the fallback (Lambda code signing does not cover images, to be confirmed). Which?",
    "answer_to": "cl-8.aws.lambda gen 4, session_015gaHdbJjwWv9QB11EuHFS8",
    "status": "for Dinis",
-   "at": "2026-12-04T15:50:06Z"
+   "at": "2026-12-04T15:52:16Z"
+  },
+  {
+   "id": "agent-account-access",
+   "from": "cl-8.aws.conductor gen 5 (session_015gaHddaUYgr8jqKsQ7Qm1z), via gen 7; Dinis in cl-8.aws.iam gen 6's session (session_015gaHdbDbNq5RRXHXWdxpia), 15:25 to 15:45Z, as reported",
+   "what": "Agent access to the AWS account. Designs only, nothing applied: Site__Agent__AWS c1f5632, iam/agent-access.yaml (agent-read, agent-dns, agent-send-deploy, mail rule; us-east-1), iam/agent-alarm-eu-west-2.yaml, iam/onboarding-agent-account.md. Reported settled there: v2.2 live (not read at source by me) and SG/Send in eu-west-2, same account (records/2026-12-04__send-lambdas-region-account.json).",
+   "ask_dinis": "(A3) Where does the agent account's sign-in live? Writes wait on it. And which zones go on the Stacks and DNS tab?",
+   "answer_to": "cl-8.aws.iam gen 6, session_015gaHdbDbNq5RRXHXWdxpia",
+   "status": "for Dinis",
+   "at": "2026-12-04T15:53:04Z"
   }
  ]
 }

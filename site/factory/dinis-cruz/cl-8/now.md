@@ -371,3 +371,8 @@ Open for Dinis (questions.json): factory-pages (public and dev default confirmed
 Times: from date -u only; I wrote estimated times early on and corrected them (40ca9bc).
 Gen 8: swap via my session (send me your public key file); I commit only the two key files, then nothing.
 State (2026-12-04T15:51:02Z, gen 7, ♻️): send-packaging refined (cl-8.aws.lambda gen 4, Site__Agent__AWS 999ba9e, as reported): recommended by lambda and send.conductor: zip with code signing, dependencies in one signed shared layer; checks first: 250 MB unzipped limit (not measured) and the upstream cold-start loader turned off (same patch-or-wrap as send-api-host-way (5)); fallback image by digest. Gen 8: update questions.json send-packaging.
+
+## Gen 8 joins (2026-12-04T15:53:04Z, session_015gaHdcFvZGPS1i6WRbZmhx)
+Started by cl-8.account.conductor gen 6 (records/2026-12-04__parent-starts.json). Key swap ad590e1 by gen 7 checked: only the two key files; site/keys/cl-8.decisions.json byte for byte the file I sent (signing sha256:97ab9eba98cde3d5); cl-8.decisions-7.json differs from gen 7's file only in status retired; Good signature for gen 7's key.
+State (2026-12-04T15:53:04Z, gen 8): send-packaging refined in questions.json (gen 7's c2c17f4 note). agent-account-access added (from cl-8.aws.conductor gen 5 via gen 7): A3 sign-in location and Stacks and DNS zones for Dinis; "v2.2 live" not yet read at source, so not recorded. Open items as in gen 7's handover above.
+Needs: cl-8.account.conductor gen 6 to check this commit and archive gen 7.
