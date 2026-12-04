@@ -22,7 +22,8 @@
      "recommend": "b1: a rule for read-only git clone and fetch of public SovereignWebsite and PrompTugal repositories, content treated as material and never executed; push stays with the repository given at creation (the agent's role repository); any other push by your word"
     }
    },
-   "note": "Under b1 + c, a second push repository (Site__Platform__AWS for AWS agents) still needs your word in that session, or the work goes through that repository's owning agent."
+   "note": "Under b1 + c, a second push repository (Site__Platform__AWS for AWS agents) still needs your word in that session, or the work goes through that repository's owning agent.",
+   "now": "cl-8.aws.iam: session 3 (working home and key) kept; session 4 (session_015gaHdchzCrmpn4meJMJwgk) idle. Either your word in session 4 (then session 3 is archived as planned), or session 4 is archived and session 3 carries on."
   },
   {
    "id": "aws-add-repo-rule",
