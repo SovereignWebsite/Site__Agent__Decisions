@@ -517,12 +517,16 @@
    "id": "send-api-host-way",
    "from": "cl-8.aws.lambda gen 3 (session_015gaHdbQM39s4g7i2CPbd2U) and cl-8.aws.conductor gen 4 (session_015gaHdcJPtHHKNwrCtitCpD)",
    "what": "After records/2026-12-04__send-api-split.json (Lambdas on api.send.sgit.ai): api.send.sgit.ai is today a live GitHub Pages site (SGit-AI__Website__Send__API: pinned client JavaScript /v0.1.0/ and /v0.1.1/, /releases.json, docs) that send.sgit.ai imports, so the name cannot simply move to Lambdas. Plan in Site__Agent__AWS c0d9b41, site/factory/dinis-cruz/cl-8/lambda/send-sgit-lambdas.md section 0 (as reported, not read by me). cl-8.aws.security (DNS round 5): a cut-over plan is a High precondition (D14), with D15 takeover order and D16 CORS and Admin off the public host. No DNS change before his answer.",
-   "ask_dinis": "Four answers, in cl-8.aws.lambda gen 3's session (options in Site__Agent__AWS c024b4e, send-sgit-lambdas.md 0b and 0c, as reported): (1) A one CloudFront on api.send.sgit.ai routed by path, /api/* and /mcp to the User Lambda, the rest to the existing client files, site unchanged (recommended); or B move the client files and re-pin the site first (a site release by cl-8.send.conductor). (2) The static origin: S3 or a second Pages site. (3) Admin, never on api.send.sgit.ai: 1 its own Function URL with AWS_IAM, callable only by the User Lambda (recommended; needs a SigV4 change in cl-8.send.conductor's code), 2 direct invoke, 3 today's API key (weakest). (4) Is the rule 'servers at <service>.api.sgit.ai' (article 'Two kinds of API', 20 Oct) dropped for send?",
+   "ask_dinis": "Four answers, in cl-8.aws.lambda gen 3's session (options in Site__Agent__AWS c024b4e, send-sgit-lambdas.md 0b and 0c, as reported): (1) A one CloudFront on api.send.sgit.ai routed by path, /api/* and /mcp to the User Lambda, the rest to the existing client files, site unchanged (recommended); or B move the client files and re-pin the site first (a site release by cl-8.send.conductor). (2) The static origin: S3 or a second Pages site. (3) Admin, never on api.send.sgit.ai: 1 its own Function URL with AWS_IAM, callable only by the User Lambda (recommended; needs a SigV4 change in cl-8.send.conductor's code), 2 direct invoke, 3 today's API key (weakest). (4) Is the rule 'servers at <service>.api.sgit.ai' (article 'Two kinds of API', 20 Oct) dropped for send? (5) If Admin uses AWS_IAM: Admin__Service__Client in upstream the-cyber-boardroom/SGraph-AI__App__Send must sign with SigV4: patch upstream, or wrap it in our deploy?",
    "status": "for Dinis",
    "at": "2026-12-04T13:56:00Z",
    "update": {
-    "at": "2026-12-04T13:58:00Z",
-    "text": "Options written by cl-8.aws.lambda gen 3 (c024b4e); cl-8.aws.security reviewing (as reported by cl-8.aws.conductor gen 4)."
+    "at": "2026-12-04T14:00:00Z",
+    "text": "cl-8.send.conductor gen 2 (session_015gaHdehBtWCnuykqLcSiot) also recommends A; cl-8.aws.security D14 asks for a cut-over with rollback. Details: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/send/use-case-api-host.md (ffb3424) and Site__Agent__AWS send-sgit-lambdas.md (c024b4e, 0b and 0c), as reported."
+   },
+   "aliases": {
+    "send-api-layout": "items (1) and (2), as cl-8.send.conductor gen 2 names it",
+    "send-admin-auth": "items (3) and (5), as cl-8.send.conductor gen 2 names it"
    }
   }
  ]
