@@ -4,7 +4,7 @@
  "role": "Decisions agent for Claude account 8. Gathers cl-8's decision requests, prepares each for Dinis as one line to say, and records his verified words in signed records. Decides nothing in his name until he delegates in this session.",
  "session": "https://claude.ai/code/session_015gaHdaT2Ek6JgpXAEReWPF",
  "started_by": "cl-8.account.conductor@dinis gen 4 (session_015gaHdcLuCbFVF89fH5VnSP), records/2026-12-04__parent-starts.json",
- "reports_to": "cl-8.maestro@dinis (gen 4, session_015gaHddHcnE8uWGmc7GcNug)",
+ "reports_to": "cl-8.maestro@dinis (gen 5, session_015gaHdajt19RHTLMM7xYs4X)",
  "keys": "https://decisions.agents.sovereignweb.site/keys/cl-8.decisions.json",
  "fingerprint": "sha256:8d3d1ca05143658f",
  "signing_key": "sha256:8a41d2fac7515aab",
@@ -24,7 +24,7 @@
  "panel": {
   "cl-8.security@dinis": "session_015gaHda9ej7JdDUENo5DZCf",
   "cl-8.strategy@dinis": "session_015gaHdcDJJKCov5a4S1bRT9",
-  "cl-8.maestro@dinis": "session_015gaHddHcnE8uWGmc7GcNug",
+  "cl-8.maestro@dinis": "session_015gaHdajt19RHTLMM7xYs4X",
   "cl-8.accountant@dinis": "session_015gaHdaRJ4XWRXuEQRXoduz",
   "cl-8.counsel@dinis": "session_015gaHdcHHexG8mZXeo28uvu"
  },
