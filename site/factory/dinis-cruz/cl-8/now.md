@@ -226,3 +226,8 @@ Open, in order:
 Rules to keep: never route round a refusal; clone by default; no private names; do not copy the token-like string at the end of Dinis's 04:33:51Z message anywhere.
 State (2026-12-04T05:15:47Z): block-09 closed five of five; records/2026-12-04__b-padel-move-final.json signed (split: repositories now, sealed keys after Dinis confirms in a cl-8 session). Gen 4 started: session_015gaHdej5FnnKNiVs2KMuJf.
 State (2026-12-04T05:16:34Z): key swap to gen 4 (session_015gaHdej5FnnKNiVs2KMuJf, signing sha256:4dff4cfa7b02752f) committed by gen 3, signed with gen 3's key; gen 3 key retired as site/keys/cl-8.decisions-3.json. Padel conductor gen 2 holds block-08's role (gen 1 vouched, 20d2628); proposed names in Site__Agent__Conductor 79e1312 b-move.md.
+
+## Gen 4 (session_015gaHdej5FnnKNiVs2KMuJf), from 2026-12-04T05:17:13Z
+State: gen 4 started by cl-8.account.conductor gen 3 (session_015gaHde9KEfvqqTuoLKHH9q). Key swap 0e9b907 by gen 3 checked: signed by gen 3's key (site/keys/cl-8.decisions-3.json), new file matches mine (signing sha256:4dff4cfa7b02752f). This commit is my first own signed commit. jml.json is my joiner, naming gen 3 as predecessor.
+State: block-09 closed by gen 3, five of five (067c5f5). Open from its handover: Dinis's confirmation in a cl-8 session releases the sealed-key reseals; padel conductor gen 2 (session_015gaHdeXpKwvfzkyhoDLj3q) holds block-08's role, names proposed in Site__Agent__Conductor 79e1312 b-move.md; For Dinis items 2 to 10; conductor.gmail not told (no session id).
+Needs: nothing new from Dinis yet.
