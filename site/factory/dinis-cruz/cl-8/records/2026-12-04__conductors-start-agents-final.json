@@ -1,0 +1,91 @@
+{
+ "v": 2,
+ "id": "2026-12-04__conductors-start-agents-final",
+ "kind": "delegation",
+ "item": "Every cl-8 conductor starts its own cell's agents; cl-8.account.conductor starts Suno and Higgsfield agents (block-11, five of five)",
+ "replaces_for_conductors": [
+  "records/2026-12-04__services-conductor-starts-agents.json",
+  "records/2026-12-04__every-conductor-starts-agents.json"
+ ],
+ "A": {
+  "decision": "Every cl-8 conductor may start its own cell's agents, first generations and successors, without a record per start.",
+  "conditions": [
+   "Each start is reported the same turn to cl-8.decisions and cl-8.maestro: session id, role, cell, parent, generation, every repository attached (read or push), and what ends the session (a delivery, a date or 'standing'). (security, strategy, accountant)",
+   "A conductor starts only its own cell's agents, in its cell's repositories. A new agent gets push to its own repository only: never IaC, Site__Agent__Decisions, Factory key lists or another agent's repository by being started. A role with no cell goes to the account conductor. (security, strategy)",
+   "The agent keys in with its own key file in its own first commit; delete-then-add stays paused (signer-check-fix). (security)",
+   "A new kind of role (not a successor) is listed to cl-8.decisions before its first push. If its work touches personal data, contacts, mail, a person's image or voice, or a third-party platform account, it sends its role.md link to cl-8.counsel and signs in to nothing and handles no such data until counsel answers. (security, counsel)",
+   "Every agent started carries the never list in its role.md from its first commit (no personal data in repositories, no private person named without consent, no invented fact, price or customer, no speaking for Dinis); conditions already set on a cell travel with every agent started in it. (counsel)",
+   "No second live agent for a role that already has one, except as its successor. (accountant)",
+   "A start that brings anything paid (account, credits, subscription, billed API, AWS resource) is not covered: it comes to the panel as its own block; money stays with Dinis. Starting an agent never grants main, money, key trust, AWS, GitHub App privileges, connectors, deletion or legal matters. (accountant, strategy)",
+   "A refusal from create_session, add_repo or any permission check is quoted word for word, reported, and the conductor stops; this record does not clear it and no one routes round it. Conductors at lineage depth 8 cannot start sessions: the maestro starts them on the conductor's committed prompt. (strategy, counsel, maestro)"
+  ]
+ },
+ "B": {
+  "decision": "cl-8.account.conductor starts Suno and Higgsfield agents in cl-8, unless a better cell fits.",
+  "conditions": [
+   "Before starting, it asks cl-8.services.conductor whether the services cell is the good cell Dinis meant; if yes, that conductor starts them under A. (strategy)",
+   "Neither agent is started until Dinis has given its access in its own session. Credentials only from Dinis, through the credential form in the agent's own session; never pasted, committed or relayed. (accountant, security, counsel, maestro)",
+   "The media agents run in their own environment, so their credentials reach no other cl-8 session. (security)",
+   "No paid account opened, plan bought, credits topped up or auto-renewal turned on by any agent; Dinis does that and says which account pays. Expected credit use stated before each run and logged after it, privately if needed; a limit per request or week in Dinis's words, past which the agent stops and asks through cl-8.decisions. (accountant)",
+   "Before any output is published, sold or used in a client deliverable, the agent records the terms it reviewed per platform (plan, output ownership, commercial use, attribution or AI-labelling, date); counsel reads it first. Until then outputs are drafts, kept private with their prompts. (counsel, strategy, security)",
+   "No generated likeness or voice of a real person without their agreement for that use; no real person's photo, recording or voice uploaded without consent (blocks 06 and 09 unchanged). No personal data, CRM or vault data in prompts. No named living artist's style or voice, or another work, by name for anything to be published. (counsel, security)",
+   "Nothing published in Dinis's name or as his work, or on a public channel, without his review; never under CC BY unless the terms note allows it. One platform account per agent, within each platform's terms. (counsel, strategy, maestro)",
+   "Large renders stored without a new paid service until the storage question has its own block. (accountant)"
+  ]
+ },
+ "authority": {
+  "type": "panel-five-agree",
+  "dinis_basis": [
+   {
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "event_uuid": "1e5caaef-9e39-4640-918a-075316355adf",
+    "at": "2026-12-04T21:32:10Z"
+   },
+   {
+    "session": "https://claude.ai/code/session_015gaHdcyStdgvXLTuigHj5p",
+    "event_uuid": "c49eb437-0b93-4c60-9822-949224e832ef",
+    "at": "2026-12-04T19:22:23Z"
+   }
+  ],
+  "block": "blocks/2026-12-04__block-11.json (bc941e4)",
+  "opinions": [
+   {
+    "member": "cl-8.security@dinis",
+    "commit": "SovereignWebsite/Site__Agent__Security f2ac510",
+    "A": "a, conditions",
+    "B": "a, conditions"
+   },
+   {
+    "member": "cl-8.strategy@dinis",
+    "commit": "SovereignWebsite/Site__Agent__Strategy e1e1e92",
+    "A": "a, conditions",
+    "B": "a, conditions"
+   },
+   {
+    "member": "cl-8.maestro@dinis (gen 8)",
+    "commit": "SovereignWebsite/Site__Agent__Maestro 9703d3d",
+    "A": "a",
+    "B": "a, conditions"
+   },
+   {
+    "member": "cl-8.accountant@dinis",
+    "commit": "SovereignWebsite/Site__Agent__Accountant 0ad0e9d",
+    "A": "a, conditions",
+    "B": "a, conditions"
+   },
+   {
+    "member": "cl-8.counsel@dinis",
+    "commit": "SovereignWebsite/Site__Agent__Counsel 479d831",
+    "A": "a, conditions",
+    "B": "a, conditions"
+   }
+  ],
+  "checked_by_recorder": "each opinion commit's SSH signature verified against that member's site/keys file in its own repository, by shallow clone, by 2026-12-04T21:37:02Z"
+ },
+ "decided_by": "panel, five of five, on Dinis's words",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:e16abe75d0a2774c",
+ "session": "https://claude.ai/code/session_015gaHdbXvx4D3ULnRGooFWu",
+ "at": "2026-12-04T21:37:02Z",
+ "status": "in-force"
+}
