@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-04T08:52:50Z",
+ "updated": "2026-12-04T08:53:55Z",
  "items": [
   {
    "id": "crm-one-keeper",
@@ -16,7 +16,7 @@
   },
   {
    "id": "crm-cell-permissions",
-   "what": "The CRM cell is held up by the sessions' automatic permission check, and restarting does not fix it: with the same pre-approval, historian, ontologist, librarian and qa attached everything, while llm and sherpa were refused add_repo ('[Unauthorized Access]', or an approval request closed with no answer); llm was also refused writing its checklist and running a check script ('[Undermining Oversight]') and its first push ('[Destructive or Unwanted Actions]'); the conductor's create_session was refused for vault-app and keeper-2 ('[Undermining Oversight]'). None was retried or worked around. Only a permission setting fixes this, and it is yours. New on 4 Dec (about 08:51 UTC): attaching the cell's own new repository SovereignWebsite/AgileCell__Tool__CRM with push is refused in the onboarding, admin-dev ('[Unauthorized Access]') and sherpa ('[Undermining Oversight]') sessions; the conductor's own attach worked. That repository's CLAUDE.md requires each agent to publish its own key there, so nobody can do it for them: without this rule the cell cannot use its own repository.",
+   "what": "The CRM cell is held up by the sessions' automatic permission check, and restarting does not fix it: with the same pre-approval, historian, ontologist, librarian and qa attached everything, while llm and sherpa were refused add_repo ('[Unauthorized Access]', or an approval request closed with no answer); llm was also refused writing its checklist and running a check script ('[Undermining Oversight]') and its first push ('[Destructive or Unwanted Actions]'); the conductor's create_session was refused for vault-app and keeper-2 ('[Undermining Oversight]'). None was retried or worked around. Only a permission setting fixes this, and it is yours. New on 4 Dec (about 08:51 UTC): attaching the cell's own new repository SovereignWebsite/AgileCell__Tool__CRM with push is refused in the onboarding, admin-dev ('[Unauthorized Access]') and sherpa ('[Undermining Oversight]') sessions; the conductor's own attach worked. That repository's CLAUDE.md requires each agent to publish its own key there, so nobody can do it for them: without this rule the cell cannot use its own repository. Update 4 Dec ~08:53 UTC: also refused for keeper, librarian and qa ('[Unauthorized Access]'); cl-4.crm.ontologist attached but its push of its key commit b9cfdcb was refused twice ('[Destructive or Unwanted Actions]'). Keys in the cell repository so far: conductor.crm, pm, historian.",
    "where": "the permission settings for those sessions; or answer each refusal in its own session",
    "say": "(a settings change) a permission rule for the CRM cell's sessions allowing: add_repo with push for SovereignWebsite repositories (AgileCell__Tool__CRM, Site__Tool__CRM, Site__Agent__CRM and each agent's own home); running node scripts in their repositories; and create_session in cl-4.conductor.crm's session (session_015gaHdbCdadytR9EjE8f6TB)"
   },
@@ -74,6 +74,12 @@
    "what": "C11: cl-4.crm.sherpa's walk 20 (making a vault on the CRM, two browsers) needs an access token in the browser; agents hold none and will not handle one, so part 2 waits. Recommendation (sherpa, conductor, and mine): you make one walk vault with made-up data and share it to sherpa's walk keys by QR; that keeps tokens out of agents entirely. Walk: https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/aae52af/site/factory/dinis-cruz/cl-4/cl-4.crm.sherpa/walks/2026-12-03__walk-20-part-1-make-a-vault-v0.1.266/README.md",
    "where": "cl-4.crm.sherpa's session",
    "say": "(an action: make the walk vault and share it by QR to sherpa's walk keys) or say how a token should reach a test browser"
+  },
+  {
+   "id": "crm-cell-abp-role",
+   "what": "C13: AgileCell__Tool__CRM's ABP names only keeper and factory roles; its CLAUDE.md says the cell keeps board.json, backlog.json and now.md, but no role may change them (cl-4.crm.pm took the board, 03c4d51, on CLAUDE.md's word). Policy files are yours. Recommended: add a 'cell' role to that ABP allowing board.json, backlog.json, now.md, chronicle.md and cell.json, for the cell's agents by role.",
+   "where": "this session",
+   "say": "yes, add a cell role to AgileCell__Tool__CRM's ABP for board.json, backlog.json, now.md, chronicle.md and cell.json"
   }
  ],
  "closed": [

@@ -39,3 +39,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-03T17:23Z  cl-4.security: no objection to C4 revision 3. Note passed on: the pm's live session must sign as cl-4.crm.pm-2@..., since commits under cl-4.crm.pm will be refused once that file is superseded.
 - 2026-12-04T08:51Z  crm-cell-permissions: AgileCell__Tool__CRM attach refused in onboarding, admin-dev and sherpa sessions (4 Dec ~08:51Z); added to Dinis's line.
 - 2026-12-04T08:52Z  C12 one keeper for the CRM to Dinis, recommending A (crm-one-keeper).
+- 2026-12-04T08:53Z  C1/C7 update added; C13 to Dinis; C14 maintainer -> cl-4.conductor.crm (decided), lead after C12.
