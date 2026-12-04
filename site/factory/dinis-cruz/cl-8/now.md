@@ -189,3 +189,4 @@ State (2026-12-04T04:21:59Z): cl-8.factory gen 2 (session_015gaHdc359FhQu6j1UGGf
 
 ## For Dinis (2026-12-04T04:21:59Z), added
 8. cl-8.factory gen 2 cannot attach SovereignWebsite__IaC (refused "[Unauthorized Access]"). One line in its session (https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ): "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only". Block-04 (Site__Agent__GitHub merge, IaC 541389a) still with you.
+State (2026-12-04T04:27:28Z): cl-8.strategy gen 2 is session_015gaHdaR9tLprcnyqQgdPvZ (Site__Agent__Strategy key swap 205dbd8, signing sha256:2c46f3c4d66564d7; key file checked by clone). Gen 1's opinions on blocks 01 to 07 stand. agent.json panel now lists strategy gen 2 and maestro gen 2.
