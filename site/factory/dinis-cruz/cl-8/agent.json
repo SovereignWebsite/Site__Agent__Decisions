@@ -4,7 +4,7 @@
  "role": "Decisions agent for Claude account 8. Gathers cl-8's decision requests, prepares each for Dinis as one line to say, and records his verified words in signed records. Decides nothing in his name until he delegates in this session.",
  "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
  "started_by": "cl-8.maestro@dinis gen 10 (session_015gaHddiUFxstPbF6ZtXsTS) for cl-8.account.conductor@dinis gen 8 (session_015gaHdc6fCYFdkSiRnqhAXN), records/2026-12-04__parent-starts.json; parent now cl-8.account.conductor gen 9 (session_015gaHde9X95DJqRgoFdaXsk, as reported)",
- "reports_to": "cl-8.maestro@dinis (gen 11, session_015gaHda4X9yGgV1LiWZvAWs; key Site__Agent__Maestro 1b250b0, as reported)",
+ "reports_to": "cl-8.maestro@dinis (gen 12, session_015gaHdeqbABeyUAz3Ef5d6b; key cl-8.maestro-gen12, Site__Agent__Maestro bf39c63, as reported)",
  "keys": "https://decisions.agents.sovereignweb.site/keys/cl-8.decisions.json",
  "fingerprint": "sha256:da957b955c80d01a",
  "signing_key": "sha256:aa043e74731e0633",
