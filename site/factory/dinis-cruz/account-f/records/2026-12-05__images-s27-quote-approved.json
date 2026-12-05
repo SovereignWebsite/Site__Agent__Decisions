@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-05__images-s27-quote-approved",
+ "kind": "decision-words",
+ "item": "Quote 1 from cl-6.images: Higgsfield gpt_image_2_6, 5.25 credits, three s27 images",
+ "decision": "approved by Dinis, single approval",
+ "summary": "One run only, as quoted by the maestro (5.25 credits, three s27 images). No standing spend limit is set, so the next quote comes to him again. Rights still confirm the output licence before anything ships. The quote itself was relayed by the maestro; the recorder has not read it.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "approve the s27 quote",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "0924a162-824e-4acc-b081-241b4fe89e0c",
+    "at": "2026-12-05T16:16:51Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-05T16:17:25Z",
+    "reading": "'the s27 quote' is cl-6.images request 1, as named by the maestro at 16:17Z"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-05__images-genai-agent-start.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-05T16:17:25Z",
+ "expires": null,
+ "status": "in-force (one run); no standing limit"
+}
