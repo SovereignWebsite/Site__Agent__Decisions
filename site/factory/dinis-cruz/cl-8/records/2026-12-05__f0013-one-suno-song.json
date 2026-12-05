@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-05__f0013-one-suno-song",
+ "kind": "decision",
+ "item": "F-0013: one Suno song may be generated now; download only after Dinis listens and picks",
+ "detail": [
+  "Covered by Dinis's words (excerpt below): one song with Suno, then he hears it and decides on download.",
+  "Fits records/2026-12-05__audiogenius-public-material-only.json: lyrics only from the Audio Genius site's own published words; a generic voice, not the person's voice or any likeness of her.",
+  "Scope as quoted by cl-8.suno (as reported): 1 generation, 2 takes, 10 credits of 14,950 on the existing plan, v6 about 120 s; prompt Site__Factory 9290706. Anything beyond one generation, or any new spend, goes back to Dinis.",
+  "The quoted message names the private person; only the excerpt about the song is quoted here, so her name stays out of this repository (CLAUDE.md)."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "And as we did before, try to create a song using 11 Labs, but we might need to create a song using Suno, but try 11 Labs first. Actually, do create one song using Suno, because Suno tends to be quite good at this. So, and then I'll hear it and I'll see if we download it.",
+    "excerpt": true,
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "event_uuid": "0d2ed082-5321-4688-9eb9-28f34fc3950a",
+    "at": "2026-12-05T10:55:39Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T11:10:31Z"
+   }
+  ]
+ },
+ "requested_by": "cl-8.maestro gen 9 for cl-8.services.conductor gen 4, 11:09Z, material",
+ "decided_by": "cl-8.decisions@dinis under Dinis's words (decisions-handles-actions)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:b694bf190c405b7e",
+ "session": "https://claude.ai/code/session_015gaHdcP98sBPdLw9oCwboL",
+ "at": "2026-12-05T11:10:31Z",
+ "status": "in-force"
+}
