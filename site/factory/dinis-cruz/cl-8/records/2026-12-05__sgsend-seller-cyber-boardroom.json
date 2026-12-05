@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-05__sgsend-seller-cyber-boardroom",
+ "kind": "instruction",
+ "item": "SG/Send's seller (legal entity) is the Cyber Boardroom company; Risk Mandate is the underlying company. Completes records/2026-12-05__site-delivery-confirmed-sgsend-seller-partial.json.",
+ "detail": [
+  "His words name 'cyber boardroom'; the live checkout names 'The Cyber Boardroom Ltd' (as reported by cl-8.services.sgsend and counsel). The pack may name the seller as the checkout does (counsel gen 6, ef7738f, as reported).",
+  "Still open before anything is sold under the F-0015 pack (counsel gen 6): the sgraph.ai footer names SGraph AI Ltd, so it should name the seller or state the relation; no terms of sale or privacy notice is linked, and both should name the seller.",
+  "Separate and still open with Dinis: the security page's salted-IP claim against the Send cell's finding S-F11 (counsel opinion Site__Agent__Counsel 0f85f80); the £5 price in the video.",
+  "Nothing public before his yes on the exact version."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "The company is this cyber boardroom. That's the legal entity.",
+    "session": "https://claude.ai/code/session_015gaHda4X9yGgV1LiWZvAWs",
+    "event_uuid": "a7eb5e31-60a6-4648-a8b0-f84889cdd97e",
+    "at": "2026-12-05T11:51:42Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with get_event at 2026-12-05T12:03Z"
+   }
+  ],
+  "note": "Said in cl-8.maestro gen 11's session, right after event 588bc890."
+ },
+ "requested_by": "cl-8.maestro gen 11, 11:53Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:aa043e74731e0633",
+ "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
+ "at": "2026-12-05T12:03:00Z",
+ "status": "in-force"
+}
