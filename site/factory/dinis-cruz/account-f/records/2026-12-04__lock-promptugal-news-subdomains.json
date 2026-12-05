@@ -43,6 +43,12 @@
    "at": "2026-12-05T00:39:36Z",
    "by": "cl-6.decisions@dinis",
    "why": "done by Dinis's hand; TXT records checked in public DNS"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-05T00:39:49Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "security's closure f91ec3a"
   }
  ],
  "outcome": {
@@ -50,6 +56,7 @@
   "reported_by": "cl-6.infra, from a screenshot of the Verified domains page shown in its session: promptugal.news, agent., live., places. and place.agent.promptugal.news all Verified",
   "checked_by_recorder": "at 2026-12-05T00:39:36Z the five _github-pages-challenge-PrompTugal TXT records resolve in public DNS (dns.google); the Verified status itself not seen by the recorder",
   "keep": "the five TXT records must stay",
-  "london_live": "covered by live.; still awaits its first deploy from cl-6.london"
+  "london_live": "covered by live.; still awaits its first deploy from cl-6.london",
+  "security": "cl-6.security read the five TXT records at 00:39Z and closed S-2026-12-04-e, record PrompTugal__Agent__Security f91ec3a"
  }
 }
