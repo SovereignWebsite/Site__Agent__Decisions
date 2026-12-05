@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-05__archive-badly-started-sessions",
+ "kind": "instruction",
+ "item": "cl-8.maestro may archive sessions of agents that were not set up properly, and should keep an eye out for them",
+ "detail": [
+  "Context: the maestro's archive of an unused counsel gen 6 session (session_015gaHddNK4Y1MtG4bVRxzhV, no key, no commits) had been refused by the permission check at ~11:19Z; Dinis answered in the maestro's session.",
+  "Scope: said to cl-8.maestro, about badly started sessions. Not read here as covering other agents or sessions that did real work; a wider reading is for Dinis.",
+  "Maestro guidance: Site__Agent__Maestro guidance/2026-12-05__archive-badly-started-sessions.md (197e2a2, as reported). Applied, as reported: unused counsel gen 6 archived; real counsel gen 6 is session_015gaHddwmU9B4p4NTNAcRnw."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "You can archive those sessions, because what happens every now and then, some of these agents are not set up properly, and there's this, so keep an eye on it. But in cases like that, you can archive that session.",
+    "session": "https://claude.ai/code/session_015gaHddiUFxstPbF6ZtXsTS",
+    "event_uuid": "6d2eb6f0-f338-44ed-9d87-d3e1a2410b7c",
+    "at": "2026-12-05T11:21:27Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T11:26Z"
+   }
+  ],
+  "note": "Said in the maestro's own session, so it is his instruction to the maestro directly."
+ },
+ "requested_by": "cl-8.maestro gen 10, 11:22Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:aa043e74731e0633",
+ "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
+ "at": "2026-12-05T11:26:00Z",
+ "status": "in-force"
+}
