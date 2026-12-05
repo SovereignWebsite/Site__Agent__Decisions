@@ -1,0 +1,39 @@
+{
+ "v": 2,
+ "id": "2026-12-05__porto-sensor-data-discussion",
+ "kind": "decision-words",
+ "item": "Porto Digital urban sensor weather data (story s03): whether and how to collect",
+ "decision": "not yet: discuss and check first; no collection",
+ "summary": "Nothing is collected. cl-6.data checks what the dataset and its API offer, including whether it keeps history. His leaning: store twice daily; if history exists, possibly every five-minute block; keep the data to a couple of commits. Where it is stored (GitHub or vault) is his open question. A collection plan comes back to him or, if it follows these words, to cl-6.decisions under S3 after security and rights.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "next can you look at this \n\nhttps://promptugal.news/stories/s03/\n\nwhich is one of our newstory :)\n\nare we collecting this data\n\nwhich is quite an interesting data set, rigth?\n\nDon't collect it now. I just want to first talk about how we actually can do this and how you're doing other similar stuff.",
+    "session": "https://claude.ai/code/session_016CrbJJKUtCUXi5dhrb3Ahs",
+    "event_uuid": "c27d2cb2-d44c-49d7-b2bd-f355bb7b1df2",
+    "at": "2026-12-05T00:52:34Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T01:24:49Z",
+    "reading": "do not collect; discuss method first"
+   },
+   {
+    "dinis_words": "So we'll just need to store twice daily. That's good. Yeah, see if the API keeps history, right? And I'm not sure. I don't think we need the 5 minutes for now, unless. Actually, that's interesting. Like if you could have, if he has a history, then yeah, maybe we download every block of 5 minutes. Can you check it out? What's available? But then it's important that we only have a couple commits in the data. Now, question: where is storing this data? Is storing this data in the GitHub or in the Vault?",
+    "session": "https://claude.ai/code/session_016CrbJJKUtCUXi5dhrb3Ahs",
+    "event_uuid": "d6fef702-7d9b-4624-96ba-486e7e0f564f",
+    "at": "2026-12-05T01:23:55Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T01:24:49Z",
+    "reading": "check what is available (history, five-minute blocks); twice daily is his leaning; few commits; a question about where data is stored. Not yet a go to collect."
+   }
+  ]
+ },
+ "relayed_by": "cl-6.data, as about 01:15Z and 01:23Z; at source 00:52:34Z and 01:23:55Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-05T01:24:49Z",
+ "expires": null,
+ "status": "open",
+ "revisions": []
+}

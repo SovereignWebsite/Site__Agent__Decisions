@@ -322,3 +322,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T21:46:47Z domain lock r1: TXT values need Dinis (owner-only); london.live claimed.
 - 2026-12-05T00:39:36Z domain lock done by Dinis's hand (infra's report); five TXT records resolve publicly.
 - 2026-12-05T00:52:26Z recorded Dinis 64de09a9 (00:51:35Z): keep obs.js on data.promptugal.news.
+- 2026-12-05T01:24:49Z recorded Dinis c27d2cb2 and d6fef702: Porto sensor data, check first, no collection.
