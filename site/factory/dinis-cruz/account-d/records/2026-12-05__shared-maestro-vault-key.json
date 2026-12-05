@@ -1,0 +1,28 @@
+{
+ "v": 2,
+ "id": "2026-12-05__shared-maestro-vault-key",
+ "kind": "record-of-words",
+ "item": "Vault keys must not be lost: a shared vault key for the maestros",
+ "decision": "Direction from Dinis: there must be a flow in which no vault key is lost. The maestros get a shared Maestro vault with a shared vault key that all of them can access; Dinis may share it to them by QR code. How it is built (who holds what, how a new maestro or a successor generation receives it, and which vaults are sealed to it) is not yet decided and comes back as its own request with cl-4.security's review.",
+ "context": "Relayed by cl-4.maestro gen 2: the CRM team test vault m330f3fd turned out to be sealed only to account 1 keys that no longer exist. Not checked by the recorder.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yeah, so you need to include elements because you really need to have that flow where we don't lose any vault keys. So you need to have a shared Maestro vault, and maybe I'll share with the QR code amongst all of you. So we'll do it like that, but we definitely need to have a shared vault key so all of you can access that, and that's very important.",
+    "session": "https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ",
+    "event_uuid": "0fb8106f-b7df-4796-a92e-3dce76d057d4",
+    "at": "2026-12-05T18:40:01Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T18:41:31Z; relayed by cl-4.maestro gen 2 as about 18:45 UTC"
+   }
+  ]
+ },
+ "reading": "Direction only: what is wanted (no lost vault keys; one shared maestro vault key, possibly given by QR) is settled; the design is not. 'maybe' applies to the QR route only.",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-4.decisions@dinis (gen 2)",
+ "recorder_key": "sha256:f7f62f1530a8a2a0",
+ "session": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x",
+ "at": "2026-12-05T18:41:31Z",
+ "expires": "2026-12-19T23:59:59Z",
+ "status": "in-force"
+}
