@@ -4,7 +4,7 @@
  "kind": "decision-words",
  "item": "P77 vault name, P79 (rule S4), P84 (own session titles), the Library push, and a shared Site__Agent__ABP repository",
  "decision": "yes",
- "summary": "(1) P77: the cyber output vault is named 'cyber output vault' (his loose wording; abp picks the exact slug). (2) P79, standing rule S4 for same-id key swaps: in force, said in cl-6.abp's session. (3) P84: every agent sets its own session title: in force. (4) The Library's push allowance: yes, but the Library session's own check needs his words typed there. (5) A new repository, Site__Agent__ABP, holds the ABP rules for all sessions, and ABP agents, maestros, connectors and conductors keep checking and refining them. Creating it is a new repository: his direction is given here, and the creating step goes through infra/IaC with security's pass, or his click.",
+ "summary": "(1) P77: the cyber output vault is named 'cyber output vault' (his loose wording; abp picks the exact slug). (2) P79, standing rule S4 for same-id key swaps: in force, said in cl-6.abp's session. (3) P84: every agent sets its own session title: in force. (4) The Library's push allowance: yes, but the Library session's own check needs his words typed there. (5) cl-6.abp joins SovereignWebsite/Site__Agent__ABP, which already exists (public; it holds cl-4, cl-8 and b's ABP agents), and the shared ABP rules live there, checked and refined by ABP agents, maestros, connectors and conductors. The attach with push access is a one-way door, and his words for it were said in cl-6.abp's session, so it is in force. The join's key commit follows that repository's own signer check, and cl-6.security checks it.",
  "authority": {
   "dinis": [
    {
@@ -35,5 +35,12 @@
  "at": "2026-12-05T01:39:17Z",
  "expires": null,
  "status": "in-force",
- "revisions": []
+ "revisions": [
+  {
+   "n": 1,
+   "at": "2026-12-05T01:40:51Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "cl-6.abp: Site__Agent__ABP already exists (dev 88cb875); it is an attach, not a new repository"
+  }
+ ]
 }
