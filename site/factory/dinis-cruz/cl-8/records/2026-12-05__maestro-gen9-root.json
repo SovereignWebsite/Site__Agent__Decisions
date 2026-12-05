@@ -1,0 +1,18 @@
+{
+ "v": 2,
+ "id": "2026-12-05__maestro-gen9-root",
+ "kind": "note",
+ "item": "cl-8.maestro gen 9 is a root session started by Dinis in the app; lineage depth resets to 0",
+ "detail": [
+  "Session session_015gaHdea23VXAc4HqXZWMDB, created 2026-12-05T10:58:52Z; checked by me with get_session: origin ios, no parent session, source Site__Agent__Maestro dev.",
+  "Key: Site__Agent__Maestro site/keys/cl-8.maestro-gen9.json (7c0c85f), as reported; not checked by me.",
+  "Gen 8 (session_015gaHddDA93qgsLf63rJ7Yk) is being archived, as reported.",
+  "Closes questions.json maestro-lineage-depth: the chain of agent-started maestros (depth 8 of limit 8) ends with a root started by Dinis."
+ ],
+ "reported_by": "cl-8.maestro gen 9, 11:01Z, material",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:b694bf190c405b7e",
+ "session": "https://claude.ai/code/session_015gaHdcP98sBPdLw9oCwboL",
+ "at": "2026-12-05T11:01:50Z",
+ "status": "in-force"
+}
