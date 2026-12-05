@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-05__f0013-one-elevenlabs-take",
+ "kind": "decision",
+ "item": "F-0013: one ElevenLabs instrumental take may be generated; unpublished until counsel's ElevenLabs terms note; Dinis listens before any use",
+ "detail": [
+  "Covered by Dinis's words (excerpt): try an ElevenLabs song first, alongside the one Suno song (records/2026-12-05__f0013-one-suno-song.json).",
+  "Scope as quoted by cl-8.higgsfield (as reported): one 60 s instrumental take, eleven_music_v2_5, about 1,658 credits (about US$0.30) on the existing plan; prompt Site__Factory 9290706 music-elevenlabs.txt.",
+  "Instrumental, so no voice and no likeness of the private person; fits records/2026-12-05__audiogenius-public-material-only.json.",
+  "Not published until cl-8.counsel's ElevenLabs terms note; Dinis listens before it is used. More takes or new spend go back to him. media-connectors-scope stays open and is not settled by this."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "And as we did before, try to create a song using 11 Labs, but we might need to create a song using Suno, but try 11 Labs first.",
+    "excerpt": true,
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "event_uuid": "0d2ed082-5321-4688-9eb9-28f34fc3950a",
+    "at": "2026-12-05T10:55:39Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T11:12Z"
+   }
+  ]
+ },
+ "requested_by": "cl-8.maestro gen 9 for cl-8.services.conductor gen 4, 11:10Z, material",
+ "decided_by": "cl-8.decisions@dinis under Dinis's words (decisions-handles-actions)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:b694bf190c405b7e",
+ "session": "https://claude.ai/code/session_015gaHdcP98sBPdLw9oCwboL",
+ "at": "2026-12-05T11:11:14Z",
+ "status": "in-force"
+}
