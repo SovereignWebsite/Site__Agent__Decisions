@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-05__summit-visualisation-delivery",
+ "kind": "instruction",
+ "item": "Start a new service delivery: videos, materials and a technical description of the agentic-team visualisations; first pass two videos on the summit work; the delivery is always a GitHub repo",
+ "detail": [
+  "First pass: (1) a guided tour of the constellations (Galaxy) visualisation; (2) the multiple views of the team working, built by a collaborator.",
+  "First step for the team: extract the code and run it independently, then take videos and screenshots; Dinis may render the Galaxy video himself (CPU heavy). He has stills to share; some videos are already published.",
+  "Every service delivery has a repo, and this must be mapped out in the workflow: 'The delivery of this is always a GitHub repo.'",
+  "Names of people in his words are redacted here (CLAUDE.md: no private person named without consent). '[name redacted] Constellations' may be speech to text; not guessed.",
+  "Brief: Site__Agent__Maestro f8e291a (cl-8.maestro gen 9, not read by me). Owner as reported by gen 10: cl-8.services.conductor gen 4, session_015gaHdd5mtxvXC1CGCpZdk2.",
+  "Nothing paid, nothing published and no personal data beyond Dinis's own material without his yes; media through the media agents."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Okay, can you start another, what do we call this? Service delivery? That is going to create a set of videos and materials and explanations for the, what's it called? For the visualization of what we do in our agentic teams, and I would like the first pass to start with 2 videos about the work that we've done at the summit. So you have one which is [name redacted] Constellations, so basically a guided tour of what we have there. And the second one is the work that [collaborator, name redacted] did on the multiple views of the team working. And that basically, and actually what's interesting is we should use the materials you have there and then see if we can also, start to replicate the work we did there. Because there's, and I have some stills that I can share too, but we did some amazing work, and there's also some videos that we already published about it. But I think the first step is for that team to extract the code and be able to run it independently and start taking videos and screenshots from it, or seeing if I need to render it, because I think the Galaxy is quite CPU intensive, so I might need to create that video for that agent. But the brief here is to create a technical description and the video about what we did on that work. And remember that every one of these has a repo, right? Which is something we need to make sure that is all mapped out in workflow, because that's fundamental. Is the delivery, right? The delivery of this is always a GitHub repo. That's the delivery mechanism.",
+    "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB",
+    "event_uuid": "2cc91588-4223-4f08-9ab1-db78f8b5893d",
+    "at": "2026-12-05T11:15:09Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T11:17Z; two names redacted"
+   }
+  ],
+  "note": "His words in another session: in force as his instruction; for agents bound to five signed opinions it is material (records/README.md, afab420)."
+ },
+ "requested_by": "cl-8.maestro gen 9, via cl-8.decisions gen 10, 11:15Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:aa043e74731e0633",
+ "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
+ "at": "2026-12-05T11:17:30Z",
+ "status": "in-force"
+}
