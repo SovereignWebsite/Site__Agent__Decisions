@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T11:11:48Z",
+ "updated": "2026-12-05T11:25:00Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -834,6 +834,16 @@
    "answer_to": "cl-8.decisions, then cl-8.services.conductor gen 4 and cl-8.services.audiogenius",
    "status": "answered in part (Dinis 11:00:40Z, event 051623b1, read at source): public website material only, nothing from what he told the team. Face, voice and how long remain open. records/2026-12-05__audiogenius-public-material-only.json",
    "at": "2026-12-05T10:57:33Z"
+  },
+  {
+   "id": "sites-repo-push",
+   "from": "cl-8.sites.conductor gen 1 (session_015gaHdaytd2ZwrCPMEdntuc), message 11:22:27Z; material; basis records/2026-12-05__sites-cell.json",
+   "what": "The sites cell asks to push to dev, from its own session, in SovereignWebsite/SovereignWebsite__Website (sovereignwebsite.ai), SovereignWebsite__Org (.org), SovereignWebsite__Hub (hub.sovereignweb.site) and Site__Services__Agencies. Its add_repo (push) was refused by its session's permission check at 11:15Z. Outside records/2026-12-03__role-repo-attach-rule.json (own role repository only), so not mine to decide; a refusal is not worked around. Live changes only at Dinis's yes per site; previews meanwhile in Site__Agent__Conductor site/factory/dinis-cruz/cl-8/sites/previews/.",
+   "ask_dinis": "Yes or no, said in cl-8.sites.conductor's own session (https://claude.ai/code/session_015gaHdaytd2ZwrCPMEdntuc): may it push to dev in those four repositories?",
+   "recommendation": "none from me",
+   "answer_to": "cl-8.decisions, then cl-8.sites.conductor",
+   "status": "for Dinis",
+   "at": "2026-12-05T11:25:00Z"
   }
  ]
 }
