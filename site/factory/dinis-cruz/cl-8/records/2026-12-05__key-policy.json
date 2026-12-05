@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "id": "2026-12-05__key-policy",
+ "kind": "rule",
+ "item": "Key policy: a public register of vault ids and owners, never the keys; set out in an agent behaviour policy; no write key ever on a server; rotate only when a key is compromised",
+ "detail": [
+  "A public register lists every vault id and its owners; it never holds a key (cl-8.maestro's key-register.json, Site__Agent__Maestro 9805464 guidance/2026-12-05__key-policy.md).",
+  "This is mapped clearly in an agent behaviour policy.",
+  "No write key ever ends up on a server.",
+  "Rotation (a complete new key) only when a read or write key has been compromised; otherwise keys are re-sealed, for example to a successor at recycle (as written up by cl-8.maestro).",
+  "'voter ID' in the transcript is read as 'vault ID' (speech to text); the maestro's write-up reads it the same way.",
+  "Goes with records/2026-12-05__maestro-holds-all-keys.json."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "We need a public register with every single voter ID, owners, etc. And the keys rotated, but never the keys themselves. Correct. And that needs to be very clearly mapped in an agent behavior policy, right? Because we need to also make sure that no write keys ever end up on a server. The good news is they have a very clear signature, right? And so it's okay. You mean to rotate the key into it? You mean create a new key from it? Rekey that? What do you mean by that? Usually rotation means we have to make a complete new copy of it. But that's only when the read key, the write key has been compromised, which is not the case here.",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "event_uuid": "527459e7-67e0-45ab-a337-477b983e7091",
+    "at": "2026-12-05T00:57:07Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T01:00:40Z"
+   }
+  ]
+ },
+ "requested_by": "cl-8.account.conductor gen 8 (session_015gaHdc6fCYFdkSiRnqhAXN), 01:00Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:b694bf190c405b7e",
+ "session": "https://claude.ai/code/session_015gaHdcP98sBPdLw9oCwboL",
+ "at": "2026-12-05T01:00:40Z",
+ "status": "in-force"
+}
