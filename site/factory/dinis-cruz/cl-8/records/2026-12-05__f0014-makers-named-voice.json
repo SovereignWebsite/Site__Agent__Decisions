@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-05__f0014-makers-named-voice",
+ "kind": "instruction",
+ "item": "F-0014: the two makers of the visualisations may be named; use past data with more activity; captions now and voice from the start",
+ "detail": [
+  "Naming: Dinis says to name the two makers (their first names are in his words at source; redacted here). This is Dinis's word, not a record of the makers' own consent; CLAUDE.md asks for the person's consent. Flagged to counsel; the makers' own consent is best recorded through Dinis before publication.",
+  "Data: go back in time to data with more activity; current data is light.",
+  "Voice: 'Start also with voice'; captions as well. Any voice goes through the media agents with a quote; nothing paid without his yes.",
+  "Nothing public before his yes on the exact version."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yes, exactly. Yes, absolutely. That's the command center view that we were talking about. That is exactly that. Although you need to go and find the ones that have light data, because the ones that are the past data, because they showed a lot of stuff. I think at the moment there's not a lot of activity, so you need to go back in time. Yes, of course. Name [maker 1] and [maker 2]. Yes, captions for now. We'll add the voice later. Actually, no. Start also with voice. I think that's very important. Voice is very important in case like this.",
+    "session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
+    "event_uuid": "1e6104c0-bf4e-41dc-8b9d-ea8fe2006f47",
+    "at": "2026-12-05T11:52:54Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T12:12Z; two first names redacted in this copy"
+   }
+  ],
+  "note": "Said in cl-8.services.visualisation gen 1's session: his instruction to it directly."
+ },
+ "requested_by": "cl-8.services.conductor gen 4 and visualisation gen 1, 12:06 to 12:08Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:aa043e74731e0633",
+ "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
+ "at": "2026-12-05T12:12:00Z",
+ "status": "in-force"
+}
