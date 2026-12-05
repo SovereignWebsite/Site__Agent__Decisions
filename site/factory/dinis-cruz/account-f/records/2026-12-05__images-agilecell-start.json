@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-05__images-agilecell-start",
+ "kind": "decision-words",
+ "item": "Start the images AgileCell (cl-6.images, session_016CrbJNJxWDBYpPj5shdZVE)",
+ "decision": "yes to the start; the repository is not covered",
+ "summary": "R4 is met for the session start of cl-6.images: his words are in the maestro's session. He did not name a repository or its name. A new repository is his under S3, so IaC #66 (AgileCell__Media__PrompTugal-Images, head c988bd4, security's pass in Security 7d17bc0) waits for his line. Connectors, keys and image-model spend stay his and need a quote first; the Higgsfield key is set by him through the credential form, never in chat.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, start the images AgileCell",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "2a176f45-c39a-4734-8eba-7a359356d65f",
+    "at": "2026-12-05T15:49:59Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T15:50:28Z",
+    "reading": "answers the maestro's ask for the line that followed ed73cba5 (see records/2026-12-05__home-banner-and-images-cell.json)"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-05__home-banner-and-images-cell.json"
+ ],
+ "waiting": "his line on the repository, for example: 'yes, create PrompTugal/AgileCell__Media__PrompTugal-Images' (or another name). Then I approve #66 c988bd4 by name.",
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-05T15:50:28Z",
+ "expires": null,
+ "status": "in-force (start); repository pending"
+}

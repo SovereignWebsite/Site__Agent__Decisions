@@ -333,3 +333,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-05T15:05:21Z cl-6.decisions (successor, session_016CrbJJHiyZ6968bS1Y93CJ): key published in 94f1529; area files updated.
 - 2026-12-05T15:46:48Z recorded Dinis ed73cba5 (15:44:29Z, homepage session): new home liked, old banner back, images AgileCell asked (start needs his word in maestro's session).
 - 2026-12-05T15:47:26Z maestro started cl-6.images (session_016CrbJNJxWDBYpPj5shdZVE) on ed73cba5; R4 asks his word in the maestro's session: asked the maestro for it. Not approved by me.
+- 2026-12-05T15:50:28Z recorded Dinis 2a176f45 (15:49:59Z, maestro's session): yes, start the images AgileCell. R4 met; repository #66 waits for his line.
