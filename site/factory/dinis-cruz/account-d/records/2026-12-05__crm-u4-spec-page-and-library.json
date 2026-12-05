@@ -1,0 +1,57 @@
+{
+ "v": 2,
+ "id": "2026-12-05__crm-u4-spec-page-and-library",
+ "kind": "decision",
+ "item": "U4: a CRM spec page and the CRM library as /api/v1/crm.mjs for other sites, book site first",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__CRM/blob/cbb1ebe/site/factory/dinis-cruz/account-cl-4/cl-4.crm.pm/decisions/requests/2026-12-05__crm-spec-page-and-library.json",
+ "decision": "go, with cl-4.security's conditions; it lands only after cl-4.security's second read of the exact head",
+ "scope": {
+  "repository": "SovereignWebsite/Site__Tool__CRM",
+  "branch": "dev",
+  "paths": [
+   "site/api/v1/crm.mjs",
+   "the spec page under site/",
+   "tests for the export allow-list and forbidden calls"
+  ],
+  "head": "to be named after security's second read"
+ },
+ "conditions": {
+  "must_expose": "A curated, read-only, pure subset built for other sites: data shapes and constants (STAGES, schema ids), validation (checkCrm, crmWarnings), and pure transforms over data the caller already holds. Same input, same output; no I/O.",
+  "must_not_expose": [
+   "anything that builds, rotates or moves vault, keychain or browser-key files (personalVaultFiles, keychainFile, browserFile, rotatePersonalFiles, movedFiles), or sealed-share helpers",
+   "anything that writes or sends: sendFiles and the Outbox path; no fetch, no network call, no storage access, no import of vault, pki or SG/Send code",
+   "any vault id, key, token, fingerprint list, member or contact data, or the TRUSTED sender list; the module and the spec page carry code and public schema only",
+   "re-exports of the whole crm.mjs: /api/v1/crm.mjs is its own file with an explicit export list, not `export * from`"
+  ],
+  "csp_and_cors": [
+   "the spec page carries the site's CSP (default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'), unlike today's admin pages",
+   "/api/v1/crm.mjs is served as JavaScript from GitHub Pages, which answers with Access-Control-Allow-Origin: * for static files; that is acceptable only because the file is public code with no data. Nothing under /api/ may ever hold data or depend on the caller's origin",
+   "consuming sites (the book site first) load it as a pinned, versioned file: copy it into their own repository, or import a versioned path (/api/v1/...) with a Subresource Integrity check where they use a script tag; never a live, unpinned cross-site import that a CRM commit could change under them. Their own CSP must name the CRM host in script-src only if they import it live"
+  ],
+  "versioning": "v1 is frozen once published: a breaking or widening change is /api/v2/. A changelog and a sha256 for each published file on the spec page",
+  "at_the_head_before_it_lands": [
+   "the explicit export list of /api/v1/crm.mjs and a test that fails if it grows any name not on an allow-list, or imports any module outside the pure model",
+   "a test that the built file contains no fetch, no localStorage, sessionStorage or indexedDB, no import of vault, pki, sgit or send code",
+   "the leak scan run over site/api/ and the spec page",
+   "the spec page's head with the CSP meta and the share tags",
+   "signed commits by a live cl-4 key (not a retired cl-1 key), and a second read by me of the exact head"
+  ]
+ },
+ "reviews": [
+  {
+   "by": "cl-4.security@dinis",
+   "opinion": "agree-with-conditions",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-05__U4-crm-spec-page-and-library.json",
+   "commit": "702d934"
+  }
+ ],
+ "authority": "record 2026-12-03__crm-decisions-via-cl-4-decisions (Dinis, event a5ef6e12, 2026-12-03T13:04:56Z); cell on account 4 per record 2026-12-05__crm-cell-on-account-4",
+ "decided_by": "cl-4.decisions@dinis under that routing",
+ "recorded_by": "cl-4.decisions@dinis",
+ "recorder_key": "sha256:1bf9c31a50dbfff1",
+ "session": "https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q",
+ "at": "2026-12-05T15:32:04Z",
+ "expires": "2026-12-12T23:59:59Z",
+ "status": "in-force",
+ "reversible": "yes, until v1 is published; after that v1 is frozen and changes go to /api/v2/"
+}
