@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-05__obs-js-keep-on-data",
+ "kind": "decision-words",
+ "item": "obs.js on data.promptugal.news: keep or drop",
+ "decision": "keep",
+ "summary": "obs.js stays on data.promptugal.news and keeps sending its events. Who drains the events was not in his words and stays open.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yeah, you should keep it because you should be sending the events. They should be yeah, and they still works, right? They still sending the data, isn't it?",
+    "session": "https://claude.ai/code/session_016CrbJJKUtCUXi5dhrb3Ahs",
+    "event_uuid": "64de09a9-6d22-4846-898a-309f208f57a7",
+    "at": "2026-12-05T00:51:35Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T00:52:26Z",
+    "reading": "keep obs.js; it should keep sending events. His question whether it still works was answered by cl-6.data's live check at 00:51:57Z (config GET 200, append POST 200)."
+   }
+  ]
+ },
+ "relayed_by": "cl-6.data, as about 00:50Z; at source 00:51:35Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-05T00:52:26Z",
+ "expires": null,
+ "status": "in-force",
+ "revisions": []
+}

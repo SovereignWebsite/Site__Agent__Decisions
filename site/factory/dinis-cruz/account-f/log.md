@@ -321,3 +321,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T21:46:26Z approved first-party subdomain links on the home (S3, Dinis 97fab420, security 21:46Z).
 - 2026-12-04T21:46:47Z domain lock r1: TXT values need Dinis (owner-only); london.live claimed.
 - 2026-12-05T00:39:36Z domain lock done by Dinis's hand (infra's report); five TXT records resolve publicly.
+- 2026-12-05T00:52:26Z recorded Dinis 64de09a9 (00:51:35Z): keep obs.js on data.promptugal.news.
