@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-05__site-delivery-confirmed-sgsend-seller-partial",
+ "kind": "instruction",
+ "item": "(1) Site__Delivery naming confirmed. (2) F-0013 git history: leave it, unless a major secret is in it. (3) SG/Send seller, PARTIAL: Risk Mandate is the underlying company; exact legal name not given (message ends mid-sentence).",
+ "detail": [
+  "Confirms records/2026-12-05__studio-yes-repo-naming-f0013-leave.json on (1) and (2).",
+  "On (2), his condition 'unless there's a major secret': the maestro reports the F-0013 commits hold remarks, not credentials (as reported, not checked by me). If anyone finds a secret there, it goes back to him.",
+  "On (3): no legal entity name is recorded here; none is guessed (CLAUDE.md). The F-0015 pack must not state a legal seller name until Dinis gives it. Counsel copied (checkout and footer currently name two different companies).",
+  "Status partial until he completes the seller name."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "So I just checked. So it's okay for the repo to be site__delivery. Is good. Yeah, don't worry about GitHub history. That should be fine. Unless there's a major secret in there, right? But I don't think there is, right? And yes, you send this is sold by. Actually, we do already. It's sold by it's a risk mandate is the underlying company. Sorry, the",
+    "session": "https://claude.ai/code/session_015gaHda4X9yGgV1LiWZvAWs",
+    "event_uuid": "588bc890-f0b0-4e79-abae-c84082216c44",
+    "at": "2026-12-05T11:51:32Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T11:58Z"
+   }
+  ],
+  "note": "Said in cl-8.maestro gen 11's session."
+ },
+ "requested_by": "cl-8.maestro gen 11, 11:52Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:aa043e74731e0633",
+ "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
+ "at": "2026-12-05T11:58:00Z",
+ "status": "in-force (partial on seller)"
+}
