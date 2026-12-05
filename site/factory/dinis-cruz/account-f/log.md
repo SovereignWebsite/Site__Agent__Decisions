@@ -330,3 +330,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-05T01:41:17Z recorded Dinis 3208e6d1 (01:39:52Z): home v4 option A, colourful experiments, 'sourced by AI agents, written by agents and humans'.
 - 2026-12-05T01:44:23Z recorded Dinis 293aef32 (01:43:48Z): reviews some pieces; verification maturity model (home record r5).
 - 2026-12-05T15:00:33Z recycle: Dinis c714ac43 (14:59:34Z) in the maestro's session; handover updated.
+- 2026-12-05T15:05:21Z cl-6.decisions (successor, session_016CrbJJHiyZ6968bS1Y93CJ): key published in 94f1529; area files updated.

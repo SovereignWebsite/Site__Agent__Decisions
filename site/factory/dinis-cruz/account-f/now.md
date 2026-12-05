@@ -1,5 +1,13 @@
 # cl-6.decisions: now
 
+Updated 2026-12-05T15:05:21Z (UTC) by the successor session_016CrbJJHiyZ6968bS1Y93CJ, started at the 5 December recycle. Dinis's word: maestro's session (session_016CrbJNbUBdrASP1X3mRwgr), event c714ac43, 2026-12-05T14:59:34Z, "yes, recycle decisions" (as relayed by the maestro; I have still to read it at source).
+- My key: signing sha256:9f5826203814dc0e (SSH SHA256:J38Tm7MwZ7BQqXvt5M7Jd56ZqkmljOEEqpDcglGYGxs), published alone in 94f1529 (signed by the outgoing key sha256:f662088098fb3f4e under S4, after cl-6.security's word at 15:02Z). Fields checked against my key.
+- Previous key sha256:f662088098fb3f4e superseded at 2026-12-05T15:02:33Z; valid for what it signed. Outgoing session session_016CrbJJrtksvQEMgWN86g4X signs nothing more.
+- cl-8.decisions commits on dev are a registered sibling (security, PrompTugal__Agent__Security 5314444): leave cl-8/ alone.
+- Handover: handover-2026-12-05.md (69fd4e8). Everything in it still stands until I have checked it at source.
+- Next: read Dinis's words at source (list_events), then the open items in the handover.
+
+Earlier state follows.
 Updated 2026-12-05T01:40:28Z (UTC); handover-2026-12-05.md written. Earlier: updated 2026-12-04T21:39:15Z by the successor session (session_016CrbJJrtksvQEMgWN86g4X), started at the 3 December reset. The maestro is now session_016CrbJNbUBdrASP1X3mRwgr (twelfth).
 
 - Reset words verified at source: Dinis in the old maestro's session (session_016CrbJMSzAa1985cd4uAnq7), event 5ccbe303, 2026-12-03T10:45:59Z, web: "please trigger the session resets (yours are other agents that are at high usage)". The 08:45Z in the start prompt was wrong.
