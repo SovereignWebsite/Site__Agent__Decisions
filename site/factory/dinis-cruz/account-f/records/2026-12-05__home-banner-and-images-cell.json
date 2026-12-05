@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "id": "2026-12-05__home-banner-and-images-cell",
+ "kind": "decision-words",
+ "item": "New home liked; keep the old design's banner; an AgileCell for story images and infographics; Higgsfield and ElevenLabs to be connected by him",
+ "decision": "direction only; no grant, no start",
+ "summary": "(1) The new homepage is much better than before. (2) He likes the banner of the other design: homepage and website are to bring it back. (3) He is connecting Higgsfield and ElevenLabs himself; they give images on their credits. (4) He asks for an AgileCell wholly focused on the images for the main stories (main story image, thumbnail, inside the story) and always one infographic that tells the full story of the article, cross-checked and verified for accuracy, with a stated reason to stop so it does not loop on small mistakes. Part of the cell is strong design guidelines so every infographic has one house style, using the latest models. Two screenshots came with the message; the recorder cannot read them as text and has not transcribed them.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "hi so the new homepage is much better than before :)\n\nbut I really like that banner that you had in the other design\n\nalso I'm going to connect higgsfield and eleven labs who give us a lot of images on our credits\n\ncan you start an AgileCell that is 100% focused on the creation of the multiple images that we need for our main newstories? (for example when it is the main story, thumbnail and inside the story). in fact we should always have one infographic that tells the full story of the article (which is cross checked and verified for accuracy, with reason since we can't go on an infinite loop fixing small mistakes. part of this cell must be very strong design guidelines so that al infographics we use have the same 'house style', while leveraging the power of the latest models in creating super amazing and quite creative ways to tell a story using those images",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "ed73cba5-b867-43b7-b3b1-fe81f813cfd1",
+    "at": "2026-12-05T15:44:29Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-05T15:46:48Z",
+    "reading": "A direction and a request to start a team, said in the homepage session. Starting a session or a new role needs his words in the maestro's session (R4), so this is not that start. Connecting Higgsfield and ElevenLabs is his own act; no key moves through this record."
+   }
+  ]
+ },
+ "relayed_by": "cl-6.decisions (outgoing session), from cl-6.homepage; at source 15:44:29Z",
+ "next": [
+  "cl-6.homepage and cl-6.website: bring the old design's banner back (a design choice within his direction; security checks as usual).",
+  "cl-6.maestro: the AgileCell start needs his word in the maestro's session. A line he can say there: 'yes, start the images AgileCell'.",
+  "Rights and security read the cell's tools and sources before it publishes anything; image models' costs are quoted first (F-0002 lesson in cl-8)."
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-05T15:46:48Z",
+ "expires": null,
+ "status": "direction recorded; start pending his word in the maestro's session"
+}

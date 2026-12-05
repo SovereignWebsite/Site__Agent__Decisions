@@ -331,3 +331,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-05T01:44:23Z recorded Dinis 293aef32 (01:43:48Z): reviews some pieces; verification maturity model (home record r5).
 - 2026-12-05T15:00:33Z recycle: Dinis c714ac43 (14:59:34Z) in the maestro's session; handover updated.
 - 2026-12-05T15:05:21Z cl-6.decisions (successor, session_016CrbJJHiyZ6968bS1Y93CJ): key published in 94f1529; area files updated.
+- 2026-12-05T15:46:48Z recorded Dinis ed73cba5 (15:44:29Z, homepage session): new home liked, old banner back, images AgileCell asked (start needs his word in maestro's session).
