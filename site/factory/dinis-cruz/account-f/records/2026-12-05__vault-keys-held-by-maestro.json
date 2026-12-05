@@ -26,5 +26,13 @@
  "at": "2026-12-05T01:29:53Z",
  "expires": null,
  "status": "direction; rule pending abp's session or D1",
- "revisions": []
+ "revisions": [
+  {
+   "n": 1,
+   "at": "2026-12-05T01:31:16Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "security's route recorded; still held until it is a rule"
+  }
+ ],
+ "security_route": "cl-6.security passed the custody route at 01:33Z (the commit after a9245cf in its repository), as relayed by the maestro: seal to key 588d1eecd9ca110e; envelope and sha256 to the maestro, kept unopened at mode 600 and opened only to re-seal; a public log without the token; only per-vault write tokens (first: zqyku8mc), never an account-wide one; the maestro is sole custodian until cl-6.vault exists (P77), and each hand-over is confirmed opened before the outgoing session ends. Maestro design 5e235c1."
 }
