@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T01:01:26Z",
+ "updated": "2026-12-05T01:23:29Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -723,6 +723,107 @@
    "answer_to": "cl-8.decisions (then cl-8.account.conductor and cl-8.higgsfield)",
    "status": "for Dinis",
    "at": "2026-12-05T01:01:07Z"
+  },
+  {
+   "id": "send-secret-who-creates",
+   "from": "cl-8.send.conductor gen 3, Site__Agent__Conductor 485a5d5 site/factory/dinis-cruz/cl-8/send/cell/messages/2026-12-05T0124Z__conductor__decisions__s-8-questions.md (material); basis: secret-sharing spec v0.2 (Site__Agent__Conductor 6c9a566, send/cell/specs/2026-12-05__secret-sharing.md section 10)",
+   "what": "Creating a transfer needs an access token today (SGraph-AI__App__Send 522192c Routes__Transfers.py; send.sgit.ai asks the sender to paste one). LAUNCH BLOCKER for secret sharing.",
+   "ask_dinis": "Who may create secrets on day one: a) invite-only tokens handed out by hand, b) a per-person token sealed to the person's key, or c) anonymous with quotas (a back-end change)?",
+   "recommendation": "as the cell gives it in the question, if any; none from me",
+   "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:23:29Z",
+   "priority": "launch-blocking"
+  },
+  {
+   "id": "send-secret-friendly-tokens",
+   "from": "cl-8.send.conductor gen 3, Site__Agent__Conductor 485a5d5 site/factory/dinis-cruz/cl-8/send/cell/messages/2026-12-05T0124Z__conductor__decisions__s-8-questions.md (material); basis: secret-sharing spec v0.2 (Site__Agent__Conductor 6c9a566, send/cell/specs/2026-12-05__secret-sharing.md section 10)",
+   "what": "The id is an unsalted SHA-256 of a ~30-bit token, so the operator could recover the key.",
+   "ask_dinis": "Agree to no friendly tokens for secrets in Phase 1 (the cell's recommendation), or want a new speakable derivation later (not byte-compatible with send.sgraph.ai)?",
+   "recommendation": "as the cell gives it in the question, if any; none from me",
+   "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:23:29Z"
+  },
+  {
+   "id": "send-secret-defaults",
+   "from": "cl-8.send.conductor gen 3, Site__Agent__Conductor 485a5d5 site/factory/dinis-cruz/cl-8/send/cell/messages/2026-12-05T0124Z__conductor__decisions__s-8-questions.md (material); basis: secret-sharing spec v0.2 (Site__Agent__Conductor 6c9a566, send/cell/specs/2026-12-05__secret-sharing.md section 10)",
+   "what": "Proposed defaults for secret links.",
+   "ask_dinis": "1 view and 24 hours by default, longest 7 days?",
+   "recommendation": "as the cell gives it in the question, if any; none from me",
+   "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:23:29Z"
+  },
+  {
+   "id": "send-secret-first-path",
+   "from": "cl-8.send.conductor gen 3, Site__Agent__Conductor 485a5d5 site/factory/dinis-cruz/cl-8/send/cell/messages/2026-12-05T0124Z__conductor__decisions__s-8-questions.md (material); basis: secret-sharing spec v0.2 (Site__Agent__Conductor 6c9a566, send/cell/specs/2026-12-05__secret-sharing.md section 10)",
+   "what": "Order of release.",
+   "ask_dinis": "Agent path in the first release, or the human path first?",
+   "recommendation": "as the cell gives it in the question, if any; none from me",
+   "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:23:29Z"
+  },
+  {
+   "id": "send-secret-name",
+   "from": "cl-8.send.conductor gen 3, Site__Agent__Conductor 485a5d5 site/factory/dinis-cruz/cl-8/send/cell/messages/2026-12-05T0124Z__conductor__decisions__s-8-questions.md (material); basis: secret-sharing spec v0.2 (Site__Agent__Conductor 6c9a566, send/cell/specs/2026-12-05__secret-sharing.md section 10)",
+   "what": "Name shown on the pages.",
+   "ask_dinis": "\"send.sgit\" on the pages, or another name?",
+   "recommendation": "as the cell gives it in the question, if any; none from me",
+   "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:23:29Z"
+  },
+  {
+   "id": "send-secret-build-where",
+   "from": "cl-8.send.conductor gen 3, Site__Agent__Conductor 485a5d5 site/factory/dinis-cruz/cl-8/send/cell/messages/2026-12-05T0124Z__conductor__decisions__s-8-questions.md (material); basis: secret-sharing spec v0.2 (Site__Agent__Conductor 6c9a566, send/cell/specs/2026-12-05__secret-sharing.md section 10)",
+   "what": "Proposed: build in SGit-AI/SGit-AI__Website__Send on a feature branch, merging to dev (which deploys live) only the version Dinis has reviewed. Depends on send-site-push (open).",
+   "ask_dinis": "Agree to the feature-branch route?",
+   "recommendation": "as the cell gives it in the question, if any; none from me",
+   "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:23:29Z"
+  },
+  {
+   "id": "send-api-repo",
+   "from": "cl-8.send.conductor gen 3, Site__Agent__Conductor 485a5d5 site/factory/dinis-cruz/cl-8/send/cell/messages/2026-12-05T0124Z__conductor__decisions__s-8-questions.md (material); basis: Track B/C",
+   "what": "Track B and C (new-version-plan.md, from gen 2).",
+   "ask_dinis": "Which repository the Send API is refactored into (SGit-AI/SGit-AI__API renamed, or a new Send API repository), and where the vault server goes?",
+   "recommendation": "as the cell gives it in the question, if any; none from me",
+   "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3 with cl-8.aws.conductor gen 7 on copy",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:23:29Z"
+  },
+  {
+   "id": "send-api-d1-d10",
+   "from": "cl-8.send.conductor gen 3, Site__Agent__Conductor 485a5d5 site/factory/dinis-cruz/cl-8/send/cell/messages/2026-12-05T0124Z__conductor__decisions__s-8-questions.md (material); basis: Track B/C",
+   "what": "Ten open decisions in SGit-AI__API library/dev_packs/v0.1.5__vaults-sgit-ai/05__open-questions.md, unanswered since 30 Sep.",
+   "ask_dinis": "Answer D1 to D10 (read the file for each).",
+   "recommendation": "as the cell gives it in the question, if any; none from me",
+   "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3 with cl-8.aws.conductor gen 7 on copy",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:23:29Z"
+  },
+  {
+   "id": "send-pki-exceptions",
+   "from": "cl-8.send.conductor gen 3, Site__Agent__Conductor 485a5d5 site/factory/dinis-cruz/cl-8/send/cell/messages/2026-12-05T0124Z__conductor__decisions__s-8-questions.md (material); basis: Track B/C",
+   "what": "Dinis, ~00:17Z 5 Dec in send.conductor gen 2's session (as reported, not read at source by me): \"PKI everywhere with a couple of small exceptions\".",
+   "ask_dinis": "Which exceptions? Candidates: anonymous one-time secret links and public download links (key in the fragment).",
+   "recommendation": "as the cell gives it in the question, if any; none from me",
+   "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:23:29Z"
+  },
+  {
+   "id": "send-access-keys",
+   "from": "cl-8.send.conductor gen 3, Site__Agent__Conductor 485a5d5 site/factory/dinis-cruz/cl-8/send/cell/messages/2026-12-05T0124Z__conductor__decisions__s-8-questions.md (material); basis: Track B/C",
+   "what": "Proposal to replace API keys with requests signed by the person's key: pki.sgit.ai articles/handing-out-access-keys.md (SGit-AI/SGit-AI__Website__PKI ba96c2d).",
+   "ask_dinis": "Answer its five open questions (read the article).",
+   "recommendation": "as the cell gives it in the question, if any; none from me",
+   "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:23:29Z"
   }
  ]
 }
