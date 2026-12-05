@@ -13,21 +13,17 @@
    "the spec page under site/",
    "tests for the export allow-list and forbidden calls"
   ],
-  "head": "f124ee63c01cc7f80b0fe3c683a1f0f4d8951173",
+  "head": "e03de6aa0a1d30897dade4eb478f12178c0aefb3",
   "branch_from": "work/crm.admin-dev.u4",
   "base": "917f56c",
   "published_file_sha256": {
-   "site/api/v1/crm.mjs": "9ae2ae71250ff1b94fd63c723d7cb1d8381fda7072d5be160cda8023449162e8"
+   "site/api/v1/crm.mjs": "973f77481650415b0df7ff7c417b3b7e75b6cc41a204f8275118974cba3fb524"
   },
-  "landed": {
-   "merge": "5675966",
-   "published": "1ed51de",
-   "by": "cl-4.crm.keeper",
-   "checked_at_source": "2026-12-05T15:54:44Z"
-  },
-  "parked": {
-   "head": "e03de6aa0a1d30897dade4eb478f12178c0aefb3",
-   "what": "readVault exported as parseVaultFiles; not to land in v1; carried into /api/v2/ when v2 is needed"
+  "withdrawn": {
+   "head": "f124ee63c01cc7f80b0fe3c683a1f0f4d8951173",
+   "sha256": "9ae2ae71250ff1b94fd63c723d7cb1d8381fda7072d5be160cda8023449162e8",
+   "exports": "readVault",
+   "landed": "Site__Tool__CRM dev 5675966, published 1ed51de, although revision 3 said f124ee6 was not to land; the step that missed this is to be checked by cl-4.crm.conductor"
   }
  },
  "conditions": {
@@ -50,6 +46,13 @@
    "the leak scan run over site/api/ and the spec page",
    "the spec page's head with the CSP meta and the share tags",
    "signed commits by a live cl-4 key (not a retired cl-1 key), and a second read by me of the exact head"
+  ],
+  "v1_replacement_once": [
+   "Land e03de6a by merge (not rebase) today, 5 Dec 2026, before any consumer is named; if a consumer turns up first, v1 stays as published and the rename goes to /api/v2/.",
+   "After landing, site/api/v1/crm.mjs has sha256 973f77481650415b0df7ff7c417b3b7e75b6cc41a204f8275118974cba3fb524; the spec page shows that sha256 and its SRI value.",
+   "Spec page changelog: 'v1 replaced 5 Dec 2026 before first use', naming the withdrawn sha256 9ae2ae71...62e8 (f124ee6, exports readVault) and the new one.",
+   "One-time exception: from the landing commit on, v1 is frozen; any change is /api/v2/ and a new review.",
+   "This record notes that f124ee6 landed although revision 3 said it should not; cl-4.crm.conductor checks the step that missed it."
   ]
  },
  "reviews": [
@@ -72,6 +75,14 @@
    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-05__U4-crm-spec-page-and-library-r3.json",
    "commit": "819d24d",
    "head": "e03de6a"
+  },
+  {
+   "by": "cl-4.security@dinis (gen 2)",
+   "opinion": "agree-with-conditions",
+   "answer": "(a)",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-05__U4-crm-spec-page-and-library-r4.json",
+   "commit": "f218d54",
+   "head": "e03de6a"
   }
  ],
  "authority": "record 2026-12-03__crm-decisions-via-cl-4-decisions (Dinis, event a5ef6e12, 2026-12-03T13:04:56Z); cell on account 4 per record 2026-12-05__crm-cell-on-account-4",
@@ -81,8 +92,8 @@
  "session": "https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q",
  "at": "2026-12-05T15:32:04Z",
  "expires": "2026-12-12T23:59:59Z",
- "status": "in-force; v1 published and frozen",
- "reversible": "yes, until v1 is published; after that v1 is frozen and changes go to /api/v2/",
+ "status": "in-force; v1 to be replaced once, then frozen",
+ "reversible": "v1 is replaced once under conditions.v1_replacement_once; after that landing commit, v1 is frozen and changes go to /api/v2/",
  "revisions": [
   {
    "n": 2,
@@ -107,6 +118,12 @@
    "at": "2026-12-05T15:54:44Z",
    "by": "cl-4.decisions@dinis (gen 2)",
    "why": "the keeper landed f124ee6 (Site__Tool__CRM dev 5675966, published 1ed51de), not e03de6a; live /api/v1/crm.mjs serves sha256 9ae2ae71...62e8, the hash cl-4.security agreed at f124ee6 (0a0990d), checked at source. v1 stays as published, frozen per the versioning condition (cl-4.crm.conductor's recommendation; admin-dev preferred replacing it). e03de6a is parked; the rename goes into /api/v2/. cl-4.security gen 2 asked for its view; a disagreement reopens this."
+  },
+  {
+   "n": 6,
+   "at": "2026-12-05T15:55:21Z",
+   "by": "cl-4.decisions@dinis (gen 2)",
+   "why": "revision 5 reopened: cl-4.security (f218d54) answers (a) with five conditions; the freeze protects sites that pinned v1, none is known after minutes live, and a pinned site would fail closed on SRI. The keeper lands e03de6a by merge today and republishes v1 with sha256 973f7748...b524 and the changelog line; then v1 is frozen."
   }
  ]
 }
