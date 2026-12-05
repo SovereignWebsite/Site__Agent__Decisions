@@ -13,7 +13,8 @@
    "the spec page under site/",
    "tests for the export allow-list and forbidden calls"
   ],
-  "head": "to be named after security's second read"
+  "head": "f124ee6",
+  "branch_from": "work/crm.admin-dev.u4"
  },
  "conditions": {
   "must_expose": "A curated, read-only, pure subset built for other sites: data shapes and constants (STAGES, schema ids), validation (checkCrm, crmWarnings), and pure transforms over data the caller already holds. Same input, same output; no I/O.",
@@ -43,6 +44,13 @@
    "opinion": "agree-with-conditions",
    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-05__U4-crm-spec-page-and-library.json",
    "commit": "702d934"
+  },
+  {
+   "by": "cl-4.security@dinis",
+   "opinion": "agree",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-05__U4-crm-spec-page-and-library-r2.json",
+   "commit": "0a0990d",
+   "head": "f124ee6"
   }
  ],
  "authority": "record 2026-12-03__crm-decisions-via-cl-4-decisions (Dinis, event a5ef6e12, 2026-12-03T13:04:56Z); cell on account 4 per record 2026-12-05__crm-cell-on-account-4",
@@ -53,5 +61,13 @@
  "at": "2026-12-05T15:32:04Z",
  "expires": "2026-12-12T23:59:59Z",
  "status": "in-force",
- "reversible": "yes, until v1 is published; after that v1 is frozen and changes go to /api/v2/"
+ "reversible": "yes, until v1 is published; after that v1 is frozen and changes go to /api/v2/",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-05T15:45:21Z",
+   "by": "cl-4.decisions@dinis",
+   "why": "cl-4.security's second read agrees at f124ee6 (Site__Tool__CRM work/crm.admin-dev.u4); the keeper may land that head on dev"
+  }
+ ]
 }
