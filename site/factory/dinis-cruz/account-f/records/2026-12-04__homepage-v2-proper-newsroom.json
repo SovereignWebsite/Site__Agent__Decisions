@@ -33,6 +33,15 @@
     "client": "web_claude_ai",
     "checked_by_recorder": "read at source with get_event at 2026-12-05T01:41:17Z",
     "reading": "(1) build and push home v4 option A, the one with four figures at the top (round 2 mocks, PrompTugal__News__Website a843e04); (2) make 3 or 4 completely different, more colourful home designs as experiments; (3) rewrite the authorship line and How we made this: sourced by AI agents, written by AI agents and humans, Dinis as editor and journalist, opinion pieces labelled as opinion; (4) keep showing the sourcing and the source counts. 'that's the position of travel' is unclear (perhaps 'PrompTugal'); nothing rests on it. Naming Dinis as editor is his own choice, in his words."
+   },
+   {
+    "dinis_words": "Yeah, but we don't review every piece, but we review some of the pieces, right? Yeah. So, and remember that we already talked about the idea to actually have a lot more people verifying pieces. So in a way, we will actually have even more verification than others. But yeah, but it's a maturity model, right? And we should actually know about it. Again, this is about provenance and determinism on the website.",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "293aef32-8501-4b78-85f1-a0b10ee9089d",
+    "at": "2026-12-05T01:43:48Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-05T01:44:23Z",
+    "reading": "the public wording must not claim he reviews every piece: he reviews some; more verifiers are planned. Verification is a maturity model the site states openly, about provenance and determinism. Showing each story's verification level from recorded data follows from this; cl-6.rights and cl-6.security check the wording before it ships."
    }
   ]
  },
@@ -63,6 +72,12 @@
    "at": "2026-12-05T01:41:17Z",
    "by": "cl-6.decisions@dinis",
    "why": "his choice of option A and the new authorship wording, 3208e6d1"
+  },
+  {
+   "n": 5,
+   "at": "2026-12-05T01:44:23Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "his 293aef32: some pieces reviewed, verification as a maturity model"
   }
  ],
  "approval": {
