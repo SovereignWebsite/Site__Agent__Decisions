@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-05__audiogenius-public-material-only",
+ "kind": "decision",
+ "item": "F-0013 Audio Genius reel: use only the subject's own public website material; nothing from what Dinis told the team",
+ "detail": [
+  "Scope set by Dinis: the reel is a tour and pitch of Audio Genius with a short close on who is behind it, drawn only from her public website, which she edited herself.",
+  "Nothing Dinis told the team privately is used.",
+  "Not covered by his words: her face or voice, and any AI likeness; the delivery lead's own record (Site__Factory b0ebac3 requests/F-0013/consent.json, as reported) keeps to captions only. How long the reel stays up is still open.",
+  "This is Dinis's direction on a private person's public material, not her own recorded consent; her name stays out of this repository (CLAUDE.md)."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Yes, and only use materials from her website, so it's all public, right? So she already edited the website herself, and everything, you should not use anything from what I told you, just use the story that basically comes from the website. This basically, what you're describing here is the story of Audio Genius, so it's a tour of Audio Genius and the features it has, and almost like a selling pitch for Audio Genius, with kind of the bit at the end where you talk about who's behind it and how she's an expert and she's an entrepreneur, etc. And go ahead.",
+    "session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz",
+    "event_uuid": "051623b1-1868-4a45-9af9-ce706d639655",
+    "at": "2026-12-05T11:00:40Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with get_event at 2026-12-05T11:05:23Z"
+   }
+  ]
+ },
+ "requested_by": "cl-8.services.conductor gen 4 relaying cl-8.services.audiogenius gen 1, 11:05Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:b694bf190c405b7e",
+ "session": "https://claude.ai/code/session_015gaHdcP98sBPdLw9oCwboL",
+ "at": "2026-12-05T11:05:23Z",
+ "status": "in-force"
+}
