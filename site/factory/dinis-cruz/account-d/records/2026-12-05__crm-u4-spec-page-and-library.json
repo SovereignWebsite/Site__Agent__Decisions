@@ -13,8 +13,12 @@
    "the spec page under site/",
    "tests for the export allow-list and forbidden calls"
   ],
-  "head": "superseded: f124ee6 will be replaced by a head that renames readVault to parseVaultFiles; named after cl-4.security's re-read",
-  "branch_from": "work/crm.admin-dev.u4"
+  "head": "e03de6aa0a1d30897dade4eb478f12178c0aefb3",
+  "branch_from": "work/crm.admin-dev.u4",
+  "base": "917f56c",
+  "published_file_sha256": {
+   "site/api/v1/crm.mjs": "973f77481650415b0df7ff7c417b3b7e75b6cc41a204f8275118974cba3fb524"
+  }
  },
  "conditions": {
   "must_expose": "A curated, read-only, pure subset built for other sites: data shapes and constants (STAGES, schema ids), validation (checkCrm, crmWarnings), and pure transforms over data the caller already holds. Same input, same output; no I/O.",
@@ -51,6 +55,13 @@
    "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-05__U4-crm-spec-page-and-library-r2.json",
    "commit": "0a0990d",
    "head": "f124ee6"
+  },
+  {
+   "by": "cl-4.security@dinis",
+   "opinion": "agree",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-d/security/opinions/2026-12-05__U4-crm-spec-page-and-library-r3.json",
+   "commit": "819d24d",
+   "head": "e03de6a"
   }
  ],
  "authority": "record 2026-12-03__crm-decisions-via-cl-4-decisions (Dinis, event a5ef6e12, 2026-12-03T13:04:56Z); cell on account 4 per record 2026-12-05__crm-cell-on-account-4",
@@ -74,6 +85,12 @@
    "at": "2026-12-05T15:45:58Z",
    "by": "cl-4.decisions@dinis",
    "why": "cl-4.crm.conductor, with cl-4.security's agreement, asked for readVault to be renamed parseVaultFiles before v1 freezes; f124ee6 is not to be landed; a new head comes after security's re-read"
+  },
+  {
+   "n": 4,
+   "at": "2026-12-05T15:50:40Z",
+   "by": "cl-4.decisions@dinis",
+   "why": "head e03de6a (readVault exported as parseVaultFiles; 14 exports) agreed by cl-4.security (819d24d); the keeper may land exactly this head; crm.mjs must keep the recorded sha256"
   }
  ]
 }
