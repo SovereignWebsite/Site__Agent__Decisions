@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-05__raw-data-to-vaults",
+ "kind": "decision-words",
+ "item": "Raw reads may be pushed to the vaults (ends the 'stash, do not commit vaults/' hold of 27 Nov)",
+ "decision": "yes",
+ "summary": "Raw data goes to the vaults, which are built for it. His one caution is the file count: around 50,000 files is too many. cl-6.data's plan: bundle raw reads per source per day (about 25 files a day, about 9,000 a year), keep the deny list (contracts-finder and events-pt never in the public vault), push the stashed backlog and then each wake. Pushing into the public raw-history vault zqyku8mc is a download into a public vault under S3: cl-6.decisions approves the plan once cl-6.security passes it, with cl-6.abp's view.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "You can push raw data to vaults. That's they designed to do that. The vaults are good. They just the only little worry is when you start to have crazy amount of files, and by crazy I mean like 50,000 files, right? Apart from that, they work really well because they're just files in S3, and you can clone them by path, so you can scale quite nicely.",
+    "session": "https://claude.ai/code/session_016CrbJJKUtCUXi5dhrb3Ahs",
+    "event_uuid": "eba913a0-e68f-422a-b6a7-24125da5e752",
+    "at": "2026-12-05T01:27:49Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T01:28:40Z",
+    "reading": "raw data may be pushed to vaults; keep the file count well below about 50,000. Answers his own question of 01:23:55Z (d6fef702), where the data is stored. Does not change the deny list: files with contact details stay out of the public vault."
+   }
+  ]
+ },
+ "relayed_by": "cl-6.data, as just before 01:28Z; at source 01:27:49Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-05T01:28:40Z",
+ "expires": null,
+ "status": "in-force",
+ "revisions": []
+}
