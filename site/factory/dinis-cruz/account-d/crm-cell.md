@@ -26,5 +26,5 @@ C1 update (2026-12-03T13:55Z): pre-approval does not carry reliably (llm and she
 | U1 | Requests lane retention and removal | Legal: to Dinis, recommended c) now then a) after counsel. questions.json crm-requests-retention. | with Dinis |
 | U3 | Relay B for the Ask panel | Money: to Dinis, recommended a) SG/Vault only. questions.json crm-relay-b. | with Dinis |
 | U4 | CRM spec page and /api/v1/crm.mjs | Go with cl-4.security's conditions (own file, allow-listed pure read-only exports, no I/O or data, frozen v1, consumers pin it, CSP on the page, tests, second read of the head). Record [2026-12-05__crm-u4-spec-page-and-library](records/2026-12-05__crm-u4-spec-page-and-library.json). | decided; lands after security's head read |
-| U5 | Browser tests in .github/workflows/crm-tests.yml | Waits on cl-4.crm.keeper's request; .github needs Dinis (also carried item 4b). | waiting |
+| U5 | Ten browser tests into .github/workflows/crm-tests.yml (work/crm.keeper.ci-tests c39f464) | .github needs Dinis's yes; joined with carried 4b in crm-carried-from-cl-8; supported (tests only). | with Dinis |
 | CO | Items carried from account 8 (g.maestro key, first vault, one key across repositories, browser-share-e2e, sender mailbox) | Dinis's (keys, real contacts, .github, mail). questions.json crm-carried-from-cl-8. | with Dinis |

@@ -46,3 +46,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-05T15:30Z  U1, U3 and account 8 carried items to Dinis; U4 to cl-4.security, go on its agreement.
 - 2026-12-05T15:31Z  crm-carried-from-cl-8 filled in from cl-4.crm.vault-share (Q1 e2e in CI, Q2 WebSummit vault) and cl-4.crm.email (5a-5d email bases, unsubscribe, mailbox and key, C9 real sends).
 - 2026-12-05T15:32Z  U4 go with cl-4.security's conditions (702d934), record crm-u4-spec-page-and-library.
+- 2026-12-05T15:32Z  U5 filed (Site__Tool__CRM 917f56c); joined with 4b for Dinis (.github).

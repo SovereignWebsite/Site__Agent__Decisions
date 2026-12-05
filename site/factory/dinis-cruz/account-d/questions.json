@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-05T15:31:16Z",
+ "updated": "2026-12-05T15:32:49Z",
  "items": [
   {
    "id": "delegation",
@@ -91,9 +91,9 @@
   },
   {
    "id": "crm-carried-from-cl-8",
-   "what": "Carried over from account 8's CRM cell, now on account 4. (1b) g.maestro's key. (2) The WebSummit vault (your words of 3 Dec, relayed: 'for example the vault from the contacts we have from the WebSummit'): to check sharing on a real vault it must exist and be shared to a person's browser key by you or a team member. Has it been made, who holds it, and with whom should it be shared? No real contact data goes into any commit, test or message (cl-4.crm.vault-share, session_015gaHdaFhrm4c9kLGUrzetN). (3) One key per agent across repositories. (4b) Add crm/tests/browser-share-e2e.cjs (already landed; whole share flow in a browser against an in-memory stand-in, no secrets, no real vault) to .github/workflows/crm-tests.yml? .github needs your yes; I support it. (5) Email, from cl-4.crm.email (session_015gaHdbc2kiHKfep88ZAMua); all four before any CRM email reaches a real person (today it sends nothing, drafts on synthetic data only): 5a which lawful bases for emailing a contact count (yours, with counsel; the CRM already refuses to draft without a recorded email_basis, Site__Tool__CRM 54bfb14); 5b the unsubscribe route (none today); 5c which mailbox sends and whose key is pinned for sign-off (Site__Tool__Google__Gmail e31d4c2; agent@riskmandate.ai is the public contact route only); 5d ABP line C9: may signed batches be sent for real (today demo only).",
+   "what": "Carried over from account 8's CRM cell, now on account 4. (1b) g.maestro's key. (2) The WebSummit vault (your words of 3 Dec, relayed: 'for example the vault from the contacts we have from the WebSummit'): to check sharing on a real vault it must exist and be shared to a person's browser key by you or a team member. Has it been made, who holds it, and with whom should it be shared? No real contact data goes into any commit, test or message (cl-4.crm.vault-share, session_015gaHdaFhrm4c9kLGUrzetN). (3) One key per agent across repositories. (4b, with U5) U5 from cl-4.crm.keeper: add ten browser tests to .github/workflows/crm-tests.yml, ready on Site__Tool__CRM work/crm.keeper.ci-tests c39f464 (request https://github.com/SovereignWebsite/Site__Tool__CRM/blob/917f56c/crm/team/cl-4.crm.keeper/decisions/2026-12-05__crm-ci-more-browser-tests.json); and add crm/tests/browser-share-e2e.cjs (already landed; whole share flow in a browser against an in-memory stand-in, no secrets, no real vault) to .github/workflows/crm-tests.yml? .github needs your yes; I support it. (5) Email, from cl-4.crm.email (session_015gaHdbc2kiHKfep88ZAMua); all four before any CRM email reaches a real person (today it sends nothing, drafts on synthetic data only): 5a which lawful bases for emailing a contact count (yours, with counsel; the CRM already refuses to draft without a recorded email_basis, Site__Tool__CRM 54bfb14); 5b the unsubscribe route (none today); 5c which mailbox sends and whose key is pinned for sign-off (Site__Tool__Google__Gmail e31d4c2; agent@riskmandate.ai is the public contact route only); 5d ABP line C9: may signed batches be sent for real (today demo only).",
    "where": "this session",
-   "say": "one line per point, e.g. '4b yes'; '2: the WebSummit vault is held by <role>, share it to <who>' or '2: use a test vault'; '5: not yet' or the answers"
+   "say": "one line per point, e.g. '4b and U5 yes'; '2: the WebSummit vault is held by <role>, share it to <who>' or '2: use a test vault'; '5: not yet' or the answers"
   }
  ],
  "closed": [
