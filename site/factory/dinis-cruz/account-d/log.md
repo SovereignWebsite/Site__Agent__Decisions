@@ -48,3 +48,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-05T15:32Z  U4 go with cl-4.security's conditions (702d934), record crm-u4-spec-page-and-library.
 - 2026-12-05T15:32Z  U5 filed (Site__Tool__CRM 917f56c); joined with 4b for Dinis (.github).
 - 2026-12-05T15:45Z  U4 record revision 2: head f124ee6 agreed by cl-4.security (0a0990d); keeper may land it.
+- 2026-12-05T15:45Z  U4 record revision 3: f124ee6 not to land; new head after the parseVaultFiles rename and security's re-read.

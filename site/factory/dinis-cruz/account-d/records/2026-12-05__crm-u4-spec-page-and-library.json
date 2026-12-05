@@ -13,7 +13,7 @@
    "the spec page under site/",
    "tests for the export allow-list and forbidden calls"
   ],
-  "head": "f124ee6",
+  "head": "superseded: f124ee6 will be replaced by a head that renames readVault to parseVaultFiles; named after cl-4.security's re-read",
   "branch_from": "work/crm.admin-dev.u4"
  },
  "conditions": {
@@ -68,6 +68,12 @@
    "at": "2026-12-05T15:45:21Z",
    "by": "cl-4.decisions@dinis",
    "why": "cl-4.security's second read agrees at f124ee6 (Site__Tool__CRM work/crm.admin-dev.u4); the keeper may land that head on dev"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-05T15:45:58Z",
+   "by": "cl-4.decisions@dinis",
+   "why": "cl-4.crm.conductor, with cl-4.security's agreement, asked for readVault to be renamed parseVaultFiles before v1 freezes; f124ee6 is not to be landed; a new head comes after security's re-read"
   }
  ]
 }
