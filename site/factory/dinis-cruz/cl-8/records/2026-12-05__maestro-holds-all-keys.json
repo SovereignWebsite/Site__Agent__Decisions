@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "id": "2026-12-05__maestro-holds-all-keys",
+ "kind": "direction",
+ "item": "Somebody always holds the keys for everybody: the maestro has access to all keys; a key vault, also held by a vault agent, is proposed so only that key passes at recycle",
+ "detail": [
+  "In force (Dinis's words): the maestro should always have, and have access to, all the keys; somebody always holds the keys for everybody, so keys are not lost.",
+  "Proposed by Dinis, as a question ('What do you reckon?'): a vault that manages all the keys, which the vault agent also has access to; the vault key is then the only key the maestro passes on when it is archived. Its design is for cl-8.maestro (Site__Agent__Maestro 34b9818 guidance/2026-12-05__maestro-holds-all-keys.md), with cl-8.security's opinion.",
+  "Dinis's view of the data: not highly confidential; the point is being able to update the vault, since the data is public.",
+  "This record changes no key in force and no Signers or IaC rule; it bears on incident-successor-keys (questions.json) and lesson 1 of records/2026-12-04__incident-ci-failures-lessons-3.json."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "I need to rotate keys. No, you should always have the keys, and you should have access to all the keys. That's the logic. This data is not crazy confidential. In fact, it's more of a case of being able to update the vault than anything else, because the data is public. But it's also part of what we're working on here. So you need to be able to have a key. One alternative is maybe you can do is what we do is maybe you create a vault to manage all the keys, which is not a bad idea. And then also the vault agent has access to it, and that's the only key that you need to pass when you archive yourself. What do you reckon?",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "event_uuid": "571634a5-c999-43a7-9ea9-125244fea34f",
+    "at": "2026-12-05T00:55:23Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T00:57:36Z"
+   },
+   {
+    "dinis_words": "We have to make sure that somebody here always holds the keys for everybody. or else wea gonna lose keys.",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "event_uuid": "50606b30-70e7-4994-8b42-bcbe020a6f5d",
+    "at": "2026-12-05T00:55:44Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T00:57:36Z"
+   }
+  ]
+ },
+ "requested_by": "cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk), 00:56:41Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:b694bf190c405b7e",
+ "session": "https://claude.ai/code/session_015gaHdcP98sBPdLw9oCwboL",
+ "at": "2026-12-05T00:57:36Z",
+ "status": "in-force"
+}
