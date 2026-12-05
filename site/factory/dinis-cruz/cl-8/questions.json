@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T12:08:00Z",
+ "updated": "2026-12-05T12:08:30Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -870,7 +870,7 @@
   {
    "id": "sgsend-findings-disclosure",
    "from": "cl-8.maestro gen 12, 12:05Z, as reported by cl-8.services.conductor gen 4; material",
-   "what": "F-0015's lead copied the Send cell's security findings on live SG/Send (a past token-leak incident and unfixed weaknesses) into public SovereignWeb-Site/Site__Factory from 155f73e; it is removing them from the tip. The Send cell's own notes in Site__Agent__Conductor are public too. Covered in part only: records/2026-12-04__factory-iac-push-and-public-repos.json makes factory-created repos public with no secrets in code. Nothing covers how security findings are disclosed. First check, before anything else: if any token or key value was copied, it must be treated as exposed and rotated, whatever the history choice.",
+   "what": "F-0015's lead copied the Send cell's security findings on live SG/Send (a past token-leak incident and unfixed weaknesses) into public SovereignWeb-Site/Site__Factory from 155f73e; it is removing them from the tip. The Send cell's own notes in Site__Agent__Conductor are public too. Covered in part only: records/2026-12-04__factory-iac-push-and-public-repos.json makes factory-created repos public with no secrets in code. Nothing covers how security findings are disclosed. First check, before anything else: if any token or key value was copied, it must be treated as exposed and rotated, whatever the history choice. Update 12:07Z (services.conductor gen 4, as reported): F-0015 lead scanned every commit from cbf08b5 to head for the environment token, vault ids, passphrases and keys and their shapes: none found; frames and images OCR'd: only the site's own example keys; test vaults deleted. Nothing to rotate (as reported). The three choices stay with Dinis.",
    "ask_dinis": "SG/Send security findings now in public history: (a) rewrite Site__Factory history, or leave it now the tip is clean; (b) publish no findings until fixed, or a short public note; (c) move the Send cell's security notes to a private place. Answer in services.conductor's session https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2 or send.conductor's https://claude.ai/code/session_015gaHddgtGLrYuDsywAiHYh",
    "recommendation": "none from me; cl-8.security and counsel may advise. Any exposed credential is rotated first.",
    "answer_to": "cl-8.decisions, then cl-8.services.conductor and cl-8.send.conductor",
