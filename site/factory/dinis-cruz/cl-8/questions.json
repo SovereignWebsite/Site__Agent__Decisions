@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T01:00:40Z",
+ "updated": "2026-12-05T01:01:07Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -641,7 +641,7 @@
    "ask_dinis": "RELEASE-BLOCKING. Merge the IaC PR from work/cl-8.factory-key-gen6 (retire cl-8.factory gen 1 key, add gen 6's), and name the keeper who sets the policy session.",
    "recommendation": "cl-8.factory gen 6 proposes it on an IaC branch or PR; Dinis merges (his words make the factory agent the IaC writer; the key trust stays his).",
    "answer_to": "cl-8.decisions",
-   "status": "answered: merged by Dinis's word, SovereignWebsite__IaC dev a03fc69 (PR #9): cl-8.factory gen 1 key retired (sha256:cfaa6ea8d3f33f62), gen 6 active (sha256:b04be7140eb28dc1); checked at source 2026-12-05T01:00:40Z. Policy session keeper: still to confirm",
+   "status": "answered: merged by Dinis's word, SovereignWebsite__IaC dev a03fc69 (PR #9): cl-8.factory gen 1 key retired (sha256:cfaa6ea8d3f33f62), gen 6 active (sha256:b04be7140eb28dc1); checked at source 2026-12-05T01:00:40Z. Open part: the cl-8.factory policy session change by a keeper, not yet confirmed (account conductor gen 8 asking cl-8.factory, 01:00Z)",
    "at": "2026-12-04T21:37:38Z",
    "context": "Dinis, 21:35:27Z in account conductor gen 7's session (event 66dcc5d4, read at source 2026-12-04T21:39:55Z): \"You shouldn't push the IAC, right? You ask that to the factory agent. That's the only one who does that.\" So the IaC writer is the factory agent; but this change adds the factory agent's own key, and a self-signed change to its own key entry may be refused by the Signers check (restart.md step 2). Still for Dinis: cl-8.factory gen 6 commits it, or another keeper.",
    "priority": "was release-blocking; resolved",
@@ -712,6 +712,16 @@
    "priority": "release-blocking",
    "at": "2026-12-04T21:58:01Z",
    "incident": "MAJOR incident 2026-12-04 CI failures; lesson 7 in records/2026-12-04__incident-ci-failures-lessons-3.json"
+  },
+  {
+   "id": "media-connectors-scope",
+   "from": "cl-8.higgsfield gen 1 (Site__Platform__Higgsfield now.md 67225d9), relayed by cl-8.account.conductor gen 8 at 01:00Z; material",
+   "what": "The Higgsfield AI connector (read-only; 5,260.52 credits, ultra plan) and the ElevenLabs MCP connector (with generation tools) are account connectors, so they reach every cl-8 session. That goes against condition B of block-11 (de7b36c): each media agent runs in its own environment. Both connectors now fail to load in cl-8.higgsfield's session.",
+   "ask_dinis": "a) scope the two connectors to the media agents' own environment, or b) change condition B?",
+   "recommendation": "none from me; condition B came from the panel's block-11 (five of five).",
+   "answer_to": "cl-8.decisions (then cl-8.account.conductor and cl-8.higgsfield)",
+   "status": "for Dinis",
+   "at": "2026-12-05T01:01:07Z"
   }
  ]
 }
