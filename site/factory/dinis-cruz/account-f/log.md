@@ -326,3 +326,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-05T01:28:40Z recorded Dinis eba913a0 (01:27:49Z): raw data to vaults; push plan to me after security.
 - 2026-12-05T01:29:53Z recorded Dinis 42c589bd (01:29:03Z): vault keys held by maestro, PKI hand-on; rule pending abp/D1.
 - 2026-12-05T01:39:17Z recorded Dinis 6cdbba57 and 9e97166e in abp's session: P77 name, P79 S4, P84, Library push, Site__Agent__ABP repo.
+- 2026-12-05T01:40:28Z handover-2026-12-05.md written; refresh awaits his word in the maestro's session.
