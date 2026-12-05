@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T11:05:23Z",
+ "updated": "2026-12-05T11:11:48Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -717,8 +717,8 @@
   {
    "id": "media-connectors-scope",
    "from": "cl-8.higgsfield gen 1 (Site__Platform__Higgsfield now.md 67225d9), relayed by cl-8.account.conductor gen 8 at 01:00Z; material",
-   "what": "The Higgsfield AI connector (read-only; 5,260.52 credits, ultra plan) and the ElevenLabs MCP connector (with generation tools) are account connectors, so they reach every cl-8 session. That goes against condition B of block-11 (de7b36c): each media agent runs in its own environment. Both connectors now fail to load in cl-8.higgsfield's session.",
-   "ask_dinis": "a) scope the two connectors to the media agents' own environment, or b) change condition B?",
+   "what": "The Higgsfield AI connector (read-only; 5,260.52 credits, ultra plan) and the ElevenLabs MCP connector (with generation tools) are account connectors, so they reach every cl-8 session. That goes against condition B of block-11 (de7b36c): each media agent runs in its own environment. Both connectors now fail to load in cl-8.higgsfield's session. Added 2026-12-05T11:11:48Z: cl-8.higgsfield waits for Dinis's word in its own session before the F-0013 ElevenLabs take (about 1,658 credits; records/2026-12-05__f0013-one-elevenlabs-take.json quotes his 'try 11 Labs first', event 0d2ed082). Put both to him together.",
+   "ask_dinis": "a) scope the two connectors to the media agents' own environment, or b) change condition B? And: yes to the one ElevenLabs take for F-0013, said in cl-8.higgsfield's session (session_015gaHdadjRiMbzp1q6aamXB)?",
    "recommendation": "none from me; condition B came from the panel's block-11 (five of five).",
    "answer_to": "cl-8.decisions (then cl-8.account.conductor and cl-8.higgsfield)",
    "status": "for Dinis",
