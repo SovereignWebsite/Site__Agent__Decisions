@@ -320,3 +320,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-04T21:45:54Z recorded Dinis 29ea31af (lock *.promptugal.news); verification-TXT IaC PR approvable after security's pass; london.live dangling in scope.
 - 2026-12-04T21:46:26Z approved first-party subdomain links on the home (S3, Dinis 97fab420, security 21:46Z).
 - 2026-12-04T21:46:47Z domain lock r1: TXT values need Dinis (owner-only); london.live claimed.
+- 2026-12-05T00:39:36Z domain lock done by Dinis's hand (infra's report); five TXT records resolve publicly.

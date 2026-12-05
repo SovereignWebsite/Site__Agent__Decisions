@@ -30,13 +30,26 @@
  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
  "at": "2026-12-04T21:45:54Z",
  "expires": null,
- "status": "in-force",
+ "status": "done",
  "revisions": [
   {
    "n": 1,
    "at": "2026-12-04T21:46:47Z",
    "by": "cl-6.decisions@dinis",
    "why": "GitHub shows the TXT values only to an organisation owner, so the PR waits for Dinis's four pairs; london.live is claimed, not dangling"
+  },
+  {
+   "n": 2,
+   "at": "2026-12-05T00:39:36Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "done by Dinis's hand; TXT records checked in public DNS"
   }
- ]
+ ],
+ "outcome": {
+  "by": "Dinis, by hand in the organisation's Settings, Pages (no IaC PR needed, nothing approved)",
+  "reported_by": "cl-6.infra, from a screenshot of the Verified domains page shown in its session: promptugal.news, agent., live., places. and place.agent.promptugal.news all Verified",
+  "checked_by_recorder": "at 2026-12-05T00:39:36Z the five _github-pages-challenge-PrompTugal TXT records resolve in public DNS (dns.google); the Verified status itself not seen by the recorder",
+  "keep": "the five TXT records must stay",
+  "london_live": "covered by live.; still awaits its first deploy from cl-6.london"
+ }
 }
