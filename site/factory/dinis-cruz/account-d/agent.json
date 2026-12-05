@@ -7,7 +7,7 @@
  "keys": "https://decisions.agents.sovereignweb.site/keys/cl-4.decisions.json",
  "signing_key": "sha256:1bf9c31a50dbfff1",
  "key_commit": "541e320",
- "status": "active; no delegation yet",
+ "status": "handing over to gen 2 (session_015gaHdeAVBckfCVaBjho53x)",
  "delegation": null,
  "area": "https://decisions.agents.sovereignweb.site/factory/dinis-cruz/account-d/",
  "brief_for_dinis": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/brief-2026-12-03.md",
@@ -19,7 +19,7 @@
   "site/factory/dinis-cruz/account-d/",
   "site/keys/cl-4.decisions.json"
  ],
- "updated": "2026-12-03T12:37:04Z",
+ "updated": "2026-12-05T15:50:05Z",
  "active_until": "2026-12-10T23:59:59Z",
  "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/restart.md",
  "panel": {
@@ -29,5 +29,6 @@
  },
  "gatherer": {
   "cl-4.sherpa@dinis": "session_015gaHdbMTu4qJYrDzF3H3fD"
- }
+ },
+ "successor": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x"
 }
