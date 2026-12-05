@@ -1,15 +1,7 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-05T18:43:56Z",
+ "updated": "2026-12-05T18:56:42Z",
  "items": [
-  {
-   "id": "shared-maestro-vault",
-   "what": "Design for your direction of 18:40Z (record 2026-12-05__shared-maestro-vault-key): no lost vault keys, a shared maestro vault key. cl-4.maestro's design: you create the vault and keep its key, share it to each maestro's live key by QR or browser share; maestros only; a maestro seals it to its verified successor at hand-over; the vault lists every vault key with purpose and holders. cl-4.security agrees with conditions (Site__Agent__Security 68215cf): one vault per account (held by that account's maestro and you), plus a cross-account one only for vaults really shared, so one leaked session cannot open everything; share only to a key verified in the maestro's own session; first retire the 15 cl-8 maestro keys still marked active; plan re-keying (new vault, contents copied, old deleted) for unclean ends and removed holders; no vault key in a public repository unless the vault can be re-keyed; read keys where reading is enough; you own the holder list, security checks it at each recycle.",
-   "recommendation": "A: one vault per account plus a small shared one, with cl-4.security's conditions. B (one vault for all accounts) is allowed by your words but puts every vault behind one key.",
-   "say": "shared vault: A (or B), with security's conditions",
-   "where": "any session where you speak to agents; I read it at source",
-   "asked": "2026-12-05T18:43:56Z"
-  },
   {
    "id": "delegation",
    "what": "Let cl-4.decisions decide account 4's routine asks when its panel agrees, as cl-6.decisions does for account 6 (record account-f/records/2026-12-03__decisions-6-decides). Until you say it, I only gather asks and record your words. Meanwhile, Dinis's words of 13:04:56Z route the CRM cell's decisions to me (record 2026-12-03__crm-decisions-via-cl-4-decisions); I read them as covering routine, reversible CRM decisions with security's review. This line would cover the rest of account 4 (AWS, Gmail) the same way, and confirm or correct that reading.",
@@ -129,6 +121,11 @@
    "id": "crm-one-keeper",
    "closed_at": "2026-12-05T15:25:06Z",
    "how": "Dinis, cl-4.maestro's session, event d3eb764c, 2026-12-05T15:23:27Z: 'yes, move the CRM cell from cl-8 to here'. Record 2026-12-05__crm-cell-on-account-4: cl-4.crm.keeper is the one keeper (B)."
+  },
+  {
+   "id": "shared-maestro-vault",
+   "closed_at": "2026-12-05T18:56:42Z",
+   "how": "Dinis: per-account vaults plus a small shared one, security's conditions except cl-8 key clean-up held and no vault keys in repos (events 9b3c6807, c084e315); record 2026-12-05__shared-maestro-vault-key revision 2"
   }
  ],
  "rule": "Dinis in cl-4.maestro's session, event f17eacf7, 2026-12-03T12:37:38Z (web, read at source): \"ok, so this is completely wrong and it means that our onboarding and setup guidance is still not correct ... basically each agent here needs to be cloning the main repos for that agent and continuing from there\". Setup steps are not decisions for him."

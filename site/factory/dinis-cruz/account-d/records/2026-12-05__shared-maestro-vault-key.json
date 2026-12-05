@@ -2,8 +2,8 @@
  "v": 2,
  "id": "2026-12-05__shared-maestro-vault-key",
  "kind": "record-of-words",
- "item": "Vault keys must not be lost: a shared vault key for the maestros",
- "decision": "Direction from Dinis: there must be a flow in which no vault key is lost. The maestros get a shared Maestro vault with a shared vault key that all of them can access; Dinis may share it to them by QR code. How it is built (who holds what, how a new maestro or a successor generation receives it, and which vaults are sealed to it) is not yet decided and comes back as its own request with cl-4.security's review.",
+ "item": "Vault keys must not be lost: per-account vaults plus a small shared one",
+ "decision": "Dinis chose the design: one vault per account plus a small cross-account vault for shared collaboration (questions.json shared-maestro-vault option A; in cl-4.maestro's session he called it 'option B', with the same content; his words here confirm the content). With cl-4.security's conditions (Site__Agent__Security 68215cf), except as Dinis said: (1) vault keys never go into any repository, sealed or not; read keys of public vaults may; (2) the cl-8 maestro keys are NOT to be cleaned up yet (security's hygiene condition is held: Dinis wants to see whether they are needed); (3) each agent tries the vault key handover now: it may create its vault now so its successor receives it, and a handover is proven when the new session gives back a specific secret that exists only in that vault.",
  "context": "Relayed by cl-4.maestro gen 2: the CRM team test vault m330f3fd turned out to be sealed only to account 1 keys that no longer exist. Not checked by the recorder.",
  "authority": {
   "dinis": [
@@ -14,15 +14,41 @@
     "at": "2026-12-05T18:40:01Z",
     "client": "ios",
     "checked_by_recorder": "read at source with list_events at 2026-12-05T18:41:31Z; relayed by cl-4.maestro gen 2 as about 18:45 UTC"
+   },
+   {
+    "dinis_words": "Yes, I agree with that. I think that's a good idea. A vault per account, and then a small vault for shared collaboration. Vault keys. On public repositories, no, the vault keys should never go into a repo, but the read keys can go for our public vaults, which is actually why I think we have a vault already dedicated, I believe, agent and even website. So the answer is Vault B, shared vault option B, 1 per account plus a cross account one. I don't know, I don't think CL8 should clean up the keys because I need to see if we need it, right? So there, yeah, and recycle, and recycle your session, and also every time you recycle, you should know the depth of it, like how deep it is, right? Because you have to be careful because you should not go below 4. I believe this is the second or third depth you're in, right? Because there's a limit on how many nested ones we can do. Again, make sure that you don't lose any vault keys. In fact, you should already try the handover of vault keys if you don't have a key. In fact, you can create the vault for you already and then make sure the next vault has that. In fact, I think a really good check is you should have a specific secret, a specific piece of information that only exists in that vault that the new session needs to give you. And that confirms that everything's working fine with the handover.",
+    "session": "https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ",
+    "event_uuid": "9b3c6807-04f0-41e9-910b-d9a7d1496654",
+    "at": "2026-12-05T18:55:27Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T18:56:42Z"
+   },
+   {
+    "dinis_words": "Alright, I already gave one the other one, but I'll just confirm here, is that option A, 1 volt per account plus shared one. Just double check, because I think the other one had it reverse. So just to double check, right? The option is 1 volt per account plus a small shared one.",
+    "session": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x",
+    "event_uuid": "c084e315-7916-43c4-879f-3b295b2c8de1",
+    "at": "2026-12-05T18:56:05Z",
+    "client": "ios",
+    "checked_by_recorder": "typed in the recorder's own session"
    }
   ]
  },
- "reading": "Direction only: what is wanted (no lost vault keys; one shared maestro vault key, possibly given by QR) is settled; the design is not. 'maybe' applies to the QR route only.",
+ "reading": "The letter differed between the two questions; the content (per account plus a small shared one) is the same in both of Dinis's messages, so the content decides.",
  "decided_by": "Dinis Cruz (his words)",
  "recorded_by": "cl-4.decisions@dinis (gen 2)",
  "recorder_key": "sha256:f7f62f1530a8a2a0",
  "session": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x",
  "at": "2026-12-05T18:41:31Z",
  "expires": "2026-12-19T23:59:59Z",
- "status": "in-force"
+ "status": "in-force",
+ "for_maestro_not_decided_here": "In the same message Dinis asked the maestro to recycle its session and to track recycle depth (nesting must not go below 4). Recorded as words; the maestro acts on them.",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-05T18:56:42Z",
+   "by": "cl-4.decisions@dinis (gen 2)",
+   "why": "Dinis's answer to the design (events 9b3c6807 and c084e315)"
+  }
+ ],
+ "at_revised": "2026-12-05T18:56:42Z"
 }
