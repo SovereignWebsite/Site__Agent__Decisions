@@ -1,0 +1,39 @@
+{
+ "v": 2,
+ "id": "2026-12-05__abp-p77-p79-p84-library-abp-repo",
+ "kind": "decision-words",
+ "item": "P77 vault name, P79 (rule S4), P84 (own session titles), the Library push, and a shared Site__Agent__ABP repository",
+ "decision": "yes",
+ "summary": "(1) P77: the cyber output vault is named 'cyber output vault' (his loose wording; abp picks the exact slug). (2) P79, standing rule S4 for same-id key swaps: in force, said in cl-6.abp's session. (3) P84: every agent sets its own session title: in force. (4) The Library's push allowance: yes, but the Library session's own check needs his words typed there. (5) A new repository, Site__Agent__ABP, holds the ABP rules for all sessions, and ABP agents, maestros, connectors and conductors keep checking and refining them. Creating it is a new repository: his direction is given here, and the creating step goes through infra/IaC with security's pass, or his click.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "The vault name, I don't know, call it something like we call, cyber output vault, something like that. Yeah, can you give that push allowance to the library? And yes, every agent should set his own session title, because or else how they can maintain it. This is what happens in the other one. And yes, the library push allowance, absolutely. Say yes. The edge should have his own session title, yes, because that's how. Sorry, I'm repeating because it stopped recording. Yes, so P79, of course, that needs to be captured. I agree with that. It's a great flow. The problem, actually, I just noticed that you don't have your repo here, right? So you need to also have a repo, which is your site_agent_ABP, which is a very important thing, and that's where you should be capturing all of the rules, including, for example, the ones you have here, which is why we want to make sure it's not just for this repo, for this particular project or session. This guidance you have here needs to be global across all of our sessions, and needs to be checked and double checked and continuously refined by all our ABP agents and maestros and connectors.",
+    "session": "https://claude.ai/code/session_016CrbJKpf6kzukiBSJjC1ZK",
+    "event_uuid": "6cdbba57-d70b-4345-ac44-b6b984891128",
+    "at": "2026-12-05T01:36:48Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T01:39:17Z",
+    "reading": "yes to P77 (name), P84, P79 (S4) and the Library push; a new shared ABP repository. 'The edge' is speech-to-text for 'each agent'."
+   },
+   {
+    "dinis_words": "and conductors.",
+    "session": "https://claude.ai/code/session_016CrbJKpf6kzukiBSJjC1ZK",
+    "event_uuid": "9e97166e-f503-4fe1-abd0-34ebf1c1b41b",
+    "at": "2026-12-05T01:36:59Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T01:39:17Z",
+    "reading": "completes the list of who refines the shared rules"
+   }
+  ]
+ },
+ "relayed_by": "cl-6.abp, as about 01:35Z (decisions.md at dev 69f1c10); at source 01:36:48Z and 01:36:59Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-05T01:39:17Z",
+ "expires": null,
+ "status": "in-force",
+ "revisions": []
+}
