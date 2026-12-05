@@ -43,3 +43,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-05T15:25Z  [2026-12-05__crm-cell-on-account-4](records/2026-12-05__crm-cell-on-account-4.json)  C12 settled by Dinis (event d3eb764c, 15:23:27Z): CRM cell on account 4, cl-4.crm.keeper the one keeper; C14 lead unchanged.
 - 2026-12-05T15:26Z  title set to protocol; helpers asked to do the same; now.md refreshed; hand-over due (context ~450k).
 - 2026-12-05T15:28Z  cl-4.sherpa first pass (Site__Agent__Sherpa 5c1f2e6): five unfiled asks, owners asked to file: U1-U4 from cl-4.crm.pm (Requests lane retention and removal route; shared team token org-dec00046; relay B org-dec00007; CRM spec page and /api/v1/crm.mjs), U5 from cl-4.crm.keeper (browser tests in .github/workflows/crm-tests.yml). No cl-4 Gmail or AWS area found.
+- 2026-12-05T15:30Z  U1, U3 and account 8 carried items to Dinis; U4 to cl-4.security, go on its agreement.

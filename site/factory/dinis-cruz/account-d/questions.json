@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-05T15:25:06Z",
+ "updated": "2026-12-05T15:30:43Z",
  "items": [
   {
    "id": "delegation",
@@ -74,6 +74,26 @@
    "what": "C13: AgileCell__Tool__CRM's ABP names only keeper and factory roles; its CLAUDE.md says the cell keeps board.json, backlog.json and now.md, but no role may change them (cl-4.crm.pm took the board, 03c4d51, on CLAUDE.md's word). Policy files are yours. Recommended: add a 'cell' role to that ABP allowing board.json, backlog.json, now.md, chronicle.md and cell.json, for the cell's agents by role.",
    "where": "this session",
    "say": "yes, add a cell role to AgileCell__Tool__CRM's ABP for board.json, backlog.json, now.md, chronicle.md and cell.json"
+  },
+  {
+   "id": "crm-requests-retention",
+   "what": "U1 (cl-4.crm.pm): how long the CRM Requests lane keeps each entry and how a person asks for removal. A legal choice about people's data. Options: a) 90 days, removal through the CRM's own Requests page (the 25 Nov proposal); b) another period or route; c) not yet, no real contact writes to the lane until decided. Note: the lane has no reader since crm.dev.a was archived. My recommendation: c) now, then a) once cl-4.counsel has read it.",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__CRM/blob/cbb1ebe/site/factory/dinis-cruz/account-cl-4/cl-4.crm.pm/decisions/requests/2026-12-05__crm-requests-lane-retention.json",
+   "where": "this session",
+   "say": "U1: a) 90 days, removal via the Requests page (or b) / c))"
+  },
+  {
+   "id": "crm-relay-b",
+   "what": "U3 (cl-4.crm.pm, was org-dec00007): the CRM Ask panel. a) keep pointing to SG/Vault, where sg.llm holds the key, caps and ledger (works today, no cost); b) a paid OpenRouter relay run outside the site, with you naming where it runs, who holds the key and the per-person cap. Money is yours. My recommendation: a) for now.",
+   "link": "https://github.com/SovereignWebsite/Site__Agent__CRM/blob/cbb1ebe/site/factory/dinis-cruz/account-cl-4/cl-4.crm.pm/decisions/requests/2026-12-05__crm-llm-relay-b.json",
+   "where": "this session",
+   "say": "U3: a) SG/Vault only for now (or b) with host, key holder and cap)"
+  },
+  {
+   "id": "crm-carried-from-cl-8",
+   "what": "Carried over from account 8's CRM cell now that it is on account 4 (cl-4.crm.conductor; detail to come from cl-4.crm.email and cl-4.crm.vault-share): (1b) g.maestro's key; (2) which vault vault-share checks sharing on (the WebSummit vault holds real contacts); (3) one key per agent across repositories; (4b) yes or no to browser-share-e2e in .github/workflows/crm-tests.yml (.github needs your yes; I support it: tests only); (5) the CRM's sender mailbox, one of your four email items (agent@riskmandate.ai is only the public contact route). All touch keys, real contacts, .github or mail, so they are yours.",
+   "where": "this session",
+   "say": "one line per point, e.g. '4b yes' ; '2: use a test vault, not WebSummit'"
   }
  ],
  "closed": [
