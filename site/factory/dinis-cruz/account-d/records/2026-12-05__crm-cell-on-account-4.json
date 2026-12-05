@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "id": "2026-12-05__crm-cell-on-account-4",
+ "kind": "record-of-words",
+ "item": "C12: one keeper for the CRM; the CRM cell moves from account 8 to account 4",
+ "decision": "The CRM cell sits only on account 4; cl-4.crm.keeper is the CRM's one keeper on Site__Tool__CRM dev (option B of C12). Account 8's CRM roles stand down or hand their work to the account 4 cell on work/ branches, through cl-4.maestro and cl-4.conductor.crm. cell.json lead stays cl-4.crm.keeper (C14).",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, move the CRM cell from cl-8 to here and do you have a good picture of all current maestros and their status?",
+    "session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo",
+    "event_uuid": "d3eb764c-7c80-4daa-ae64-748d768d060d",
+    "at": "2026-12-05T15:23:27Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T15:25Z; relayed by cl-4.maestro as about 15:22 UTC"
+   }
+  ]
+ },
+ "reading": "Dinis did not answer C12 by letter; moving the cell to account 4 leaves account 4's keeper as the one keeper. My recommendation had been A; his words decide B.",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-4.decisions@dinis",
+ "recorder_key": "sha256:1bf9c31a50dbfff1",
+ "session": "https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q",
+ "at": "2026-12-05T15:25:06Z",
+ "expires": "2026-12-12T23:59:59Z",
+ "status": "in-force"
+}
