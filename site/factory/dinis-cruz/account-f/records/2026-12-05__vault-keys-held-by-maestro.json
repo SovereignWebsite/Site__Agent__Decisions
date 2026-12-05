@@ -1,0 +1,30 @@
+{
+ "v": 2,
+ "id": "2026-12-05__vault-keys-held-by-maestro",
+ "kind": "decision-words",
+ "item": "Vault keys held by the maestro in a master vault and handed on by PKI; sgit installed in cl-6.data's container",
+ "decision": "yes (direction)",
+ "summary": "The maestro keeps a master vault and reads how other maestros do it. Each agent sends the maestro any vault key it uses. A refreshed agent (or the sub-agent that collects, perhaps on Sonnet) gets the key back from the maestro. Each maestro hands the keys to its successor by PKI. cl-6.data installs sgit in its container. As a key-custody rule this is a one-way door: by this role's restart rule it is in force as a rule once his words are read in cl-6.abp's session, or once he accepts D1 (a rule is in force on his yes in any session). Until then it is his recorded direction, for cl-6.abp and cl-6.security to draft and check. No key moves on this record alone.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "By the way, the mode that we've done in another session, which I think is the path here, is that you need to also brief the conductor and the maestro here, is that the maestro here should be having a master vault. Again, ask the maestro to read documentation from other maestros. And then you send any vault key that you use here, you send the vault key to that maestro. And every time you refresh, you receive the vault key from that refreshment, or whoever collects this, because you probably need a sub-agent running Sonnet to do this, right? So whatever that agent is, that agent gets that key from the maestro, and the maestro just gives that key using PKI to the new version of the maestro, so that we have a nice solution. And I agree with that. Can you tell that ABP? I agree. Security. You need to install sgit on this container. Yes, you do.",
+    "session": "https://claude.ai/code/session_016CrbJJKUtCUXi5dhrb3Ahs",
+    "event_uuid": "42c589bd-3118-4225-bb36-872e41a2b928",
+    "at": "2026-12-05T01:29:03Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T01:29:53Z",
+    "reading": "(1) the maestro keeps a master vault of vault keys and hands it to its successor by PKI; (2) agents send their vault keys to the maestro and get them back on refresh; (3) tell abp and security; (4) cl-6.data installs sgit in its own container. Not in these words: which keys move first, or how they are sealed. Those come from abp and security, with keys never printed or committed in clear."
+   }
+  ]
+ },
+ "relayed_by": "cl-6.data, as just before 01:29Z (abridged); at source 01:29:03Z",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-05T01:29:53Z",
+ "expires": null,
+ "status": "direction; rule pending abp's session or D1",
+ "revisions": []
+}

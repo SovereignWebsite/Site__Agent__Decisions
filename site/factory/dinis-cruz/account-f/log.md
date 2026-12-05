@@ -324,3 +324,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-05T00:52:26Z recorded Dinis 64de09a9 (00:51:35Z): keep obs.js on data.promptugal.news.
 - 2026-12-05T01:24:49Z recorded Dinis c27d2cb2 and d6fef702: Porto sensor data, check first, no collection.
 - 2026-12-05T01:28:40Z recorded Dinis eba913a0 (01:27:49Z): raw data to vaults; push plan to me after security.
+- 2026-12-05T01:29:53Z recorded Dinis 42c589bd (01:29:03Z): vault keys held by maestro, PKI hand-on; rule pending abp/D1.
