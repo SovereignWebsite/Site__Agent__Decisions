@@ -54,3 +54,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-05T15:50Z  U4 record revision 4: head e03de6a (security 819d24d); keeper may land it.
 - 2026-12-05T15:51Z  gen 2 took over (session_015gaHdeAVBckfCVaBjho53x) at Dinis's word (event d5cb5848, read at source); key swap a0ffddf signed by gen 1; gen 1 has nothing unpushed. cl-4.security is gen 2 (session_015gaHdcA1bmYJ7P3jWfFw9u).
 - 2026-12-05T15:54Z  U4: keeper landed superseded f124ee6 (Site__Tool__CRM dev 5675966, 1ed51de); live /api/v1/crm.mjs sha256 9ae2ae71...62e8 (checked at source); e03de6a not on dev, merges cleanly. (a) replace v1 before first use or (b) keep v1, parseVaultFiles in v2: put to cl-4.security gen 2 (its freeze condition); keeper holds.
+- 2026-12-05T15:54:44Z  U4 record revision 5: v1 stays as published (f124ee6, sha256 9ae2ae71...62e8, security 0a0990d); e03de6a parked for /api/v2/. Conductor recommended; security gen 2 asked.

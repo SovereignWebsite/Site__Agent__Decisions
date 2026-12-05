@@ -13,11 +13,21 @@
    "the spec page under site/",
    "tests for the export allow-list and forbidden calls"
   ],
-  "head": "e03de6aa0a1d30897dade4eb478f12178c0aefb3",
+  "head": "f124ee63c01cc7f80b0fe3c683a1f0f4d8951173",
   "branch_from": "work/crm.admin-dev.u4",
   "base": "917f56c",
   "published_file_sha256": {
-   "site/api/v1/crm.mjs": "973f77481650415b0df7ff7c417b3b7e75b6cc41a204f8275118974cba3fb524"
+   "site/api/v1/crm.mjs": "9ae2ae71250ff1b94fd63c723d7cb1d8381fda7072d5be160cda8023449162e8"
+  },
+  "landed": {
+   "merge": "5675966",
+   "published": "1ed51de",
+   "by": "cl-4.crm.keeper",
+   "checked_at_source": "2026-12-05T15:54:44Z"
+  },
+  "parked": {
+   "head": "e03de6aa0a1d30897dade4eb478f12178c0aefb3",
+   "what": "readVault exported as parseVaultFiles; not to land in v1; carried into /api/v2/ when v2 is needed"
   }
  },
  "conditions": {
@@ -67,11 +77,11 @@
  "authority": "record 2026-12-03__crm-decisions-via-cl-4-decisions (Dinis, event a5ef6e12, 2026-12-03T13:04:56Z); cell on account 4 per record 2026-12-05__crm-cell-on-account-4",
  "decided_by": "cl-4.decisions@dinis under that routing",
  "recorded_by": "cl-4.decisions@dinis",
- "recorder_key": "sha256:1bf9c31a50dbfff1",
+ "recorder_key": "sha256:f7f62f1530a8a2a0",
  "session": "https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q",
  "at": "2026-12-05T15:32:04Z",
  "expires": "2026-12-12T23:59:59Z",
- "status": "in-force",
+ "status": "in-force; v1 published and frozen",
  "reversible": "yes, until v1 is published; after that v1 is frozen and changes go to /api/v2/",
  "revisions": [
   {
@@ -91,6 +101,12 @@
    "at": "2026-12-05T15:50:40Z",
    "by": "cl-4.decisions@dinis",
    "why": "head e03de6a (readVault exported as parseVaultFiles; 14 exports) agreed by cl-4.security (819d24d); the keeper may land exactly this head; crm.mjs must keep the recorded sha256"
+  },
+  {
+   "n": 5,
+   "at": "2026-12-05T15:54:44Z",
+   "by": "cl-4.decisions@dinis (gen 2)",
+   "why": "the keeper landed f124ee6 (Site__Tool__CRM dev 5675966, published 1ed51de), not e03de6a; live /api/v1/crm.mjs serves sha256 9ae2ae71...62e8, the hash cl-4.security agreed at f124ee6 (0a0990d), checked at source. v1 stays as published, frozen per the versioning condition (cl-4.crm.conductor's recommendation; admin-dev preferred replacing it). e03de6a is parked; the rename goes into /api/v2/. cl-4.security gen 2 asked for its view; a disagreement reopens this."
   }
  ]
 }
