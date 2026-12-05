@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T12:15:00Z",
+ "updated": "2026-12-05T12:18:00Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -886,6 +886,16 @@
    "answer_to": "cl-8.decisions, then cl-8.padel.conductor and cl-8.maestro",
    "status": "for Dinis",
    "at": "2026-12-05T12:15:00Z"
+  },
+  {
+   "id": "f0014-makers-own-consent",
+   "from": "cl-8.counsel gen 6, opinion Site__Agent__Counsel 013b641 (agree with conditions); material",
+   "what": "records/2026-12-05__f0014-makers-named-voice.json holds Dinis's 'Name [the two makers]'. Counsel: that is the owner's go-ahead, not each private person's own consent. Until confirmed, the makers are named by role only; naming covers name and credit only, and comes down on request.",
+   "ask_dinis": "For each of the two F-0014 makers, confirm either (a) they agreed to be named for this work (their words, verbatim), or (b) they already credit themselves publicly for this work under that name (give the URL). Best said in the F-0014 lead's session: https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
+   "recommendation": "as counsel",
+   "answer_to": "cl-8.decisions, then cl-8.services.visualisation and counsel",
+   "status": "for Dinis",
+   "at": "2026-12-05T12:18:00Z"
   }
  ]
 }
