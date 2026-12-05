@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T11:56:00Z",
+ "updated": "2026-12-05T12:05:00Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -856,6 +856,16 @@
    "status": "answered",
    "at": "2026-12-05T11:30:00Z",
    "answer": "b, Site__Delivery__F-NNNN-<Name>, 'use site for now' (Dinis, maestro gen 11's session, 11:49:18Z, event f50086a8); records/2026-12-05__studio-yes-repo-naming-f0013-leave.json"
+  },
+  {
+   "id": "delivery-repos-scanner",
+   "from": "cl-8.maestro gen 12, 12:02Z, for cl-8.factory gen 6 (session_015gaHdd2HndnXQN854PZtmJ); material",
+   "what": "IaC branch work/cl-8.factory-delivery-repos f899d5f (signed) creates Site__Delivery__F-0012..F-0015 under records/2026-12-05__studio-yes-repo-naming-f0013-leave.json. The leak scanner flags the long repository names as high-entropy (3 hits each in org/external-pages.json and policy/abp.json). No signed record or policy covers allowlisting strings in the scanner; changing a security check is not mine to decide. Factory's own scanner change was refused by the permission check (undermining oversight). A PR and merge need Dinis's word either way (policy paths, as PR #8).",
+   "ask_dinis": "For the four delivery repos: a) allowlist those exact repository names in the scanner, b) a narrower scanner rule, or c) merge with the check red? Say it in cl-8.factory's session: https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ",
+   "recommendation": "none from me; (a) is the narrowest change. cl-8.security may give an opinion first.",
+   "answer_to": "cl-8.decisions, then cl-8.factory and cl-8.maestro",
+   "status": "for Dinis",
+   "at": "2026-12-05T12:05:00Z"
   }
  ]
 }
