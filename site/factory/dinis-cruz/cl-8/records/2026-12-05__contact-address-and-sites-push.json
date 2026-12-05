@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-05__contact-address-and-sites-push",
+ "kind": "instruction",
+ "item": "(1) Contact email on the sites goes to agent@riskmandate.ai, the only monitored and wired address, for now as the contact-us address; capture it at the top of instructions. (2) Yes: cl-8.sites.conductor may push to the four site repositories.",
+ "detail": [
+  "Four repositories: SovereignWebsite/SovereignWebsite__Website (sovereignwebsite.ai), SovereignWebsite__Org, SovereignWebsite__Hub, Site__Services__Agencies (questions.json sites-repo-push, now answered).",
+  "Push is to dev. Live changes per site still at Dinis's yes (records/2026-12-05__sites-cell.json and the cell's brief); not widened here.",
+  "'For now': the contact address may change; a later word from Dinis replaces this.",
+  "Captured, as reported: Site__Agent__Maestro CLAUDE.md dc16661; sites role.md 4e28b1e. Said in the sites conductor's own session, and the four repositories were attached there at 11:47Z (read in its transcript)."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "So the email should go to agent@riskmandate.ai because that's the only address that we currently have monitored and wired. That should actually be captured somewhere as in the top of instructions. For now, could be to contact us. Yes, push access to the 4 websites. I think some of them might need. I think all of them are set up actually. Those, so you should be able to make those changes.",
+    "session": "https://claude.ai/code/session_015gaHdaytd2ZwrCPMEdntuc",
+    "event_uuid": "5f61d70d-7537-4ed7-b6f0-9e50c7082c88",
+    "at": "2026-12-05T11:47:38Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T11:52Z"
+   }
+  ],
+  "note": "Said in cl-8.sites.conductor's own session: his instruction to it directly."
+ },
+ "requested_by": "cl-8.maestro gen 11, 11:49Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:aa043e74731e0633",
+ "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
+ "at": "2026-12-05T11:52:00Z",
+ "status": "in-force"
+}

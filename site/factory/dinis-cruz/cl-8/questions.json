@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T11:30:00Z",
+ "updated": "2026-12-05T11:52:00Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -842,8 +842,9 @@
    "ask_dinis": "Yes or no, said in cl-8.sites.conductor's own session (https://claude.ai/code/session_015gaHdaytd2ZwrCPMEdntuc): may it push to dev in those four repositories?",
    "recommendation": "none from me",
    "answer_to": "cl-8.decisions, then cl-8.sites.conductor",
-   "status": "for Dinis",
-   "at": "2026-12-05T11:25:00Z"
+   "status": "answered",
+   "at": "2026-12-05T11:25:00Z",
+   "answer": "Yes (Dinis, sites conductor's session, 11:47:38Z, event 5f61d70d); records/2026-12-05__contact-address-and-sites-push.json"
   },
   {
    "id": "delivery-repo-naming",
