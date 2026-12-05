@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "id": "2026-12-05__production-studio-site",
+ "kind": "instruction",
+ "item": "Build a production studio site with a feedback lane showing every project and deliverable, its phase, wrap-up and end state; map per deliverable its website, repo, look and definition of done; changes after delivery are the next version",
+ "detail": [
+  "Every deliverable is closed with an end state ('the moment you get paid'); phases are locked in and worked in order.",
+  "Per deliverable, mapped: what the website has, what the repo has, what it looks like, what done looks like.",
+  "More changes after delivery go to the next version.",
+  "Brief: Site__Agent__Maestro a8d2bb2 (maestro gen 10's reading: build on Site__Factory /pipeline/; sites cell helps). Owner services cell (as reported).",
+  "F-0013 incident rule stands: Dinis's words and private remarks never on public pages; nothing public before his yes on the exact version."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "And since we have multiple views now, which is great, we also need a site with a feedback lane, that like a production studio site, that I can see where all the projects are. I can see the deliverables, I can see the wrap up, because we also need to wrap this up, right? So it's very critical that we also close them, and they have an end state. So and where we track where phase are you in of that deliverable, and then we work to the next one, because they are locked in, right? And it's the power of the thing, right? So we also need to map out, what does that website has, what does the repo has, what does it look like, what does done look like, right? And that's very important, because even if we have multiple things, we do need to do a deliverable, because that's almost the moment you get paid, right? And then more changes going to the next version, right? That's fine.",
+    "session": "https://claude.ai/code/session_015gaHddiUFxstPbF6ZtXsTS",
+    "event_uuid": "bf5cf5c0-2052-4578-b99a-ae4099249c26",
+    "at": "2026-12-05T11:20:47Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T11:24Z"
+   }
+  ],
+  "note": "His words in another session: in force as his instruction; for agents bound to five signed opinions it is material (records/README.md, afab420)."
+ },
+ "requested_by": "cl-8.maestro gen 10, 11:21Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:aa043e74731e0633",
+ "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
+ "at": "2026-12-05T11:24:00Z",
+ "status": "in-force"
+}
