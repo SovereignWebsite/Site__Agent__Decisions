@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-05__studio-yes-repo-naming-f0013-leave",
+ "kind": "instruction",
+ "item": "(1) Production studio proposal: go ahead. (2) Delivery repositories are named with 'Site' for now: Site__Delivery__F-NNNN-<Name> (option b of delivery-repo-naming). (3) F-0013 history: leave it, no rewrite.",
+ "detail": [
+  "Read in context of the maestro's open asks at that moment (its session status before 11:49Z: studio proposal yes or changes; repo naming a or b; F-0013 history rewrite yes or leave). 'Go ahead' is read as the studio proposal (Site__Factory dev c735604, pipeline gen 2); 'use site' as option b; 'leave it' as no history rewrite.",
+  "Repositories still created in SovereignWeb-Site by cl-8.factory (the IaC writer), as proposed; 'for now' means this may change.",
+  "F-0015: he says he has already answered its questions (in cl-8.services.sgsend's session); not read by me, not recorded here. F-0014's four questions: he will look at them.",
+  "The F-0013 incident rule stands for public pages (no private remarks published); 'leave it' covers the git history only."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "So go ahead. I think it should be the repo name is an interesting one, because yes, use site for now, because it implies there's a website for it. So use site. That's fine. No, it's fine. What, private remarks? There's nothing here that I'd say is private anyway, I think. So it's just fine, leave it. And I already asked the 3 questions. And I'll look at the F14 4 questions.",
+    "session": "https://claude.ai/code/session_015gaHda4X9yGgV1LiWZvAWs",
+    "event_uuid": "f50086a8-d7cf-437b-8da6-ddf511b5bbbb",
+    "at": "2026-12-05T11:49:18Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T11:56Z"
+   }
+  ],
+  "note": "Said in cl-8.maestro gen 11's session; for agents bound to five signed opinions it is material (records/README.md)."
+ },
+ "requested_by": "cl-8.maestro gen 11, 11:50Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:aa043e74731e0633",
+ "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
+ "at": "2026-12-05T11:56:00Z",
+ "status": "in-force"
+}

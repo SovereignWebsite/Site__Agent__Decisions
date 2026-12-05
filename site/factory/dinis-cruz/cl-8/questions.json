@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T11:52:00Z",
+ "updated": "2026-12-05T11:56:00Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -853,8 +853,9 @@
    "ask_dinis": "a) Delivery__F-NNNN__<slug> or b) Site__Delivery__F-NNNN-<Name>, in SovereignWeb-Site, created by cl-8.factory (the IaC writer)? Or other.",
    "recommendation": "none from me",
    "answer_to": "cl-8.decisions, then cl-8.services.conductor and cl-8.factory",
-   "status": "for Dinis",
-   "at": "2026-12-05T11:30:00Z"
+   "status": "answered",
+   "at": "2026-12-05T11:30:00Z",
+   "answer": "b, Site__Delivery__F-NNNN-<Name>, 'use site for now' (Dinis, maestro gen 11's session, 11:49:18Z, event f50086a8); records/2026-12-05__studio-yes-repo-naming-f0013-leave.json"
   }
  ]
 }
