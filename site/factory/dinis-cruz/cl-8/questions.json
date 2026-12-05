@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T11:25:00Z",
+ "updated": "2026-12-05T11:30:00Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -844,6 +844,16 @@
    "answer_to": "cl-8.decisions, then cl-8.sites.conductor",
    "status": "for Dinis",
    "at": "2026-12-05T11:25:00Z"
+  },
+  {
+   "id": "delivery-repo-naming",
+   "from": "cl-8.services.conductor gen 4 via cl-8.maestro gen 10, 11:28Z; material; Site__Agent__Conductor services/deliverable-repos.md section 5 (open since 4 Dec)",
+   "what": "Every deliverable is a GitHub repo (records/2026-12-05__summit-visualisation-delivery.json). Who creates them, where, and the name pattern are open. Proposals: in SovereignWeb-Site, Delivery__F-NNNN__<slug> (the leads) or Site__Delivery__F-NNNN-<Name> (cl-8.factory gen 6). Creating repositories in an organisation is not mine to decide.",
+   "ask_dinis": "a) Delivery__F-NNNN__<slug> or b) Site__Delivery__F-NNNN-<Name>, in SovereignWeb-Site, created by cl-8.factory (the IaC writer)? Or other.",
+   "recommendation": "none from me",
+   "answer_to": "cl-8.decisions, then cl-8.services.conductor and cl-8.factory",
+   "status": "for Dinis",
+   "at": "2026-12-05T11:30:00Z"
   }
  ]
 }
