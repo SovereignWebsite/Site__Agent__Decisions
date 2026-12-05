@@ -52,3 +52,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-05T15:49Z  U4 candidate head e03de6aa0a1d30897dade4eb478f12178c0aefb3 (Site__Tool__CRM work/crm.admin-dev.u4, on dev 917f56c, 3 commits; readVault exported as parseVaultFiles; site/api/v1/crm.mjs sha256 973f7748...). Waits on cl-4.security's re-read before the record names it.
 - 2026-12-05T15:50Z  recycle: Dinis, event d5cb5848, 15:45:49Z (read at source). Successor gen 2 session_015gaHdeAVBckfCVaBjho53x. now.md, restart.md, agent.json updated; key swap follows when gen 2 sends its public key.
 - 2026-12-05T15:50Z  U4 record revision 4: head e03de6a (security 819d24d); keeper may land it.
+- 2026-12-05T15:51Z  gen 2 took over (session_015gaHdeAVBckfCVaBjho53x) at Dinis's word (event d5cb5848, read at source); key swap a0ffddf signed by gen 1; gen 1 has nothing unpushed. cl-4.security is gen 2 (session_015gaHdcA1bmYJ7P3jWfFw9u).

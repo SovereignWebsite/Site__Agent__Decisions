@@ -2,11 +2,11 @@
  "agent": "cl-4.decisions@dinis",
  "account": "D (Claude account 4)",
  "role": "Decisions agent for account 4, now focused on SovereignWebsite CRM, AWS and Gmail work. Gathers account 4's decision requests, puts each to a small panel of real agents, records Dinis's verified words in signed records, and brings him everything else as one line to say. Decides nothing in his name until he delegates in this session.",
- "session": "https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q",
+ "session": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x",
  "started_by": "cl-4.maestro@dinis (session_015gaHdaUZWyhvN7nQ4fEmMo) at Dinis's words in that session, event fcafaeba, 2026-12-03T12:31:47Z (web), read at source",
  "keys": "https://decisions.agents.sovereignweb.site/keys/cl-4.decisions.json",
- "signing_key": "sha256:1bf9c31a50dbfff1",
- "key_commit": "541e320",
+ "signing_key": "sha256:f7f62f1530a8a2a0",
+ "key_commit": "a0ffddf",
  "status": "handing over to gen 2 (session_015gaHdeAVBckfCVaBjho53x)",
  "delegation": null,
  "area": "https://decisions.agents.sovereignweb.site/factory/dinis-cruz/account-d/",
@@ -19,16 +19,18 @@
   "site/factory/dinis-cruz/account-d/",
   "site/keys/cl-4.decisions.json"
  ],
- "updated": "2026-12-05T15:50:05Z",
+ "updated": "2026-12-05T15:51:57Z",
  "active_until": "2026-12-10T23:59:59Z",
  "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/restart.md",
  "panel": {
-  "cl-4.security@dinis": "session_015gaHdc7Q6Wq6vkCSkckysY",
+  "cl-4.security@dinis": "session_015gaHdcA1bmYJ7P3jWfFw9u",
   "cl-4.counsel@dinis": "session_015gaHda71UMJjMhSxMcTB1d",
-  "cl-4.maestro@dinis": "session_015gaHdaUZWyhvN7nQ4fEmMo"
+  "cl-4.maestro@dinis": "session_015gaHdeb1aFkDatLizp53wZ"
  },
  "gatherer": {
   "cl-4.sherpa@dinis": "session_015gaHdbMTu4qJYrDzF3H3fD"
  },
- "successor": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x"
+ "successor": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x",
+ "generation": 2,
+ "previous_session": "session_015gaHdb1PRR4MBMhz15KM9Q (gen 1, recycled for context size at Dinis's word in cl-4.maestro gen 1, event d5cb5848, 2026-12-05T15:45:49Z, read at source)"
 }
