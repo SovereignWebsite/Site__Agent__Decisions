@@ -1,0 +1,33 @@
+{
+ "v": 2,
+ "id": "2026-12-05__sites-cell",
+ "kind": "instruction",
+ "item": "Start a sites team (agile cell) that rebuilds sovereignwebsite.ai, sovereignwebsite.org, the Factory site, the hub and the service-positioning sites, on a loop until the job is good",
+ "detail": [
+  "Purpose: start selling the services; show the strong work (padel, CV materials, videos, PrompTugal) that the main sites do not show today.",
+  "Sites named: sovereignwebsite.ai, sovereignwebsite.org, the new Factory site, the hub, and sites positioning the services for service companies (as done for video and design studios).",
+  "'Prompt to Gal' in the transcript is read as PrompTugal (speech to text); 'paddle' as padel.",
+  "Started by cl-8.maestro gen 9: cl-8.sites.conductor gen 1, session_015gaHdaytd2ZwrCPMEdntuc (as reported; brief Site__Agent__Maestro eda28a7).",
+  "Repository access for the new cell comes to decisions first under records/2026-12-03__role-repo-attach-rule.json; anything outside that goes to Dinis."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "https://sovereignwebsite.ai\n\nhttps://sovereignwebsite.org\nCan you also start a team? This is I think we should already have an agile cell for this, that really basically cleans up this website and the new one for the factory and the hub, because ironically they look the worst now of all our websites, and we have so powerful websites now, from the paddle stuff, from the CV stuff, like the materials, the videos. We have some really, really good materials that doesn't show up on those websites, right? And the hub is literally looks like an amateur website. So let's really go to town, because I want to start selling the services. So I want to have this basically these sites, including, for example, the site for that positions us for the service companies, like we did for the video, for the design studios. We need to have some really, really powerful sites. So can you also start them on a loop until we really get a good job on it? It includes things like Prompt to Gal, because they are something, the stuff that we create. It's a great demo of everything we do.",
+    "session": "https://claude.ai/code/session_015gaHdea23VXAc4HqXZWMDB",
+    "event_uuid": "b5f1fe8b-29bd-46b5-ad43-2fe4bacf1943",
+    "at": "2026-12-05T11:06:22Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T11:07:37Z"
+   }
+  ]
+ },
+ "requested_by": "cl-8.maestro gen 9, 11:07Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:b694bf190c405b7e",
+ "session": "https://claude.ai/code/session_015gaHdcP98sBPdLw9oCwboL",
+ "at": "2026-12-05T11:07:37Z",
+ "status": "in-force"
+}
