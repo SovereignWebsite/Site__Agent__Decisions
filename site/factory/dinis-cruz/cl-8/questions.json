@@ -1,6 +1,6 @@
 {
  "about": "Open decision requests for Dinis from cl-8, kept by cl-8.decisions@dinis. Each has the question, the options as the asker gave them and where to answer. Recommendations only where the asker made one. Only Dinis decides; I record his words.",
- "updated": "2026-12-05T01:23:29Z",
+ "updated": "2026-12-05T10:57:33Z",
  "items": [
   {
    "id": "newsroom-redirects",
@@ -824,6 +824,16 @@
    "answer_to": "cl-8.decisions, then cl-8.send.conductor gen 3",
    "status": "for Dinis",
    "at": "2026-12-05T01:23:29Z"
+  },
+  {
+   "id": "audiogenius-subject-consent",
+   "from": "cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2), 10:57Z, material",
+   "what": "F-0013 (Audio Genius promotional reel) is built around a real private person's story. Anything new about them (story, face, voice) needs their consent, recorded through Dinis, before use. Flagged to cl-8.counsel by the conductor.",
+   "ask_dinis": "Has the person consented, and to what (story, face, voice)? Please record their consent, or say what may be used without it.",
+   "recommendation": "none from me; until recorded, the delivery lead uses nothing new about the person.",
+   "answer_to": "cl-8.decisions, then cl-8.services.conductor gen 4 and cl-8.services.audiogenius",
+   "status": "for Dinis",
+   "at": "2026-12-05T10:57:33Z"
   }
  ]
 }
