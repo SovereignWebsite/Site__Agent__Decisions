@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-05__sgsend-go-to-market-delivery",
+ "kind": "instruction",
+ "item": "Start a new deliverable and its own session capturing SG/Send's existing features and capabilities, and what people can buy today, for going to market",
+ "detail": [
+  "Method: use SG/Send in action with the token the cl-8 environment already has (by name only; never printed or written).",
+  "Scope: what exists and what can be bought today, from the live site and product, each claim with its source; nothing invented (CLAUDE.md: no invented fact, price or customer). The new website comes later.",
+  "Delivery is a GitHub repo (records/2026-12-05__summit-visualisation-delivery.json).",
+  "Demo material is test material only: no real keys, no private data, no private persons.",
+  "Nothing public before Dinis's yes on the exact version.",
+  "Brief: Site__Agent__Maestro 912092f (maestro gen 10, read in its session transcript). Runs in the services cell under cl-8.services.conductor gen 4; facts checked with cl-8.send.conductor."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "Alright, next, can you create an another deliverable, another session for the work that we've been doing, well, actually for the features and the capabilities that we already have at sgsend, and you can use the token that you have here to see how everything works in action, because I'm already using it almost every day now. In fact, you can see we use it here all the time to communicate with an agent. So I want to go to market with that, and we're going to have a new website soon, but let's first capture what already exists and what people can already buy today.\n\nhttps://dev.send.sgraph.ai/en-gb/",
+    "session": "https://claude.ai/code/session_015gaHddiUFxstPbF6ZtXsTS",
+    "event_uuid": "224af80c-3a71-4959-b81e-e4a69a75ebbf",
+    "at": "2026-12-05T11:18:53Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-05T11:22Z"
+   }
+  ],
+  "note": "His words in another session: in force as his instruction; for agents bound to five signed opinions it is material (records/README.md, afab420)."
+ },
+ "requested_by": "cl-8.maestro gen 10, 11:20Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:aa043e74731e0633",
+ "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
+ "at": "2026-12-05T11:22:30Z",
+ "status": "in-force"
+}
