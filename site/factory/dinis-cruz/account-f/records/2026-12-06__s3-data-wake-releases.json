@@ -1,0 +1,23 @@
+{
+ "v": 2,
+ "id": "2026-12-06__s3-data-wake-releases",
+ "kind": "s3-approval",
+ "item": "Three data-only wake commits on PrompTugal__News__Data dev by cl-6.data: c0570cc (5 Dec 18:13Z), eb74e7e (6 Dec 07:14Z), 63563a7 (6 Dec 18:13Z)",
+ "decision": "approved under S3, after the fact, as reported",
+ "follows": [
+  "records/2026-12-04__p83-dados-past-disallow.json (base-gov-pt reads)",
+  "records/2026-12-02__realtime-mode-direction.json and the scheduled wake of cl-6.conductor, set at his word to start the agents and their wakes (stored prompt, as cl-6.data reports; I have not read it)"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "none for these commits: by practice data commits do not go to security; the code they ran was passed before release (base-gov-pt 74f8e43, pacing 134f6f7, events-pt 6fbf5a1 and 5ca8ae5, eurostat-tourism ae8fe2f), as cl-6.data reports"
+ },
+ "note": "Everything here is cl-6.data's report; the recorder has no read access to News__Data and has not checked the commits. Approved because they follow his direction and change only data/ and src/status, add no source, host or private data, and withhold contract object text. Not covered: any new source, host or code change; the base-gov-pt history (S-2026-12-05-a), which is his. Next time the release request comes before the release.",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-06T18:16:48Z",
+ "expires": null,
+ "status": "in-force (released)"
+}
