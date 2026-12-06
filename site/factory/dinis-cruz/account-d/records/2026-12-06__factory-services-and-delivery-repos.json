@@ -1,0 +1,44 @@
+{
+ "v": 2,
+ "id": "2026-12-06__factory-services-and-delivery-repos",
+ "kind": "record-of-words",
+ "item": "Factory: services team, delivery repositories, F-0016, factory signing key",
+ "decision": "(1) A cl-4 services team, led by a services conductor started by cl-4.maestro, takes over the Factory pipeline; a counterpart on another account to coordinate with. (2) Create the Site__Delivery repositories, one at a time, and move each delivery's work into its own repository rather than leaving it where it is now. (3) A new delivery F-0016, 'streaming comedy movies' (the video made with ChatGPT on the other side). (4) For now the factory signing key is not used; Dinis adds it later.",
+ "reading": "On F-0004, F-0005 and F-0011 Dinis thought aloud ('might have been too mixed ... let's now not change ... we could rename ... Actually, don't, because we could always delete it'): read as no rename or change to them now, not as a decision about their future. These words were given first in cl-4.crm.conductor's session by mistake (see record 2026-12-06__wrong-session-rule); they are carried out by cl-4.maestro and its services conductor.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yes, start the CL4 services team. It also should also have one on the other account, because you now need to start coordinating this. And in fact, a good set of actions to do, kind of one at a time, is the creation of those repos and the move into the delivery repos, all of the work that was done for them, right? So the work should not be inside their current locations. The work should literally be inside the bit, although I think here, when I look at that F4, 5, and 11, that might have been too mixed, because the delivery, again, we can do some reviews, right? Again, we don't need crazy amount of deliveries there. And but don't, I guess, let's now not change the let me think about this. Actually, we could rename, this. Actually, don't, because we could always delete it. That's fine. So, but let's start creating those repos. And I also need one for a piece of work I'm doing with ChatGPT, where I need a new delivery which could be probably the F0016, which is a delivery vault for the creation of streaming top comedy. Actually, streaming comedy movies, you can call that. So that's the video that we're creating on the other side.",
+    "session": "https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB",
+    "event_uuid": "60c93d5d-bc69-4833-8711-ef274889fbe7",
+    "at": "2026-12-06T03:38:25Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-06T03:43:42Z"
+   },
+   {
+    "dinis_words": "Yes, for now, let's not use the factory signing key. I'll add it later.",
+    "session": "https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB",
+    "event_uuid": "ff44c256-035d-45f4-9e81-7449f6c421f2",
+    "at": "2026-12-06T03:38:48Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-06T03:43:42Z"
+   },
+   {
+    "dinis_words": "Yes, start that conductor. And then that's the one that takes over the pipeline and all of those things. Correct.",
+    "session": "https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi",
+    "event_uuid": "948bb063-f241-4be0-ab35-f64488c43370",
+    "at": "2026-12-06T03:41:52Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-06T03:43:42Z"
+   }
+  ]
+ },
+ "done_by_others": "Reported, not checked by the recorder: cl-4.services.conductor gen 1 started by cl-4.maestro gen 3 (session_015gaHdb3HmLGC89s6FhSJmR, its get_session shown in the maestro's transcript); five delivery repositories (F-0012 to F-0016) created by cl-4.infra at Dinis's yes in its own session (SovereignWebsite__IaC dev 0ec51dc, Org apply run 47604485326), Pages off.",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-4.decisions@dinis (gen 2)",
+ "recorder_key": "sha256:f7f62f1530a8a2a0",
+ "session": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x",
+ "at": "2026-12-06T03:43:42Z",
+ "expires": "2027-01-06T23:59:59Z",
+ "status": "in-force"
+}
