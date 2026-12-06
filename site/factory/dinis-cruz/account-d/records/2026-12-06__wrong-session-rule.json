@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "id": "2026-12-06__wrong-session-rule",
+ "kind": "record-of-words",
+ "item": "Wrong-session rule; cl-4.crm.conductor stays in its lane; the Factory is the maestro's",
+ "decision": "Every agent that receives from Dinis instructions outside its own lane says so at once ('this is the wrong session for this conversation') and points him to the right agent, instead of acting on them. cl-4.crm.conductor keeps to the CRM: the Factory instructions Dinis gave it by mistake (6 Dec, about 03:34 to 03:39 UTC) belong to cl-4.maestro, which manages the Factory.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Can you read what I just did with the CRM conductor? Because I read it wrongly, and I should have given all those instructions to you since they're for a maestro. Can you make sure that CRM doesn't go outside his lane? And in fact, we should have guidance for, again, all agents that if I do this, they should complain and says, oh, this is the wrong session for you to have this conversation with.",
+    "session": "https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi",
+    "event_uuid": "7437ea84-8f24-4203-96f8-63aa8cae84eb",
+    "at": "2026-12-06T03:39:45Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-06T03:41:44Z"
+   }
+  ]
+ },
+ "related_words_not_checked_by_recorder": "In cl-4.crm.conductor's session (session_015gaHdbCdadytR9EjE8f6TB) at 03:39:18Z, as read by cl-4.maestro gen 3: 'I just realized that I gave this all to the wrong one, which actually you should have complained, because this has nothing to do with CRM. Can you brief the maestro with all of this stuff? Because he's the agent that should be doing this.' The Factory instructions themselves (services team on cl-4 and on another account, delivery repositories, F-0016, factory signing key not used for now) are the maestro's to carry out and are not recorded here.",
+ "done_by_others": "cl-4.maestro gen 3: rule added to Site__Agent__Maestro CLAUDE.md with Dinis's words, and Factory management corrected to cl-4.maestro (01d4e05); cl-4.crm.conductor asked to stop Factory work and hand over. Reported by the maestro, not checked by the recorder.",
+ "reading": "Applies to every agent, this one included.",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-4.decisions@dinis (gen 2)",
+ "recorder_key": "sha256:f7f62f1530a8a2a0",
+ "session": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x",
+ "at": "2026-12-06T03:41:44Z",
+ "expires": "2027-01-06T23:59:59Z",
+ "status": "in-force"
+}
