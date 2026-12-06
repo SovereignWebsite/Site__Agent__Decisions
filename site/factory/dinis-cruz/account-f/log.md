@@ -336,3 +336,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-05T15:50:28Z recorded Dinis 2a176f45 (15:49:59Z, maestro's session): yes, start the images AgileCell. R4 met; repository #66 waits for his line.
 - 2026-12-05T15:51:10Z recorded Dinis 756aa85d (15:50:26Z, maestro's session): dedicated Higgsfield and ElevenLabs agent in the images cell (cl-6.images.genai). Spend, keys, repo not covered.
 - 2026-12-05T16:17:25Z recorded Dinis 0924a162 (16:16:51Z, maestro's session): approve the s27 quote (5.25 credits, one run, no standing limit).
+- 2026-12-06T18:15:52Z cl-6.data reported three wake commits (News__Data c0570cc, eb74e7e, 63563a7) after the fact; not verified by me (no repo access); logged only; asked for record ids and security's pass. P86, P87, S-2026-12-05-a not in the handover: asked for details.
