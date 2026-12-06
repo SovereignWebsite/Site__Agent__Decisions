@@ -13,10 +13,17 @@
     "at": "2026-12-06T03:39:45Z",
     "client": "ios",
     "checked_by_recorder": "read at source with list_events at 2026-12-06T03:41:44Z"
+   },
+   {
+    "dinis_words": "I just realized that I gave this all to the wrong one, which actually you should have complained, because this has nothing to do with CRM. Can you brief the maestro with all of this stuff? Because he's the agent that should be doing this.",
+    "session": "https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB",
+    "event_uuid": "03cb7e5f-ade8-46ae-9f4f-77b02facd126",
+    "at": "2026-12-06T03:39:18Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events at 2026-12-06T03:42:43Z"
    }
   ]
  },
- "related_words_not_checked_by_recorder": "In cl-4.crm.conductor's session (session_015gaHdbCdadytR9EjE8f6TB) at 03:39:18Z, as read by cl-4.maestro gen 3: 'I just realized that I gave this all to the wrong one, which actually you should have complained, because this has nothing to do with CRM. Can you brief the maestro with all of this stuff? Because he's the agent that should be doing this.' The Factory instructions themselves (services team on cl-4 and on another account, delivery repositories, F-0016, factory signing key not used for now) are the maestro's to carry out and are not recorded here.",
  "done_by_others": "cl-4.maestro gen 3: rule added to Site__Agent__Maestro CLAUDE.md with Dinis's words, and Factory management corrected to cl-4.maestro (01d4e05); cl-4.crm.conductor asked to stop Factory work and hand over. Reported by the maestro, not checked by the recorder.",
  "reading": "Applies to every agent, this one included.",
  "decided_by": "Dinis Cruz (his words)",
@@ -25,5 +32,14 @@
  "session": "https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x",
  "at": "2026-12-06T03:41:44Z",
  "expires": "2027-01-06T23:59:59Z",
- "status": "in-force"
+ "status": "in-force",
+ "not_recorded_here": "The Factory instructions in cl-4.crm.conductor's session (03:38:25Z event 60c93d5d: services team on cl-4 and another account, delivery repositories, F-0016; 03:38:48Z event ff44c256: factory signing key not used for now) are the maestro's to carry out.",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-06T03:42:43Z",
+   "by": "cl-4.decisions@dinis (gen 2)",
+   "why": "the 03:39:18Z words in cl-4.crm.conductor's session read at source (event 03cb7e5f), after Dinis offered to confirm"
+  }
+ ]
 }
