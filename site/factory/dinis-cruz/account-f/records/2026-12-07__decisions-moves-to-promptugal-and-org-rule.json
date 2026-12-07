@@ -10,10 +10,10 @@
    {
     "dinis_words": "Any decisions you need help here. But the move to agile cells is super critical, and make sure that every repo now has its own site agent, like you do here, which is cool. And by the way, you need to move. Actually, you shouldn't be using the sovereign website here. You guys need to move all of this into the prompt to go. Actually, can you relay that also upwards? So you need to have a copy. Instead of using the sovereign website here, you should be using the prompt to go _ agent _ decisions. So you need to move yourself into that repo. And we need to do that transition because those are the repos that you guys can create here with your infrastructure. But we should now have a decision that and license to operate where the infrastructure here cannot create any repos outside that organization, the promptugal  organization.",
     "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
-    "event_uuid": null,
-    "at": "2026-12-07T00:27Z (about; it reached me mid-turn after c93319c)",
-    "client": "typed in my own session; the client platform and event id were not shown to me",
-    "checked_by_recorder": "the message arrived in this session as the user's own message; I could not find its event id in list_events at 2026-12-07T00:27:45Z",
+    "event_uuid": "d1ebbe39-5156-4ac6-a397-83ed2fd3d4f9",
+    "at": "2026-12-07T00:26:59Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event in my own session at 2026-12-07T00:31:11Z (first reading at 2083bb4 could not find the id; security found it, Security ca3328c)",
     "reading": "'the sovereign website' means the SovereignWebsite organisation; 'prompt to go' means PrompTugal"
    }
   ]
@@ -28,5 +28,13 @@
  "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
  "at": "2026-12-07T00:27:45Z",
  "expires": null,
- "status": "rule in force (3); directions recorded (1, 2)"
+ "status": "rule in force (3); directions recorded (1, 2)",
+ "revisions": [
+  {
+   "n": 1,
+   "at": "2026-12-07T00:31:11Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "event id and time added after reading the event at source"
+  }
+ ]
 }
