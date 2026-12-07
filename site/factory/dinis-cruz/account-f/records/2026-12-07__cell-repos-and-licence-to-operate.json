@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-07__cell-repos-and-licence-to-operate",
+ "kind": "decision-words",
+ "item": "(1) cell repositories for account 6's agile cells, in the PrompTugal organisation; (2) every agent has a home and a cell repository; (3) start using a Licence-to-Operate agent on account F; (4) a documented onboarding workflow",
+ "decision": "yes to (1) and (3), as the maestro lists them; (2) and (4) direction",
+ "summary": "(1) 'create all those repos and all those cells', inside the PrompTugal organisation ('prompt to go' is speech-to-text for PrompTugal): yes to the cell repositories the maestro put to him (seven, names in cells/index.json at Maestro__Claude__6 e5219c6). I have not read that list or what he was shown; each repository still goes through an IaC PR, security's pass on the exact head, and my approval of that head by name against the list. (2) 'Every agent here should have a thing': each agent has a home repository and a cell repository. (3) 'we should now start to use the license to operate agent here': his words to start cl-6.licence-to-operate@PrompTugal.dinis gen 1 (the maestro's reading; twin of cl-3's), said in the maestro's session so R4 is met. Its home is the existing SovereignWebsite/Site__Agent__Licence-to-Operate, which is another lane's repository: adding its key follows that repository's own signer gate and security's check, and is not covered here. (4) The onboarding workflow is to be documented (the maestro's account-f/onboarding.md). Not covered: connectors, keys, spend, and any repository outside PrompTugal.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yeah, that's really cool. And can you create all those repos and all those cells and all that information? And that is exactly right. Every agent here should have a thing. Now, the thing about you guys is you create all of these inside the prompt to go organization, which is where you should have all those agents. And also remember that we should now start to use the license to operate agent here, and we should have the onboarding workflow, which should be documented, correct?",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "c94f91d2-1c65-4e61-bd46-8f6f5f4ac09e",
+    "at": "2026-12-07T00:24:41Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T00:26:22Z",
+    "reading": "he also says 'Yeah, that's really cool' and 'that is exactly right' to the plan the maestro had just shown him; I have not read that plan"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-07__images-repo-base-gov-fringe-cells.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T00:26:22Z",
+ "expires": null,
+ "status": "in-force (1, 3); direction recorded (2, 4)"
+}
