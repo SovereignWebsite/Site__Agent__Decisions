@@ -1,0 +1,24 @@
+{
+ "v": 2,
+ "id": "2026-12-07__s3-iac-67-cell-homes",
+ "kind": "s3-approval",
+ "item": "IaC #67, exact head 62fd891: four cell home repositories in the PrompTugal organisation (AgileCell__News__PrompTugal-Newsroom, AgileCell__Sites__PrompTugal-Website, AgileCell__Platform__PrompTugal-Platform, AgileCell__Governance__PrompTugal-Trust), org/repos.json only, no Pages, no site",
+ "decision": "approved under S3",
+ "follows": [
+  "records/2026-12-07__cell-repos-and-licence-to-operate.json (Dinis c94f91d2, 00:24:41Z: yes to the cell repositories in the PrompTugal organisation)",
+  "cells/index.json at Maestro__Claude__6 e5219c6 (registry 7465bbb), as the maestro and infra report"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "Security f128864, 00:28Z 7 Dec, as it told me; the two overlapping twins were dropped"
+ },
+ "note": "The two names that overlapped existing repositories (Data__PrompTugal-Sources, Knowledge__PrompTugal-Knowledge) are not part of this head: the existing Sites__ repositories stay, which narrows his yes. No Pages, no site, no connector, key or spend. The push grant is the team-wide one described in the 758427a thread. All four sit in the PrompTugal organisation, so the organisation rule in 2083bb4 holds.",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "merge_by": "cl-6.infra, then it reports the merge commit",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T00:29:13Z",
+ "expires": null,
+ "status": "in-force"
+}
