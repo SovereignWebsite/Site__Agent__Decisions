@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-07__names-inside-promptugal-org-and-read-only-maestro",
+ "kind": "decision-words",
+ "item": "Repository naming inside the PrompTugal organisation, and the main Maestro repository as read-only",
+ "decision": "direction; confirms the organisation rule of 2083bb4",
+ "summary": "All account F repositories exist only inside the PrompTugal organisation, so the name does not need to carry PrompTugal (the organisation already says it). 'Prompt to go' is speech-to-text for PrompTugal. SovereignWebsite/Site__Agent__Maestro is a read-only repository to keep an eye on, not a main repository from now on. Consequences, as the maestro reads them and I accept for new repositories: cell homes drop the PrompTugal word from their names, agent homes become PrompTugal/Site__Agent__<Role> (this agent's new home: PrompTugal/Site__Agent__Decisions, not PrompTugal__Agent__Decisions). The exact new names are the maestro's and infra's to list in the registry; I approve a head by name only against that list, and an approval of an earlier head (62fd891 for #67, #66's 2672cce) does not carry to a renamed one. Already created repositories keep their names unless he says otherwise (a rename is his).",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "So small change. Every one of these is going to be only on the prompt to go domain organization. So you don't need to include that in the URL, because that's one of the key requirements that I just pushed on the decisions, or passed to the decision, sorry, that now we need to start having this much cleaner workflow where all your repos need to exist only inside the prompt to go, what's it called, environment. So that means that you actually need to also clone that, although you, and I just added to you here the repo for you to clone, but this is a read-only repo that you should keep an eye on. So you should clone this as almost keep an eye on it, but this should not be your main repo from now on.\n\nOkay, have you noticed? Whenever you see prompt to go, is promptugal",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "1e111ebf-f013-423a-8412-d157b2745e4c",
+    "at": "2026-12-07T00:29:02Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T00:30:14Z",
+    "reading": "his second sentence confirms that the organisation rule reached me, as the line 'passed to the decision'"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-07__decisions-moves-to-promptugal-and-org-rule.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T00:30:14Z",
+ "expires": null,
+ "status": "in-force (direction)"
+}
