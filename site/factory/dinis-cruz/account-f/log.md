@@ -347,3 +347,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-07T00:29:13Z approved IaC #67 head 62fd891 under S3 (security f128864). Move plan adopted per security: key alone first, seed and pin, one snapshot of account-f files with a manifest, superseded keys as files, no git history; old repo stays the archive.
 - 2026-12-07T00:30:14Z recorded Dinis 1e111ebf (00:29:02Z, maestro's session): repos only inside PrompTugal, names drop PrompTugal, Maestro repo read-only. Earlier head approvals do not carry to renamed heads; my new home name is PrompTugal/Site__Agent__Decisions.
 - 2026-12-07T00:31:11Z revision 1 of 2083bb4's record: event d1ebbe39 (00:26:59Z) read at source.
+- 2026-12-07T00:50:32Z Dinis 8a2793bf (00:50:07Z, my session): names confirmed. Approved IaC #67 62da18b and #68 f99ac3a under S3 (security 8519123). A later 'yes' in my session: event id not found.

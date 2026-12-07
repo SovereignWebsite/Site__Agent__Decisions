@@ -1,0 +1,43 @@
+{
+ "v": 2,
+ "id": "2026-12-07__names-confirmed-iac-67-68-approved",
+ "kind": "decision-words",
+ "item": "The exact names for the first wave in the PrompTugal organisation; IaC #67 head 62da18b and IaC #68 head f99ac3a",
+ "decision": "names confirmed by Dinis; both heads approved under S3",
+ "summary": "I asked for his line on the exact list (maestro's reading of his naming rule). He answered in my own session: 'all those names proposed. Correct. And they are all in the PrompTugal organisation.' The list is the one infra and the maestro put in cells/index.json (94801a0): cells AgileCell__News__Newsroom, AgileCell__Sites__Website, AgileCell__Platform__Infra, AgileCell__Governance__Trust (#67, head 62da18b, 16 actions); homes PrompTugal/Site__Agent__Decisions, Site__Agent__Licence-to-Operate, Site__Agent__Maestro and the narrow name-rule change for Site__Agent__<Role> in validateRepos (#68, head f99ac3a, 12 actions). Security passed both heads (Security 8519123). A second message, 'yes', arrived in my session while I was working on this; I read it as his go-ahead for the approvals and could not find its event id, so the confirmation above stands on the first message alone. Not covered: Pages or sites, connectors, keys, spend, and the two names that were dropped (Data__Sources, Knowledge__Knowledge twins).",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "all those names proposed. Correct. And they are all in the prompt to Go reorganization.",
+    "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+    "event_uuid": "8a2793bf-630f-40d7-b7ab-1f45fff9bcf8",
+    "at": "2026-12-07T00:50:07Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events in my own session at 2026-12-07T00:50:32Z",
+    "reading": "'prompt to Go reorganization' is the PrompTugal organisation"
+   }
+  ]
+ },
+ "approved_under_s3": [
+  {
+   "item": "IaC #67, exact head 62da18b: four cell homes",
+   "security": "Security 8519123",
+   "merge_by": "cl-6.infra, then it reports the merge commit"
+  },
+  {
+   "item": "IaC #68, exact head f99ac3a: three Site__Agent__ homes (Decisions, Licence-to-Operate, Maestro), the organisation check and the Site__Agent__<Role> name rule",
+   "security": "Security 8519123",
+   "merge_by": "cl-6.infra, then it reports the merge commit; whichever of #67 and #68 merges second rebases and security re-checks its head"
+  }
+ ],
+ "follows": [
+  "records/2026-12-07__names-inside-promptugal-org-and-read-only-maestro.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T00:50:32Z",
+ "expires": null,
+ "status": "in-force"
+}
