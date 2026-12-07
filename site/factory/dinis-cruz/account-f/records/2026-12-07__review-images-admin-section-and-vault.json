@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-07__review-images-admin-section-and-vault",
+ "kind": "decision-words",
+ "item": "Images for Dinis to decide on: an admin section of the newsroom site, images in a vault, the vault's read key on the website, a vault agent to help the images cell",
+ "decision": "direction; no vault, key, build or third-party load is granted yet",
+ "summary": "He wants the decision images shown on an admin section of the newsroom site, the images held in a vault, the vault's read key (public key) put on the website, and a vault agent to help the images cell. Settled by this direction: the shape, and that the read key goes on the site, so only material we are content to expose goes in this vault; the newsroom site is static (no server code, no cookies), so an admin section has no real access control and a read key on it is public. The s27 raw files stay byte for byte (C2PA). Still his or others: (a) the vault's name and its creation (cl-6.vault suggests promptugal-images-review), and that it is non-public in registry terms; (b) loading images from the vault host on a page is a third-party load, so it needs his word that the admin pages may do so; (c) security's ruling on where the read key sits; (d) cl-6.website's proposal for the admin section, through security and then me; (e) the vault agent is the existing cl-6.vault joining the cell, so no new session starts under this record.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "These pages for me to decide should be on, so these images for me to decide should be on the website, on an admin section, on our newsroom, or on the admin section of the newsroom, and the images should be on a vault, so which makes them faster and easier. And then you put the public key, so the read key of the vault, on the website, and you should have a vault agent here to help you manage this.",
+    "session": "https://claude.ai/code/session_016CrbJNJxWDBYpPj5shdZVE",
+    "event_uuid": "f53ae127-1e26-41de-b9d8-174c676179a8",
+    "at": "2026-12-07T00:25:37Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T00:27:12Z",
+    "reading": "'public key, so the read key of the vault' is his own gloss: the read key, not a signing key"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-07__cell-repos-and-licence-to-operate.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T00:27:12Z",
+ "expires": null,
+ "status": "direction recorded; (a) and (b) need his lines"
+}
