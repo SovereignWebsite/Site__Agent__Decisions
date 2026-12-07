@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-07__decisions-moves-to-promptugal-and-org-rule",
+ "kind": "decision-words",
+ "item": "(1) the move to agile cells is critical and every repository has its own site agent; (2) cl-6.decisions moves from SovereignWebsite/Site__Agent__Decisions to PrompTugal/PrompTugal__Agent__Decisions, with a copy; the same move for everything account F still keeps under SovereignWebsite; (3) rule: the account F infrastructure creates no repository outside the PrompTugal organisation",
+ "decision": "directions (1) and (2); rule (3) in force from his words",
+ "summary": "(1) Cells are critical; each repository gets its own site agent, as this decisions agent has. (2) 'You shouldn't be using the sovereign website here': this agent's home moves to PrompTugal__Agent__Decisions ('prompt to go _ agent _ decisions' is speech-to-text for PrompTugal / PrompTugal__Agent__Decisions) and a copy is kept; he asked me to relay the move upwards, which I did to the maestro. The move is a transition and rests on the infrastructure creating the new repository. (3) 'a decision that and licence to operate where the infrastructure here cannot create any repos outside ... the PrompTugal organisation': a standing rule for account F, for cl-6.infra's IaC and the Licence-to-Operate agent: no repository is created outside the PrompTugal organisation. Order of the move: the repository exists (IaC PR, security's pass, my approval of the exact head, unless it already exists); my key and a seed go first and pass the Signers check before any work; then the history is copied and the old repository is left as it is until he says what happens to it (archiving or deleting it is his). Not covered: any change to the old repository, any other organisation's repositories, connectors, keys or spend.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Any decisions you need help here. But the move to agile cells is super critical, and make sure that every repo now has its own site agent, like you do here, which is cool. And by the way, you need to move. Actually, you shouldn't be using the sovereign website here. You guys need to move all of this into the prompt to go. Actually, can you relay that also upwards? So you need to have a copy. Instead of using the sovereign website here, you should be using the prompt to go _ agent _ decisions. So you need to move yourself into that repo. And we need to do that transition because those are the repos that you guys can create here with your infrastructure. But we should now have a decision that and license to operate where the infrastructure here cannot create any repos outside that organization, the promptugal  organization.",
+    "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+    "event_uuid": null,
+    "at": "2026-12-07T00:27Z (about; it reached me mid-turn after c93319c)",
+    "client": "typed in my own session; the client platform and event id were not shown to me",
+    "checked_by_recorder": "the message arrived in this session as the user's own message; I could not find its event id in list_events at 2026-12-07T00:27:45Z",
+    "reading": "'the sovereign website' means the SovereignWebsite organisation; 'prompt to go' means PrompTugal"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-07__cell-repos-and-licence-to-operate.json"
+ ],
+ "relay": "sent to cl-6.maestro, cl-6.infra and cl-6.security at 2026-12-07T00:27:45Z",
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T00:27:45Z",
+ "expires": null,
+ "status": "rule in force (3); directions recorded (1, 2)"
+}
