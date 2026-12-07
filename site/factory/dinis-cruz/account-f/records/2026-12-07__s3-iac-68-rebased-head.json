@@ -1,0 +1,22 @@
+{
+ "v": 2,
+ "id": "2026-12-07__s3-iac-68-rebased-head",
+ "kind": "s3-approval",
+ "item": "IaC #68, rebased head cb4521d (same content as f99ac3a, on base b22dff8): Site__Agent__Decisions, Site__Agent__Licence-to-Operate, Site__Agent__Maestro, the organisation check and the Site__Agent__<Role> name rule",
+ "decision": "approved under S3",
+ "follows": [
+  "records/2026-12-07__names-confirmed-iac-67-68-approved.json (Dinis 8a2793bf, 00:50:07Z; approval of f99ac3a)"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "Security 06a8379, 00:52Z: same build, test and entries as f99ac3a, on b22dff8; as it told me, I have not diffed the heads myself"
+ },
+ "note": "The earlier approval named f99ac3a; this one names the rebased head. Only cb4521d may merge. Any further head change comes back to security and to me.",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T00:52:47Z",
+ "expires": null,
+ "status": "in-force"
+}
