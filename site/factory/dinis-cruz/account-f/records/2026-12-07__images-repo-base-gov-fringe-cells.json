@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "id": "2026-12-07__images-repo-base-gov-fringe-cells",
+ "kind": "decision-words",
+ "item": "(1) the images cell repository; (2) base-gov-pt history S-2026-12-05-a; (3) Fringe S-2026-12-04-d; (4) direction: account 6 moves into agile cells with the recycling workflow, reads the main Maestro repository read-only, and a brief for ChatGPT reviews",
+ "decision": "yes to (1); option 2 for (2); leave for now for (3); direction only for (4)",
+ "summary": "(1) 'Yes, create that repo': the repository for the images cell, which the maestro put to him as PrompTugal/AgileCell__Media__PrompTugal-Images (IaC #66, head c988bd4, security's pass Security 7d17bc0). The name is as the maestro put it to him; I have not read the question. (2) 'Yes, read the base gov history': option 2 of S-2026-12-05-a, a person reads the 41 texts first; no rewrite now, so nothing is deleted and nothing public changes. (3) The Fringe: leave it for now, address later, not a problem. (4) A direction to cl-6.maestro, not a grant: read the main Maestro repository read-only, adapt account 6's world into agile cells, adopt the recycling workflow, and write a brief for ChatGPT to run a set of reviews. New roles, repositories, connectors and spend that come out of it still need their own words.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yes, create that repo. Yes, read the base gov history. The fringe, leave it for now, right? We'll address it later, right? It's not a problem. Now, you should have access to the other. Okay, so for example, I can see here that you don't have access to the main Maestro repo, which you should be cloning, at least read-only, because you need to keep aware of it. Are you able to clone read-only a repo? Let me try here.\n\n.....\n\nYou have to read only. That's cool, but that's a good way for you to communicate. So you can read only this, and you use your account 6 to collaborate. So can you read what's going on in there? Can you adapt your world here? So you need to be moving your world into those agile cells and work accordingly, and start getting our recycling workflow here and mapping everything into our cells, and then work from there, right? And can you create a brief for ChatGPT to do a whole set of reviews here?",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "ae96098b-6d81-4223-b1e0-87babd8a68b0",
+    "at": "2026-12-07T00:18:55Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-07T00:20:30Z",
+    "reading": "the '.....' is in his message; it may mark a paste or a pause"
+   }
+  ]
+ },
+ "approved_under_s3": [
+  {
+   "item": "IaC #66, exact head c988bd4: adds the home repository AgileCell__Media__PrompTugal-Images, no site",
+   "security": "Security 7d17bc0 (cl-6.security, as it told me at 15:50Z on 5 Dec)",
+   "by": "cl-6.decisions@dinis, on his yes in (1)",
+   "expires": null,
+   "merge_by": "cl-6.infra, then it reports the merge commit"
+  }
+ ],
+ "follows": [
+  "records/2026-12-05__images-agilecell-start.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T00:20:30Z",
+ "expires": null,
+ "status": "in-force (1, 2, 3); direction recorded (4)"
+}

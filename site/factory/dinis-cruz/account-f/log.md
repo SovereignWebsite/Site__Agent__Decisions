@@ -338,3 +338,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-05T16:17:25Z recorded Dinis 0924a162 (16:16:51Z, maestro's session): approve the s27 quote (5.25 credits, one run, no standing limit).
 - 2026-12-06T18:15:52Z cl-6.data reported three wake commits (News__Data c0570cc, eb74e7e, 63563a7) after the fact; not verified by me (no repo access); logged only; asked for record ids and security's pass. P86, P87, S-2026-12-05-a not in the handover: asked for details.
 - 2026-12-06T18:16:48Z S3 after the fact: cl-6.data wake releases c0570cc, eb74e7e, 63563a7 (as reported). P86, P87 logged; S-2026-12-05-a is his (card via maestro).
+- 2026-12-07T00:20:30Z recorded Dinis ae96098b (00:18:55Z, maestro's session): images repo yes (#66 c988bd4 approved under S3), base-gov-pt option 2, Fringe left for now, cells and ChatGPT brief direction.
