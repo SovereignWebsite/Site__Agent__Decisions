@@ -25,3 +25,6 @@ With Dinis (6, sent through cl-1.maestro): see the list below.
 ## Open on others
 - cl-1.infra: proposal for the release-signer change (later films), routed via the video-v1 answer.
 - cl-1.maestro: route answer-on-site to cl-4.services.conductor; confirm whether cl-4 started the five Pages workflows.
+
+## Actions
+- Signers green on b6e6113 and f86f6fe. Pages red on both, not from my files: the external link check finds site/asks/index.html linking Site__Agent__Maestro site/factory/dinis-cruz/account-a/decisions/opinions/2026-11-25__append-lanes-v2__review-bundle.md, which now answers 404 (moved or removed in Site__Agent__Maestro after 81cba62, which was green). Owner: the asks page's keeper (cl-8.decisions) or the Maestro file's mover; reported to cl-1.maestro. Outside my writes, so I do not edit it.
