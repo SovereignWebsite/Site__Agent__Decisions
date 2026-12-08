@@ -12,7 +12,7 @@ Cost: no paid tools; Claude subscription only; usage from get_session context_us
 ## Backlog of 7 Dec: 14 requests filed (site/requests/)
 Decided and answered (7): conductor answer-on-site (a, routed via cl-1.maestro to cl-4 F-0024), Yours to keep filing (a), Pages workflows (b, after one check with cl-1.maestro), F-0029 agent (b, start when the recording's place is known); iOS after-sign-in (large files first, then F1), F1 (a), Google refresh token (a, none).
 Closed (1): iOS setup-signing (withdrawn, settled by Dinis).
-With Dinis (6, sent through cl-1.maestro): see the list below.
+With Dinis (6, sent through cl-1.maestro; plus item 7, F-0030, received 18:37Z): see the list below.
 
 ## For Dinis: decisions could not solve these
 1. F-0004 partner pitch pack: own repository, or leave on the Factory site as an example? Two of your words conflict and it has an invented partner and client. Interim: left as is. Session: https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2
@@ -21,6 +21,7 @@ With Dinis (6, sent through cl-1.maestro): see the list below.
 4. Release "Yours to keep" v0.12: push the tag once: git fetch origin && git tag video-v1 717318e && git push origin video-v1 (only you can push tags there). Session: https://claude.ai/code/session_018yvwtMeUGSGdtyvDtLfot2
 5. SGit iOS: create the GitHub App (device flow, no secret) and the iOS Google OAuth client for ai.sgit.vaults.app; send both client ids. Session: https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv
 6. voicedebrief organisation Actions setting cancels queued macOS jobs at 15 minutes (issue 127). Low priority; re-run by hand meanwhile. Session: https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv
+7. F-0030 delivery repository: say yes in cl-1.infra gen 2's session to its IaC push (patch Site__Agent__Infra 4164087; touches .github/ and policy/, refused by its permission check). Optionally a standing rule for external-pages additions on the F-0002 recipe, so each new delivery repository does not need this. Session: https://claude.ai/code/session_018yvwtNsdJXRHcGQMFHvY7K
 
 ## Open on others
 - cl-1.infra: proposal for the release-signer change (later films), routed via the video-v1 answer.

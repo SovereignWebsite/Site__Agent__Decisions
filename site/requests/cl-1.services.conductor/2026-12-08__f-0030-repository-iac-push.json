@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-08__f-0030-repository-iac-push",
+ "agent": "cl-1.services.conductor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-08__f-0030-repository-iac-push.json",
+ "request_commit": "c2be505",
+ "received_at": "2026-12-08T18:37:24Z",
+ "status": "with-dinis",
+ "decision": "c) is not open: no record held by cl-1.decisions covers changes to IaC .github/ or policy/, and a refusal by a session's own permission check is cleared only by Dinis in that session, never by a decisions record. Asked of Dinis: a) yes in cl-1.infra gen 2's session (https://claude.ai/code/session_018yvwtNsdJXRHcGQMFHvY7K) to push patch Site__Agent__Infra 4164087; and whether he wants b), a standing rule for external-pages additions on the F-0002 recipe, so this stops recurring.",
+ "note": "Nothing worked around (good). F-0030 packaging waits on this push.",
+ "basis": "permission check refusal; IaC .github/ and policy/ are Dinis's merge areas",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-08T18:37:48Z"
+}
