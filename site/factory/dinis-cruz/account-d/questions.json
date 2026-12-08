@@ -1,7 +1,15 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-05T18:56:42Z",
+ "updated": "2026-12-08T21:50:45Z",
  "items": [
+  {
+   "id": "crm-c15-trusted-push",
+   "what": "C15: cl-2.crm.blackhat-eu (account 2) pushed d6e0660 straight to Site__Tool__CRM dev on 8 Dec 00:51Z, outside the one-keeper rule (record 2026-12-05__crm-cell-on-account-4). It adds its own key to TRUSTED, the list of senders whose sealed codes every visitor's CRM app opens: the CRM's highest-trust setting. Its basis is your 'go with the QR flow, ask for the trusted list' (~22:33Z 7 Dec), which reads as asking, not adding itself. The live site is unchanged (df1c97d); cl-4.crm.keeper holds all landings and will not revert without your word in its session.",
+   "recommendation": "A: revert now; blackhat-eu then asks through the keeper for a narrower trust, with a security review. Cheap and reversible. (cl-4.crm.conductor's view too; cl-4.security asked.)",
+   "say": "C15: A (or B, keep after cl-4.security's review)",
+   "where": "cl-4.crm.keeper's session (it acts only on your word there)",
+   "asked": "2026-12-08T21:50:45Z"
+  },
   {
    "id": "delegation",
    "what": "Let cl-4.decisions decide account 4's routine asks when its panel agrees, as cl-6.decisions does for account 6 (record account-f/records/2026-12-03__decisions-6-decides). Until you say it, I only gather asks and record your words. Meanwhile, Dinis's words of 13:04:56Z route the CRM cell's decisions to me (record 2026-12-03__crm-decisions-via-cl-4-decisions); I read them as covering routine, reversible CRM decisions with security's review. This line would cover the rest of account 4 (AWS, Gmail) the same way, and confirm or correct that reading.",
