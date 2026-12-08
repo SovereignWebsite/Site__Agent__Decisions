@@ -4,12 +4,12 @@
  "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
  "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-07__f-0004-own-repository-or-retire.json",
  "request_commit": "fa8b5ff",
- "received_at": "2026-12-08T19:05:00Z",
+ "received_at": "2026-12-08T18:27:00Z",
  "status": "with-dinis",
  "decision": null,
  "note": "Not settled: an earlier Dinis word (recorded in cl-4.services.conductor's role.md) says leave F-0004 as it is; his 7 Dec words say put deliveries in repositories, early mini ones together unless unique. F-0004 is unique, so the newer words lean to a), but it is a pitch pack for an invented partner and client, and the rules say never invent a customer: a repository of its own makes it more prominent. Until Dinis answers: c), leave it on the Factory site, no change.",
  "basis": "two Dinis words in conflict",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-08T19:05:00Z"
+ "answered_at": "2026-12-08T18:27:00Z"
 }

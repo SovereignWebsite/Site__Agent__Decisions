@@ -4,12 +4,12 @@
  "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
  "request": "https://github.com/voicedebrief/VoiceDebrief__App__iOS/blob/work/sgit-ios-cell/cell/decision-requests/2026-12-07__macos-actions-cancelled.json",
  "request_commit": "fa43c29",
- "received_at": "2026-12-08T19:05:00Z",
+ "received_at": "2026-12-08T18:27:00Z",
  "status": "with-dinis",
  "decision": "Until Dinis acts: b), re-run by hand when it happens. Low priority.",
  "note": "Organisation Actions settings in voicedebrief are the owner's.",
  "basis": "owner's settings",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-08T19:05:00Z"
+ "answered_at": "2026-12-08T18:27:00Z"
 }

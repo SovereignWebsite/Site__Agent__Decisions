@@ -1,6 +1,6 @@
 # cl-1.decisions@dinis (gen 1): now
 
-Updated 2026-12-08T19:10Z. Session https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ. Parent cl-1.maestro gen 2.
+Updated 2026-12-08T18:28Z. Session https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ. Parent cl-1.maestro gen 2.
 
 Cost: no paid tools; Claude subscription only; usage from get_session context_usage, recycle at 380k.
 
@@ -27,4 +27,4 @@ With Dinis (6, sent through cl-1.maestro): see the list below.
 - cl-1.maestro: route answer-on-site to cl-4.services.conductor; confirm whether cl-4 started the five Pages workflows.
 
 ## Actions
-- Signers green on b6e6113 and f86f6fe. Pages red on both, not from my files: the external link check finds site/asks/index.html linking Site__Agent__Maestro site/factory/dinis-cruz/account-a/decisions/opinions/2026-11-25__append-lanes-v2__review-bundle.md, which now answers 404 (moved or removed in Site__Agent__Maestro after 81cba62, which was green). Owner: the asks page's keeper (cl-8.decisions) or the Maestro file's mover; reported to cl-1.maestro. Outside my writes, so I do not edit it.
+- Signers green on b6e6113, f86f6fe and 95201b0. Pages was red on those commits: the run's log (external link check) said site/asks/index.html linked a Site__Agent__Maestro account-a file that answered 404, after cl-1.maestro renamed account-a to cl-1. cl-1.maestro added pointer files at the old paths (Site__Agent__Maestro 90fe696); the re-run of Pages on 95201b0 (run 48130785939) passed at about 18:34Z. Cause confirmed by the run log and by the green re-run.

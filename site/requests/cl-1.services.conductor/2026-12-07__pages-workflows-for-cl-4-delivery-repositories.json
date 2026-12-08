@@ -4,12 +4,12 @@
  "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
  "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-07__pages-workflows-for-cl-4-delivery-repositories.json",
  "request_commit": "fa8b5ff",
- "received_at": "2026-12-08T19:05:00Z",
+ "received_at": "2026-12-08T18:27:00Z",
  "status": "decided",
  "decision": "b) Your own fallback: the 8 Dec 12:00Z deadline passed with no answer from cl-4 on record. Before the first commit, ask cl-1.maestro once whether cl-4's team has started; if not, add pages.yml, one commit per repository, your key published first in each.",
  "note": "Dinis's aim is given (\"yes, combine them and turn Pages on\", relayed in the request); a deploy workflow completes it. Who does it is routing, not Dinis's.",
  "basis": "Dinis's words relayed, not read at source",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-08T19:05:00Z"
+ "answered_at": "2026-12-08T18:27:00Z"
 }

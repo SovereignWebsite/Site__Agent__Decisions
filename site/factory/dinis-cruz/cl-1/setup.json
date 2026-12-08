@@ -12,7 +12,7 @@
  "basis": {
   "words": "yes, start C1 decisions, because you always need to have one",
   "where": "cl-1.maestro gen 2's session (relayed in my start prompt; not read first hand)",
-  "when": "2026-12-08",
+  "when": "2026-12-08, before 18:23Z (session start); exact time not read at source",
   "job": "for all agents: when they have a pending question or decision they need from me, always go to the decision's agent (Dinis, 7 Dec, in cl-1.maestro's session, relayed)"
  },
  "start_prompt": "first message of this session, from cl-1.maestro gen 2",
@@ -60,7 +60,7 @@
    "role": "rules (CLAUDE.md)",
    "access": "read",
    "push_needed": false,
-   "checked": "clone"
+   "checked": "3f5d068"
   },
   {
    "repo": "SovereignWebsite/Site__Agent__JML",
@@ -68,7 +68,7 @@
    "role": "set-up standard (.agent-setup.md)",
    "access": "read",
    "push_needed": false,
-   "checked": "clone"
+   "checked": "e97800f"
   }
  ],
  "key": {
@@ -110,5 +110,5 @@
  ],
  "repositories_policy": "all repositories public; I never make one (R14)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-08T19:10Z"
+ "updated_at": "2026-12-08T18:33Z"
 }

@@ -6,7 +6,7 @@
  "account": "cl-1",
  "cell": "none (decisions)",
  "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "at": "2026-12-08T19:10Z",
+ "at": "2026-12-08T18:28Z",
  "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md",
  "started_by": "cl-1.maestro@dinis gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
  "basis": "yes, start C1 decisions, because you always need to have one (Dinis, 8 Dec, in cl-1.maestro's session; relayed)",
