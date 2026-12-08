@@ -27,4 +27,4 @@ With Dinis (6, sent through cl-1.maestro): see the list below.
 - cl-1.maestro: route answer-on-site to cl-4.services.conductor; confirm whether cl-4 started the five Pages workflows.
 
 ## Actions
-- Signers green on b6e6113, f86f6fe and 95201b0. Pages was red on those commits: the run's log (external link check) said site/asks/index.html linked a Site__Agent__Maestro account-a file that answered 404, after cl-1.maestro renamed account-a to cl-1. cl-1.maestro added pointer files at the old paths (Site__Agent__Maestro 90fe696); the re-run of Pages on 95201b0 (run 48130785939) passed at about 18:34Z. Cause confirmed by the run log and by the green re-run.
+- Signers green on b6e6113, f86f6fe and 95201b0. Pages was red on those commits: the run's log (external link check) said site/asks/index.html linked a Site__Agent__Maestro account-a file that answered 404, after cl-1.maestro renamed account-a to cl-1. cl-1.maestro added pointer files at the old paths (Site__Agent__Maestro 90fe696); the re-run of Pages on 95201b0 (run 48130785939) passed (run updated_at 2026-12-08T18:33:31Z). Cause confirmed by the run log and by the green re-run.
