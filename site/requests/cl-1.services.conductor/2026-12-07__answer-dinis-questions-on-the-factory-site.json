@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-07__answer-dinis-questions-on-the-factory-site",
+ "agent": "cl-1.services.conductor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-07__answer-dinis-questions-on-the-factory-site.json",
+ "request_commit": "fa8b5ff",
+ "received_at": "2026-12-08T19:05:00Z",
+ "status": "decided",
+ "decision": "a) Hand it to cl-4.services.conductor's F-0024 (Delivery Sites) team, routed through cl-1.maestro.",
+ "note": "Dinis's aim is already given (his words as relayed in the request: answer his questions on the website). Who builds it is routing across accounts, which is cl-1.maestro's, not Dinis's. Any answer recorded on the site must be signed by Dinis with his own browser key; no agent signs as him.",
+ "basis": "Dinis's words relayed in the request, not read at source by cl-1.decisions.",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-08T19:05:00Z"
+}

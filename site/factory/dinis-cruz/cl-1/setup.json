@@ -1,0 +1,114 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.decisions@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+ },
+ "started_at": "2026-12-08T18:23Z",
+ "basis": {
+  "words": "yes, start C1 decisions, because you always need to have one",
+  "where": "cl-1.maestro gen 2's session (relayed in my start prompt; not read first hand)",
+  "when": "2026-12-08",
+  "job": "for all agents: when they have a pending question or decision they need from me, always go to the decision's agent (Dinis, 7 Dec, in cl-1.maestro's session, relayed)"
+ },
+ "start_prompt": "first message of this session, from cl-1.maestro gen 2",
+ "lane": "account A decisions: take every account A question first, settle what records and Dinis's standing words settle, bring the rest to Dinis through cl-1.maestro saying 'decisions could not solve it', why, and the session links",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Decisions",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/",
+  "access": "push",
+  "also_writes": [
+   "site/keys/cl-1.decisions.json",
+   "site/requests/cl-1.*/",
+   "site/data/decisions-agents.json (own entry)"
+  ]
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "branch": "dev",
+   "role": "cl-1.services.conductor's decision requests",
+   "access": "read",
+   "push_needed": false,
+   "checked": "7c2a7df"
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Sovereign-Creation",
+   "branch": "dev",
+   "role": "cl-1.productions.sovereign-creation's decision requests",
+   "access": "read",
+   "push_needed": false,
+   "checked": "b32dde7"
+  },
+  {
+   "repo": "voicedebrief/VoiceDebrief__App__iOS",
+   "branch": "work/sgit-ios-cell",
+   "role": "cl-1.ios.sgit's decision requests (cell/decision-requests/)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "1a9e0ad"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "branch": "dev",
+   "role": "rules (CLAUDE.md)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "clone"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "branch": "dev",
+   "role": "set-up standard (.agent-setup.md)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "clone"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.decisions.json",
+  "commit": "b6e6113",
+  "signing_fingerprint": "sha256:bce3d50729e32cdb"
+ },
+ "title": "🟢 ▶️ ⚖️ cl-1.decisions@dinis (gen 1)",
+ "wake": "none; woken by account A agents' messages, cl-1.maestro or Dinis",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "opus (served claude-opus-5-5)",
+  "paid_tools": "none",
+  "sg_send": "free for now (Dinis, 6 Dec 2026)",
+  "quote_rule": "no paid runs, new sessions or outreach",
+  "cost_line": "now.md"
+ },
+ "recycle": {
+  "mark": 380000,
+  "recycle_by": 380000,
+  "basis": "Dinis, 8 Dec, relayed by cl-1.maestro; default 380k (Site__Agent__Maestro CLAUDE.md)",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.maestro"
+ },
+ "licence": {
+  "file": "",
+  "commit": ""
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub (session)"
+  ],
+  "not_used": "no other credential"
+ },
+ "role_file": "role.md next to this file",
+ "counterpart": [
+  "cl-8.decisions@dinis",
+  "cl-3.decisions@dinis"
+ ],
+ "repositories_policy": "all repositories public; I never make one (R14)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-08T19:10Z"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-07__google-refresh-token",
+ "agent": "cl-1.ios.sgit@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
+ "request": "https://github.com/voicedebrief/VoiceDebrief__App__iOS/blob/work/sgit-ios-cell/cell/decision-requests/2026-12-07__google-refresh-token.json",
+ "request_commit": "fa43c29",
+ "received_at": "2026-12-08T19:05:00Z",
+ "status": "decided",
+ "decision": "a) None: sign in each session; discard (and preferably revoke) the refresh token Google returns anyway, enforced in code. Correct backlog A2, which still says Keychain. Dinis can move it to b) at any time.",
+ "note": "The two reviewers do not conflict: security.aws.a says none; b.security says Keychain is acceptable, not required. The stricter option satisfies both, is reversible and is the cell's own recommendation.",
+ "basis": "least access, reversible",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-08T19:05:00Z"
+}

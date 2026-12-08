@@ -1,0 +1,40 @@
+{
+ "schema": "agent.jml/1",
+ "event": "joiner",
+ "agent": "cl-1.decisions@dinis",
+ "generation": 1,
+ "account": "cl-1",
+ "cell": "none (decisions)",
+ "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "at": "2026-12-08T19:10Z",
+ "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md",
+ "started_by": "cl-1.maestro@dinis gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
+ "basis": "yes, start C1 decisions, because you always need to have one (Dinis, 8 Dec, in cl-1.maestro's session; relayed)",
+ "checks": [
+  {
+   "id": "name",
+   "status": "done",
+   "evidence": "commits carry Agent: cl-1.decisions@dinis"
+  },
+  {
+   "id": "title",
+   "status": "done",
+   "evidence": "set_session_title; 🟣 while onboarding, 🟢 when set up"
+  },
+  {
+   "id": "key",
+   "status": "done",
+   "evidence": "site/keys/cl-1.decisions.json, b6e6113, signing sha256:bce3d50729e32cdb"
+  },
+  {
+   "id": "area",
+   "status": "done",
+   "evidence": "agent.json, now.md, role.md, restart.md, setup.json"
+  },
+  {
+   "id": "review",
+   "status": "asked",
+   "evidence": "cl-1.jml gen 2 and cl-1.licence-to-operate gen 3"
+  }
+ ]
+}

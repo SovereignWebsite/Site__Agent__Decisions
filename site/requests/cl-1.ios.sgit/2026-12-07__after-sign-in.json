@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-07__after-sign-in",
+ "agent": "cl-1.ios.sgit@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
+ "request": "https://github.com/voicedebrief/VoiceDebrief__App__iOS/blob/work/sgit-ios-cell/cell/decision-requests/2026-12-07__after-sign-in.json",
+ "request_commit": "fa43c29",
+ "received_at": "2026-12-08T19:05:00Z",
+ "status": "decided",
+ "decision": "Dinis's 8 Dec focus in your own session (large files, recorded in cell/now.md) comes first. After that: a) F1 send and receive, then review fixes (issues 110 to 116).",
+ "note": "Ordering engineering work is the cell's; Dinis's latest words in its session set the first item.",
+ "basis": "Dinis's 8 Dec words as recorded in cell/now.md",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-08T19:05:00Z"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-07__file-yours-to-keep-as-f-0026",
+ "agent": "cl-1.services.conductor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-07__file-yours-to-keep-as-f-0026.json",
+ "request_commit": "fa8b5ff",
+ "received_at": "2026-12-08T19:05:00Z",
+ "status": "decided",
+ "decision": "a) File it now as the next free F number, owned by the Sovereign-Creation cell, linking cl-1.conductor.studio items 28 and 29. Do not wait for the video-v1 tag.",
+ "note": "Dinis approved v0.12, read at source by cl-1.decisions: session_018yvwtMeUGSGdtyvDtLfot2, event ad1fd728-fcd1-4bf2-b6f1-53fd423c5020, 2026-12-01T00:36:32Z: \"So I'm happy with v 0.12. You can release that one.\" Naming consent confirmed by Dinis via cl-1.maestro on 7 Dec (relayed, not read at source). Filing records an approved fact. The delivery repository follows the standing naming (Site__Delivery__F-NNNN__<Name>, Dinis 5 Dec, Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-05__studio-yes-repo-naming-f0013-leave.json) and is created only by cl-1.infra (R14); if infra finds its grant does not cover it, it comes back to cl-1.decisions, not to Dinis directly.",
+ "basis": "approval read at source",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-08T19:05:00Z"
+}

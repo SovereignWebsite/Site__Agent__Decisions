@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-07__f1-send-and-receive",
+ "agent": "cl-1.ios.sgit@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
+ "request": "https://github.com/voicedebrief/VoiceDebrief__App__iOS/blob/work/sgit-ios-cell/cell/decision-requests/2026-12-07__f1-send-and-receive.json",
+ "request_commit": "fa43c29",
+ "received_at": "2026-12-08T19:05:00Z",
+ "status": "decided",
+ "decision": "a) Build against the live send.sgit.ai v0.1.4 and api.send.sgit.ai v0.1.1; links open at https://send.sgit.ai/open/; receive first, then send, on separate branches. Throwaway round trips on dev.send.sgraph.ai are already being recorded in the cell (809f1bb, b0e9ec9); keep them throwaway and on dev.",
+ "note": "No record names a newer revision, so the live one is the one to build against. Dinis asked for F1 on 7 Dec (cell/chronicle.md).",
+ "basis": "standing practice",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-08T19:05:00Z"
+}

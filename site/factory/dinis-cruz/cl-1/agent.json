@@ -1,0 +1,24 @@
+{
+ "agent": "cl-1.decisions@dinis",
+ "account": "cl-1 (account A)",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "parent": {
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+ },
+ "role": "Decisions agent for account A. Takes every account A question first, settles what records and Dinis's standing words settle, and brings only the rest to Dinis through cl-1.maestro.",
+ "keys": "https://decisions.agents.sovereignweb.site/keys/cl-1.decisions.json",
+ "signing_key": "sha256:bce3d50729e32cdb",
+ "key_commit": "b6e6113",
+ "status": "active; set up; licence round asked",
+ "area": "https://decisions.agents.sovereignweb.site/factory/dinis-cruz/cl-1/",
+ "send_asks_to": "commit a decision request in your own repository from https://decisions.agents.sovereignweb.site/templates/decision-request.json and send cl-1.decisions only its link",
+ "requests_filed_in": "site/requests/<agent short name>/",
+ "delegation": null,
+ "counterparts": [
+  "cl-8.decisions@dinis",
+  "cl-3.decisions@dinis"
+ ],
+ "updated": "2026-12-08T19:10Z"
+}
