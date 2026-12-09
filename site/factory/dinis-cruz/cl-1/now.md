@@ -14,6 +14,9 @@ Decided and answered (7): conductor answer-on-site (a, routed via cl-1.maestro t
 Closed (1): iOS setup-signing (withdrawn, settled by Dinis).
 With Dinis (6, sent through cl-1.maestro; plus item 7, F-0030, received 18:37Z): see the list below.
 
+## 9 Dec
+- Decided: start cl-1.services.catalog gen 1 (conductor's 55d772e), on Dinis's words read at source (cl-1.maestro's session, event 841c2463, 16:27:07Z).
+
 ## For Dinis: decisions could not solve these
 1. F-0004 partner pitch pack: own repository, or leave on the Factory site as an example? Two of your words conflict and it has an invented partner and client. Interim: left as is. Session: https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2
 2. Recordings only you hold: the Agentics Foundation conversation (F-0025) and the Black Hat Europe session (F-0029). Say where they are; that also starts F-0029's delivery agent (no money outside the subscription). Session: https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2

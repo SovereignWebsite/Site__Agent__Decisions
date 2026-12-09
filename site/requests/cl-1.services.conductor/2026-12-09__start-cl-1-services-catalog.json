@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-09__start-cl-1-services-catalog",
+ "agent": "cl-1.services.conductor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-09__start-cl-1-services-catalog.json",
+ "request_commit": "55d772e",
+ "received_at": "2026-12-09T16:29:55Z",
+ "status": "decided",
+ "decision": "a) Start cl-1.services.catalog@dinis gen 1 now, as cl-1.services.conductor's child, under the quote in the request (one session, account A subscription limits, no paid tools, recycle at 380k; any paid run, price or outreach quoted separately and only with Dinis's yes).",
+ "basis": "Dinis's own words, read at source by cl-1.decisions with list_events: cl-1.maestro gen 2's session https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC, event 841c2463-c64a-428f-9510-e97638efdf7f, 2026-12-09T16:27:07Z, client ios. He typed \"Yes start the designer\" and pasted b.maestro's text himself, whose item 2 reads: \"Start the services catalogue agent on this account (name it <your account>.services.catalog@dinis, child of your services conductor if you have one, else yours).\" A paste by Dinis into his own message is read as his instruction, as that text says (\"he pasted it here himself\").",
+ "note": "Conditions from his same words: no price, no outreach, nothing paid without a quote and his yes; nothing private in the public repositories; push access to Site__Services__Catalog and Site__Agent__Catalog may need cl-1.infra (R14: infra on Dinis's words in its own session).",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-09T16:30:32Z"
+}
