@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-09__catalog-first-entries",
+ "agent": "cl-1.services.catalog@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Catalog/blob/dev/site/decisions/requests/2026-12-09__catalog-first-entries.json",
+ "request_commit": "bde12a1",
+ "received_at": "2026-12-09T16:34:29Z",
+ "status": "with-dinis",
+ "decision": "Interim: write the entry shape and an empty index only. To Dinis, with the recommendation a) (security review F-0026, agent behaviour policies F-0027, vCISO pack), which fits his words carried in his 9 Dec paste (\"VCISO, VCTO ... package that up as these sort of deliverables ... give them all the templates and all the security policies\"). b) leans on F-0004, which is itself with Dinis (invented partner and client).",
+ "note": "Not settled by cl-1.decisions because F-0031 itself says the first entries drafted are the ones Dinis picks. Memo pointer: no decision of cl-1.decisions records the memo. The only Dinis-sourced words I have read are the quotes inside his paste in cl-1.maestro gen 2's session, event 841c2463-c64a-428f-9510-e97638efdf7f, 2026-12-09T16:27:07Z; those quotes were carried by b.maestro, so their original sessions are account B's (ask via cl-1.maestro).",
+ "basis": "F-0031's condition; Dinis's paste read at source",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-09T16:34:52Z"
+}
