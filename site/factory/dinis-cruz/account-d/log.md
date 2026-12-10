@@ -73,3 +73,4 @@ One line per event: time (UTC), what. Newest last.
 - 2026-12-08T21:52:34Z  C15: cl-4.security A, disagrees with B (982f6d6); nothing exposed now, latent on the next build. questions.json updated.
 - 2026-12-10T23:51:20Z  C15 widened: ca56e69, 1e6e293 (IaC bot), a88ddfc also bypassed the keeper (checked at source). A now = revert three, keep 1e6e293; cl-4.security asked to read the new signers.mjs; cl-2 pushes raised with cl-4.maestro.
 - 2026-12-10T23:51:43Z  cl-2 pushes ask withdrawn: cl-4.maestro gen 5 (session_015gaHdctE7VWXTN63e44Kx8) holds new cross-account asks until Dinis's yes in its session; gen 4 told not to forward. cl-2 not contacted.
+- 2026-12-10T23:52:45Z  C15: live trusted.js checked (no blackhat-eu key). Keeper reports a separate Pages failure from the IaC build.mjs nav landmark; fix (b) frame.js workaround now, (a) IaC fix via cl-4.infra later. Added to questions.json.

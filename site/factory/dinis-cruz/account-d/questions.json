@@ -1,6 +1,6 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-10T23:51:20Z",
+ "updated": "2026-12-10T23:52:45Z",
  "items": [
   {
    "id": "crm-c15-trusted-push",
@@ -9,7 +9,9 @@
    "say": "C15: A (revert d6e0660, ca56e69, a88ddfc; keep 1e6e293)",
    "where": "cl-4.crm.keeper's session (it acts only on your word there)",
    "asked": "2026-12-08T21:50:45Z",
-   "update_2026_12_10": "Since d6e0660 three more pushes skipped the keeper (checked at source): ca56e69 (9 Dec 16:11, cl-2.infra: blackhat-eu gen 3 key file site/keys/cl-2.crm.blackhat-eu.json), 1e6e293 (9 Dec 16:13, the org-apply bot from SovereignWebsite__IaC: refreshed .github/ci/signers.mjs, build.mjs, share-check.mjs), a88ddfc (10 Dec 09:45, cl-2.infra: gen 4 key replaces gen 3). Live site still df1c97d (5 Dec); the keeper holds everything."
+   "update_2026_12_10": "Since d6e0660 three more pushes skipped the keeper (checked at source): ca56e69 (9 Dec 16:11, cl-2.infra: blackhat-eu gen 3 key file site/keys/cl-2.crm.blackhat-eu.json), 1e6e293 (9 Dec 16:13, the org-apply bot from SovereignWebsite__IaC: refreshed .github/ci/signers.mjs, build.mjs, share-check.mjs), a88ddfc (10 Dec 09:45, cl-2.infra: gen 4 key replaces gen 3). Live site still df1c97d (5 Dec); the keeper holds everything.",
+   "update_2026_12_11": "Live trust checked by me at 23:52Z 10 Dec: https://crm.tool.sovereignweb.site/app/trusted.js holds only the three earlier senders (crm.dev.a, cl-2.crm.dev, cl-1.maestro), no blackhat-eu key; the keeper rebuilds nothing until C15. As reported by the keeper: Pages fails on 1e6e293 and a88ddfc for a separate reason (the IaC refresh's build.mjs adds a nav landmark to every page, including /workshop/ frame pages, and the accessibility check flags duplicates), so reverting d6e0660 alone will not turn Pages green. Queued and checked, waiting on C15: admin-dev 23df6d3, onboarding c457a3e, keeper c450edd.",
+   "pages_fix": "Separate from A/B: (b) now, crm/workshop/frame.js removes the injected nav (admin-dev's area, not gated, a workaround) and (a) later, the proper fix in SovereignWebsite__IaC's build.mjs through cl-4.infra (it overwrites the CRM's .github copy). Recommended: both, in that order. (a) needs your yes in cl-4.infra's session when it is ready."
   },
   {
    "id": "delegation",
