@@ -896,6 +896,18 @@
    "answer_to": "cl-8.decisions, then cl-8.services.visualisation and counsel",
    "status": "for Dinis",
    "at": "2026-12-05T12:18:00Z"
+  },
+  {
+   "id": "soundcloud-root-files",
+   "asked": "2026-12-10T18:29:18Z",
+   "from": "cl-8.soundcloud gen 1 (session_015gaHdaoiguGqcYFS7ZEt7D), on cl-8.security gen 6's condition (Site__Agent__Security ac1ee74)",
+   "question": "Who is the single writer of root control files (.claude/settings.json, tools/after-compact.sh) in SovereignWebsite/Site__Platform__SoundCloud, which cl-8.soundcloud added at ba1a3ff?",
+   "facts": "The repository is shared: soundcloud.b (account B) has 17 of its last 40 commits and publishes there; tools/ was seeded by SovereignWebsite__IaC (0872a2f, org-apply). cl-8.elevenlabs lists the same files for Site__Platform__ElevenLabs, shared with cl-3.elevenlabs.",
+   "why_not_decided_here": "Security's condition names Dinis's yes; the repository has a writer on another account and an infra seed, so a single writer is a cross-account choice for Dinis via the maestros, not within my delegation.",
+   "recommendation": "Revert the two root files now (own commit, restores the earlier state, clears the condition); keep the compact-reload steps in the agent's own restart.md; ask Dinis whether infra (the IaC seed) or one named agent keeps root files in shared platform repositories.",
+   "line_for_dinis": "Root files in shared Site__Platform__ repositories: infra keeps them (yes / or name the agent).",
+   "dinis_session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D (already asked there by cl-8.soundcloud)",
+   "status": "for Dinis (decisions could not solve it)"
   }
  ]
 }
