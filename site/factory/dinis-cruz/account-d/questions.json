@@ -1,17 +1,18 @@
 {
  "about": "Real choices for Dinis on account 4's CRM, AWS and Gmail work, kept by cl-4.decisions@dinis. No setup steps (Dinis, 3 Dec 12:37Z). Each has where to say it and the exact line.",
- "updated": "2026-12-10T23:52:45Z",
+ "updated": "2026-12-10T23:53:03Z",
  "items": [
   {
    "id": "crm-c15-trusted-push",
    "what": "C15: cl-2.crm.blackhat-eu (account 2) pushed d6e0660 straight to Site__Tool__CRM dev on 8 Dec 00:51Z, outside the one-keeper rule (record 2026-12-05__crm-cell-on-account-4). It adds its own key to TRUSTED, the list of senders whose sealed codes every visitor's CRM app opens: the CRM's highest-trust setting. Its basis is your 'go with the QR flow, ask for the trusted list' (~22:33Z 7 Dec), which reads as asking, not adding itself. The live site is unchanged (df1c97d); cl-4.crm.keeper holds all landings and will not revert without your word in its session.",
    "recommendation": "A: the keeper reverts d6e0660 (TRUSTED) and the two blackhat-eu key files (ca56e69, a88ddfc), keeps 1e6e293 (the IaC CI refresh, subject to cl-4.security's read of the new signers.mjs), then finds why Pages fails. cl-4.security agreed A for d6e0660 (982f6d6); cl-4.crm.conductor recommends A.",
-   "say": "C15: A (revert d6e0660, ca56e69, a88ddfc; keep 1e6e293)",
+   "say": "C15: A (revert d6e0660, ca56e69, a88ddfc; keep 1e6e293); pin the CRM's signers to <agents you name>",
    "where": "cl-4.crm.keeper's session (it acts only on your word there)",
    "asked": "2026-12-08T21:50:45Z",
    "update_2026_12_10": "Since d6e0660 three more pushes skipped the keeper (checked at source): ca56e69 (9 Dec 16:11, cl-2.infra: blackhat-eu gen 3 key file site/keys/cl-2.crm.blackhat-eu.json), 1e6e293 (9 Dec 16:13, the org-apply bot from SovereignWebsite__IaC: refreshed .github/ci/signers.mjs, build.mjs, share-check.mjs), a88ddfc (10 Dec 09:45, cl-2.infra: gen 4 key replaces gen 3). Live site still df1c97d (5 Dec); the keeper holds everything.",
    "update_2026_12_11": "Live trust checked by me at 23:52Z 10 Dec: https://crm.tool.sovereignweb.site/app/trusted.js holds only the three earlier senders (crm.dev.a, cl-2.crm.dev, cl-1.maestro), no blackhat-eu key; the keeper rebuilds nothing until C15. As reported by the keeper: Pages fails on 1e6e293 and a88ddfc for a separate reason (the IaC refresh's build.mjs adds a nav landmark to every page, including /workshop/ frame pages, and the accessibility check flags duplicates), so reverting d6e0660 alone will not turn Pages green. Queued and checked, waiting on C15: admin-dev 23df6d3, onboarding c457a3e, keeper c450edd.",
-   "pages_fix": "Separate from A/B: (b) now, crm/workshop/frame.js removes the injected nav (admin-dev's area, not gated, a workaround) and (a) later, the proper fix in SovereignWebsite__IaC's build.mjs through cl-4.infra (it overwrites the CRM's .github copy). Recommended: both, in that order. (a) needs your yes in cl-4.infra's session when it is ready."
+   "pages_fix": "Separate from A/B: (b) now, crm/workshop/frame.js removes the injected nav (admin-dev's area, not gated, a workaround) and (a) later, the proper fix in SovereignWebsite__IaC's build.mjs through cl-4.infra (it overwrites the CRM's .github copy). Recommended: both, in that order. (a) needs your yes in cl-4.infra's session when it is ready.",
+   "security_r2": "cl-4.security (Site__Agent__Security 97aae22): keep 1e6e293 (it is IaC's current seeded signers.mjs and still refuses an unknown signer). But the check proves who signed, not who may: the two key files gave blackhat-eu signing standing on the repository. Conditions: revert d6e0660, ca56e69, a88ddfc (signed, by the keeper, no force push); pin Site__Tool__CRM's signers with .github/ci/signers-pin.json to the agents you name; the IaC override that let d6e0660 through unblocks the pipeline only, it approves nothing."
   },
   {
    "id": "delegation",
