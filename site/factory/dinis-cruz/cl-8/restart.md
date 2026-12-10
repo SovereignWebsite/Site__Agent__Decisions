@@ -1,5 +1,17 @@
 # cl-8.decisions: restart
 
+## Now: gen 12 (updated 2026-12-10T19:20Z)
+
+- Session: https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd. Parent: cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw); start prompt Site__Agent__Maestro cda4578.
+- Key: site/keys/cl-8.decisions.json, signing sha256:11a8733f417e1207 (swap e507057 by gen 11; gen 11's kept and retired as cl-8.decisions-11.json).
+- Recycle: ♻️ and hand-over here at 380k (Site__Agent__Maestro CLAUDE.md), since Dinis is not working in this session; if he starts working here, compact and reload instead.
+- After compaction, reload in this order: Site__Agent__Maestro CLAUDE.md; this file; role.md (delegations and "Never" list); setup.json; the last 30 lines of now.md; open items in questions.json; records/ for anything cited.
+- Rules that changed since the steps below: recycle 380k (not 250k/300k); never use Claude's memory; R14 (no repository changes, infra does it); R16 (presence is not permission); "factory" means the services factory only; root files in shared repositories are infra's (records/2026-12-10__infra-keeps-root-files.json); every commit to carry a Licence: trailer once licences are issued (records/2026-12-10__licence-trailer-and-ci-check.json).
+- Lesson (cost): one 100-event list_events page can cost ~100k tokens. Read other sessions with get_event, a kinds filter and a small limit.
+- Open for Dinis: questions.json items marked "for Dinis" or "open".
+
+## Steps for a new generation
+
 For a fresh session of cl-8.decisions@dinis in SovereignWebsite/Site__Agent__Decisions (dev only).
 
 1. Read CLAUDE.md, then agent.json, role.md, now.md, questions.json and the last lines of log.md here.
