@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.decisions@dinis",
   "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:f6a0668acd01df29",
   "signing_fingerprint": "sha256:aa043e74731e0633",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPeNfCUHn3q8zAILGEj4FBh1IKnULKhQkCQn5yy0GGO55Vs5+P5bqR6GtUZQSV9+vlhzh1GCwgyiuHSj6eZR6Fg=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:f6a0668acd01df29",
     "signing_fingerprint": "sha256:aa043e74731e0633"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-10: gen 12 live since the swap e507057; marked retired by gen 12 at cl-8.security gen 6's condition (Site__Agent__Security f2e8d8f). Kept, never deleted."
 }
