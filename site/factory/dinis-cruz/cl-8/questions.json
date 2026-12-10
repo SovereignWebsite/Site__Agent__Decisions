@@ -907,7 +907,7 @@
    "recommendation": "Revert the two root files now (own commit, restores the earlier state, clears the condition); keep the compact-reload steps in the agent's own restart.md; ask Dinis whether infra (the IaC seed) or one named agent keeps root files in shared platform repositories.",
    "line_for_dinis": "Root files in shared Site__Platform__ repositories: infra keeps them (yes / or name the agent).",
    "dinis_session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D (already asked there by cl-8.soundcloud)",
-   "status": "for Dinis (decisions could not solve it)"
+   "status": "answered: infra keeps the root files (18:52:57Z, event 2df39931, cl-8.maestro gen 14's session, read at source): records/2026-12-10__infra-keeps-root-files.json"
   }
  ]
 }

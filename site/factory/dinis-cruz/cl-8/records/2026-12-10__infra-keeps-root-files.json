@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-10__infra-keeps-root-files",
+ "kind": "decision",
+ "item": "Root control files in shared repositories are kept by infra; infra also sets up GitHub repositories for active agents that lack them",
+ "detail": [
+  "Answers questions.json soundcloud-root-files: root control files (.claude/settings.json, tools/after-compact.sh and the like) at the root of shared Site__Platform__ repositories (SoundCloud with soundcloud.b, ElevenLabs with cl-3.elevenlabs) have one writer: infra (the IaC seed, as tools/ already is at Site__Platform__SoundCloud 0872a2f). Agents keep their own reload steps in their own area (restart.md) and do not write root files.",
+  "Second part, an instruction to infra under R14 (repositories are created only by infra on Dinis's words): set up GitHub repositories for active agents that lack them, first the bookvault agent. cl-8.maestro gen 14 reports it sent this to cl-8.factory gen 6 (as reported)."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "yes, infra keeps the root files\n\nthere are also a number of active agents here that don't have their respective GitHub repo (like the bookvault one I was just talking to )\n\nCan you ask the infa agent to set this up",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
+    "event_uuid": "2df39931-9b10-4c93-a2d7-b4cdbf54aaaa",
+    "at": "2026-12-10T18:52:57Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-10T18:53:44Z; typed"
+   }
+  ],
+  "note": "His words in another session: in force as his instruction; for agents bound to five signed opinions it is material (records/README.md, afab420)."
+ },
+ "requested_by": "cl-8.maestro gen 14, 2026-12-10T18:53:20Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:11a8733f417e1207",
+ "session": "https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd",
+ "at": "2026-12-10T18:53:44Z",
+ "status": "in-force"
+}
