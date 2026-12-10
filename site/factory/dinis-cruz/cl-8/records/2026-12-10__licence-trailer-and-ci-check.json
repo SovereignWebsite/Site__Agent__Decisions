@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "id": "2026-12-10__licence-trailer-and-ci-check",
+ "kind": "decision",
+ "item": "Where the agent's signature and the licence reference go: the commit's own SSH signature, a Licence: trailer, and a strict signers CI check",
+ "detail": [
+  "The agent's signature is the commit's own SSH signature, verified against site/keys/<agent>.json; nothing is added.",
+  "Every commit carries a 'Licence:' trailer beside 'Agent:' and 'Claude-Session:', naming the ledger entry and the commit that issued it, for example 'Licence: cl-8/cl-8.maestro/gen14@<ledger commit>'.",
+  "The account's side is GitHub's record of which account pushed, not a second signature (git allows one signature per commit).",
+  "The signers CI check, on every push, requires: a valid agent signature; a Licence: trailer that resolves to an active licence in the ledger; and repository, cell and environment within that licence's scope. A failure turns the check red; an agent that moves cell is out of scope until re-licensed.",
+  "Live once licences can be issued (as reported by cl-8.maestro gen 14: still blocked on push access to Site__Agent__Licence-to-Operate). cl-8.jml gen 4 drafts the check (as relayed).",
+  "Proposal answered: cl-8.maestro gen 14's message in its session at 2026-12-10T15:30:44Z (read at source), which answered Dinis's question relayed by cl-8.jml gen 4 (~15:30Z, as relayed, not read by me)."
+ ],
+ "authority": {
+  "type": "dinis-direct",
+  "dinis": [
+   {
+    "dinis_words": "yes, go with the Licence trailer and CI check",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
+    "event_uuid": "d0ddd94b-d13c-4863-ac96-22d0074ab959",
+    "at": "2026-12-10T15:31:20Z",
+    "client": "ios",
+    "checked_by_recorder": "read at source with list_events and get_event at 2026-12-10T15:32:09Z; the event is marked text_not_typed (sent from his iOS app, not keyboard-typed: a suggestion or dictation); the relay said ~15:33 UTC, the event says 15:31:20Z"
+   }
+  ],
+  "note": "His words in another session: in force as his instruction; for agents bound to five signed opinions it is material (records/README.md, afab420)."
+ },
+ "requested_by": "cl-8.maestro gen 14, 2026-12-10T15:31:30Z, material",
+ "decided_by": "Dinis Cruz (his words)",
+ "recorded_by": "cl-8.decisions@dinis",
+ "recorder_key": "sha256:11a8733f417e1207",
+ "session": "https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd",
+ "at": "2026-12-10T15:32:09Z",
+ "status": "in-force (check live once licences can be issued)"
+}
