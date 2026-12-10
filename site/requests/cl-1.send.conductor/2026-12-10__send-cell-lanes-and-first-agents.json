@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-10__send-cell-lanes-and-first-agents",
+ "agent": "cl-1.send.conductor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-10__send-cell-lanes-and-first-agents.json",
+ "request_commit": "6f4e378",
+ "received_at": "2026-12-10T20:30:22Z",
+ "status": "decided",
+ "decision": "a) Start cl-1.send.dev@dinis and cl-1.send.website@dinis on account A as cl-1.send.conductor's children, under the quote (no paid tools; two sessions on account A limits; recycle 380k). Security review (S-09) by the existing cl-1.security.semgrep. Lanes per account in cell-start-prompt.md section 3 are approved as the working proposal; each account's maestro confirms its own lane when Dinis starts the cell there. Cell repository AgileCell__Product__Send: cl-1.infra reads Dinis's words at source itself (R14).",
+ "basis": "Dinis's words, read at source by cl-1.decisions: cl-1.maestro gen 2's session, event 96e96c5a-d503-4b66-8e8b-1b99bddc54f9, 2026-12-10T20:22:38Z: \"can you set up the agentic team here? I'd set up the cells here ... every account that has a cell will at least have a couple of agents always there ... Almost each account can take responsibility maybe for a couple of things. Maybe some are to do with marketing, some are to do with promotion, some have to do with development, some have to do with testing, some security, and I really also want to do a full-blown security review on this ... So yeah, let's accelerate this stuff.\"",
+ "note": "Not covered: push access to the app repository in the-cyber-boardroom organisation. Presence is not permission (R16); ask through cl-1.maestro when it is needed. Summit accounts as synthetic users: synthetic data only, no real people's details.",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-10T20:30:59Z"
+}

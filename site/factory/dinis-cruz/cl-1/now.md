@@ -19,6 +19,7 @@ With Dinis (6, sent through cl-1.maestro; plus item 7, F-0030, received 18:37Z):
 
 ## 10 Dec
 - Decided: F-0032 maker and delivery repository (conductor's 3df1c50), on Dinis's words read at source by me (writer-15's session_01Cgtti2EfE4ZFMxiERZYXXV, event b10eb229, 17:54:04Z).
+- Decided: Send cell lanes and first two agents (cl-1.send.conductor 6f4e378), on Dinis's words read at source (cl-1.maestro's session, event 96e96c5a, 20:22:38Z). Newsletter workflow: 3, 4, 6, 7 decided; 1, 2, 5 with Dinis.
 
 ## For Dinis: decisions could not solve these
 1. F-0004 partner pitch pack: own repository, or leave on the Factory site as an example? Two of your words conflict and it has an invented partner and client. Interim: left as is. Session: https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2
