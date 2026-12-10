@@ -47,7 +47,7 @@
    "account": "cl-8",
    "blocks": null,
    "presentations": null,
-   "note": "started 3 Dec by cl-8.maestro; gen 2 4 Dec 03:08Z; gen 3 4 Dec 04:16Z, session_015gaHdbUu8WvPme2i3fmRib, started by cl-8.conductor.account, key sha256:0c272ff9dabb3e64 (keys/cl-8.decisions.json; earlier keys retired in keys/cl-8.decisions-1.json and -2.json); delegation v2; its area is factory/dinis-cruz/cl-8/ on this site"
+   "note": "started 3 Dec by cl-8.maestro; now gen 12 (10 Dec), session_015gaHdaQtFk6pL6CqHCGeWd, started by cl-8.maestro gen 14, key signing sha256:11a8733f417e1207 (keys/cl-8.decisions.json; earlier keys retired in keys/cl-8.decisions-1.json to -11.json); delegation v2; its area is factory/dinis-cruz/cl-8/ on this site"
   },
   {
    "agent": "cl-1.decisions",

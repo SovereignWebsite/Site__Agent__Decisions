@@ -1,8 +1,8 @@
 {
  "about": "cl-8.decisions's own setup entry: its role repository, the repositories its work needs, its cell, environment and setup. cl-8.maestro keeps a copy in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/setup-map.json. Rule from Dinis, ~14:53 UTC 3 Dec, as quoted in cl-8.maestro's setup-map.md (relayed; not read at source by me).",
- "updated": "2026-12-03T15:05:00Z",
+ "updated": "2026-12-10T15:27:46Z",
  "agent": "cl-8.decisions@dinis",
- "session": "session_015gaHdcsm5cEHeD8hpajT8B",
+ "session": "https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd",
  "agent_repo": {
   "repo": "SovereignWebsite/Site__Agent__Decisions",
   "access": "push",
@@ -26,10 +26,11 @@
   "area: agent.json, now.md, role.md, restart.md, setup.json, entry in site/data/decisions-agents.json",
   "JML joiner: jml.json and jml.txt"
  ],
- "status": "set up: key d33c989, area ba0eac2, JML and questions d0e9b15; JML unverified (ABP)",
+ "status": "gen 12 set up 2026-12-10: key swap e507057 (gen 11, checked), area updated; Licence to Operate files ready for review",
  "key": {
-  "fingerprint": "sha256:658cefb2bcb2c7f3",
-  "signing_fingerprint": "sha256:2bba4b9c19446bcb"
+  "file": "site/keys/cl-8.decisions.json",
+  "fingerprint": "sha256:1c34b64b35f9d3d5",
+  "signing_fingerprint": "sha256:11a8733f417e1207"
  },
  "asks_not_reads": [
   {
@@ -37,5 +38,22 @@
    "for": "the agent.jml/1 standard, verify.mjs results and any ABP question",
    "why": "Dinis, 3 Dec ~15:00 UTC in this session: an ABP agent answers, rather than this agent opening repositories it should not have access to"
   }
- ]
+ ],
+ "generation": 12,
+ "parent": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw); start prompt Site__Agent__Maestro cda4578, signature checked against site/keys/cl-8.maestro-gen14.json",
+ "predecessor": "gen 11, session_015gaHdc76yjbfWvHFSWQuQN (key kept as site/keys/cl-8.decisions-11.json, e507057)",
+ "repositories": {
+  "home": {
+   "repo": "SovereignWebsite/Site__Agent__Decisions",
+   "access": "push, dev only",
+   "area": "site/factory/dinis-cruz/cl-8/"
+  },
+  "reads_by_clone": [
+   "SovereignWebsite/Site__Agent__Maestro (start prompts, briefs, keys)"
+  ]
+ },
+ "wake": "none of its own: woken by messages from cl-8.maestro, cl-8's conductors and agents, or Dinis typing in this session; no scheduled tasks",
+ "budget": "no paid runs; context recycle at 380k (♻️ and hand-over in restart.md), per Site__Agent__Maestro CLAUDE.md",
+ "lane": "cl-8 decisions: gather decision requests, prepare them for Dinis, record his verified words in signed records; decides only under delegations recorded in role.md",
+ "secrets_incidents": []
 }

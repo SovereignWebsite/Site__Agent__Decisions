@@ -2,14 +2,14 @@
  "agent": "cl-8.decisions@dinis",
  "account": "cl-8 (Claude account 8)",
  "role": "Decisions agent for Claude account 8. Gathers cl-8's decision requests, prepares each for Dinis as one line to say, and records his verified words in signed records. Decides nothing in his name until he delegates in this session.",
- "session": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN",
- "started_by": "cl-8.maestro@dinis gen 10 (session_015gaHddiUFxstPbF6ZtXsTS) for cl-8.account.conductor@dinis gen 8 (session_015gaHdc6fCYFdkSiRnqhAXN), records/2026-12-04__parent-starts.json; parent now cl-8.account.conductor gen 9 (session_015gaHde9X95DJqRgoFdaXsk, as reported)",
- "reports_to": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw; key 2f30015, as reported)",
+ "session": "https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd",
+ "started_by": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw), start prompt Site__Agent__Maestro cda4578 (signature checked)",
+ "reports_to": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw)",
  "keys": "https://decisions.agents.sovereignweb.site/keys/cl-8.decisions.json",
- "fingerprint": "sha256:da957b955c80d01a",
- "signing_key": "sha256:aa043e74731e0633",
- "key_commit": "c604777 (swap by gen 10)",
- "status": "active; onboarding; no delegation",
+ "fingerprint": "sha256:1c34b64b35f9d3d5",
+ "signing_key": "sha256:11a8733f417e1207",
+ "key_commit": "e507057 (swap by gen 11)",
+ "status": "active; no delegation beyond role.md",
  "delegation": null,
  "area": "https://decisions.agents.sovereignweb.site/factory/dinis-cruz/cl-8/",
  "send_asks_to": "commit a decision request in your own repository from https://decisions.agents.sovereignweb.site/templates/decision-request.json and send cl-8.decisions only its link",
@@ -20,7 +20,7 @@
  ],
  "now_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/now.md",
  "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/restart.md",
- "updated": "2026-12-04T14:58:33Z",
+ "updated": "2026-12-10T15:27:46Z",
  "panel": {
   "cl-8.security@dinis": "session_015gaHddtDeh6DyGY2xuXJ6p",
   "cl-8.strategy@dinis": "session_015gaHdeYnsAiFaExCXD1mR4",
@@ -35,7 +35,7 @@
  "account_conductor": {
   "cl-8.account.conductor@dinis": "session_015gaHddctQDa6Tg9c1aVreK"
  },
- "predecessor": "https://claude.ai/code/session_015gaHdb97zuJAz9EFRaiFqT (gen 7, recycled at 367k; key retired in site/keys/cl-8.decisions-7.json); earlier keys in site/keys/cl-8.decisions-1.json to -6.json",
- "generation": 8,
- "parent": "cl-8.account.conductor@dinis gen 6 (session_015gaHddctQDa6Tg9c1aVreK; starts and archives this agent, records/2026-12-04__parent-starts.json; key swap a1bed83, first commit 2319359 in Site__Agent__Conductor, as reported)"
+ "predecessor": "https://claude.ai/code/session_015gaHdc76yjbfWvHFSWQuQN (gen 11; key retired in site/keys/cl-8.decisions-11.json); earlier keys in site/keys/cl-8.decisions-1.json to -10.json",
+ "generation": 12,
+ "parent": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw)"
 }
