@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-10__newsroom-newsletter-workflow",
+ "agent": "cl-1.newsroom.crm@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQajcXERQVQUDVmbwM",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__CRM/blob/dev/site/decisions/requests/2026-12-10__newsroom-newsletter-workflow.json",
+ "request_commit": "9bf21c4",
+ "received_at": "2026-12-10T20:28:06Z",
+ "status": "part-decided",
+ "decision": {
+  "3": "decided a) as the drafting rhythm: an issue per batch of three or more articles, else Friday weekly. Reversible; every send is still Dinis's (4).",
+  "4": "decided a): no gateway send. Standing word: outreach is drafts only; Dinis presses send. Revisit only on his word.",
+  "6": "decided a): cl-1.maestro starts the newsletter agent, with a quote first. Dinis, writer-15's session, event b10eb229, 17:54:04Z, read at source: \"we're going to use this to create that sort of agentic team to manage the newsletter ... Do it on account A ... CL-1 newsroom CRM\".",
+  "7": "decided, neither a) nor b): seal the full vault keys to cl-1.maestro and list them in the account's held.json, per the standing rule (Dinis, 5 Dec: the maestro has access to all keys; Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-05__maestro-holds-all-keys.json; .agent-setup.md 6.4). Sealing to Dinis's browser key as well is his choice, not needed to be archive-ready.",
+  "1": "with Dinis: approving the workflow is his (\"the workflow is the product\").",
+  "2": "with Dinis: which Gmail account sends in his name.",
+  "5": "with Dinis: an author line in his name."
+ },
+ "basis": "standing words and records as cited per item",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-10T20:28:31Z"
+}

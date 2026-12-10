@@ -30,6 +30,7 @@ With Dinis (6, sent through cl-1.maestro; plus item 7, F-0030, received 18:37Z):
 7. F-0030 delivery repository: say yes in cl-1.infra gen 2's session to its IaC push (patch Site__Agent__Infra 4164087; touches .github/ and policy/, refused by its permission check). Optionally a standing rule for external-pages additions on the F-0002 recipe, so each new delivery repository does not need this. Session: https://claude.ai/code/session_018yvwtNsdJXRHcGQMFHvY7K
 8. Answered by Dinis in this session, about 16:38Z 9 Dec: "Yes start with those services : Security review, vCISO pack". Sent to cl-1.services.catalog.
 9. Review of the two catalogue entries (security review, vCISO pack v1 contents): being asked in cl-1.services.catalog's session, where Dinis is now. https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam
+10. Newsletter workflow (cl-1.newsroom.crm asks you in its session): 1 approve workflow.md 0.2; 2 which Gmail sends (recommended: yours for personal issues, a newsroom address later); 5 author line (recommended: you on personal issues, the agent on the regular issue). https://claude.ai/code/session_018yvwtQajcXERQVQUDVmbwM
 
 ## Open on others
 - cl-1.infra: proposal for the release-signer change (later films), routed via the video-v1 answer.
