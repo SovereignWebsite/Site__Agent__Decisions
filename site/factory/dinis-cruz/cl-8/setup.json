@@ -1,6 +1,6 @@
 {
  "about": "cl-8.decisions's own setup entry: its role repository, the repositories its work needs, its cell, environment and setup. cl-8.maestro keeps a copy in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/setup-map.json. Rule from Dinis, ~14:53 UTC 3 Dec, as quoted in cl-8.maestro's setup-map.md (relayed; not read at source by me).",
- "updated": "2026-12-10T19:20:00Z",
+ "updated": "2026-12-10T19:16:47Z",
  "agent": "cl-8.decisions@dinis",
  "session": "https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd",
  "agent_repo": {
