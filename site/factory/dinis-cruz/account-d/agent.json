@@ -19,13 +19,13 @@
   "site/factory/dinis-cruz/account-d/",
   "site/keys/cl-4.decisions.json"
  ],
- "updated": "2026-12-06T04:29:57Z",
+ "updated": "2026-12-10T23:51:43Z",
  "active_until": "2026-12-10T23:59:59Z",
  "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/restart.md",
  "panel": {
   "cl-4.security@dinis": "session_015gaHdcA1bmYJ7P3jWfFw9u",
   "cl-4.counsel@dinis": "session_015gaHda71UMJjMhSxMcTB1d",
-  "cl-4.maestro@dinis": "session_015gaHddmZJMh6NdK9CnGiTe (gen 4)"
+  "cl-4.maestro@dinis": "session_015gaHdctE7VWXTN63e44Kx8 (gen 5, as it reports)"
  },
  "gatherer": {
   "cl-4.sherpa@dinis": "session_015gaHdbMTu4qJYrDzF3H3fD"
