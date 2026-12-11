@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-11__f-0035-opinionated-view-storage",
+ "agent": "cl-1.services.conductor@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-11__f-0035-opinionated-view-storage.json",
+ "received_at": "2026-12-11T16:45:21Z",
+ "status": "decided",
+ "decision": "a) Keep the unsigned opinionated view in an sgit vault, its read key sealed to cl-1.maestro and listed in the account's held.json; nothing of it in Git until Dinis signs. Never run sgit vault info unfiltered (.agent-setup.md 6.4a).",
+ "basis": "standing rules: the maestro holds all keys (Dinis 5 Dec, record cl-8/records/2026-12-05__maestro-holds-all-keys.json); always archive-ready (.agent-setup.md 6.4); unpublished until signed (191e813). b) loses work if the container goes; c) would publish before his signature.",
+ "note": "The critic started under 191e813 b) earlier than 'at first draft' only in name: a draft now exists, so that is in line.",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-11T16:45:33Z"
+}
