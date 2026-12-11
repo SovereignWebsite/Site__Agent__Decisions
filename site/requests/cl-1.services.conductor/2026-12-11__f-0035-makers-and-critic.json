@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-11__f-0035-makers-and-critic",
+ "agent": "cl-1.services.conductor@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-11__f-0035-makers-and-critic.json",
+ "request_commit": "b6127c7",
+ "received_at": "2026-12-11T16:30:31Z",
+ "status": "decided",
+ "decision": "b) Start the maker cl-1.services.industry-review@dinis gen 1 now; the critic cl-1.services.critic@dinis when the first draft exists; ask cl-1.infra for Site__Delivery__F-0035__Secure-File-Transfer (infra reads Dinis's words at source itself, R14). Under the quote: no paid tools or data sources. Conditions: the SG/Send conflict of interest stated on every output; the analyst not named; every claim sourced; no price invented; the opinionated view not published until Dinis signs it.",
+ "basis": "Dinis's words, read at source by cl-1.decisions with get_event: cl-1.maestro gen 2's session, event 40893cc4-28ba-4a2b-94c2-be103967d72c, 2026-12-11T16:28:34Z, client ios: \"can you do the exact same thing for industry review? ... I want us to do an example of what we will deliver and also do a template of analysis, and we'll do a delivery on the industry, and let's use the industry of secure file transfer, and let's compare our offering of secure send ... and then have an opinionated view of it\".",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-11T16:30:52Z"
+}
