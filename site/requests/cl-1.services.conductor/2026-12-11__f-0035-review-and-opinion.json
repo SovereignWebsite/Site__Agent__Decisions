@@ -9,5 +9,6 @@
  "note": "His own acts: reading the analysis (draft 0.4, passed the independent critic, review 3 de098b4) and signing or amending the opinionated view (vault 30121die, key sealed to cl-1.maestro). Paired with his word in cl-1.infra's session for Site__Delivery__F-0035__Secure-File-Transfer (R14).",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-11T16:57:44Z"
+ "answered_at": "2026-12-11T16:57:44Z",
+ "update_21_26Z": "site live: https://sovereignweb-site.github.io/Site__Delivery__F-0035__Secure-File-Transfer/ (e909e32); critic e2c3112; the repository exists, so the cl-1.infra yes is no longer needed"
 }
