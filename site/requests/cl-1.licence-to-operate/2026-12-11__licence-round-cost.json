@@ -5,7 +5,7 @@
  "request": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/dev/site/factory/dinis-cruz/cl-1/licence-to-operate/proposals/2026-12-11__licence-round-cost.decision-request.json",
  "request_commit": "f10705b",
  "received_at": "2026-12-11T13:21:36Z",
- "status": "part-decided",
+ "status": "answered-by-dinis",
  "replaces": "cl-1.jml's request (Site__Agent__JML bfddece/1e96a07)",
  "decision": {
   "a_generations": "yes, already the rule: .agent-setup.md 6.2 (successor carries the licence forward only if nothing a reviewer checked has changed). Matching hashes apart from name, session, key, generation and dates, plus a verifying key-swap chain, are that evidence; no further review round.",
@@ -18,5 +18,15 @@
  "basis": "set-up standard 6.2; Dinis's 11 Dec words relayed, not read at source by cl-1.decisions",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-11T13:21:54Z"
+ "answered_at": "2026-12-11T13:21:54Z",
+ "dinis_answer": {
+  "summary": "a yes (with a review that the licence's assumptions still hold; the LtO cache/book kept in the LtO repository, keyed by a hash on the requesting repository); b yes in part (sub-agents inside the parent reviewer session on the stronger model, or lighter-model sessions reissued more often, watching their stats); c test first; d yes",
+  "session": "https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6",
+  "event": "9489335d-3c35-4cf2-8ffa-f0cd632302fc",
+  "at": "2026-12-11T14:14:53Z",
+  "client": "web_claude_ai",
+  "read": "at source by cl-1.decisions with list_events",
+  "record": "Site__Agent__Licence-to-Operate 41549c7"
+ },
+ "closed_at": "2026-12-11T14:16:09Z"
 }
