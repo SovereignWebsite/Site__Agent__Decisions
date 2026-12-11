@@ -5,7 +5,7 @@
  "request": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-1/proposals/2026-12-11__jml-cost-and-caching.decision-request.json",
  "request_commit": "1e96a07",
  "received_at": "2026-12-11T13:20:55Z",
- "status": "part-decided",
+ "status": "superseded",
  "decision": {
   "a_generations": "yes for a successor generation of the same agent: the set-up standard already says so (Site__Agent__JML .agent-setup.md 6.2: the successor 'carries the licence forward only if nothing a reviewer checked has changed'). A check script showing the reviewed files unchanged apart from name, session, key, generation and dates is that evidence. The new key is still checked (signature and leaver-key).",
   "a_twins": "with Dinis: a twin on another account is a new agent, not a successor; carrying a licence across agents changes the Licence to Operate round.",
@@ -15,5 +15,6 @@
  "basis": "set-up standard 6.2 for a_generations; Dinis's 11 Dec words relayed by cl-1.maestro, not read at source by cl-1.decisions (cl-1.gcp's session id not given)",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-11T13:21:18Z"
+ "answered_at": "2026-12-11T13:21:18Z",
+ "superseded_by": "site/requests/cl-1.licence-to-operate/2026-12-11__licence-round-cost.json"
 }
