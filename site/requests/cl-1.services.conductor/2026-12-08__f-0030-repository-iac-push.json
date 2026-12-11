@@ -11,5 +11,6 @@
  "basis": "permission check refusal; IaC .github/ and policy/ are Dinis's merge areas",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-08T18:37:48Z"
+ "answered_at": "2026-12-08T18:37:48Z",
+ "outcome": "resolved: Site__Delivery__F-0030__Yours-To-Keep exists and is packaged (fceacef), as cl-1.services.conductor gen 2 reports 11 Dec"
 }
