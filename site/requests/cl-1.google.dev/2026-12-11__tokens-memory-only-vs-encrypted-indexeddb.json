@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-11__tokens-memory-only-vs-encrypted-indexeddb",
+ "agent": "cl-1.google.dev@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPsZrxKuvhqhMJP5po",
+ "request": "message 14:39Z 11 Dec; draft standard Site__Agent__Dev 16b8038 site/factory/dinis-cruz/cl-1/google-dev/standard.md rule S2",
+ "received_at": "2026-12-11T14:39:06Z",
+ "status": "part-decided",
+ "decision": "As written, the cell rule binds existing tool code too: cl-1.google.conductor's task says \"no localStorage/IndexedDB for tokens or keys\", and it names IndexedDB without an exception for ciphertext. So Drive v0.4.0 drops the IndexedDB token store and users sign in again on reload, unless Dinis allows the exception. Whether AES-GCM ciphertext under a non-extractable key is allowed is a relaxation of the rule: with Dinis, who is active in cl-1.google.dev's session. Precedent leaning the same way: the SGit iOS refresh token, decided 'none, sign in each session' as the stricter reversible option (site/requests/cl-1.ios.sgit/2026-12-07__google-refresh-token.json).",
+ "note": "Until he answers, keep v0.3.0 as it is (no change to shipped code in a hurry); new code follows memory only.",
+ "basis": "the cell rule as written; precedent",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-11T14:39:22Z"
+}

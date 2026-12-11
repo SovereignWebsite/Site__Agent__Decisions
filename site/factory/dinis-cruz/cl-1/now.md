@@ -33,6 +33,7 @@ With Dinis (6, sent through cl-1.maestro; plus item 7, F-0030, received 18:37Z):
 9. Review of the two catalogue entries (security review, vCISO pack v1 contents): being asked in cl-1.services.catalog's session, where Dinis is now. https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam
 10. Newsletter workflow (cl-1.newsroom.crm asks you in its session): 1 approve workflow.md 0.2; 2 which Gmail sends (recommended: yours for personal issues, a newsroom address later); 5 author line (recommended: you on personal issues, the agent on the regular issue). https://claude.ai/code/session_018yvwtQajcXERQVQUDVmbwM
 11. Answered by Dinis 14:14:53Z 11 Dec in cl-1.licence-to-operate's session (event 9489335d, read at source): a, b, d yes with his notes; c test first. Closed.
+12. Google cell: may Drive tool tokens persist across reloads as AES-GCM ciphertext in IndexedDB under a non-extractable key, or is it memory only (sign in on each reload)? The rule as written says memory only. Being asked in cl-1.google.dev's session: https://claude.ai/code/session_018yvwtPsZrxKuvhqhMJP5po
 
 ## Open on others
 - cl-1.infra: proposal for the release-signer change (later films), routed via the video-v1 answer.
