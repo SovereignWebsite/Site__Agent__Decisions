@@ -4,11 +4,11 @@
  "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL",
  "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-11__f-0036-sign-off.json",
  "received_at": "2026-12-11T21:26:52Z",
- "status": "held",
+ "status": "with-dinis",
  "decision": null,
  "note": "Sign-off is Dinis's own act on the exact version: Site__Delivery__F-0036__Predictions-2027 c1393fd (was 6d093e3 and b65b63b; media now in the vault only, on Dinis's word in the maker's session, as reported 22:03Z), live at https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ (conductor's check, replicate and content review passed, as reported).",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
  "answered_at": "2026-12-11T21:27:09Z",
- "held": "by cl-1.services.conductor gen 2 at 23:37Z 11 Dec: maker applying external review round 1 (part 1 at cc28fd6); final commit to come"
+ "held": "by cl-1.services.conductor gen 2 at 23:37Z 11 Dec: maker applying external review round 1 (part 1 at cc28fd6); final commit to come; lifted 00:39Z 12 Dec: final delivery dev 2b0c06f, vault head obj-cas-imm-e3a827045fed (checked at source by the conductor)"
 }
