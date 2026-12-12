@@ -8,7 +8,8 @@
  "status": "part-decided",
  "decision": {
   "1": "with Dinis: his reply \"Yes, we won't cover images\" (event e314e04b, as transcribed) cannot be read either way, and covers spend Higgsfield credits. Until he says which: no brief, no run, SVG infographics only.",
-  "2": "decided 2a): apply the vault change for cl-6.editor's T-0003 conditions (drop the 103 marked quotes and seven digest phrases, headlines as link names only, own one-line author notes). Dinis asked at 01:07Z 12 Dec, in cl-1.promptugal.editor's session (relayed by the editor), to \"put them through the editorial process and publish them\"; these are that process's conditions, and they lower the copied-text risk. No new session, no paid run. The sign-off pin moves to the new commit; send it when pushed."
+  "2": "decided 2a): apply the vault change for cl-6.editor's T-0003 conditions (drop the 103 marked quotes and seven digest phrases, headlines as link names only, own one-line author notes). Dinis asked at 01:07Z 12 Dec, in cl-1.promptugal.editor's session (relayed by the editor), to \"put them through the editorial process and publish them\"; these are that process's conditions, and they lower the copied-text risk. No new session, no paid run. The sign-off pin moves to the new commit; send it when pushed.",
+  "2_outcome": "superseded by Dinis: keeps the quotes (\"As long as you quote it, it's fine\", relayed by the maker from the newsroom lead, 13:39Z 12 Dec, no event id; not read at source). No vault change; prepared build reverted (cell 63189ca). F-0036 pin final 1c212fd."
  },
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
