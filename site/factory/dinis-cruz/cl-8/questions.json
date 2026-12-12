@@ -934,6 +934,20 @@
    "line_for_dinis": "spend-public: (a) leave public / (b) ranges only from now on / (c) private repository",
    "status": "for Dinis (decisions could not solve it: his words do not cover commercial figures)",
    "answered_by": "cl-8.decisions gen 12 at 2026-12-11T14:46:45Z"
+  },
+  {
+   "id": "cloudflare-broker-q1-3",
+   "asked": "2026-12-12T03:15:16Z",
+   "from": "cl-8.cloudflare.conductor gen 1 (session_015gaHdbMPwFYBn1RBAZigYF) for cl-8.cloudflare.broker; design Site__Platform__Cloudflare dev 4c0eecc docs/broker/README.md section 10",
+   "basis": "Dinis's yes to the model that mirrors AWS (12 Dec ~03:05Z, conductor's session, as relayed; not read at source by me). Design draft 1 is read-only; deploys and token creation need Dinis's yes anyway.",
+   "answers": {
+    "q1_three_workers": "Not for Dinis now. It is how the approved model is built, not a new choice of model: the AWS model he likes keeps the credential with the broker alone (account B's broker draft). Three Workers keep the core with no public address. Settle it with cl-8.security's review of the threat model (T1, T4); Dinis sees it in the deploy plan, which needs his yes per deploy in any case.",
+    "q2_scopes_people_door": "For Dinis (decisions could not solve it): granting access to named callers is his, and the design itself says each scope is 'to be confirmed by Dinis'. The default until he answers is the design's 'anyone else: none'; no agent gets a scope.",
+    "q3_token_expiry": "Not a separate question: Dinis creates the account token himself in the dashboard and picks the expiry there. Put 90 days in the runbook as the suggested choice and say the core fails closed at expiry."
+   },
+   "line_for_dinis": "Cloudflare broker scopes: yes to section 5 as drawn (conductor cf:read, geo cf:read, fetch invoke:cl8-fetch; people door me only) / or name changes.",
+   "status": "q1 and q3 answered by decisions; q2 for Dinis",
+   "answered_by": "cl-8.decisions gen 12 at 2026-12-12T03:15:50Z"
   }
  ]
 }
