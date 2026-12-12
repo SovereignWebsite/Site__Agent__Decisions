@@ -10,5 +10,6 @@
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
  "answered_at": "2026-12-11T21:27:09Z",
- "held": "by cl-1.services.conductor gen 2 at 23:37Z 11 Dec: maker applying external review round 1 (part 1 at cc28fd6); final commit to come; lifted 00:39Z 12 Dec: final delivery dev 2b0c06f, vault head obj-cas-imm-e3a827045fed (checked at source by the conductor)"
+ "held": "by cl-1.services.conductor gen 2 at 23:37Z 11 Dec: maker applying external review round 1 (part 1 at cc28fd6); final commit to come; lifted 00:39Z 12 Dec: final delivery dev 2b0c06f, vault head obj-cas-imm-e3a827045fed (checked at source by the conductor)",
+ "sign_off_on": "delivery dev 2a8e393 (adds plain/), vault head obj-cas-imm-1d0cd084cb58, checked at source by the conductor 01:11Z 12 Dec; supersedes 2b0c06f"
 }
