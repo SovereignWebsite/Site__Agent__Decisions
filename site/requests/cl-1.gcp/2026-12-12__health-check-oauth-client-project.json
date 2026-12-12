@@ -4,7 +4,7 @@
  "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
  "request": "message 00:12Z 12 Dec; evidence Site__Agent__GCP 5a10de4 site/factory/dinis-cruz/cl-1/gcp/clients.json",
  "received_at": "2026-12-12T00:12:44Z",
- "status": "part-decided",
+ "status": "answered-by-dinis",
  "decision": {
   "origin": "settled: a host under sovereignweb.site (the pattern every agent and service site already uses, e.g. catalog.services.sovereignweb.site), not sovereignwebsite.github.io, which every SovereignWebsite site shares.",
   "project": "with Dinis: no record settles one project per product or project reuse. A new Google Cloud project is a new account-level resource with its own branding and verification; reusing sovereign-web-platform changes what AWS platform users see. cl-1.gcp recommends (2), a new project."
@@ -12,5 +12,13 @@
  "basis": "no precedent found in this repository's records",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-12T00:13:09Z"
+ "answered_at": "2026-12-12T00:13:09Z",
+ "closed_at": "2026-12-12T21:21:20Z",
+ "dinis_answer": {
+  "words": "let's use the projects we have at the moment, since the health care is just one of the many use cases we have, The key here, the way I'm thinking about this, is more to do with permissions to access Gmail access. So, for example, we're going to do something very similar for the CRM, right?",
+  "at": "about 21:20Z 12 Dec",
+  "session": "cl-1.google.conductor's session",
+  "read": "relayed by cl-1.gcp (Site__Agent__GCP clients.json); not read at source",
+  "outcome": "no new project; client in sovereign-web-platform; branding unchanged; origin under sovereignweb.site as settled"
+ }
 }
