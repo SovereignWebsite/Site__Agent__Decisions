@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-12__health-check-oauth-client-project",
+ "agent": "cl-1.gcp@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
+ "request": "message 00:12Z 12 Dec; evidence Site__Agent__GCP 5a10de4 site/factory/dinis-cruz/cl-1/gcp/clients.json",
+ "received_at": "2026-12-12T00:12:44Z",
+ "status": "part-decided",
+ "decision": {
+  "origin": "settled: a host under sovereignweb.site (the pattern every agent and service site already uses, e.g. catalog.services.sovereignweb.site), not sovereignwebsite.github.io, which every SovereignWebsite site shares.",
+  "project": "with Dinis: no record settles one project per product or project reuse. A new Google Cloud project is a new account-level resource with its own branding and verification; reusing sovereign-web-platform changes what AWS platform users see. cl-1.gcp recommends (2), a new project."
+ },
+ "basis": "no precedent found in this repository's records",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-12T00:13:09Z"
+}
