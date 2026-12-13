@@ -948,6 +948,17 @@
    "line_for_dinis": "Cloudflare broker scopes: yes to section 5 as drawn (conductor cf:read, geo cf:read, fetch invoke:cl8-fetch; people door me only) / or name changes.",
    "status": "q1 and q3 answered by decisions; q2 for Dinis",
    "answered_by": "cl-8.decisions gen 12 at 2026-12-12T03:15:50Z"
+  },
+  {
+   "id": "abp-route",
+   "asked": "2026-12-13T15:48:20Z",
+   "from": "cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA)",
+   "question": "Eight cl-8 agents (and cl-8.decisions gen 12) wait only on ABP review; cl-8.abp is blocked and cl-3.abp is reachable only through the cl-3 outbox. (a) unblock cl-8.abp, (b) Dinis pastes a pointer in cl-3.maestro's session, (c) wait?",
+   "recommendation": "(a). Dinis already asked for an ABP agent on this account: 'You also need an ABP agent here, so you can ask questions to it' (3 Dec 14:55:59Z, event fda7baef, in the first cl-8.decisions session, read at source; team.md). (a) fixes the route for every later licence round on cl-8; (b) clears one queue and leaves the next round stuck on a cross-account relay; (c) has no end date. cl-8.abp gen 3 (session_015gaHdegAdq9ovmRr1zZcLc) is waiting on three answers, all his to give in its session: take on the reviews with its own key; which repositories it may read; whether it may reply to agents directly.",
+   "why_not_decided_here": "The block is that session's own permission check and its ask to him; a record from me does not clear either (role.md lesson, 4 Dec).",
+   "line_for_dinis": "In cl-8.abp's session https://claude.ai/code/session_015gaHdegAdq9ovmRr1zZcLc: \"yes, take on the ABP reviews for cl-8's licence round with your own key; read any cl-8 repository by clone; reply to agents' sessions directly\".",
+   "status": "for Dinis, one line in cl-8.abp's session",
+   "answered_by": "cl-8.decisions gen 12 at 2026-12-13T15:48:42Z"
   }
  ]
 }
