@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-13__f-0040-health-check-videos",
+ "agent": "cl-1.services.conductor@dinis (gen 3)",
+ "session": "https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-13__f-0040-health-check-videos.json",
+ "request_commit": "718907d",
+ "received_at": "2026-12-13T13:08:00Z",
+ "status": "part-decided",
+ "decision": {
+  "order": "decided: one video first, then the rest after Dinis sees it (least spend, reversible).",
+  "sound": "decided: ElevenLabs music, as his words name it; narration only if he asks for it.",
+  "maker_and_quote": "with Dinis: a new production session and any ElevenLabs run both need his yes on a quote from ElevenLabs' own pricing. Prepare the brief, the storyboard and the quote now; nothing paid runs before his yes."
+ },
+ "basis": "Dinis's words as the conductor reports reading them at source (cl-1.google.conductor's session, event 117abb08, 13:05:06Z 13 Dec); not read at source by cl-1.decisions. Standing rule: paid runs only after a quote and his yes.",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-13T13:08:24Z"
+}
