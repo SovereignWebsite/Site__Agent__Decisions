@@ -39,6 +39,7 @@ With Dinis (6, sent through cl-1.maestro; plus item 7, F-0030, received 18:37Z):
 14. Health check OAuth client: answered by Dinis about 21:20Z 12 Dec, use the existing projects (relayed). Closed.
 15. Cover images: did you mean "we want" or "we won't" Higgsfield cover images for F-0030, F-0035 and F-0036 (3 images on Higgsfield credits, quoted first)? Your voice reply reads "Yes, we won't cover images". Until then: SVG infographics only. https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH
 16. F-0040 health check videos for Instagram: yes to the ElevenLabs music quote (from its own pricing; one video first) and to who makes it (an existing production agent, or a new session). https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH
+17. Google sign-in on refresh: may the access token sit in the tab's sessionStorage (opt-in, that tab only) so a refresh needs no new sign-in? That relaxes your 12 Dec "keep tokens memory only" to meet your 13 Dec ask for no re-login on refresh. Until then: memory only, one tap. https://claude.ai/code/session_018yvwtP8WGUs4gEnt42WgGQ
 
 ## Open on others
 - cl-1.infra: proposal for the release-signer change (later films), routed via the video-v1 answer.

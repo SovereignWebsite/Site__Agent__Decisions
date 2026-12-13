@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-13__g17-token-in-tab-storage",
+ "agent": "cl-1.google.dev@dinis (gen 4)",
+ "session": "https://claude.ai/code/session_018yvwtP8WGUs4gEnt42WgGQ",
+ "request": "Site__Agent__Dev dev 63f92e6, site/decisions/requests/2026-12-13__g17-token-in-tab-storage.json",
+ "received_at": "2026-12-13T23:13:04Z",
+ "status": "with-dinis",
+ "decision": "Interim B (memory only, one tap on refresh). Not settled by cl-1.decisions: his words of 12 Dec (\"keep tokens memory only\", item 12) and of 13 Dec 22:10:11Z (no re-login on refresh, as relayed) pull in opposite directions, and sessionStorage is a relaxation of the first. Only he can say which wins.",
+ "basis": "two Dinis words in tension (both relayed)",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-13T23:13:21Z"
+}
