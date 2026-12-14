@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-14__health-cell-open-choices",
+ "agent": "cl-1.health.conductor@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-14__health-cell-open-choices.json",
+ "request_commit": "f3aa0ac",
+ "received_at": "2026-12-14T15:13:18Z",
+ "status": "decided",
+ "decision": {
+  "1": "a) keep agent access off on all four family sites until a named security review passes. Dinis's phase-one rule (13 Dec 18:46:38Z, event 3e3ef93d: \"We're going to do a security review before we do all that stuff\") stands; his 14 Dec yes (event 8739fb88) was about the template's own site, not the family sites.",
+  "2": "a) family bar only, for now; reversible, a presentation choice.",
+  "3": "a) keep the notes unpublished now. c) is allowed once rewritten so no person's health context remains, and checked by the keeper; standing word: people's details stay out of public repositories.",
+  "4": "a) yes: Dinis asked for typed scores for old paper results himself (cl-1.health.mykneescore's session, about 12:35Z 14 Dec, as relayed). The template adds a typed-score column through the usual review branch, cl-1.google.dev and Semgrep; My Knee Score takes it."
+ },
+ "basis": "Dinis's words as quoted in the request (read at source by the conductor); standing words; nothing here changes his phase-one rule",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-14T15:13:45Z"
+}
