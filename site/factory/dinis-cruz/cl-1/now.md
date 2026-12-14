@@ -40,6 +40,7 @@ With Dinis (6, sent through cl-1.maestro; plus item 7, F-0030, received 18:37Z):
 15. Cover images: did you mean "we want" or "we won't" Higgsfield cover images for F-0030, F-0035 and F-0036 (3 images on Higgsfield credits, quoted first)? Your voice reply reads "Yes, we won't cover images". Until then: SVG infographics only. https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH
 16. F-0040 health check videos for Instagram: yes to the ElevenLabs music quote (from its own pricing; one video first) and to who makes it (an existing production agent, or a new session). https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH
 17. Google sign-in on refresh: answered by Dinis 23:25:46Z 13 Dec, tab storage encrypted to a browser-held key pair. Closed.
+18. Observatory secret: allow cl-1.infra's attach to Site__Agent__Maestro (refused by its permission check) so it can add OBSERVATORY_REDACT, which you already said yes to. Until then the daily Observatory run fails closed (red, nothing published). https://claude.ai/code/session_018yvwtNsdJXRHcGQMFHvY7K
 
 ## Open on others
 - cl-1.infra: proposal for the release-signer change (later films), routed via the video-v1 answer.
