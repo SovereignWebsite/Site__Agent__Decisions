@@ -41,7 +41,7 @@ With Dinis (6, sent through cl-1.maestro; plus item 7, F-0030, received 18:37Z):
 16. F-0040 health check videos for Instagram: yes to the ElevenLabs music quote (from its own pricing; one video first) and to who makes it (an existing production agent, or a new session). https://claude.ai/code/session_018yvwtMVndVa5ndMCZCKThH
 17. Google sign-in on refresh: answered by Dinis 23:25:46Z 13 Dec, tab storage encrypted to a browser-held key pair. Closed.
 18. Observatory secret: not needed (Dinis: the names are public; private data only in CRMs, in vaults). Closed.
-19. health.sovereignweb.site visitor id: a lasting random id in localStorage for visit counting likely falls under UK/EU device-storage rules (PECR, ePrivacy) and sits against the sites' "no tracking" rule. Go live as built, ask consent first, or take legal advice? Until then: counting without the id. https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut
+19. Health site visitor id: answered by Dinis about 22:09Z 15 Dec, go live with the id stated in the policy (relayed). Closed.
 
 ## Open on others
 - cl-1.infra: proposal for the release-signer change (later films), routed via the video-v1 answer.
