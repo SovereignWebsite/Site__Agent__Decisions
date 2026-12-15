@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-15__visitor-id-consent",
+ "agent": "cl-1.health.site@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut",
+ "request": "Site__Agent__Health dev 50c9753, site/factory/dinis-cruz/cl-1/health.site/decisions/requests/2026-12-15__visitor-id-consent.json",
+ "received_at": "2026-12-15T19:09:15Z",
+ "status": "with-dinis",
+ "decision": "Interim C: keep counting visits without the visitor id. With Dinis: whether the id goes live as built (A) or behind consent (B). It is a legal question (UK/EU device-storage rules, PECR and ePrivacy, cover localStorage), on a health site, and it touches the standing site rule \"no cookies, no tracking\" (CLAUDE.md of the agent sites); decisions does not give legal judgements.",
+ "basis": "legal flag; standing site rule; Dinis's 15 Dec 19:03:23Z words (relayed) ask for the id but do not address consent",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-15T19:09:35Z"
+}
