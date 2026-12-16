@@ -970,6 +970,18 @@
    "line_for_dinis": null,
    "status": "answered by decisions (no ask to Dinis), on relayed words",
    "answered_by": "cl-8.decisions gen 12 at 2026-12-16T02:14:57Z"
+  },
+  {
+   "id": "f0038-cap",
+   "asked": "2026-12-16T21:45:23Z",
+   "from": "cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), for cl-8.services.conductor gen 6 (session_015gaHdecnEWuXborQ9sFDVa)",
+   "question": "F-0038 (Portugal by region) is at ~35 of its 50 USD first-week cap and will reach it about tomorrow afternoon. Does an existing word cover raising it, or is it Dinis's call? Options: (a) stop at 50 for the week; (b) raise to 100; (c) one song a day.",
+   "answer": "His call. He set the 50 USD cap on F-0038 himself when he approved its plan (as relayed). His 12 Dec words ('Don't worry about the cost on these projects ... covered by the Ultra account', event d242a146, as relayed) were about the knee projects; a later, specific cap on this delivery wins over an earlier, general word on others. Decisions could not solve it.",
+   "recommendation": "(c) inside the cap: one song a day from now, stop at 50 USD for the week, resume next week; (b) only if he wants the pace kept. Until he answers, the cap holds: the conductor stops at 50 USD.",
+   "line_for_dinis": "F-0038: (a) stop at 50 for the week / (b) raise to 100 / (c) one song a day within the 50",
+   "dinis_session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa (cl-8.services.conductor gen 6), or the maestro's",
+   "status": "for Dinis (decisions could not solve it)",
+   "answered_by": "cl-8.decisions gen 12 at 2026-12-16T21:45:42Z"
   }
  ]
 }
