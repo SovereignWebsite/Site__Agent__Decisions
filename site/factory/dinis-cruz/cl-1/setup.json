@@ -109,9 +109,10 @@
   "successor_started_by": "cl-1.maestro"
  },
  "licence": {
-  "state": "pending: JML pass (Site__Agent__JML 6982206); ABP, security and accountant conditions met (Site__Agent__Licence-to-Operate licences/cl-1.decisions/gen1/recheck-2026-12-26.json); DA1 in 39f67a6; to be drafted by cl-1.licence-to-operate and signed by cl-1.maestro",
-  "file": "",
-  "commit": ""
+  "state": "issued with conditions, gen 1, 26 Dec 2026",
+  "file": "site/factory/dinis-cruz/cl-1/licence/licence.json",
+  "commit": "Site__Agent__Maestro__Claude__1 215d832 (signed by cl-1.maestro)",
+  "sha256": "0600ecff26f63b72c761616acacc550a5137c7e65daf925243e2cf6166b19c11"
  },
  "credentials_used": {
   "used": [

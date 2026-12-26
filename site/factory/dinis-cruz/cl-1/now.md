@@ -4,6 +4,8 @@ Updated 2026-12-08T18:28Z. Session https://claude.ai/code/session_018yvwtQPtWTNP
 
 Cost: cost_usd 63.22, context 466k of the 600k mark (get_session, 2026-12-26T13:02Z); no paid tools; Claude subscription only. Ask cl-1.maestro for gen 2 from about 570k.
 
+Licence: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-1/licence/licence.json (gen 1, issued 26 Dec, signed by cl-1.maestro, Site__Agent__Maestro__Claude__1 215d832).
+
 ## Set-up
 - Key: site/keys/cl-1.decisions.json, b6e6113, signing sha256:bce3d50729e32cdb (signature verified locally).
 - Area: agent.json, now.md, role.md, restart.md, setup.json (agent.setup/1).
