@@ -10,6 +10,9 @@
  },
  "started_at": "2026-12-08T18:23Z",
  "basis": {
+  "words": "yes, start C1 decisions, because you always need to have one",
+  "where": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC (event 6c24aeb6-4795-4adf-a809-7b2fdcf938a5)",
+  "when": "2026-12-08T18:22:48Z",
   "start": {
    "words": "yes, start C1 decisions, because you always need to have one",
    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
