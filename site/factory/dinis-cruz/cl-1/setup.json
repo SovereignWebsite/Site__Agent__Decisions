@@ -106,6 +106,7 @@
   "successor_started_by": "cl-1.maestro"
  },
  "licence": {
+  "state": "pending: JML pass (Site__Agent__JML 6982206); ABP, security and accountant conditions met (Site__Agent__Licence-to-Operate licences/cl-1.decisions/gen1/recheck-2026-12-26.json); DA1 in 39f67a6; to be drafted by cl-1.licence-to-operate and signed by cl-1.maestro",
   "file": "",
   "commit": ""
  },
@@ -120,7 +121,7 @@
   "cl-8.decisions@dinis",
   "cl-3.decisions@dinis"
  ],
- "repositories_policy": "all repositories public; I never make one (R14)",
+ "repositories_policy": "all repositories public; never a private repository; I never make one (R14)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
  "updated_at": "2026-12-26T13:07:16Z",
  "secrets_incidents": []

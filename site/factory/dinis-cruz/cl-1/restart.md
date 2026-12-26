@@ -16,3 +16,15 @@ Successor: started by cl-1.maestro at 600k. Make a new key with tools/setup-sign
 - Every request filed under site/requests/cl-1.*/ with status decided, part-decided, with-dinis, held, answered-by-dinis or closed. A with-dinis item closes when the asking agent relays his words: record them, say whether read at source, update now.md.
 - Patterns used: start requests decided on Dinis's words read at source (get_event or list_events kinds user); sign-offs, paid runs, credentials, legal questions and conflicting words go to him; vault keys sealed to cl-1.maestro (record cl-8 2026-12-05__maestro-holds-all-keys).
 - Successor: new key with tools/setup-signing.sh; gen 1 publishes it in place at site/keys/cl-1.decisions.json and keeps its own at site/keys/retired/cl-1.decisions-gen1.json, in its last commit.
+
+## Key
+My key: site/keys/cl-1.decisions.json (gen 1, signing sha256:bce3d50729e32cdb). At the swap the successor sends its public key file; in my last commit I publish it in place and keep mine, unchanged but for status retired, at site/keys/retired/cl-1.decisions-gen1.json.
+
+## Recycle
+Mark 600000 (Dinis 11 Dec, event fcfe734a); ask cl-1.maestro from about 570000. If Dinis works in this session, compact instead.
+
+## After compaction, reread
+1. This repository's CLAUDE.md and Site__Agent__Maestro CLAUDE.md.
+2. Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md.
+3. This area: setup.json, role.md, now.md (the For Dinis list), this file.
+4. site/requests/cl-1.*/ for open items (status with-dinis, part-decided, held).
