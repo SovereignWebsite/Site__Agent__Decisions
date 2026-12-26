@@ -10,11 +10,21 @@
  },
  "started_at": "2026-12-08T18:23Z",
  "basis": {
-  "words": "yes, start C1 decisions, because you always need to have one",
-  "where": "cl-1.maestro gen 2's session (relayed in my start prompt; not read first hand)",
-  "when": "2026-12-08, before 18:23Z (session start); exact time not read at source",
-  "job": "for all agents: when they have a pending question or decision they need from me, always go to the decision's agent (Dinis, 7 Dec, in cl-1.maestro's session, relayed)",
-  "read_at_source": "not yet: the start words and the 7 Dec job words reached me relayed; event ids asked of cl-1.maestro on 26 Dec (DA1)"
+  "start": {
+   "words": "yes, start C1 decisions, because you always need to have one",
+   "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+   "event": "6c24aeb6-4795-4adf-a809-7b2fdcf938a5",
+   "at": "2026-12-08T18:22:48Z",
+   "client": "ios"
+  },
+  "job": {
+   "words": "for all agents: when they have a pending question or decision they need from me, always go to the decision's agent",
+   "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+   "event": "2d43e0c3-443b-48af-964b-37a8897eb180",
+   "at": "2026-12-07T15:00:16Z",
+   "client": "web_claude_ai"
+  },
+  "read_at_source": "both read by cl-1.decisions with get_event on 2026-12-26T13:07:16Z"
  },
  "start_prompt": "first message of this session, from cl-1.maestro gen 2",
  "lane": "account A decisions: take every account A question first, settle what records and Dinis's standing words settle, bring the rest to Dinis through cl-1.maestro saying 'decisions could not solve it', why, and the session links. Does not: decide in Dinis's name beyond records and his standing words; start, archive or recycle sessions (cl-1.maestro); create or change repositories or keys (cl-1.infra); give legal judgements (to Dinis).",
@@ -112,6 +122,6 @@
  ],
  "repositories_policy": "all repositories public; I never make one (R14)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-26T13:04:43Z",
+ "updated_at": "2026-12-26T13:07:16Z",
  "secrets_incidents": []
 }
