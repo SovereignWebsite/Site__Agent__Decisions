@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-26__send-usage-control-key-and-lane",
+ "agent": "cl-1.send.usage@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json",
+ "request_commit": "9c97164",
+ "received_at": "2026-12-26T13:02:54Z",
+ "status": "with-dinis",
+ "decision": "Interim: the SG/Send admin control key is not saved anywhere until Dinis answers. Not settled by cl-1.decisions: which session holds a production admin key, how wide it is, and the daily ceiling on free transfers and data are a credential and a spending limit, his to set. Leaning of the records: least access (a narrower key first) and the standing rule that the maestro can reach every key (sealed copy listed in held.json).",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-26T13:03:31Z"
+}
