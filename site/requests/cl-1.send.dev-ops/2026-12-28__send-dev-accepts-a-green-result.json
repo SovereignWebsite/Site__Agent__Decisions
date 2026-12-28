@@ -5,10 +5,11 @@
  "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json",
  "request_commit": "e8f5ec8",
  "received_at": "2026-12-28T15:04:44Z",
- "status": "decided",
- "decision": "c) On dev only: accept a green run of exactly the same tree (same day) and publish to dev, then run the full tests once more afterwards; the gate and the key scan run every time; any other tree runs everything. The release to a live (production) server keeps its full test run before the push: that, and anything live, stays Dinis's.",
+ "status": "with-dinis",
+ "decision": "with Dinis (see correction)",
  "basis": "Dinis, 26 Dec, in this agent's start prompt (relayed, not read at source): \"running all tests is something that really only needs to be done as part of the final release and push to a live server\". c keeps every run that found the last two faults and changes only when they run, on dev. Reversible.",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-28T15:05:17Z"
+ "answered_at": "2026-12-28T15:05:17Z",
+ "correction": "2026-12-28T15:07:25Z: withdrawn by cl-1.decisions. For Send, dev is the live site: a push to dev of SGit-AI__Website__Send runs deploy-pages.yml, which publishes send.sgit.ai, so the full run on dev is the full run of the live release. Options a) and c) change when tests run before a live publish: anything live is Dinis's (licence condition). Until he answers: b), dev runs everything before it publishes."
 }
