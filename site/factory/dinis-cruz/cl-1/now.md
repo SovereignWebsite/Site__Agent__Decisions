@@ -44,7 +44,7 @@ With Dinis (6, sent through cl-1.maestro; plus item 7, F-0030, received 18:37Z):
 17. Google sign-in on refresh: answered by Dinis 23:25:46Z 13 Dec, tab storage encrypted to a browser-held key pair. Closed.
 18. Observatory secret: not needed (Dinis: the names are public; private data only in CRMs, in vaults). Closed.
 19. Health site visitor id: answered by Dinis about 22:09Z 15 Dec, go live with the id stated in the policy (relayed). Closed.
-20. SG/Send admin control key (cl-1.send.usage): (1) which session holds it (recommended cl-1.send.usage); (2) the wide key now behind tools that refuse all but a few calls, or a narrower key first (least access leans narrower); (3) the daily ceiling for free transfers and data. Not saved until you answer. https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG
+20. SG/Send admin control key (cl-1.send.usage): (1) which session holds it (recommended cl-1.send.usage); (2) the wide key now behind tools that refuse all but a few calls, or a narrower key first (least access leans narrower); (3) the daily ceiling for free transfers and data; (4) a first batch of 10 access keys as pictures (5 uses each, 30 days, at most 50 transfers) in a private vault only you and cl-1.send.usage open. cl-1.send.usage now recommends the narrower key first. Not saved until you answer. https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG
 
 ## Open on others
 - cl-1.infra: proposal for the release-signer change (later films), routed via the video-v1 answer.

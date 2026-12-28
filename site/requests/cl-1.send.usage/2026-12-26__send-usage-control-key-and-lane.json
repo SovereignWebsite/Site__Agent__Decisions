@@ -9,5 +9,6 @@
  "decision": "Interim: the SG/Send admin control key is not saved anywhere until Dinis answers. Not settled by cl-1.decisions: which session holds a production admin key, how wide it is, and the daily ceiling on free transfers and data are a credential and a spending limit, his to set. Leaning of the records: least access (a narrower key first) and the standing rule that the maestro can reach every key (sealed copy listed in held.json).",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-26T13:03:31Z"
+ "answered_at": "2026-12-26T13:03:31Z",
+ "update_2026-12-28": "request revised (Site__Agent__Conductor 6755efb): recommendation on (2) now the narrower key first; new (4), a first batch of 10 access keys as pictures, 5 uses each, 30 days, at most 50 transfers, in a private vault only Dinis and cl-1.send.usage can open. Still with Dinis (credentials, spending, outreach to recipients)."
 }
