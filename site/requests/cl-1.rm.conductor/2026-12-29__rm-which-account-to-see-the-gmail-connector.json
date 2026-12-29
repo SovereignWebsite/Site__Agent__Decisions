@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-29__rm-which-account-to-see-the-gmail-connector",
+ "agent": "cl-1.rm.conductor@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-29__rm-which-account-to-see-the-gmail-connector.json",
+ "request_commit": "3023d71",
+ "received_at": "2026-12-29T23:49:30Z",
+ "status": "with-dinis",
+ "decision": null,
+ "note": "Using the Gmail connector touches people's data and presence is not permission (R16): which account is Dinis's. Recommended a), a test account with nothing real in it.",
+ "answered_by": "cl-1.decisions@dinis (gen 1)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "answered_at": "2026-12-29T23:50:00Z"
+}
