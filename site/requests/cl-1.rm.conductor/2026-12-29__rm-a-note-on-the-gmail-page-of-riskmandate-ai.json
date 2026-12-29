@@ -5,10 +5,19 @@
  "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-29__rm-a-note-on-the-gmail-page-of-riskmandate-ai.json",
  "request_commit": "3023d71",
  "received_at": "2026-12-29T23:49:30Z",
- "status": "with-dinis",
+ "status": "answered-by-dinis",
  "decision": null,
  "note": "A change to a live page is Dinis's (licence condition: anything live). Recommended a), a dated note, after another account has checked the facts.",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "answered_at": "2026-12-29T23:50:00Z"
+ "answered_at": "2026-12-29T23:50:00Z",
+ "closed_at": "2026-12-29T23:55:32Z",
+ "dinis_answer": {
+  "words": "Yes all our checks and policies need to have the full provenance of dates and action",
+  "at": "2026-12-29T23:54:26Z",
+  "event": "18691b2a-7f27-8bb5-9c99-976c87e8ce06",
+  "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+  "read": "relayed by cl-1.rm.conductor with event id; not read at source by cl-1.decisions",
+  "reading": "a) a dated note, and a rule for all checks and policies (the conductor's reading, which it tells him). Before the page changes: another account checks the facts, a licence covers it, and Dinis sees the text."
+ }
 }
