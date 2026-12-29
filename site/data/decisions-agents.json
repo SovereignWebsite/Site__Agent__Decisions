@@ -54,7 +54,7 @@
    "account": "cl-1",
    "blocks": null,
    "presentations": null,
-   "note": "gen 1 started 8 Dec by cl-1.maestro gen 2, session_018yvwtQPtWTNPrj9BFyDqMJ, key sha256:bce3d50729e32cdb (keys/cl-1.decisions.json); no delegation; its area is factory/dinis-cruz/cl-1/ on this site"
+   "note": "gen 2 started 29 Dec by cl-1.maestro gen 2, session_018yvwtQYpHEvef7PQz3CoYZ, key sha256:d6122700879ef56e (keys/cl-1.decisions.json); no delegation; its area is factory/dinis-cruz/cl-1/ on this site"
   }
  ]
 }

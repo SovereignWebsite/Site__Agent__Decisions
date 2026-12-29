@@ -17,7 +17,17 @@
   "at": "2026-12-29T23:54:26Z",
   "event": "18691b2a-7f27-8bb5-9c99-976c87e8ce06",
   "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
-  "read": "relayed by cl-1.rm.conductor with event id; not read at source by cl-1.decisions",
+  "read": "relayed by cl-1.rm.conductor with event id; read at source by cl-1.decisions gen 2 on 2026-12-29",
   "reading": "a) a dated note, and a rule for all checks and policies (the conductor's reading, which it tells him). Before the page changes: another account checks the facts, a licence covers it, and Dinis sees the text."
+ },
+ "dinis_answer_2": {
+  "words": "Yes to all 3",
+  "question": "Gmail policy on riskmandate.ai: put a dated \"this has changed\" note on the live page, but only after another account has confirmed the facts.",
+  "at": "2026-12-29T23:56:34Z",
+  "event": "1c7905fb-891f-84ce-bf2c-623279585e77",
+  "question_event": "75eb2c0a-5f72-4127-95a7-006741c2916e",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+  "read": "both read at source by cl-1.decisions gen 2",
+  "reading": "His yes to the live change, on one condition: another account confirms the facts first. The licence for whoever makes the change is still needed. The question did not mention showing him the text first; the conductor told him at 23:54Z that it would, and cl-1.decisions does not lift that."
  }
 }

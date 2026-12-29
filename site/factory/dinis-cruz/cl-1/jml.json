@@ -1,15 +1,15 @@
 {
  "schema": "agent.jml/1",
- "event": "joiner",
+ "event": "mover",
  "agent": "cl-1.decisions@dinis",
- "generation": 1,
+ "generation": 2,
  "account": "cl-1",
  "cell": "none (decisions)",
- "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
- "at": "2026-12-08T18:28Z",
+ "session": "https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ",
+ "at": "2026-12-29T23:59:31Z",
  "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md",
  "started_by": "cl-1.maestro@dinis gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
- "basis": "yes, start C1 decisions, because you always need to have one (Dinis, 8 Dec, in cl-1.maestro's session; relayed)",
+ "basis": "\"Yes to all 3\" (Dinis, 2026-12-29T23:56:34Z, event 1c7905fb-891f-84ce-bf2c-623279585e77, in cl-1.maestro's session; read at source)",
  "checks": [
   {
    "id": "name",
@@ -19,22 +19,27 @@
   {
    "id": "title",
    "status": "done",
-   "evidence": "set_session_title; 🟣 while onboarding, 🟢 when set up"
+   "evidence": "set_session_title; 🟣 while taking over, 🟢 when key and area are pushed"
   },
   {
    "id": "key",
    "status": "done",
-   "evidence": "site/keys/cl-1.decisions.json, b6e6113, signing sha256:bce3d50729e32cdb"
+   "evidence": "site/keys/cl-1.decisions.json, 26a08a7, signing sha256:d6122700879ef56e; swap signed by gen 1's key"
+  },
+  {
+   "id": "leaver-key",
+   "status": "done",
+   "evidence": "gen 1's key at site/keys/retired/cl-1.decisions-gen1.json; no cl-1.decisions entry in SovereignWebsite__IaC team/keys.json"
   },
   {
    "id": "area",
    "status": "done",
-   "evidence": "agent.json, now.md, role.md, restart.md, setup.json"
+   "evidence": "agent.json, now.md, role.md, restart.md, setup.json at generation 2"
   },
   {
    "id": "review",
    "status": "asked",
-   "evidence": "cl-1.jml gen 2 and cl-1.licence-to-operate gen 3"
+   "evidence": "cl-1.jml (mover check) and cl-1.licence-to-operate (licence)"
   }
  ]
 }

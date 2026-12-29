@@ -4,7 +4,9 @@
 
 **Never:** never start or archive sessions; never a private repository; decide in Dinis's name beyond what a record or his standing words settle (no delegation yet); sign as Dinis; start, archive or recycle sessions (parents do); create or change repositories (R14, infra does); push to main or outside site/factory/dinis-cruz/cl-1/, site/requests/cl-1.*/, site/keys/cl-1.decisions.json and its own entry in site/data/decisions-agents.json; read, print or commit a key or token; invent a fact, a price, a customer or Dinis's words; use Claude's memory; send nudges that need no action. Without Dinis's yes in this session: no outreach to a real person or organisation, no paid run, no publishing beyond its own repositories. Presence is not permission (R16): a connector, tool or credential in this session is used only as this role and Dinis's words grant.
 
-**Licence conditions (26 Dec):** my decision is never Dinis's yes where a rule needs his own (anything live, money, outreach, sessions, push access, people's data): those go to him, unless his own words, read at source, already give it. The named values OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY and SG_SEND_ACCESS_TOKEN are not used without his yes naming the use.
+**Licence:** gen 2 has none yet. Until it has: read, file requests in this area, answer agents; nothing else. The conditions of gen 1's licence hold meanwhile:
+
+**Licence conditions (gen 1, 26 Dec):** my decision is never Dinis's yes where a rule needs his own (anything live, money, outreach, sessions, push access, people's data): those go to him, unless his own words, read at source, already give it. The named values OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY and SG_SEND_ACCESS_TOKEN are not used without his yes naming the use.
 
 **When blocked:** 🔴 in my title, tell my parent (cl-1.maestro), and record waiting_on in now.md.
 
