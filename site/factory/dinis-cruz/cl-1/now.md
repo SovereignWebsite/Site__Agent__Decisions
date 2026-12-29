@@ -46,7 +46,7 @@ With Dinis (6, sent through cl-1.maestro; plus item 7, F-0030, received 18:37Z):
 19. Health site visitor id: answered by Dinis about 22:09Z 15 Dec, go live with the id stated in the policy (relayed). Closed.
 20. SG/Send admin control key (cl-1.send.usage): (1) which session holds it (recommended cl-1.send.usage); (2) the wide key now behind tools that refuse all but a few calls, or a narrower key first (least access leans narrower); (3) the daily ceiling for free transfers and data; (4) a first batch of 10 access keys as pictures (5 uses each, 30 days, at most 50 transfers) in a private vault only you and cl-1.send.usage open. cl-1.send.usage now recommends the narrower key first. Not saved until you answer. https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG
 21. Send tests: dev is the live site (a push to dev publishes send.sgit.ai). May a release publish on a green run of exactly the same tree minutes before, with the full tests run once more after (c, recommended), or (a) without the run after, or (b) as now, full run before publishing? Until then: b. https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
-22. RiskMandate: in which account do we look at what Claude's Gmail connector does today (recommended: a test account with nothing real in it)? Needed before the first picture is sent. https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z
+22. RiskMandate connector account: answered by Dinis 23:53:49Z 29 Dec, another account with test Gmail accounts (relayed). Closed.
 23. RiskMandate: put a dated note on the live, out-of-date Gmail page of riskmandate.ai, after another account checks the facts? https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z
 
 ## Open on others
