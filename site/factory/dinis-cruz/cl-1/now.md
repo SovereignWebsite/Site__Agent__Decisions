@@ -1,6 +1,6 @@
 # cl-1.decisions@dinis (gen 2): now
 
-Updated 2026-12-30T12:26:33Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
+Updated 2026-12-30T15:19:25Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
 
 Cost: cost_usd 3.16, context 274k of the 600k mark (get_session, 2026-12-30T00:05Z); no paid tools; Claude subscription only. Gen 1 ended at cost_usd 88.52, context 576k (get_session, 2026-12-29T23:59Z). Mark 600k; ask cl-1.maestro from about 570k.
 
@@ -15,6 +15,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/sit
 ## For Dinis: decisions could not solve these (most useful first; the numbers are the old ones)
 Checked 29 Dec: tags, delivery repositories, now.md of the agents that ask, their session status, and the last page of events of cl-1.send.dev-ops, cl-1.send.usage, cl-1.ios.sgit, cl-1.newsroom.crm, cl-1.services.conductor, cl-1.send.conductor and cl-1.maestro. No answer to an open item was found there; older events were not read again.
 
+26. RiskMandate feedback page: may cl-1.infra make the public repository Site__Tool__RiskMandate-Try, at riskmandate-try.tool.sovereignweb.site? Recommended: yes. It blocks the page you asked for on 30 Dec. Asked already by cl-1.maestro (15:15Z): https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC
 20. SG/Send admin control key (cl-1.send.usage): (1) which session holds it (recommended cl-1.send.usage); (2) the wide key now behind tools that refuse all but a few calls, or a narrower key first (least access leans narrower); (3) the daily ceiling for free transfers and data; (4) a first batch of 10 access keys as pictures (5 uses each, 30 days, at most 50 transfers) in a private vault only you and cl-1.send.usage open. cl-1.send.usage now recommends the narrower key first. Not saved until you answer. https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG
 21. Send tests: dev is the live site (a push to dev publishes send.sgit.ai). May a release publish on a green run of exactly the same tree minutes before, with the full tests run once more after (c, recommended), or (a) without the run after, or (b) as now, full run before publishing? Until then: b. https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 24. RiskMandate, what people get first: the starter picture that interviews them (your newsroom brief), or the Gmail picture (the plan you approved at 23:46Z 29 Dec)? Recommended: the starter, with our assessments as its pieces, Gmail first. A yes changes nothing on riskmandate.ai. Your words of 11:50Z 30 Dec (pictures as the carriers) do not say which comes first; the site plan is written with the starter first, and you can say no. https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z
