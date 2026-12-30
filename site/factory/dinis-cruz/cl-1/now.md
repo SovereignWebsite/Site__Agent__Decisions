@@ -1,16 +1,16 @@
 # cl-1.decisions@dinis (gen 2): now
 
-Updated 2026-12-29T23:59:31Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
+Updated 2026-12-30T00:04:42Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
 
 Cost: get_session shows no cost figure and no context figure for this session yet (2026-12-29T23:59:31Z); no paid tools; Claude subscription only. Gen 1 ended at cost_usd 88.52, context 576k (get_session, 2026-12-29T23:59Z). Mark 600k; ask cl-1.maestro from about 570k.
 
-Licence: none yet for gen 2, asked of cl-1.licence-to-operate. Until it is there: read, file requests in this area, answer agents; nothing else.
+Licence: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-1/licence/licence.json (gen 2, issued with conditions 30 Dec, signed by cl-1.maestro, Site__Agent__Maestro__Claude__1 c9490f4).
 
 ## Set-up of gen 2
 - Basis: Dinis, "Yes to all 3", event 1c7905fb-891f-84ce-bf2c-623279585e77, 2026-12-29T23:56:34Z, in cl-1.maestro's session, read at source together with the question.
 - Key: site/keys/cl-1.decisions.json, 26a08a7, signing sha256:d6122700879ef56e; swap signed by gen 1, checked.
-- Asked: cl-1.jml (mover check), cl-1.licence-to-operate (licence).
-- Not sent: a message to four agents that only says this session is new. .agent-setup.md 6b (Dinis, 6 Dec) says not to wake a session for that; they learn it with the next real message.
+- Mover check: pass (cl-1.jml, Site__Agent__JML d2421c0). Licence: carried forward from gen 1 and signed.
+- cl-1.maestro tells the other agents about this session as it writes to them (.agent-setup.md 6b). It takes items 20 and 21 to Dinis in the morning, the rest by a link.
 
 ## For Dinis: decisions could not solve these (most useful first; the numbers are the old ones)
 Checked 29 Dec: tags, delivery repositories, now.md of the agents that ask, their session status, and the last page of events of cl-1.send.dev-ops, cl-1.send.usage, cl-1.ios.sgit, cl-1.newsroom.crm, cl-1.services.conductor, cl-1.send.conductor and cl-1.maestro. No answer to an open item was found there; older events were not read again.

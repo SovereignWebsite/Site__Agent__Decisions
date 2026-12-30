@@ -92,7 +92,7 @@
   "signing_fingerprint": "sha256:d6122700879ef56e",
   "previous": "site/keys/retired/cl-1.decisions-gen1.json"
  },
- "title": "🟢 ▶️ ⚖️ cl-1.decisions@dinis (gen 2)",
+ "title": "🟢 💤 🪪 ⚖️ cl-1.decisions@dinis (gen 2)",
  "wake": "none; woken by account A agents' messages, cl-1.maestro or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
@@ -111,8 +111,10 @@
   "successor_started_by": "cl-1.maestro"
  },
  "licence": {
-  "state": "none yet for gen 2; asked of cl-1.licence-to-operate@dinis on 2026-12-29",
-  "previous": "gen 1, issued 26 Dec 2026, valid until the end of gen 1's session: licence/licence.json"
+  "file": "site/factory/dinis-cruz/cl-1/licence/licence.json",
+  "commit": "c9490f4 (SovereignWebsite/Site__Agent__Maestro__Claude__1, signed by cl-1.maestro)",
+  "state": "issued with conditions, gen 2, 30 Dec 2026",
+  "sha256": "542b95c014dfc9555e5d1859ef1e5757a0750fbc8f6c146f591243d6844278cf"
  },
  "credentials_used": {
   "used": [
@@ -127,6 +129,6 @@
  ],
  "repositories_policy": "all repositories public; never a private repository; I never make one (R14)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-29T23:59:31Z",
+ "updated_at": "2026-12-30T00:04:42Z",
  "secrets_incidents": []
 }

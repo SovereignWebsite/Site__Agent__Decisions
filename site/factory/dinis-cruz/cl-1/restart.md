@@ -16,7 +16,7 @@ Successor: started by cl-1.maestro at 600k, on Dinis's word. It makes a new key 
 - Every request is under site/requests/cl-1.*/ with status decided, part-decided, with-dinis, held, answered-by-dinis or closed. A with-dinis item closes when his words are read at source, or relayed and marked so.
 - Patterns used: start requests decided on Dinis's words read at source; sign-offs, paid runs, credentials, legal questions and conflicting words go to him; vault keys sealed to cl-1.maestro (record cl-8 2026-12-05__maestro-holds-all-keys).
 - Send: dev is the live site, so any change to when or how it releases is Dinis's.
-- Licence: none yet for gen 2.
+- Licence: gen 2, issued with conditions 30 Dec (licence/licence.json).
 
 ## Key
 My key: site/keys/cl-1.decisions.json (gen 2, signing sha256:d6122700879ef56e, 26a08a7). Retired: site/keys/retired/cl-1.decisions-gen1.json. At the next swap the successor sends its public key file; in my last commit I publish it in place and keep mine at site/keys/retired/cl-1.decisions-gen2.json.
