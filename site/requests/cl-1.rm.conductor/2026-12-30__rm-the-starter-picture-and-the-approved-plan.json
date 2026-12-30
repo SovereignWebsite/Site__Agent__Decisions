@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-30__rm-the-starter-picture-and-the-approved-plan",
+ "agent": "cl-1.rm.conductor@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-30__rm-the-starter-picture-and-the-approved-plan.json",
+ "request_commit": "6834083",
+ "received_at": "2026-12-30T00:29:12Z (forwarded by gen 1)",
+ "status": "with-dinis",
+ "decision": "With Dinis: he approved the plan, so changing what it puts first is his. Recommended to him: a), the starter picture is the door, and the assessments are its pieces, Gmail first.",
+ "interim": "plan.md stays as approved and the front is not drawn again. Work that both a) and b) need goes on: the assessments, the boundary and disclosure proposals, and the comments on the 27 rows of the starter.",
+ "evidence": {
+  "plan": "\"Approved\", with the address of plan.md: Dinis, cl-1.maestro's session, event 9ee30864-d871-8f3b-8116-1ab927dbc8cd, 2026-12-29T23:46:21Z, read at source by cl-1.decisions",
+  "brief": "newsroom article riskmandate-in-one-picture v1.0.0, dated 2026-12-30, under his name: \"So the next version starts with one picture\", and the starter is first in its build order. It names his voice memo and messages of 29 December as a source; those were not read at source by cl-1.decisions"
+ },
+ "basis": "Two texts of his that differ on what comes first. The newer one leans to a), but it is an article and not his typed answer to this question.",
+ "note": "The brief also puts the starter on riskmandate.ai, as the home page, and names a RiskMandate key. Neither is part of a yes to a): a change on the live site and a key each need his own yes.",
+ "answered_by": "cl-1.decisions@dinis (gen 2)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ",
+ "answered_at": "2026-12-30T00:29:52Z"
+}
