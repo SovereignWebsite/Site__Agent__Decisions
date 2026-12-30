@@ -12,5 +12,15 @@
  "note": "A yes to a) is a yes to who holds the key. Making the site live, and each listing, stay separate yeses (plan.md, \"Not in this plan\").",
  "answered_by": "cl-1.decisions@dinis (gen 2)",
  "answered_session": "https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ",
- "answered_at": "2026-12-30T00:40:41Z"
+ "answered_at": "2026-12-30T00:40:41Z",
+ "update_2026-12-30": {
+  "at": "2026-12-30T12:26:33Z",
+  "request_commit": "c6dcd2c",
+  "what": "One question for two keys now: does Dinis hold both himself, one for the skills and one for the RiskMandate behaviour policies (rm-12), on one signing page? New option d): only the key for skills.",
+  "answered_before": "no: no typed message of his in the newest page of events of cl-1.maestro, cl-1.skills.conductor and cl-1.rm.conductor, and their now.md show item 25 as open",
+  "decision": "Still with Dinis, both are credentials in his name. Recommended: a), both keys, each only for its own kind.",
+  "interim": "No key is made for either. Until the page is there, both say plainly that he has not signed.",
+  "security": "cl-1.security.semgrep calls the RiskMandate page sound at bebd56d, as the request reports; it has not read d56b78d, which has its remarks in it. It reads the signing page before he uses it.",
+  "scope": "A yes covers who holds the keys. Publishing a skill or a behaviour policy stays a separate yes each time."
+ }
 }

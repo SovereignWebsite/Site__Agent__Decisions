@@ -16,5 +16,14 @@
  "note": "The brief also puts the starter on riskmandate.ai, as the home page, and names a RiskMandate key. Neither is part of a yes to a): a change on the live site and a key each need his own yes.",
  "answered_by": "cl-1.decisions@dinis (gen 2)",
  "answered_session": "https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ",
- "answered_at": "2026-12-30T00:29:52Z"
+ "answered_at": "2026-12-30T00:29:52Z",
+ "update_2026-12-30": {
+  "at": "2026-12-30T12:26:33Z",
+  "words": "taking into account the latest idea of using images as the carriers of the risk mandate agent behavior policies",
+  "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+  "event": "c35e02a5-bbc9-80c1-ac86-acb3e96bdf1f",
+  "words_at": "2026-12-30T11:50:02Z",
+  "read": "at source by cl-1.decisions gen 2",
+  "reading": "He asks for a plan and a team to rebuild the site around pictures. He does not say which picture comes first, so this stays open. cl-1.rm.conductor's site plan is written with the starter first and says that he can say no; as a plan that is within his words. Nothing on the public pages changes by it."
+ }
 }
