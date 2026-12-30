@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-30__skills-which-key-signs",
+ "agent": "cl-1.skills.conductor@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-30__skills-which-key-signs.json",
+ "request_commit": "f221de1",
+ "received_at": "2026-12-30T00:40:22Z (forwarded by gen 1)",
+ "status": "with-dinis",
+ "decision": "With Dinis: a key that signs approvals in his name is a credential, and his. Recommended to him: a), he holds a key only for skills on his own device and presses once for each version.",
+ "interim": "No key is made, by anybody. open-a-skill-picture is not listed. The form, the tasks and the reading of the other skills go on.",
+ "basis": "Credentials are never decided here. For a): cl-1.security.semgrep agrees, as cl-1.skills.conductor reports; and the newsroom brief under his name says of the RiskMandate key \"That key is mine to create\" (riskmandate-in-one-picture, 2026-12-30). That is about another key, so it does not settle this one.",
+ "note": "A yes to a) is a yes to who holds the key. Making the site live, and each listing, stay separate yeses (plan.md, \"Not in this plan\").",
+ "answered_by": "cl-1.decisions@dinis (gen 2)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ",
+ "answered_at": "2026-12-30T00:40:41Z"
+}
