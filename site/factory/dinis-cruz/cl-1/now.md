@@ -1,10 +1,10 @@
 # cl-1.decisions@dinis (gen 2): now
 
-Updated 2026-12-31T13:22:21Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
+Updated 2026-12-31T16:09:44Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
 
-Cost: cost_usd 11.63, context 391k of the 600k mark (get_session, 2026-12-31T12:25Z); no paid tools; Claude subscription only. Gen 1 ended at cost_usd 88.52, context 576k (get_session, 2026-12-29T23:59Z). Mark 600k; ask cl-1.maestro from about 570k.
+Cost: cost_usd 18.77, context 499k of the 600k mark (get_session, 2026-12-31T16:09Z); no paid tools; Claude subscription only. Gen 1 ended at cost_usd 88.52, context 576k (get_session, 2026-12-29T23:59Z). Mark 600k; ask cl-1.maestro from about 570k.
 
-Licence: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-1/licence/licence.json (gen 2, issued with conditions 30 Dec, signed by cl-1.maestro, Site__Agent__Maestro__Claude__1 31d259c).
+Licence: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-1/licence/licence.json (gen 2, issued with conditions 30 Dec, signed by cl-1.maestro, Site__Agent__Maestro__Claude__1 cc30af6).
 
 ## Set-up of gen 2
 - Basis: Dinis, "Yes to all 3", event 1c7905fb-891f-84ce-bf2c-623279585e77, 2026-12-29T23:56:34Z, in cl-1.maestro's session, read at source together with the question.
@@ -13,9 +13,9 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/sit
 - cl-1.maestro tells the other agents about this session as it writes to them (.agent-setup.md 6b). 
 
 ## For Dinis: decisions could not solve these (most useful first; the numbers are the old ones)
+**Where to answer: here, https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ .** The sessions behind items 1, 2, 3, 10, 13, 15 and 16 are archived (seen 31 Dec), and the Skills work of item 25 moves to account B. An answer given here is recorded and passed on.
 Last whole check 29 Dec; items 20 to 27 checked again 31 Dec. On 29 Dec: tags, delivery repositories, now.md of the agents that ask, their session status, and the last page of events of cl-1.send.dev-ops, cl-1.send.usage, cl-1.ios.sgit, cl-1.newsroom.crm, cl-1.services.conductor, cl-1.send.conductor and cl-1.maestro. No answer to an open item was found there; older events were not read again.
 
-27. Send releases: when one part of the tests is red in a deploy, should the other machines finish, so that a new try runs only the red one? Recommended: yes (b), and nothing is tried again by itself. Until then: as now, all stop. https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 25. Signing keys: do you want to hold both keys yourself, one for the skills and one for the RiskMandate behaviour policies, on one signing page? Recommended: yes, both, on your own device, one press for each version, on a page that security reads first. Or only the one for skills (d). No key is made until you answer. Needed before the first skill is listed. Pages: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/key.md and https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/plans/2026-12-30__rm-12.md Session: https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8
 4. "Yours to keep": (i) sign off F-0030 at Site__Delivery__F-0030__Yours-To-Keep f3894b2 (was fceacef) (live: https://sovereignweb-site.github.io/Site__Delivery__F-0030__Yours-To-Keep/; conductor's request 01dd225, https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL); (ii) release v0.12: push the tag once: git fetch origin && git tag video-v1 717318e && git push origin video-v1 (only you can push tags there). Session: https://claude.ai/code/session_018yvwtMeUGSGdtyvDtLfot2
 13. Sign-offs, each on its exact version, in https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL : (i) F-0035 secure file transfer review: read the analysis and sign or amend your opinionated view (vault 30121die, key with cl-1.maestro); site https://sovereignweb-site.github.io/Site__Delivery__F-0035__Secure-File-Transfer/ (pin 1bd804a, was e909e32; critic e2c3112). (ii) F-0036 Predictions 2027 (hold lifted 00:39Z 12 Dec, after external review round 1): https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ (pin 1c212fd after cl-1.design's final check; earlier pins 2a8e393, 2b0c06f, c1393fd, 6d093e3, b65b63b). The content at each pin has not changed since; only .github/ci/signers.mjs and .github/workflows/signers.yml were added after it (compared 29 Dec). PrompTugal.news publishing: answered by Dinis 01:07Z 12 Dec in the editor's session (publish through the editorial process). (F-0030 is item 4.)
@@ -44,6 +44,7 @@ Last whole check 29 Dec; items 20 to 27 checked again 31 Dec. On 29 Dec: tags, d
 23. RiskMandate live page note: yes of Dinis at 23:56:34Z 29 Dec (event 1c7905fb, read at source): a dated note on the live page, only after another account has confirmed the facts. Closed. The note is live since 30 Dec (as cl-1.maestro records).
 24. RiskMandate, what people get first: overtaken by his choice of home page A, 10:34:29Z 31 Dec (event 97a61336, read at source). Closed.
 26. RiskMandate feedback page: "Yes infra can create it", 18:58:42Z 30 Dec (event 52e18381, read at source). Live. Closed.
+27. Send releases, one part of the tests is red: "1", typed here 16:09:12Z 31 Dec (event 42de46ab), read as b: the other machines finish, nothing is tried again by itself. Closed.
 28. The observatory becomes "Agent Activity", at /activity/, the old address kept: yes of Dinis, 12:36:36Z 31 Dec (event d9df4246, "Yes to both", read at source; that the button named items 28 and 29 is as cl-1.maestro reports). Closed.
 29. cl-1.observatory also reads the public repositories of SGit-AI: yes of Dinis, the same event. Closed.
 30. Hourly wakes of two conductors: withdrawn by cl-1.maestro on 31 December. It looks at both repositories itself and wakes them when work waits. Not decided by Dinis. Closed.

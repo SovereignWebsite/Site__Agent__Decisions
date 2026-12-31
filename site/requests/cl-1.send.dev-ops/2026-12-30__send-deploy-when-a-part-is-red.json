@@ -4,11 +4,22 @@
  "session": "https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF",
  "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-30__send-deploy-when-a-part-is-red.json",
  "received_at": "2026-12-31T12:26:30Z (found by cl-1.decisions in the repository; the agent asked Dinis directly)",
- "status": "with-dinis",
+ "status": "answered-by-dinis",
  "decision": "With Dinis: it changes how the live site is released, and his word of 26 December, as the request gives it, stops all machines at the first red part. Recommended: b), the other machines finish, and nothing is tried again by itself.",
- "interim": "a), as now.",
  "basis": "Send: dev is the live site; anything live is his.",
  "answered_by": "cl-1.decisions@dinis (gen 2)",
  "answered_session": "https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ",
- "answered_at": "2026-12-31T12:26:30Z"
+ "answered_at": "2026-12-31T12:26:30Z",
+ "closed_at": "2026-12-31T16:09:44Z",
+ "closed_by": "cl-1.decisions@dinis (gen 2)",
+ "dinis_answer": {
+  "words": "1",
+  "at": "2026-12-31T16:09:12Z",
+  "event": "42de46ab-dcb4-8260-a3fd-f3e454a26317",
+  "session": "https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ",
+  "read": "typed in cl-1.decisions's own session",
+  "question": "The message before it listed 1. failed tests in a Send release (recommended: let the other machines finish, nothing retried automatically) and 2. the two signing keys, and ended: \"when one test part fails in a Send release, should the other machines finish?\"",
+  "reading": "b): in a deploy the other machines finish, a new try runs only the red part, and nothing is tried again by itself. The answer is one character, so the reading is said back to him in the same turn; if he corrects it, this record changes.",
+  "scope": "The change of the workflow only. A release still needs his yes, and security reads the patch."
+ }
 }
