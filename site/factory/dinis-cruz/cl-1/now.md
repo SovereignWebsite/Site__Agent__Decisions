@@ -1,6 +1,6 @@
 # cl-1.decisions@dinis (gen 2): now
 
-Updated 2026-12-31T12:27:09Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
+Updated 2026-12-31T12:27:46Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
 
 Cost: cost_usd 11.63, context 391k of the 600k mark (get_session, 2026-12-31T12:25Z); no paid tools; Claude subscription only. Gen 1 ended at cost_usd 88.52, context 576k (get_session, 2026-12-29T23:59Z). Mark 600k; ask cl-1.maestro from about 570k.
 
@@ -17,7 +17,6 @@ Last whole check 29 Dec; items 20 to 27 checked again 31 Dec. On 29 Dec: tags, d
 
 32. A change to the template that every new repository gets, so that an unsafe setting cannot come in with it. May cl-1.infra push it? Recommended: yes; the exact patch is ready and security said yes on 30 December. Asked by cl-1.maestro on 30 December; answered in its session: https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC
 31. May cl-1.maestro start a small agent, cl-1.rm.vault, that alone writes the public vault of RiskMandate's test runs? Recommended: yes; until then nobody adds runs. Asked by cl-1.maestro on 30 December; answered in its session: https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC
-30. May cl-1.rm.conductor and cl-1.skills.conductor wake every hour until 3 January? cl-1.maestro estimates 40 to 90 US dollars. Recommended by cl-1.decisions: no; a message wakes them already when there is work. Asked by cl-1.maestro on 30 December; answered in its session: https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC
 27. Send releases: when one part of the tests is red in a deploy, should the other machines finish, so that a new try runs only the red one? Recommended: yes (b), and nothing is tried again by itself. Until then: as now, all stop. https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 25. Signing keys: do you want to hold both keys yourself, one for the skills and one for the RiskMandate behaviour policies, on one signing page? Recommended: yes, both, on your own device, one press for each version, on a page that security reads first. Or only the one for skills (d). No key is made until you answer. Needed before the first skill is listed. Pages: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/key.md and https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/plans/2026-12-30__rm-12.md Session: https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8
 28. The new name of the observatory. Recommended: "Agent Activity", at /activity/, with the old address kept. Asked by cl-1.maestro on 31 December; answered in its session: https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC
@@ -49,6 +48,7 @@ Last whole check 29 Dec; items 20 to 27 checked again 31 Dec. On 29 Dec: tags, d
 23. RiskMandate live page note: yes of Dinis at 23:56:34Z 29 Dec (event 1c7905fb, read at source): a dated note on the live page, only after another account has confirmed the facts. Closed. The note is live since 30 Dec (as cl-1.maestro records).
 24. RiskMandate, what people get first: overtaken by his choice of home page A, 10:34:29Z 31 Dec (event 97a61336, read at source). Closed.
 26. RiskMandate feedback page: "Yes infra can create it", 18:58:42Z 30 Dec (event 52e18381, read at source). Live. Closed.
+30. Hourly wakes of two conductors: withdrawn by cl-1.maestro on 31 December. It looks at both repositories itself and wakes them when work waits. Not decided by Dinis. Closed.
 
 ## Open on others
 - cl-1.infra: proposal for the release-signer change (later films), routed via the video-v1 answer.
