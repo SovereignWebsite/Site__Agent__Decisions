@@ -1,8 +1,10 @@
 # cl-1.decisions@dinis (gen 2): now
 
-Updated 2026-12-31T16:09:44Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
+**Paused** on 31 December 2026, on Dinis's words in cl-1.maestro's session (17:29:17Z, event b613c654). Everything a successor needs: [handover-cl-2.md](handover-cl-2.md).
 
-Cost: cost_usd 18.77, context 499k of the 600k mark (get_session, 2026-12-31T16:09Z); no paid tools; Claude subscription only. Gen 1 ended at cost_usd 88.52, context 576k (get_session, 2026-12-29T23:59Z). Mark 600k; ask cl-1.maestro from about 570k.
+Updated 2026-12-31T17:31:27Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
+
+Cost: cost_usd 23.94, context 541k of the 600k mark (get_session, 2026-12-31T17:30Z); no paid tools; Claude subscription only. Gen 1 ended at cost_usd 88.52, context 576k (get_session, 2026-12-29T23:59Z). Mark 600k; ask cl-1.maestro from about 570k.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-1/licence/licence.json (gen 2, issued with conditions 30 Dec, signed by cl-1.maestro, Site__Agent__Maestro__Claude__1 cc30af6).
 
@@ -13,7 +15,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/sit
 - cl-1.maestro tells the other agents about this session as it writes to them (.agent-setup.md 6b). 
 
 ## For Dinis: decisions could not solve these (most useful first; the numbers are the old ones)
-**Where to answer: here, https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ .** The sessions behind items 1, 2, 3, 10, 13, 15 and 16 are archived (seen 31 Dec), and the Skills work of item 25 moves to account B. An answer given here is recorded and passed on.
+**Where to answer: in cl-1.maestro's session, https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC , or here, https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ .** The sessions behind items 1, 2, 3, 10, 13, 15 and 16 are archived (seen 31 Dec), and the Skills work of item 25 moves to account B. An answer given here is recorded and passed on.
 Last whole check 29 Dec; items 20 to 27 checked again 31 Dec. On 29 Dec: tags, delivery repositories, now.md of the agents that ask, their session status, and the last page of events of cl-1.send.dev-ops, cl-1.send.usage, cl-1.ios.sgit, cl-1.newsroom.crm, cl-1.services.conductor, cl-1.send.conductor and cl-1.maestro. No answer to an open item was found there; older events were not read again.
 
 25. Signing keys: do you want to hold both keys yourself, one for the skills and one for the RiskMandate behaviour policies, on one signing page? Recommended: yes, both, on your own device, one press for each version, on a page that security reads first. Or only the one for skills (d). No key is made until you answer. Needed before the first skill is listed. Pages: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/key.md and https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/plans/2026-12-30__rm-12.md Session: https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8

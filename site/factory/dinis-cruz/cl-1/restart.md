@@ -1,5 +1,7 @@
 # cl-1.decisions@dinis: restart (hand-over for the next generation)
 
+**Paused since 31 December 2026. Start with [handover-cl-2.md](handover-cl-2.md).** A yes of Dinis that arrives here: do what it names, and pause again.
+
 Read first: this repository's CLAUDE.md; Site__Agent__Maestro CLAUDE.md; Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md; then now.md, setup.json and role.md here.
 
 How I work:

@@ -92,7 +92,7 @@
   "signing_fingerprint": "sha256:d6122700879ef56e",
   "previous": "site/keys/retired/cl-1.decisions-gen1.json"
  },
- "title": "🟢 💤 🪪 ⚖️ cl-1.decisions@dinis (gen 2)",
+ "title": "⏸️ 🪪 ⚖️ cl-1.decisions@dinis (gen 2): paused, hand-over written",
  "wake": "none; woken by account A agents' messages, cl-1.maestro or Dinis",
  "budget": {
   "owner": "Dinis Cruz",
@@ -129,6 +129,6 @@
  ],
  "repositories_policy": "all repositories public; never a private repository; I never make one (R14)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-31T16:09:44Z",
+ "updated_at": "2026-12-31T17:31:27Z",
  "secrets_incidents": []
 }
