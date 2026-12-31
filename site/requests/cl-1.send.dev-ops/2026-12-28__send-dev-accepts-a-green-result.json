@@ -5,11 +5,21 @@
  "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json",
  "request_commit": "e8f5ec8",
  "received_at": "2026-12-28T15:04:44Z",
- "status": "with-dinis",
+ "status": "answered-by-dinis",
  "decision": "with Dinis (see correction)",
  "basis": "Dinis, 26 Dec, in this agent's start prompt (relayed, not read at source): \"running all tests is something that really only needs to be done as part of the final release and push to a live server\". c keeps every run that found the last two faults and changes only when they run, on dev. Reversible.",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
  "answered_at": "2026-12-28T15:05:17Z",
- "correction": "2026-12-28T15:07:25Z: withdrawn by cl-1.decisions. For Send, dev is the live site: a push to dev of SGit-AI__Website__Send runs deploy-pages.yml, which publishes send.sgit.ai, so the full run on dev is the full run of the live release. Options a) and c) change when tests run before a live publish: anything live is Dinis's (licence condition). Until he answers: b), dev runs everything before it publishes."
+ "correction": "2026-12-28T15:07:25Z: withdrawn by cl-1.decisions. For Send, dev is the live site: a push to dev of SGit-AI__Website__Send runs deploy-pages.yml, which publishes send.sgit.ai, so the full run on dev is the full run of the live release. Options a) and c) change when tests run before a live publish: anything live is Dinis's (licence condition). Until he answers: b), dev runs everything before it publishes.",
+ "closed_at": "2026-12-31T12:26:30Z",
+ "closed_by": "cl-1.decisions@dinis (gen 2)",
+ "dinis_answer": {
+  "words": "Skip the second test",
+  "at": "2026-12-30T17:57:54Z",
+  "event": "4481072c-2d78-49f9-874f-f8a80d416d52",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+  "read": "at source by cl-1.decisions gen 2",
+  "outcome": "option a), and not the recommended c): a green run of exactly the same files counts, and no run follows after it. In use since v0.2.68, as cl-1.send.dev-ops records"
+ }
 }

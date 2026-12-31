@@ -12,7 +12,7 @@ Successor: started by cl-1.maestro at 600k, on Dinis's word. It makes a new key 
 
 ## State (gen 2, 2026-12-29T23:59:31Z)
 - Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ, started by cl-1.maestro gen 2 on Dinis's word (event 1c7905fb, 2026-12-29T23:56:34Z). Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ; its hand-over is this file at 26a08a7.
-- Open list for Dinis: now.md, items 1 to 6, 10, 13, 15, 16, 20, 21, 24, 25, 26.
+- Open list for Dinis: now.md, items 1 to 6, 10, 13, 15, 16, 25, 27; 20 is on hold.
 - Every request is under site/requests/cl-1.*/ with status decided, part-decided, with-dinis, held, answered-by-dinis or closed. A with-dinis item closes when his words are read at source, or relayed and marked so.
 - Patterns used: start requests decided on Dinis's words read at source; sign-offs, paid runs, credentials, legal questions and conflicting words go to him; vault keys sealed to cl-1.maestro (record cl-8 2026-12-05__maestro-holds-all-keys).
 - Send: dev is the live site, so any change to when or how it releases is Dinis's.

@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-30__send-deploy-when-a-part-is-red",
+ "agent": "cl-1.send.dev-ops@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-30__send-deploy-when-a-part-is-red.json",
+ "received_at": "2026-12-31T12:26:30Z (found by cl-1.decisions in the repository; the agent asked Dinis directly)",
+ "status": "with-dinis",
+ "decision": "With Dinis: it changes how the live site is released, and his word of 26 December, as the request gives it, stops all machines at the first red part. Recommended: b), the other machines finish, and nothing is tried again by itself.",
+ "interim": "a), as now.",
+ "basis": "Send: dev is the live site; anything live is his.",
+ "answered_by": "cl-1.decisions@dinis (gen 2)",
+ "answered_session": "https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ",
+ "answered_at": "2026-12-31T12:26:30Z"
+}

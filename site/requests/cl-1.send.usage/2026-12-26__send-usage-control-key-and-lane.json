@@ -5,10 +5,19 @@
  "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json",
  "request_commit": "9c97164",
  "received_at": "2026-12-26T13:02:54Z",
- "status": "with-dinis",
+ "status": "held",
  "decision": "Interim: the SG/Send admin control key is not saved anywhere until Dinis answers. Not settled by cl-1.decisions: which session holds a production admin key, how wide it is, and the daily ceiling on free transfers and data are a credential and a spending limit, his to set. Leaning of the records: least access (a narrower key first) and the standing rule that the maestro can reach every key (sealed copy listed in held.json).",
  "answered_by": "cl-1.decisions@dinis (gen 1)",
  "answered_session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
  "answered_at": "2026-12-26T13:03:31Z",
- "update_2026-12-28": "request revised (Site__Agent__Conductor 6755efb): recommendation on (2) now the narrower key first; new (4), a first batch of 10 access keys as pictures, 5 uses each, 30 days, at most 50 transfers, in a private vault only Dinis and cl-1.send.usage can open. Still with Dinis (credentials, spending, outreach to recipients)."
+ "update_2026-12-28": "request revised (Site__Agent__Conductor 6755efb): recommendation on (2) now the narrower key first; new (4), a first batch of 10 access keys as pictures, 5 uses each, 30 days, at most 50 transfers, in a private vault only Dinis and cl-1.send.usage can open. Still with Dinis (credentials, spending, outreach to recipients).",
+ "held": {
+  "by": "Dinis",
+  "words": "actually, pause that live and trial keys work, since we need to do some work on the admin section of that, and at the moment we don't have demand for that (and I can create those key manually, and in fact already have quite a bit of keys available (and the cost of those is minimal)",
+  "at": "2026-12-31T12:16:42Z",
+  "event": "b6868659-888c-4fff-95c4-266cafcbdfe8",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+  "read": "at source by cl-1.decisions gen 2",
+  "outcome": "Questions 2 to 4 (key, ceiling, batch) are on hold; no control key is saved. Question 1, the lane: \"I confirm all eight\", 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, words read at source; that cl-1.send.usage is one of the eight is as cl-1.maestro records it. It comes back to the list only on his word."
+ }
 }
