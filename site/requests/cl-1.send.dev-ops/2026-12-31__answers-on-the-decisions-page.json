@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-31__answers-on-the-decisions-page",
+ "agent": "cl-1.send.dev-ops@dinis (gen 1), asked again by cl-1.send.conductor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+ "request": "https://github.com/SovereignWebsite/Issues__Send/issues/228",
+ "status": "answered-by-dinis",
+ "closed_at": "2026-12-31T12:59:29Z",
+ "closed_by": "cl-1.decisions@dinis (gen 2)",
+ "dinis_answer": {
+  "words": "yes, agents act on what you answer on the Decisions page.",
+  "at": "2026-12-31T12:56:45Z",
+  "event": "f6d22a5f-46e4-436c-a632-6a1b66c3caa8",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+  "read": "at source by cl-1.decisions gen 2",
+  "question": "If you say yes, agents act on what you answer on the Decisions page. Releases, money, people outside, keys, new agents and licences would still need your word in a session. Should your answers on the Decisions page count as your instruction, within those limits?",
+  "question_event": "c00c1f9f-5eff-42e7-927a-af7580316cb5",
+  "question_at": "2026-12-31T12:56:14Z"
+ },
+ "rule": "An answer of Dinis on the Decisions page of Send's Admin counts as his instruction. Not for releases, money, people outside, keys, new agents and licences: those need his word in a session.",
+ "begins": "when the lane checks the signature of his browser (Send v0.2.75, as cl-1.maestro reports). Before that, an answer there is material.",
+ "careful_reading": "People's data and legal questions also stay in a session, until Dinis says otherwise. They were not in the question; cl-1.decisions and cl-1.maestro add them. That each message counts once, and that a lost device can be switched off, are asked in Issues__Send 228.",
+ "scope": "The Decisions page only. Not other pages, comments on GitHub or messages passed on by agents."
+}

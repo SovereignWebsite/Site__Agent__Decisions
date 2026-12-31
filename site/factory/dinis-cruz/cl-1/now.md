@@ -1,6 +1,6 @@
 # cl-1.decisions@dinis (gen 2): now
 
-Updated 2026-12-31T12:43:46Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
+Updated 2026-12-31T12:59:29Z. Session https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ. Parent cl-1.maestro gen 2. Gen 1: https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ.
 
 Cost: cost_usd 11.63, context 391k of the 600k mark (get_session, 2026-12-31T12:25Z); no paid tools; Claude subscription only. Gen 1 ended at cost_usd 88.52, context 576k (get_session, 2026-12-29T23:59Z). Mark 600k; ask cl-1.maestro from about 570k.
 
@@ -15,7 +15,6 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/sit
 ## For Dinis: decisions could not solve these (most useful first; the numbers are the old ones)
 Last whole check 29 Dec; items 20 to 27 checked again 31 Dec. On 29 Dec: tags, delivery repositories, now.md of the agents that ask, their session status, and the last page of events of cl-1.send.dev-ops, cl-1.send.usage, cl-1.ios.sgit, cl-1.newsroom.crm, cl-1.services.conductor, cl-1.send.conductor and cl-1.maestro. No answer to an open item was found there; older events were not read again.
 
-33. Your answers on Send's Admin, Decisions page: do they count as your instruction, as if you had typed them in a session? Recommended: yes for feedback, choices and the order of work, when the signature of your own browser is checked, each message counts once, and a lost device can be switched off. No for going live, money, writing to people, people's data, legal questions, keys and new agents: those stay in a session. Until you answer they are material, not instruction. Asked by cl-1.send.dev-ops on 30 December, and as a proposal in https://github.com/SovereignWebsite/Issues__Send/issues/228 since 22 December. https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 32. A change to the template that every new repository gets, so that an unsafe setting cannot come in with it. May cl-1.infra push it? Recommended: yes; the exact patch is ready and security said yes on 30 December. Asked by cl-1.maestro on 30 December; answered in its session: https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC
 27. Send releases: when one part of the tests is red in a deploy, should the other machines finish, so that a new try runs only the red one? Recommended: yes (b), and nothing is tried again by itself. Until then: as now, all stop. https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 25. Signing keys: do you want to hold both keys yourself, one for the skills and one for the RiskMandate behaviour policies, on one signing page? Recommended: yes, both, on your own device, one press for each version, on a page that security reads first. Or only the one for skills (d). No key is made until you answer. Needed before the first skill is listed. Pages: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/key.md and https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/plans/2026-12-30__rm-12.md Session: https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8
@@ -50,6 +49,7 @@ Last whole check 29 Dec; items 20 to 27 checked again 31 Dec. On 29 Dec: tags, d
 29. cl-1.observatory also reads the public repositories of SGit-AI: yes of Dinis, the same event. Closed.
 30. Hourly wakes of two conductors: withdrawn by cl-1.maestro on 31 December. It looks at both repositories itself and wakes them when work waits. Not decided by Dinis. Closed.
 31. cl-1.rm.vault: "yes start cl-1.rm.vault", 12:41:17Z 31 Dec (event 04fc7814), then "although shouldn't that agent be created using cl-1.rm.conductor ?", 12:41:54Z (event fe56535d), both read at source. So cl-1.rm.conductor starts it, as cl-1.maestro reads it. Closed.
+33. Answers on Send's Decisions page count as Dinis's instruction, within limits: his yes, 12:56:45Z 31 Dec (event f6d22a5f, read at source with its question). The rule, its limits and its beginning: site/requests/cl-1.send.dev-ops/2026-12-31__answers-on-the-decisions-page.json. Closed.
 
 ## Open on others
 - cl-1.infra: proposal for the release-signer change (later films), routed via the video-v1 answer.
